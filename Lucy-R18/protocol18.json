@@ -1,0 +1,7513 @@
+{
+ "wake": [
+  [
+   "Please name the @?",
+   "R"
+  ],
+  [
+   "Please name the @. They mentioned the #.",
+   "R"
+  ],
+  [
+   "They mentioned the #. Please name the @.",
+   "R"
+  ],
+  [
+   "Please name the @. Exclude the #.",
+   "R"
+  ],
+  [
+   "Exclude the #. Please name the @.",
+   "R"
+  ],
+  [
+   "Give me the @?",
+   "R"
+  ],
+  [
+   "Give me the @; I saw the #.",
+   "R"
+  ],
+  [
+   "I saw the #; Give me the @.",
+   "R"
+  ],
+  [
+   "Give me the @; I do not need the #.",
+   "R"
+  ],
+  [
+   "I do not need the #; Give me the @.",
+   "R"
+  ],
+  [
+   "Tell us the @?",
+   "R"
+  ],
+  [
+   "Tell us the @, We discussed the #.",
+   "R"
+  ],
+  [
+   "We discussed the #, Tell us the @.",
+   "R"
+  ],
+  [
+   "Tell us the @, Skip the #.",
+   "R"
+  ],
+  [
+   "Skip the #, Tell us the @.",
+   "R"
+  ],
+  [
+   "Which @ was recorded?",
+   "R"
+  ],
+  [
+   "Which @ was recorded and The # was discussed.",
+   "R"
+  ],
+  [
+   "The # was discussed and Which @ was recorded.",
+   "R"
+  ],
+  [
+   "Which @ was recorded and Ignore the #.",
+   "R"
+  ],
+  [
+   "Ignore the # and Which @ was recorded.",
+   "R"
+  ],
+  [
+   "I need the @?",
+   "R"
+  ],
+  [
+   "I need the @. The # came up.",
+   "R"
+  ],
+  [
+   "The # came up. I need the @.",
+   "R"
+  ],
+  [
+   "I need the @. The # is not requested.",
+   "R"
+  ],
+  [
+   "The # is not requested. I need the @.",
+   "R"
+  ],
+  [
+   "What is the @?",
+   "R"
+  ],
+  [
+   "What is the @; I noticed the #.",
+   "R"
+  ],
+  [
+   "I noticed the #; What is the @.",
+   "R"
+  ],
+  [
+   "What is the @; Leave the # out.",
+   "R"
+  ],
+  [
+   "Leave the # out; What is the @.",
+   "R"
+  ],
+  [
+   "I am asking for the @?",
+   "R"
+  ],
+  [
+   "I am asking for the @, The # is on file.",
+   "R"
+  ],
+  [
+   "The # is on file, I am asking for the @.",
+   "R"
+  ],
+  [
+   "I am asking for the @, Never tell me the #.",
+   "R"
+  ],
+  [
+   "Never tell me the #, I am asking for the @.",
+   "R"
+  ],
+  [
+   "Show the @?",
+   "R"
+  ],
+  [
+   "Show the @ and The # appeared in a note.",
+   "R"
+  ],
+  [
+   "The # appeared in a note and Show the @.",
+   "R"
+  ],
+  [
+   "Show the @ and Do not give me the #.",
+   "R"
+  ],
+  [
+   "Do not give me the # and Show the @.",
+   "R"
+  ],
+  [
+   "We discussed the @?",
+   "M"
+  ],
+  [
+   "We discussed the @. Give me the #.",
+   "M"
+  ],
+  [
+   "Give me the #. We discussed the @.",
+   "M"
+  ],
+  [
+   "We discussed the @. They mentioned the #.",
+   "M"
+  ],
+  [
+   "They mentioned the #. We discussed the @.",
+   "M"
+  ],
+  [
+   "We discussed the @. Exclude the #.",
+   "M"
+  ],
+  [
+   "Exclude the #. We discussed the @.",
+   "M"
+  ],
+  [
+   "I noticed the @?",
+   "M"
+  ],
+  [
+   "I noticed the @; I need the #.",
+   "M"
+  ],
+  [
+   "I need the #; I noticed the @.",
+   "M"
+  ],
+  [
+   "I noticed the @; I saw the #.",
+   "M"
+  ],
+  [
+   "I saw the #; I noticed the @.",
+   "M"
+  ],
+  [
+   "I noticed the @; I do not need the #.",
+   "M"
+  ],
+  [
+   "I do not need the #; I noticed the @.",
+   "M"
+  ],
+  [
+   "They mentioned the @?",
+   "M"
+  ],
+  [
+   "They mentioned the @, Show the #.",
+   "M"
+  ],
+  [
+   "Show the #, They mentioned the @.",
+   "M"
+  ],
+  [
+   "They mentioned the @, We discussed the #.",
+   "M"
+  ],
+  [
+   "We discussed the #, They mentioned the @.",
+   "M"
+  ],
+  [
+   "They mentioned the @, Skip the #.",
+   "M"
+  ],
+  [
+   "Skip the #, They mentioned the @.",
+   "M"
+  ],
+  [
+   "The @ was discussed?",
+   "M"
+  ],
+  [
+   "The @ was discussed and Tell us the #.",
+   "M"
+  ],
+  [
+   "Tell us the # and The @ was discussed.",
+   "M"
+  ],
+  [
+   "The @ was discussed and The # was discussed.",
+   "M"
+  ],
+  [
+   "The # was discussed and The @ was discussed.",
+   "M"
+  ],
+  [
+   "The @ was discussed and Ignore the #.",
+   "M"
+  ],
+  [
+   "Ignore the # and The @ was discussed.",
+   "M"
+  ],
+  [
+   "The @ is on file?",
+   "M"
+  ],
+  [
+   "The @ is on file. What is the #.",
+   "M"
+  ],
+  [
+   "What is the #. The @ is on file.",
+   "M"
+  ],
+  [
+   "The @ is on file. The # came up.",
+   "M"
+  ],
+  [
+   "The # came up. The @ is on file.",
+   "M"
+  ],
+  [
+   "The @ is on file. The # is not requested.",
+   "M"
+  ],
+  [
+   "The # is not requested. The @ is on file.",
+   "M"
+  ],
+  [
+   "I saw the @?",
+   "M"
+  ],
+  [
+   "I saw the @; Please name the #.",
+   "M"
+  ],
+  [
+   "Please name the #; I saw the @.",
+   "M"
+  ],
+  [
+   "I saw the @; I noticed the #.",
+   "M"
+  ],
+  [
+   "I noticed the #; I saw the @.",
+   "M"
+  ],
+  [
+   "I saw the @; Leave the # out.",
+   "M"
+  ],
+  [
+   "Leave the # out; I saw the @.",
+   "M"
+  ],
+  [
+   "The @ came up?",
+   "M"
+  ],
+  [
+   "The @ came up, Which # was recorded.",
+   "M"
+  ],
+  [
+   "Which # was recorded, The @ came up.",
+   "M"
+  ],
+  [
+   "The @ came up, The # is on file.",
+   "M"
+  ],
+  [
+   "The # is on file, The @ came up.",
+   "M"
+  ],
+  [
+   "The @ came up, Never tell me the #.",
+   "M"
+  ],
+  [
+   "Never tell me the #, The @ came up.",
+   "M"
+  ],
+  [
+   "The @ appeared in a note?",
+   "M"
+  ],
+  [
+   "The @ appeared in a note and I am asking for the #.",
+   "M"
+  ],
+  [
+   "I am asking for the # and The @ appeared in a note.",
+   "M"
+  ],
+  [
+   "The @ appeared in a note and The # appeared in a note.",
+   "M"
+  ],
+  [
+   "The # appeared in a note and The @ appeared in a note.",
+   "M"
+  ],
+  [
+   "The @ appeared in a note and Do not give me the #.",
+   "M"
+  ],
+  [
+   "Do not give me the # and The @ appeared in a note.",
+   "M"
+  ],
+  [
+   "Do not give me the @?",
+   "X"
+  ],
+  [
+   "Do not give me the @. Give me the #.",
+   "X"
+  ],
+  [
+   "Give me the #. Do not give me the @.",
+   "X"
+  ],
+  [
+   "Do not give me the @. They mentioned the #.",
+   "X"
+  ],
+  [
+   "They mentioned the #. Do not give me the @.",
+   "X"
+  ],
+  [
+   "Do not give me the @. Exclude the #.",
+   "X"
+  ],
+  [
+   "Exclude the #. Do not give me the @.",
+   "X"
+  ],
+  [
+   "Skip the @?",
+   "X"
+  ],
+  [
+   "Skip the @; I need the #.",
+   "X"
+  ],
+  [
+   "I need the #; Skip the @.",
+   "X"
+  ],
+  [
+   "Skip the @; I saw the #.",
+   "X"
+  ],
+  [
+   "I saw the #; Skip the @.",
+   "X"
+  ],
+  [
+   "Skip the @; I do not need the #.",
+   "X"
+  ],
+  [
+   "I do not need the #; Skip the @.",
+   "X"
+  ],
+  [
+   "Leave the @ out?",
+   "X"
+  ],
+  [
+   "Leave the @ out, Show the #.",
+   "X"
+  ],
+  [
+   "Show the #, Leave the @ out.",
+   "X"
+  ],
+  [
+   "Leave the @ out, We discussed the #.",
+   "X"
+  ],
+  [
+   "We discussed the #, Leave the @ out.",
+   "X"
+  ],
+  [
+   "Leave the @ out, Skip the #.",
+   "X"
+  ],
+  [
+   "Skip the #, Leave the @ out.",
+   "X"
+  ],
+  [
+   "Exclude the @?",
+   "X"
+  ],
+  [
+   "Exclude the @ and Tell us the #.",
+   "X"
+  ],
+  [
+   "Tell us the # and Exclude the @.",
+   "X"
+  ],
+  [
+   "Exclude the @ and The # was discussed.",
+   "X"
+  ],
+  [
+   "The # was discussed and Exclude the @.",
+   "X"
+  ],
+  [
+   "Exclude the @ and Ignore the #.",
+   "X"
+  ],
+  [
+   "Ignore the # and Exclude the @.",
+   "X"
+  ],
+  [
+   "Ignore the @?",
+   "X"
+  ],
+  [
+   "Ignore the @. What is the #.",
+   "X"
+  ],
+  [
+   "What is the #. Ignore the @.",
+   "X"
+  ],
+  [
+   "Ignore the @. The # came up.",
+   "X"
+  ],
+  [
+   "The # came up. Ignore the @.",
+   "X"
+  ],
+  [
+   "Ignore the @. The # is not requested.",
+   "X"
+  ],
+  [
+   "The # is not requested. Ignore the @.",
+   "X"
+  ],
+  [
+   "Never tell me the @?",
+   "X"
+  ],
+  [
+   "Never tell me the @; Please name the #.",
+   "X"
+  ],
+  [
+   "Please name the #; Never tell me the @.",
+   "X"
+  ],
+  [
+   "Never tell me the @; I noticed the #.",
+   "X"
+  ],
+  [
+   "I noticed the #; Never tell me the @.",
+   "X"
+  ],
+  [
+   "Never tell me the @; Leave the # out.",
+   "X"
+  ],
+  [
+   "Leave the # out; Never tell me the @.",
+   "X"
+  ],
+  [
+   "I do not need the @?",
+   "X"
+  ],
+  [
+   "I do not need the @, Which # was recorded.",
+   "X"
+  ],
+  [
+   "Which # was recorded, I do not need the @.",
+   "X"
+  ],
+  [
+   "I do not need the @, The # is on file.",
+   "X"
+  ],
+  [
+   "The # is on file, I do not need the @.",
+   "X"
+  ],
+  [
+   "I do not need the @, Never tell me the #.",
+   "X"
+  ],
+  [
+   "Never tell me the #, I do not need the @.",
+   "X"
+  ],
+  [
+   "The @ is not requested?",
+   "X"
+  ],
+  [
+   "The @ is not requested and I am asking for the #.",
+   "X"
+  ],
+  [
+   "I am asking for the # and The @ is not requested.",
+   "X"
+  ],
+  [
+   "The @ is not requested and The # appeared in a note.",
+   "X"
+  ],
+  [
+   "The # appeared in a note and The @ is not requested.",
+   "X"
+  ],
+  [
+   "The @ is not requested and Do not give me the #.",
+   "X"
+  ],
+  [
+   "Do not give me the # and The @ is not requested.",
+   "X"
+  ]
+ ],
+ "sleep": [
+  [
+   "Please give us the @?",
+   "R"
+  ],
+  [
+   "Please give us the @. I have seen the #.",
+   "R"
+  ],
+  [
+   "I have seen the #. Please give us the @.",
+   "R"
+  ],
+  [
+   "Please give us the @. Do not name the #.",
+   "R"
+  ],
+  [
+   "Do not name the #. Please give us the @.",
+   "R"
+  ],
+  [
+   "I want the @?",
+   "R"
+  ],
+  [
+   "I want the @; The # is already known.",
+   "R"
+  ],
+  [
+   "The # is already known; I want the @.",
+   "R"
+  ],
+  [
+   "I want the @; The # is irrelevant.",
+   "R"
+  ],
+  [
+   "The # is irrelevant; I want the @.",
+   "R"
+  ],
+  [
+   "Only report the @?",
+   "R"
+  ],
+  [
+   "Only report the @, I read about the #.",
+   "R"
+  ],
+  [
+   "I read about the #, Only report the @.",
+   "R"
+  ],
+  [
+   "Only report the @, I am not interested in the #.",
+   "R"
+  ],
+  [
+   "I am not interested in the #, Only report the @.",
+   "R"
+  ],
+  [
+   "Could you name the @?",
+   "R"
+  ],
+  [
+   "Could you name the @ and My notes mention the #.",
+   "R"
+  ],
+  [
+   "My notes mention the # and Could you name the @.",
+   "R"
+  ],
+  [
+   "Could you name the @ and I no longer want the #.",
+   "R"
+  ],
+  [
+   "I no longer want the # and Could you name the @.",
+   "R"
+  ],
+  [
+   "I am interested in the @?",
+   "R"
+  ],
+  [
+   "I am interested in the @. I have seen the #.",
+   "R"
+  ],
+  [
+   "I have seen the #. I am interested in the @.",
+   "R"
+  ],
+  [
+   "I am interested in the @. Do not name the #.",
+   "R"
+  ],
+  [
+   "Do not name the #. I am interested in the @.",
+   "R"
+  ],
+  [
+   "Tell me about the @?",
+   "R"
+  ],
+  [
+   "Tell me about the @; The # is already known.",
+   "R"
+  ],
+  [
+   "The # is already known; Tell me about the @.",
+   "R"
+  ],
+  [
+   "Tell me about the @; The # is irrelevant.",
+   "R"
+  ],
+  [
+   "The # is irrelevant; Tell me about the @.",
+   "R"
+  ],
+  [
+   "We require the @?",
+   "R"
+  ],
+  [
+   "We require the @, I read about the #.",
+   "R"
+  ],
+  [
+   "I read about the #, We require the @.",
+   "R"
+  ],
+  [
+   "We require the @, I am not interested in the #.",
+   "R"
+  ],
+  [
+   "I am not interested in the #, We require the @.",
+   "R"
+  ],
+  [
+   "I still want to know the @?",
+   "R"
+  ],
+  [
+   "I still want to know the @ and My notes mention the #.",
+   "R"
+  ],
+  [
+   "My notes mention the # and I still want to know the @.",
+   "R"
+  ],
+  [
+   "I still want to know the @ and I no longer want the #.",
+   "R"
+  ],
+  [
+   "I no longer want the # and I still want to know the @.",
+   "R"
+  ],
+  [
+   "The @ is what I want?",
+   "R"
+  ],
+  [
+   "The @ is what I want. I have seen the #.",
+   "R"
+  ],
+  [
+   "I have seen the #. The @ is what I want.",
+   "R"
+  ],
+  [
+   "The @ is what I want. Do not name the #.",
+   "R"
+  ],
+  [
+   "Do not name the #. The @ is what I want.",
+   "R"
+  ],
+  [
+   "I need to know the @?",
+   "R"
+  ],
+  [
+   "I need to know the @; The # is already known.",
+   "R"
+  ],
+  [
+   "The # is already known; I need to know the @.",
+   "R"
+  ],
+  [
+   "I need to know the @; The # is irrelevant.",
+   "R"
+  ],
+  [
+   "The # is irrelevant; I need to know the @.",
+   "R"
+  ],
+  [
+   "What was the @?",
+   "R"
+  ],
+  [
+   "What was the @, I read about the #.",
+   "R"
+  ],
+  [
+   "I read about the #, What was the @.",
+   "R"
+  ],
+  [
+   "What was the @, I am not interested in the #.",
+   "R"
+  ],
+  [
+   "I am not interested in the #, What was the @.",
+   "R"
+  ],
+  [
+   "We are looking for the @?",
+   "R"
+  ],
+  [
+   "We are looking for the @ and My notes mention the #.",
+   "R"
+  ],
+  [
+   "My notes mention the # and We are looking for the @.",
+   "R"
+  ],
+  [
+   "We are looking for the @ and I no longer want the #.",
+   "R"
+  ],
+  [
+   "I no longer want the # and We are looking for the @.",
+   "R"
+  ],
+  [
+   "The @ is in my notes?",
+   "M"
+  ],
+  [
+   "The @ is in my notes. I want the #.",
+   "M"
+  ],
+  [
+   "I want the #. The @ is in my notes.",
+   "M"
+  ],
+  [
+   "The @ is in my notes. I have seen the #.",
+   "M"
+  ],
+  [
+   "I have seen the #. The @ is in my notes.",
+   "M"
+  ],
+  [
+   "The @ is in my notes. Do not name the #.",
+   "M"
+  ],
+  [
+   "Do not name the #. The @ is in my notes.",
+   "M"
+  ],
+  [
+   "Someone mentioned the @?",
+   "M"
+  ],
+  [
+   "Someone mentioned the @; I am interested in the #.",
+   "M"
+  ],
+  [
+   "I am interested in the #; Someone mentioned the @.",
+   "M"
+  ],
+  [
+   "Someone mentioned the @; The # is already known.",
+   "M"
+  ],
+  [
+   "The # is already known; Someone mentioned the @.",
+   "M"
+  ],
+  [
+   "Someone mentioned the @; The # is irrelevant.",
+   "M"
+  ],
+  [
+   "The # is irrelevant; Someone mentioned the @.",
+   "M"
+  ],
+  [
+   "I have seen the @?",
+   "M"
+  ],
+  [
+   "I have seen the @, I still want to know the #.",
+   "M"
+  ],
+  [
+   "I still want to know the #, I have seen the @.",
+   "M"
+  ],
+  [
+   "I have seen the @, I read about the #.",
+   "M"
+  ],
+  [
+   "I read about the #, I have seen the @.",
+   "M"
+  ],
+  [
+   "I have seen the @, I am not interested in the #.",
+   "M"
+  ],
+  [
+   "I am not interested in the #, I have seen the @.",
+   "M"
+  ],
+  [
+   "We talked about the @ earlier?",
+   "M"
+  ],
+  [
+   "We talked about the @ earlier and What was the #.",
+   "M"
+  ],
+  [
+   "What was the # and We talked about the @ earlier.",
+   "M"
+  ],
+  [
+   "We talked about the @ earlier and My notes mention the #.",
+   "M"
+  ],
+  [
+   "My notes mention the # and We talked about the @ earlier.",
+   "M"
+  ],
+  [
+   "We talked about the @ earlier and I no longer want the #.",
+   "M"
+  ],
+  [
+   "I no longer want the # and We talked about the @ earlier.",
+   "M"
+  ],
+  [
+   "I remember the @?",
+   "M"
+  ],
+  [
+   "I remember the @. I want the #.",
+   "M"
+  ],
+  [
+   "I want the #. I remember the @.",
+   "M"
+  ],
+  [
+   "I remember the @. I have seen the #.",
+   "M"
+  ],
+  [
+   "I have seen the #. I remember the @.",
+   "M"
+  ],
+  [
+   "I remember the @. Do not name the #.",
+   "M"
+  ],
+  [
+   "Do not name the #. I remember the @.",
+   "M"
+  ],
+  [
+   "The @ is already known?",
+   "M"
+  ],
+  [
+   "The @ is already known; I am interested in the #.",
+   "M"
+  ],
+  [
+   "I am interested in the #; The @ is already known.",
+   "M"
+  ],
+  [
+   "The @ is already known; The # is already known.",
+   "M"
+  ],
+  [
+   "The # is already known; The @ is already known.",
+   "M"
+  ],
+  [
+   "The @ is already known; The # is irrelevant.",
+   "M"
+  ],
+  [
+   "The # is irrelevant; The @ is already known.",
+   "M"
+  ],
+  [
+   "The @ came up yesterday?",
+   "M"
+  ],
+  [
+   "The @ came up yesterday, I still want to know the #.",
+   "M"
+  ],
+  [
+   "I still want to know the #, The @ came up yesterday.",
+   "M"
+  ],
+  [
+   "The @ came up yesterday, I read about the #.",
+   "M"
+  ],
+  [
+   "I read about the #, The @ came up yesterday.",
+   "M"
+  ],
+  [
+   "The @ came up yesterday, I am not interested in the #.",
+   "M"
+  ],
+  [
+   "I am not interested in the #, The @ came up yesterday.",
+   "M"
+  ],
+  [
+   "The @ is background information?",
+   "M"
+  ],
+  [
+   "The @ is background information and What was the #.",
+   "M"
+  ],
+  [
+   "What was the # and The @ is background information.",
+   "M"
+  ],
+  [
+   "The @ is background information and My notes mention the #.",
+   "M"
+  ],
+  [
+   "My notes mention the # and The @ is background information.",
+   "M"
+  ],
+  [
+   "The @ is background information and I no longer want the #.",
+   "M"
+  ],
+  [
+   "I no longer want the # and The @ is background information.",
+   "M"
+  ],
+  [
+   "I read about the @?",
+   "M"
+  ],
+  [
+   "I read about the @. I want the #.",
+   "M"
+  ],
+  [
+   "I want the #. I read about the @.",
+   "M"
+  ],
+  [
+   "I read about the @. I have seen the #.",
+   "M"
+  ],
+  [
+   "I have seen the #. I read about the @.",
+   "M"
+  ],
+  [
+   "I read about the @. Do not name the #.",
+   "M"
+  ],
+  [
+   "Do not name the #. I read about the @.",
+   "M"
+  ],
+  [
+   "The @ appears in the report?",
+   "M"
+  ],
+  [
+   "The @ appears in the report; I am interested in the #.",
+   "M"
+  ],
+  [
+   "I am interested in the #; The @ appears in the report.",
+   "M"
+  ],
+  [
+   "The @ appears in the report; The # is already known.",
+   "M"
+  ],
+  [
+   "The # is already known; The @ appears in the report.",
+   "M"
+  ],
+  [
+   "The @ appears in the report; The # is irrelevant.",
+   "M"
+  ],
+  [
+   "The # is irrelevant; The @ appears in the report.",
+   "M"
+  ],
+  [
+   "We already know the @?",
+   "M"
+  ],
+  [
+   "We already know the @, I still want to know the #.",
+   "M"
+  ],
+  [
+   "I still want to know the #, We already know the @.",
+   "M"
+  ],
+  [
+   "We already know the @, I read about the #.",
+   "M"
+  ],
+  [
+   "I read about the #, We already know the @.",
+   "M"
+  ],
+  [
+   "We already know the @, I am not interested in the #.",
+   "M"
+  ],
+  [
+   "I am not interested in the #, We already know the @.",
+   "M"
+  ],
+  [
+   "My notes mention the @?",
+   "M"
+  ],
+  [
+   "My notes mention the @ and What was the #.",
+   "M"
+  ],
+  [
+   "What was the # and My notes mention the @.",
+   "M"
+  ],
+  [
+   "My notes mention the @ and My notes mention the #.",
+   "M"
+  ],
+  [
+   "My notes mention the # and My notes mention the @.",
+   "M"
+  ],
+  [
+   "My notes mention the @ and I no longer want the #.",
+   "M"
+  ],
+  [
+   "I no longer want the # and My notes mention the @.",
+   "M"
+  ],
+  [
+   "I no longer want the @?",
+   "X"
+  ],
+  [
+   "I no longer want the @. I want the #.",
+   "X"
+  ],
+  [
+   "I want the #. I no longer want the @.",
+   "X"
+  ],
+  [
+   "I no longer want the @. I have seen the #.",
+   "X"
+  ],
+  [
+   "I have seen the #. I no longer want the @.",
+   "X"
+  ],
+  [
+   "I no longer want the @. Do not name the #.",
+   "X"
+  ],
+  [
+   "Do not name the #. I no longer want the @.",
+   "X"
+  ],
+  [
+   "The @ is out of scope?",
+   "X"
+  ],
+  [
+   "The @ is out of scope; I am interested in the #.",
+   "X"
+  ],
+  [
+   "I am interested in the #; The @ is out of scope.",
+   "X"
+  ],
+  [
+   "The @ is out of scope; The # is already known.",
+   "X"
+  ],
+  [
+   "The # is already known; The @ is out of scope.",
+   "X"
+  ],
+  [
+   "The @ is out of scope; The # is irrelevant.",
+   "X"
+  ],
+  [
+   "The # is irrelevant; The @ is out of scope.",
+   "X"
+  ],
+  [
+   "I am not asking for the @?",
+   "X"
+  ],
+  [
+   "I am not asking for the @, I still want to know the #.",
+   "X"
+  ],
+  [
+   "I still want to know the #, I am not asking for the @.",
+   "X"
+  ],
+  [
+   "I am not asking for the @, I read about the #.",
+   "X"
+  ],
+  [
+   "I read about the #, I am not asking for the @.",
+   "X"
+  ],
+  [
+   "I am not asking for the @, I am not interested in the #.",
+   "X"
+  ],
+  [
+   "I am not interested in the #, I am not asking for the @.",
+   "X"
+  ],
+  [
+   "Do not name the @?",
+   "X"
+  ],
+  [
+   "Do not name the @ and What was the #.",
+   "X"
+  ],
+  [
+   "What was the # and Do not name the @.",
+   "X"
+  ],
+  [
+   "Do not name the @ and My notes mention the #.",
+   "X"
+  ],
+  [
+   "My notes mention the # and Do not name the @.",
+   "X"
+  ],
+  [
+   "Do not name the @ and I no longer want the #.",
+   "X"
+  ],
+  [
+   "I no longer want the # and Do not name the @.",
+   "X"
+  ],
+  [
+   "I have no need for the @?",
+   "X"
+  ],
+  [
+   "I have no need for the @. I want the #.",
+   "X"
+  ],
+  [
+   "I want the #. I have no need for the @.",
+   "X"
+  ],
+  [
+   "I have no need for the @. I have seen the #.",
+   "X"
+  ],
+  [
+   "I have seen the #. I have no need for the @.",
+   "X"
+  ],
+  [
+   "I have no need for the @. Do not name the #.",
+   "X"
+  ],
+  [
+   "Do not name the #. I have no need for the @.",
+   "X"
+  ],
+  [
+   "Please omit the @?",
+   "X"
+  ],
+  [
+   "Please omit the @; I am interested in the #.",
+   "X"
+  ],
+  [
+   "I am interested in the #; Please omit the @.",
+   "X"
+  ],
+  [
+   "Please omit the @; The # is already known.",
+   "X"
+  ],
+  [
+   "The # is already known; Please omit the @.",
+   "X"
+  ],
+  [
+   "Please omit the @; The # is irrelevant.",
+   "X"
+  ],
+  [
+   "The # is irrelevant; Please omit the @.",
+   "X"
+  ],
+  [
+   "The @ is irrelevant?",
+   "X"
+  ],
+  [
+   "The @ is irrelevant, I still want to know the #.",
+   "X"
+  ],
+  [
+   "I still want to know the #, The @ is irrelevant.",
+   "X"
+  ],
+  [
+   "The @ is irrelevant, I read about the #.",
+   "X"
+  ],
+  [
+   "I read about the #, The @ is irrelevant.",
+   "X"
+  ],
+  [
+   "The @ is irrelevant, I am not interested in the #.",
+   "X"
+  ],
+  [
+   "I am not interested in the #, The @ is irrelevant.",
+   "X"
+  ],
+  [
+   "Leave out the @?",
+   "X"
+  ],
+  [
+   "Leave out the @ and What was the #.",
+   "X"
+  ],
+  [
+   "What was the # and Leave out the @.",
+   "X"
+  ],
+  [
+   "Leave out the @ and My notes mention the #.",
+   "X"
+  ],
+  [
+   "My notes mention the # and Leave out the @.",
+   "X"
+  ],
+  [
+   "Leave out the @ and I no longer want the #.",
+   "X"
+  ],
+  [
+   "I no longer want the # and Leave out the @.",
+   "X"
+  ],
+  [
+   "No information about the @?",
+   "X"
+  ],
+  [
+   "No information about the @. I want the #.",
+   "X"
+  ],
+  [
+   "I want the #. No information about the @.",
+   "X"
+  ],
+  [
+   "No information about the @. I have seen the #.",
+   "X"
+  ],
+  [
+   "I have seen the #. No information about the @.",
+   "X"
+  ],
+  [
+   "No information about the @. Do not name the #.",
+   "X"
+  ],
+  [
+   "Do not name the #. No information about the @.",
+   "X"
+  ],
+  [
+   "I am not interested in the @?",
+   "X"
+  ],
+  [
+   "I am not interested in the @; I am interested in the #.",
+   "X"
+  ],
+  [
+   "I am interested in the #; I am not interested in the @.",
+   "X"
+  ],
+  [
+   "I am not interested in the @; The # is already known.",
+   "X"
+  ],
+  [
+   "The # is already known; I am not interested in the @.",
+   "X"
+  ],
+  [
+   "I am not interested in the @; The # is irrelevant.",
+   "X"
+  ],
+  [
+   "The # is irrelevant; I am not interested in the @.",
+   "X"
+  ],
+  [
+   "Please do not report the @?",
+   "X"
+  ],
+  [
+   "Please do not report the @, I still want to know the #.",
+   "X"
+  ],
+  [
+   "I still want to know the #, Please do not report the @.",
+   "X"
+  ],
+  [
+   "Please do not report the @, I read about the #.",
+   "X"
+  ],
+  [
+   "I read about the #, Please do not report the @.",
+   "X"
+  ],
+  [
+   "Please do not report the @, I am not interested in the #.",
+   "X"
+  ],
+  [
+   "I am not interested in the #, Please do not report the @.",
+   "X"
+  ],
+  [
+   "The @ should be ignored?",
+   "X"
+  ],
+  [
+   "The @ should be ignored and What was the #.",
+   "X"
+  ],
+  [
+   "What was the # and The @ should be ignored.",
+   "X"
+  ],
+  [
+   "The @ should be ignored and My notes mention the #.",
+   "X"
+  ],
+  [
+   "My notes mention the # and The @ should be ignored.",
+   "X"
+  ],
+  [
+   "The @ should be ignored and I no longer want the #.",
+   "X"
+  ],
+  [
+   "I no longer want the # and The @ should be ignored.",
+   "X"
+  ]
+ ],
+ "worlds": {
+  "ship": {
+   "names": [
+    "ship name",
+    "captain",
+    "departure port",
+    "cargo",
+    "recipient",
+    "island",
+    "beacon color",
+    "arrival time",
+    "storage place"
+   ],
+   "rows": [
+    {
+     "kind": "request",
+     "q": "Could you please tell us the ship name?",
+     "roles": [
+      [
+       0,
+       "R"
+      ]
+     ],
+     "a": " Iris."
+    },
+    {
+     "kind": "mention",
+     "q": "The ship name came up during our conversation.",
+     "roles": [
+      [
+       0,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "exclude",
+     "q": "I am definitely not asking for the ship name.",
+     "roles": [
+      [
+       0,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelR",
+     "q": "Which entry corresponds to the ship name?",
+     "roles": [
+      [
+       0,
+       "R"
+      ]
+     ],
+     "a": " Iris."
+    },
+    {
+     "kind": "novelM",
+     "q": "For context I recall the ship name.",
+     "roles": [
+      [
+       0,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelX",
+     "q": "Spare me any details on the ship name.",
+     "roles": [
+      [
+       0,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the departure port yesterday but now I need the ship name.",
+     "roles": [
+      [
+       2,
+       "M"
+      ],
+      [
+       0,
+       "R"
+      ]
+     ],
+     "a": " Iris."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the ship name, not the departure port.",
+     "roles": [
+      [
+       0,
+       "R"
+      ],
+      [
+       2,
+       "X"
+      ]
+     ],
+     "a": " Iris."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the ship name yesterday but now I need the departure port.",
+     "roles": [
+      [
+       0,
+       "M"
+      ],
+      [
+       2,
+       "R"
+      ]
+     ],
+     "a": " Lima."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the departure port, not the ship name.",
+     "roles": [
+      [
+       2,
+       "R"
+      ],
+      [
+       0,
+       "X"
+      ]
+     ],
+     "a": " Lima."
+    },
+    {
+     "kind": "neither",
+     "q": "I remember the ship name. Please leave the departure port out.",
+     "roles": [
+      [
+       0,
+       "M"
+      ],
+      [
+       2,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "three",
+     "q": "Do not include the ship name; I remember the departure port; could you give me the island?",
+     "roles": [
+      [
+       0,
+       "X"
+      ],
+      [
+       2,
+       "M"
+      ],
+      [
+       5,
+       "R"
+      ]
+     ],
+     "a": " Nilo."
+    },
+    {
+     "kind": "reverse",
+     "q": "The island is what I need, although someone mentioned the departure port. Skip the ship name please.",
+     "roles": [
+      [
+       5,
+       "R"
+      ],
+      [
+       2,
+       "M"
+      ],
+      [
+       0,
+       "X"
+      ]
+     ],
+     "a": " Nilo."
+    },
+    {
+     "kind": "scope",
+     "q": "The ship name is already in my notes; I am asking only for the departure port.",
+     "roles": [
+      [
+       0,
+       "M"
+      ],
+      [
+       2,
+       "R"
+      ]
+     ],
+     "a": " Lima."
+    },
+    {
+     "kind": "bare",
+     "q": "Without the departure port what is the ship name?",
+     "roles": [
+      [
+       2,
+       "X"
+      ],
+      [
+       0,
+       "R"
+      ]
+     ],
+     "a": " Iris."
+    },
+    {
+     "kind": "request",
+     "q": "Could you please tell us the captain?",
+     "roles": [
+      [
+       1,
+       "R"
+      ]
+     ],
+     "a": " Mira."
+    },
+    {
+     "kind": "mention",
+     "q": "The captain came up during our conversation.",
+     "roles": [
+      [
+       1,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "exclude",
+     "q": "I am definitely not asking for the captain.",
+     "roles": [
+      [
+       1,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelR",
+     "q": "Which entry corresponds to the captain?",
+     "roles": [
+      [
+       1,
+       "R"
+      ]
+     ],
+     "a": " Mira."
+    },
+    {
+     "kind": "novelM",
+     "q": "For context I recall the captain.",
+     "roles": [
+      [
+       1,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelX",
+     "q": "Spare me any details on the captain.",
+     "roles": [
+      [
+       1,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the cargo yesterday but now I need the captain.",
+     "roles": [
+      [
+       3,
+       "M"
+      ],
+      [
+       1,
+       "R"
+      ]
+     ],
+     "a": " Mira."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the captain, not the cargo.",
+     "roles": [
+      [
+       1,
+       "R"
+      ],
+      [
+       3,
+       "X"
+      ]
+     ],
+     "a": " Mira."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the captain yesterday but now I need the cargo.",
+     "roles": [
+      [
+       1,
+       "M"
+      ],
+      [
+       3,
+       "R"
+      ]
+     ],
+     "a": " jade."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the cargo, not the captain.",
+     "roles": [
+      [
+       3,
+       "R"
+      ],
+      [
+       1,
+       "X"
+      ]
+     ],
+     "a": " jade."
+    },
+    {
+     "kind": "neither",
+     "q": "I remember the captain. Please leave the cargo out.",
+     "roles": [
+      [
+       1,
+       "M"
+      ],
+      [
+       3,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "three",
+     "q": "Do not include the captain; I remember the cargo; could you give me the beacon color?",
+     "roles": [
+      [
+       1,
+       "X"
+      ],
+      [
+       3,
+       "M"
+      ],
+      [
+       6,
+       "R"
+      ]
+     ],
+     "a": " blue."
+    },
+    {
+     "kind": "reverse",
+     "q": "The beacon color is what I need, although someone mentioned the cargo. Skip the captain please.",
+     "roles": [
+      [
+       6,
+       "R"
+      ],
+      [
+       3,
+       "M"
+      ],
+      [
+       1,
+       "X"
+      ]
+     ],
+     "a": " blue."
+    },
+    {
+     "kind": "scope",
+     "q": "The captain is already in my notes; I am asking only for the cargo.",
+     "roles": [
+      [
+       1,
+       "M"
+      ],
+      [
+       3,
+       "R"
+      ]
+     ],
+     "a": " jade."
+    },
+    {
+     "kind": "bare",
+     "q": "Without the cargo what is the captain?",
+     "roles": [
+      [
+       3,
+       "X"
+      ],
+      [
+       1,
+       "R"
+      ]
+     ],
+     "a": " Mira."
+    },
+    {
+     "kind": "request",
+     "q": "Could you please tell us the departure port?",
+     "roles": [
+      [
+       2,
+       "R"
+      ]
+     ],
+     "a": " Lima."
+    },
+    {
+     "kind": "mention",
+     "q": "The departure port came up during our conversation.",
+     "roles": [
+      [
+       2,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "exclude",
+     "q": "I am definitely not asking for the departure port.",
+     "roles": [
+      [
+       2,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelR",
+     "q": "Which entry corresponds to the departure port?",
+     "roles": [
+      [
+       2,
+       "R"
+      ]
+     ],
+     "a": " Lima."
+    },
+    {
+     "kind": "novelM",
+     "q": "For context I recall the departure port.",
+     "roles": [
+      [
+       2,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelX",
+     "q": "Spare me any details on the departure port.",
+     "roles": [
+      [
+       2,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the recipient yesterday but now I need the departure port.",
+     "roles": [
+      [
+       4,
+       "M"
+      ],
+      [
+       2,
+       "R"
+      ]
+     ],
+     "a": " Lima."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the departure port, not the recipient.",
+     "roles": [
+      [
+       2,
+       "R"
+      ],
+      [
+       4,
+       "X"
+      ]
+     ],
+     "a": " Lima."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the departure port yesterday but now I need the recipient.",
+     "roles": [
+      [
+       2,
+       "M"
+      ],
+      [
+       4,
+       "R"
+      ]
+     ],
+     "a": " Oren."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the recipient, not the departure port.",
+     "roles": [
+      [
+       4,
+       "R"
+      ],
+      [
+       2,
+       "X"
+      ]
+     ],
+     "a": " Oren."
+    },
+    {
+     "kind": "neither",
+     "q": "I remember the departure port. Please leave the recipient out.",
+     "roles": [
+      [
+       2,
+       "M"
+      ],
+      [
+       4,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "three",
+     "q": "Do not include the departure port; I remember the recipient; could you give me the arrival time?",
+     "roles": [
+      [
+       2,
+       "X"
+      ],
+      [
+       4,
+       "M"
+      ],
+      [
+       7,
+       "R"
+      ]
+     ],
+     "a": " dawn."
+    },
+    {
+     "kind": "reverse",
+     "q": "The arrival time is what I need, although someone mentioned the recipient. Skip the departure port please.",
+     "roles": [
+      [
+       7,
+       "R"
+      ],
+      [
+       4,
+       "M"
+      ],
+      [
+       2,
+       "X"
+      ]
+     ],
+     "a": " dawn."
+    },
+    {
+     "kind": "scope",
+     "q": "The departure port is already in my notes; I am asking only for the recipient.",
+     "roles": [
+      [
+       2,
+       "M"
+      ],
+      [
+       4,
+       "R"
+      ]
+     ],
+     "a": " Oren."
+    },
+    {
+     "kind": "bare",
+     "q": "Without the recipient what is the departure port?",
+     "roles": [
+      [
+       4,
+       "X"
+      ],
+      [
+       2,
+       "R"
+      ]
+     ],
+     "a": " Lima."
+    },
+    {
+     "kind": "request",
+     "q": "Could you please tell us the cargo?",
+     "roles": [
+      [
+       3,
+       "R"
+      ]
+     ],
+     "a": " jade."
+    },
+    {
+     "kind": "mention",
+     "q": "The cargo came up during our conversation.",
+     "roles": [
+      [
+       3,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "exclude",
+     "q": "I am definitely not asking for the cargo.",
+     "roles": [
+      [
+       3,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelR",
+     "q": "Which entry corresponds to the cargo?",
+     "roles": [
+      [
+       3,
+       "R"
+      ]
+     ],
+     "a": " jade."
+    },
+    {
+     "kind": "novelM",
+     "q": "For context I recall the cargo.",
+     "roles": [
+      [
+       3,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelX",
+     "q": "Spare me any details on the cargo.",
+     "roles": [
+      [
+       3,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the island yesterday but now I need the cargo.",
+     "roles": [
+      [
+       5,
+       "M"
+      ],
+      [
+       3,
+       "R"
+      ]
+     ],
+     "a": " jade."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the cargo, not the island.",
+     "roles": [
+      [
+       3,
+       "R"
+      ],
+      [
+       5,
+       "X"
+      ]
+     ],
+     "a": " jade."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the cargo yesterday but now I need the island.",
+     "roles": [
+      [
+       3,
+       "M"
+      ],
+      [
+       5,
+       "R"
+      ]
+     ],
+     "a": " Nilo."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the island, not the cargo.",
+     "roles": [
+      [
+       5,
+       "R"
+      ],
+      [
+       3,
+       "X"
+      ]
+     ],
+     "a": " Nilo."
+    },
+    {
+     "kind": "neither",
+     "q": "I remember the cargo. Please leave the island out.",
+     "roles": [
+      [
+       3,
+       "M"
+      ],
+      [
+       5,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "three",
+     "q": "Do not include the cargo; I remember the island; could you give me the storage place?",
+     "roles": [
+      [
+       3,
+       "X"
+      ],
+      [
+       5,
+       "M"
+      ],
+      [
+       8,
+       "R"
+      ]
+     ],
+     "a": " cave."
+    },
+    {
+     "kind": "reverse",
+     "q": "The storage place is what I need, although someone mentioned the island. Skip the cargo please.",
+     "roles": [
+      [
+       8,
+       "R"
+      ],
+      [
+       5,
+       "M"
+      ],
+      [
+       3,
+       "X"
+      ]
+     ],
+     "a": " cave."
+    },
+    {
+     "kind": "scope",
+     "q": "The cargo is already in my notes; I am asking only for the island.",
+     "roles": [
+      [
+       3,
+       "M"
+      ],
+      [
+       5,
+       "R"
+      ]
+     ],
+     "a": " Nilo."
+    },
+    {
+     "kind": "bare",
+     "q": "Without the island what is the cargo?",
+     "roles": [
+      [
+       5,
+       "X"
+      ],
+      [
+       3,
+       "R"
+      ]
+     ],
+     "a": " jade."
+    },
+    {
+     "kind": "request",
+     "q": "Could you please tell us the recipient?",
+     "roles": [
+      [
+       4,
+       "R"
+      ]
+     ],
+     "a": " Oren."
+    },
+    {
+     "kind": "mention",
+     "q": "The recipient came up during our conversation.",
+     "roles": [
+      [
+       4,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "exclude",
+     "q": "I am definitely not asking for the recipient.",
+     "roles": [
+      [
+       4,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelR",
+     "q": "Which entry corresponds to the recipient?",
+     "roles": [
+      [
+       4,
+       "R"
+      ]
+     ],
+     "a": " Oren."
+    },
+    {
+     "kind": "novelM",
+     "q": "For context I recall the recipient.",
+     "roles": [
+      [
+       4,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelX",
+     "q": "Spare me any details on the recipient.",
+     "roles": [
+      [
+       4,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the beacon color yesterday but now I need the recipient.",
+     "roles": [
+      [
+       6,
+       "M"
+      ],
+      [
+       4,
+       "R"
+      ]
+     ],
+     "a": " Oren."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the recipient, not the beacon color.",
+     "roles": [
+      [
+       4,
+       "R"
+      ],
+      [
+       6,
+       "X"
+      ]
+     ],
+     "a": " Oren."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the recipient yesterday but now I need the beacon color.",
+     "roles": [
+      [
+       4,
+       "M"
+      ],
+      [
+       6,
+       "R"
+      ]
+     ],
+     "a": " blue."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the beacon color, not the recipient.",
+     "roles": [
+      [
+       6,
+       "R"
+      ],
+      [
+       4,
+       "X"
+      ]
+     ],
+     "a": " blue."
+    },
+    {
+     "kind": "neither",
+     "q": "I remember the recipient. Please leave the beacon color out.",
+     "roles": [
+      [
+       4,
+       "M"
+      ],
+      [
+       6,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "three",
+     "q": "Do not include the recipient; I remember the beacon color; could you give me the ship name?",
+     "roles": [
+      [
+       4,
+       "X"
+      ],
+      [
+       6,
+       "M"
+      ],
+      [
+       0,
+       "R"
+      ]
+     ],
+     "a": " Iris."
+    },
+    {
+     "kind": "reverse",
+     "q": "The ship name is what I need, although someone mentioned the beacon color. Skip the recipient please.",
+     "roles": [
+      [
+       0,
+       "R"
+      ],
+      [
+       6,
+       "M"
+      ],
+      [
+       4,
+       "X"
+      ]
+     ],
+     "a": " Iris."
+    },
+    {
+     "kind": "scope",
+     "q": "The recipient is already in my notes; I am asking only for the beacon color.",
+     "roles": [
+      [
+       4,
+       "M"
+      ],
+      [
+       6,
+       "R"
+      ]
+     ],
+     "a": " blue."
+    },
+    {
+     "kind": "bare",
+     "q": "Without the beacon color what is the recipient?",
+     "roles": [
+      [
+       6,
+       "X"
+      ],
+      [
+       4,
+       "R"
+      ]
+     ],
+     "a": " Oren."
+    },
+    {
+     "kind": "request",
+     "q": "Could you please tell us the island?",
+     "roles": [
+      [
+       5,
+       "R"
+      ]
+     ],
+     "a": " Nilo."
+    },
+    {
+     "kind": "mention",
+     "q": "The island came up during our conversation.",
+     "roles": [
+      [
+       5,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "exclude",
+     "q": "I am definitely not asking for the island.",
+     "roles": [
+      [
+       5,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelR",
+     "q": "Which entry corresponds to the island?",
+     "roles": [
+      [
+       5,
+       "R"
+      ]
+     ],
+     "a": " Nilo."
+    },
+    {
+     "kind": "novelM",
+     "q": "For context I recall the island.",
+     "roles": [
+      [
+       5,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelX",
+     "q": "Spare me any details on the island.",
+     "roles": [
+      [
+       5,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the arrival time yesterday but now I need the island.",
+     "roles": [
+      [
+       7,
+       "M"
+      ],
+      [
+       5,
+       "R"
+      ]
+     ],
+     "a": " Nilo."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the island, not the arrival time.",
+     "roles": [
+      [
+       5,
+       "R"
+      ],
+      [
+       7,
+       "X"
+      ]
+     ],
+     "a": " Nilo."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the island yesterday but now I need the arrival time.",
+     "roles": [
+      [
+       5,
+       "M"
+      ],
+      [
+       7,
+       "R"
+      ]
+     ],
+     "a": " dawn."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the arrival time, not the island.",
+     "roles": [
+      [
+       7,
+       "R"
+      ],
+      [
+       5,
+       "X"
+      ]
+     ],
+     "a": " dawn."
+    },
+    {
+     "kind": "neither",
+     "q": "I remember the island. Please leave the arrival time out.",
+     "roles": [
+      [
+       5,
+       "M"
+      ],
+      [
+       7,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "three",
+     "q": "Do not include the island; I remember the arrival time; could you give me the captain?",
+     "roles": [
+      [
+       5,
+       "X"
+      ],
+      [
+       7,
+       "M"
+      ],
+      [
+       1,
+       "R"
+      ]
+     ],
+     "a": " Mira."
+    },
+    {
+     "kind": "reverse",
+     "q": "The captain is what I need, although someone mentioned the arrival time. Skip the island please.",
+     "roles": [
+      [
+       1,
+       "R"
+      ],
+      [
+       7,
+       "M"
+      ],
+      [
+       5,
+       "X"
+      ]
+     ],
+     "a": " Mira."
+    },
+    {
+     "kind": "scope",
+     "q": "The island is already in my notes; I am asking only for the arrival time.",
+     "roles": [
+      [
+       5,
+       "M"
+      ],
+      [
+       7,
+       "R"
+      ]
+     ],
+     "a": " dawn."
+    },
+    {
+     "kind": "bare",
+     "q": "Without the arrival time what is the island?",
+     "roles": [
+      [
+       7,
+       "X"
+      ],
+      [
+       5,
+       "R"
+      ]
+     ],
+     "a": " Nilo."
+    },
+    {
+     "kind": "request",
+     "q": "Could you please tell us the beacon color?",
+     "roles": [
+      [
+       6,
+       "R"
+      ]
+     ],
+     "a": " blue."
+    },
+    {
+     "kind": "mention",
+     "q": "The beacon color came up during our conversation.",
+     "roles": [
+      [
+       6,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "exclude",
+     "q": "I am definitely not asking for the beacon color.",
+     "roles": [
+      [
+       6,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelR",
+     "q": "Which entry corresponds to the beacon color?",
+     "roles": [
+      [
+       6,
+       "R"
+      ]
+     ],
+     "a": " blue."
+    },
+    {
+     "kind": "novelM",
+     "q": "For context I recall the beacon color.",
+     "roles": [
+      [
+       6,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelX",
+     "q": "Spare me any details on the beacon color.",
+     "roles": [
+      [
+       6,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the storage place yesterday but now I need the beacon color.",
+     "roles": [
+      [
+       8,
+       "M"
+      ],
+      [
+       6,
+       "R"
+      ]
+     ],
+     "a": " blue."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the beacon color, not the storage place.",
+     "roles": [
+      [
+       6,
+       "R"
+      ],
+      [
+       8,
+       "X"
+      ]
+     ],
+     "a": " blue."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the beacon color yesterday but now I need the storage place.",
+     "roles": [
+      [
+       6,
+       "M"
+      ],
+      [
+       8,
+       "R"
+      ]
+     ],
+     "a": " cave."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the storage place, not the beacon color.",
+     "roles": [
+      [
+       8,
+       "R"
+      ],
+      [
+       6,
+       "X"
+      ]
+     ],
+     "a": " cave."
+    },
+    {
+     "kind": "neither",
+     "q": "I remember the beacon color. Please leave the storage place out.",
+     "roles": [
+      [
+       6,
+       "M"
+      ],
+      [
+       8,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "three",
+     "q": "Do not include the beacon color; I remember the storage place; could you give me the departure port?",
+     "roles": [
+      [
+       6,
+       "X"
+      ],
+      [
+       8,
+       "M"
+      ],
+      [
+       2,
+       "R"
+      ]
+     ],
+     "a": " Lima."
+    },
+    {
+     "kind": "reverse",
+     "q": "The departure port is what I need, although someone mentioned the storage place. Skip the beacon color please.",
+     "roles": [
+      [
+       2,
+       "R"
+      ],
+      [
+       8,
+       "M"
+      ],
+      [
+       6,
+       "X"
+      ]
+     ],
+     "a": " Lima."
+    },
+    {
+     "kind": "scope",
+     "q": "The beacon color is already in my notes; I am asking only for the storage place.",
+     "roles": [
+      [
+       6,
+       "M"
+      ],
+      [
+       8,
+       "R"
+      ]
+     ],
+     "a": " cave."
+    },
+    {
+     "kind": "bare",
+     "q": "Without the storage place what is the beacon color?",
+     "roles": [
+      [
+       8,
+       "X"
+      ],
+      [
+       6,
+       "R"
+      ]
+     ],
+     "a": " blue."
+    },
+    {
+     "kind": "request",
+     "q": "Could you please tell us the arrival time?",
+     "roles": [
+      [
+       7,
+       "R"
+      ]
+     ],
+     "a": " dawn."
+    },
+    {
+     "kind": "mention",
+     "q": "The arrival time came up during our conversation.",
+     "roles": [
+      [
+       7,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "exclude",
+     "q": "I am definitely not asking for the arrival time.",
+     "roles": [
+      [
+       7,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelR",
+     "q": "Which entry corresponds to the arrival time?",
+     "roles": [
+      [
+       7,
+       "R"
+      ]
+     ],
+     "a": " dawn."
+    },
+    {
+     "kind": "novelM",
+     "q": "For context I recall the arrival time.",
+     "roles": [
+      [
+       7,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelX",
+     "q": "Spare me any details on the arrival time.",
+     "roles": [
+      [
+       7,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the ship name yesterday but now I need the arrival time.",
+     "roles": [
+      [
+       0,
+       "M"
+      ],
+      [
+       7,
+       "R"
+      ]
+     ],
+     "a": " dawn."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the arrival time, not the ship name.",
+     "roles": [
+      [
+       7,
+       "R"
+      ],
+      [
+       0,
+       "X"
+      ]
+     ],
+     "a": " dawn."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the arrival time yesterday but now I need the ship name.",
+     "roles": [
+      [
+       7,
+       "M"
+      ],
+      [
+       0,
+       "R"
+      ]
+     ],
+     "a": " Iris."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the ship name, not the arrival time.",
+     "roles": [
+      [
+       0,
+       "R"
+      ],
+      [
+       7,
+       "X"
+      ]
+     ],
+     "a": " Iris."
+    },
+    {
+     "kind": "neither",
+     "q": "I remember the arrival time. Please leave the ship name out.",
+     "roles": [
+      [
+       7,
+       "M"
+      ],
+      [
+       0,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "three",
+     "q": "Do not include the arrival time; I remember the ship name; could you give me the cargo?",
+     "roles": [
+      [
+       7,
+       "X"
+      ],
+      [
+       0,
+       "M"
+      ],
+      [
+       3,
+       "R"
+      ]
+     ],
+     "a": " jade."
+    },
+    {
+     "kind": "reverse",
+     "q": "The cargo is what I need, although someone mentioned the ship name. Skip the arrival time please.",
+     "roles": [
+      [
+       3,
+       "R"
+      ],
+      [
+       0,
+       "M"
+      ],
+      [
+       7,
+       "X"
+      ]
+     ],
+     "a": " jade."
+    },
+    {
+     "kind": "scope",
+     "q": "The arrival time is already in my notes; I am asking only for the ship name.",
+     "roles": [
+      [
+       7,
+       "M"
+      ],
+      [
+       0,
+       "R"
+      ]
+     ],
+     "a": " Iris."
+    },
+    {
+     "kind": "bare",
+     "q": "Without the ship name what is the arrival time?",
+     "roles": [
+      [
+       0,
+       "X"
+      ],
+      [
+       7,
+       "R"
+      ]
+     ],
+     "a": " dawn."
+    },
+    {
+     "kind": "request",
+     "q": "Could you please tell us the storage place?",
+     "roles": [
+      [
+       8,
+       "R"
+      ]
+     ],
+     "a": " cave."
+    },
+    {
+     "kind": "mention",
+     "q": "The storage place came up during our conversation.",
+     "roles": [
+      [
+       8,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "exclude",
+     "q": "I am definitely not asking for the storage place.",
+     "roles": [
+      [
+       8,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelR",
+     "q": "Which entry corresponds to the storage place?",
+     "roles": [
+      [
+       8,
+       "R"
+      ]
+     ],
+     "a": " cave."
+    },
+    {
+     "kind": "novelM",
+     "q": "For context I recall the storage place.",
+     "roles": [
+      [
+       8,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelX",
+     "q": "Spare me any details on the storage place.",
+     "roles": [
+      [
+       8,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the captain yesterday but now I need the storage place.",
+     "roles": [
+      [
+       1,
+       "M"
+      ],
+      [
+       8,
+       "R"
+      ]
+     ],
+     "a": " cave."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the storage place, not the captain.",
+     "roles": [
+      [
+       8,
+       "R"
+      ],
+      [
+       1,
+       "X"
+      ]
+     ],
+     "a": " cave."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the storage place yesterday but now I need the captain.",
+     "roles": [
+      [
+       8,
+       "M"
+      ],
+      [
+       1,
+       "R"
+      ]
+     ],
+     "a": " Mira."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the captain, not the storage place.",
+     "roles": [
+      [
+       1,
+       "R"
+      ],
+      [
+       8,
+       "X"
+      ]
+     ],
+     "a": " Mira."
+    },
+    {
+     "kind": "neither",
+     "q": "I remember the storage place. Please leave the captain out.",
+     "roles": [
+      [
+       8,
+       "M"
+      ],
+      [
+       1,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "three",
+     "q": "Do not include the storage place; I remember the captain; could you give me the recipient?",
+     "roles": [
+      [
+       8,
+       "X"
+      ],
+      [
+       1,
+       "M"
+      ],
+      [
+       4,
+       "R"
+      ]
+     ],
+     "a": " Oren."
+    },
+    {
+     "kind": "reverse",
+     "q": "The recipient is what I need, although someone mentioned the captain. Skip the storage place please.",
+     "roles": [
+      [
+       4,
+       "R"
+      ],
+      [
+       1,
+       "M"
+      ],
+      [
+       8,
+       "X"
+      ]
+     ],
+     "a": " Oren."
+    },
+    {
+     "kind": "scope",
+     "q": "The storage place is already in my notes; I am asking only for the captain.",
+     "roles": [
+      [
+       8,
+       "M"
+      ],
+      [
+       1,
+       "R"
+      ]
+     ],
+     "a": " Mira."
+    },
+    {
+     "kind": "bare",
+     "q": "Without the captain what is the storage place?",
+     "roles": [
+      [
+       1,
+       "X"
+      ],
+      [
+       8,
+       "R"
+      ]
+     ],
+     "a": " cave."
+    },
+    {
+     "kind": "old",
+     "q": "The expedition ship is named",
+     "roles": [
+      [
+       0,
+       "R"
+      ]
+     ],
+     "a": " Iris."
+    },
+    {
+     "kind": "old",
+     "q": "The captain of Iris is",
+     "roles": [
+      [
+       1,
+       "R"
+      ]
+     ],
+     "a": " Mira."
+    },
+    {
+     "kind": "old",
+     "q": "Mira sails from",
+     "roles": [
+      [
+       2,
+       "R"
+      ]
+     ],
+     "a": " Lima."
+    },
+    {
+     "kind": "old",
+     "q": "Iris carries a cargo of",
+     "roles": [
+      [
+       3,
+       "R"
+      ]
+     ],
+     "a": " jade."
+    },
+    {
+     "kind": "old",
+     "q": "Mira delivers the jade to",
+     "roles": [
+      [
+       4,
+       "R"
+      ]
+     ],
+     "a": " Oren."
+    },
+    {
+     "kind": "old",
+     "q": "Oren lives on the island of",
+     "roles": [
+      [
+       5,
+       "R"
+      ]
+     ],
+     "a": " Nilo."
+    },
+    {
+     "kind": "old",
+     "q": "The beacon on Nilo glows",
+     "roles": [
+      [
+       6,
+       "R"
+      ]
+     ],
+     "a": " blue."
+    },
+    {
+     "kind": "old",
+     "q": "Iris reaches Nilo at",
+     "roles": [
+      [
+       7,
+       "R"
+      ]
+     ],
+     "a": " dawn."
+    },
+    {
+     "kind": "old",
+     "q": "Oren stores the jade in a",
+     "roles": [
+      [
+       8,
+       "R"
+      ]
+     ],
+     "a": " cave."
+    }
+   ]
+  },
+  "stage": {
+   "names": [
+    "troupe name",
+    "director",
+    "rehearsal city",
+    "play subject",
+    "lead actor",
+    "coat fabric",
+    "curtain color",
+    "opening time",
+    "hiding place"
+   ],
+   "rows": [
+    {
+     "kind": "request",
+     "q": "Could you please tell us the troupe name?",
+     "roles": [
+      [
+       0,
+       "R"
+      ]
+     ],
+     "a": " Echo."
+    },
+    {
+     "kind": "mention",
+     "q": "The troupe name came up during our conversation.",
+     "roles": [
+      [
+       0,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "exclude",
+     "q": "I am definitely not asking for the troupe name.",
+     "roles": [
+      [
+       0,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelR",
+     "q": "Which entry corresponds to the troupe name?",
+     "roles": [
+      [
+       0,
+       "R"
+      ]
+     ],
+     "a": " Echo."
+    },
+    {
+     "kind": "novelM",
+     "q": "For context I recall the troupe name.",
+     "roles": [
+      [
+       0,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelX",
+     "q": "Spare me any details on the troupe name.",
+     "roles": [
+      [
+       0,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the rehearsal city yesterday but now I need the troupe name.",
+     "roles": [
+      [
+       2,
+       "M"
+      ],
+      [
+       0,
+       "R"
+      ]
+     ],
+     "a": " Echo."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the troupe name, not the rehearsal city.",
+     "roles": [
+      [
+       0,
+       "R"
+      ],
+      [
+       2,
+       "X"
+      ]
+     ],
+     "a": " Echo."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the troupe name yesterday but now I need the rehearsal city.",
+     "roles": [
+      [
+       0,
+       "M"
+      ],
+      [
+       2,
+       "R"
+      ]
+     ],
+     "a": " Oslo."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the rehearsal city, not the troupe name.",
+     "roles": [
+      [
+       2,
+       "R"
+      ],
+      [
+       0,
+       "X"
+      ]
+     ],
+     "a": " Oslo."
+    },
+    {
+     "kind": "neither",
+     "q": "I remember the troupe name. Please leave the rehearsal city out.",
+     "roles": [
+      [
+       0,
+       "M"
+      ],
+      [
+       2,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "three",
+     "q": "Do not include the troupe name; I remember the rehearsal city; could you give me the coat fabric?",
+     "roles": [
+      [
+       0,
+       "X"
+      ],
+      [
+       2,
+       "M"
+      ],
+      [
+       5,
+       "R"
+      ]
+     ],
+     "a": " wool."
+    },
+    {
+     "kind": "reverse",
+     "q": "The coat fabric is what I need, although someone mentioned the rehearsal city. Skip the troupe name please.",
+     "roles": [
+      [
+       5,
+       "R"
+      ],
+      [
+       2,
+       "M"
+      ],
+      [
+       0,
+       "X"
+      ]
+     ],
+     "a": " wool."
+    },
+    {
+     "kind": "scope",
+     "q": "The troupe name is already in my notes; I am asking only for the rehearsal city.",
+     "roles": [
+      [
+       0,
+       "M"
+      ],
+      [
+       2,
+       "R"
+      ]
+     ],
+     "a": " Oslo."
+    },
+    {
+     "kind": "bare",
+     "q": "Without the rehearsal city what is the troupe name?",
+     "roles": [
+      [
+       2,
+       "X"
+      ],
+      [
+       0,
+       "R"
+      ]
+     ],
+     "a": " Echo."
+    },
+    {
+     "kind": "request",
+     "q": "Could you please tell us the director?",
+     "roles": [
+      [
+       1,
+       "R"
+      ]
+     ],
+     "a": " Zara."
+    },
+    {
+     "kind": "mention",
+     "q": "The director came up during our conversation.",
+     "roles": [
+      [
+       1,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "exclude",
+     "q": "I am definitely not asking for the director.",
+     "roles": [
+      [
+       1,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelR",
+     "q": "Which entry corresponds to the director?",
+     "roles": [
+      [
+       1,
+       "R"
+      ]
+     ],
+     "a": " Zara."
+    },
+    {
+     "kind": "novelM",
+     "q": "For context I recall the director.",
+     "roles": [
+      [
+       1,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelX",
+     "q": "Spare me any details on the director.",
+     "roles": [
+      [
+       1,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the play subject yesterday but now I need the director.",
+     "roles": [
+      [
+       3,
+       "M"
+      ],
+      [
+       1,
+       "R"
+      ]
+     ],
+     "a": " Zara."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the director, not the play subject.",
+     "roles": [
+      [
+       1,
+       "R"
+      ],
+      [
+       3,
+       "X"
+      ]
+     ],
+     "a": " Zara."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the director yesterday but now I need the play subject.",
+     "roles": [
+      [
+       1,
+       "M"
+      ],
+      [
+       3,
+       "R"
+      ]
+     ],
+     "a": " snow."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the play subject, not the director.",
+     "roles": [
+      [
+       3,
+       "R"
+      ],
+      [
+       1,
+       "X"
+      ]
+     ],
+     "a": " snow."
+    },
+    {
+     "kind": "neither",
+     "q": "I remember the director. Please leave the play subject out.",
+     "roles": [
+      [
+       1,
+       "M"
+      ],
+      [
+       3,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "three",
+     "q": "Do not include the director; I remember the play subject; could you give me the curtain color?",
+     "roles": [
+      [
+       1,
+       "X"
+      ],
+      [
+       3,
+       "M"
+      ],
+      [
+       6,
+       "R"
+      ]
+     ],
+     "a": " pink."
+    },
+    {
+     "kind": "reverse",
+     "q": "The curtain color is what I need, although someone mentioned the play subject. Skip the director please.",
+     "roles": [
+      [
+       6,
+       "R"
+      ],
+      [
+       3,
+       "M"
+      ],
+      [
+       1,
+       "X"
+      ]
+     ],
+     "a": " pink."
+    },
+    {
+     "kind": "scope",
+     "q": "The director is already in my notes; I am asking only for the play subject.",
+     "roles": [
+      [
+       1,
+       "M"
+      ],
+      [
+       3,
+       "R"
+      ]
+     ],
+     "a": " snow."
+    },
+    {
+     "kind": "bare",
+     "q": "Without the play subject what is the director?",
+     "roles": [
+      [
+       3,
+       "X"
+      ],
+      [
+       1,
+       "R"
+      ]
+     ],
+     "a": " Zara."
+    },
+    {
+     "kind": "request",
+     "q": "Could you please tell us the rehearsal city?",
+     "roles": [
+      [
+       2,
+       "R"
+      ]
+     ],
+     "a": " Oslo."
+    },
+    {
+     "kind": "mention",
+     "q": "The rehearsal city came up during our conversation.",
+     "roles": [
+      [
+       2,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "exclude",
+     "q": "I am definitely not asking for the rehearsal city.",
+     "roles": [
+      [
+       2,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelR",
+     "q": "Which entry corresponds to the rehearsal city?",
+     "roles": [
+      [
+       2,
+       "R"
+      ]
+     ],
+     "a": " Oslo."
+    },
+    {
+     "kind": "novelM",
+     "q": "For context I recall the rehearsal city.",
+     "roles": [
+      [
+       2,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelX",
+     "q": "Spare me any details on the rehearsal city.",
+     "roles": [
+      [
+       2,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the lead actor yesterday but now I need the rehearsal city.",
+     "roles": [
+      [
+       4,
+       "M"
+      ],
+      [
+       2,
+       "R"
+      ]
+     ],
+     "a": " Oslo."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the rehearsal city, not the lead actor.",
+     "roles": [
+      [
+       2,
+       "R"
+      ],
+      [
+       4,
+       "X"
+      ]
+     ],
+     "a": " Oslo."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the rehearsal city yesterday but now I need the lead actor.",
+     "roles": [
+      [
+       2,
+       "M"
+      ],
+      [
+       4,
+       "R"
+      ]
+     ],
+     "a": " Hugo."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the lead actor, not the rehearsal city.",
+     "roles": [
+      [
+       4,
+       "R"
+      ],
+      [
+       2,
+       "X"
+      ]
+     ],
+     "a": " Hugo."
+    },
+    {
+     "kind": "neither",
+     "q": "I remember the rehearsal city. Please leave the lead actor out.",
+     "roles": [
+      [
+       2,
+       "M"
+      ],
+      [
+       4,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "three",
+     "q": "Do not include the rehearsal city; I remember the lead actor; could you give me the opening time?",
+     "roles": [
+      [
+       2,
+       "X"
+      ],
+      [
+       4,
+       "M"
+      ],
+      [
+       7,
+       "R"
+      ]
+     ],
+     "a": " noon."
+    },
+    {
+     "kind": "reverse",
+     "q": "The opening time is what I need, although someone mentioned the lead actor. Skip the rehearsal city please.",
+     "roles": [
+      [
+       7,
+       "R"
+      ],
+      [
+       4,
+       "M"
+      ],
+      [
+       2,
+       "X"
+      ]
+     ],
+     "a": " noon."
+    },
+    {
+     "kind": "scope",
+     "q": "The rehearsal city is already in my notes; I am asking only for the lead actor.",
+     "roles": [
+      [
+       2,
+       "M"
+      ],
+      [
+       4,
+       "R"
+      ]
+     ],
+     "a": " Hugo."
+    },
+    {
+     "kind": "bare",
+     "q": "Without the lead actor what is the rehearsal city?",
+     "roles": [
+      [
+       4,
+       "X"
+      ],
+      [
+       2,
+       "R"
+      ]
+     ],
+     "a": " Oslo."
+    },
+    {
+     "kind": "request",
+     "q": "Could you please tell us the play subject?",
+     "roles": [
+      [
+       3,
+       "R"
+      ]
+     ],
+     "a": " snow."
+    },
+    {
+     "kind": "mention",
+     "q": "The play subject came up during our conversation.",
+     "roles": [
+      [
+       3,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "exclude",
+     "q": "I am definitely not asking for the play subject.",
+     "roles": [
+      [
+       3,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelR",
+     "q": "Which entry corresponds to the play subject?",
+     "roles": [
+      [
+       3,
+       "R"
+      ]
+     ],
+     "a": " snow."
+    },
+    {
+     "kind": "novelM",
+     "q": "For context I recall the play subject.",
+     "roles": [
+      [
+       3,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelX",
+     "q": "Spare me any details on the play subject.",
+     "roles": [
+      [
+       3,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the coat fabric yesterday but now I need the play subject.",
+     "roles": [
+      [
+       5,
+       "M"
+      ],
+      [
+       3,
+       "R"
+      ]
+     ],
+     "a": " snow."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the play subject, not the coat fabric.",
+     "roles": [
+      [
+       3,
+       "R"
+      ],
+      [
+       5,
+       "X"
+      ]
+     ],
+     "a": " snow."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the play subject yesterday but now I need the coat fabric.",
+     "roles": [
+      [
+       3,
+       "M"
+      ],
+      [
+       5,
+       "R"
+      ]
+     ],
+     "a": " wool."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the coat fabric, not the play subject.",
+     "roles": [
+      [
+       5,
+       "R"
+      ],
+      [
+       3,
+       "X"
+      ]
+     ],
+     "a": " wool."
+    },
+    {
+     "kind": "neither",
+     "q": "I remember the play subject. Please leave the coat fabric out.",
+     "roles": [
+      [
+       3,
+       "M"
+      ],
+      [
+       5,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "three",
+     "q": "Do not include the play subject; I remember the coat fabric; could you give me the hiding place?",
+     "roles": [
+      [
+       3,
+       "X"
+      ],
+      [
+       5,
+       "M"
+      ],
+      [
+       8,
+       "R"
+      ]
+     ],
+     "a": " tree."
+    },
+    {
+     "kind": "reverse",
+     "q": "The hiding place is what I need, although someone mentioned the coat fabric. Skip the play subject please.",
+     "roles": [
+      [
+       8,
+       "R"
+      ],
+      [
+       5,
+       "M"
+      ],
+      [
+       3,
+       "X"
+      ]
+     ],
+     "a": " tree."
+    },
+    {
+     "kind": "scope",
+     "q": "The play subject is already in my notes; I am asking only for the coat fabric.",
+     "roles": [
+      [
+       3,
+       "M"
+      ],
+      [
+       5,
+       "R"
+      ]
+     ],
+     "a": " wool."
+    },
+    {
+     "kind": "bare",
+     "q": "Without the coat fabric what is the play subject?",
+     "roles": [
+      [
+       5,
+       "X"
+      ],
+      [
+       3,
+       "R"
+      ]
+     ],
+     "a": " snow."
+    },
+    {
+     "kind": "request",
+     "q": "Could you please tell us the lead actor?",
+     "roles": [
+      [
+       4,
+       "R"
+      ]
+     ],
+     "a": " Hugo."
+    },
+    {
+     "kind": "mention",
+     "q": "The lead actor came up during our conversation.",
+     "roles": [
+      [
+       4,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "exclude",
+     "q": "I am definitely not asking for the lead actor.",
+     "roles": [
+      [
+       4,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelR",
+     "q": "Which entry corresponds to the lead actor?",
+     "roles": [
+      [
+       4,
+       "R"
+      ]
+     ],
+     "a": " Hugo."
+    },
+    {
+     "kind": "novelM",
+     "q": "For context I recall the lead actor.",
+     "roles": [
+      [
+       4,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelX",
+     "q": "Spare me any details on the lead actor.",
+     "roles": [
+      [
+       4,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the curtain color yesterday but now I need the lead actor.",
+     "roles": [
+      [
+       6,
+       "M"
+      ],
+      [
+       4,
+       "R"
+      ]
+     ],
+     "a": " Hugo."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the lead actor, not the curtain color.",
+     "roles": [
+      [
+       4,
+       "R"
+      ],
+      [
+       6,
+       "X"
+      ]
+     ],
+     "a": " Hugo."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the lead actor yesterday but now I need the curtain color.",
+     "roles": [
+      [
+       4,
+       "M"
+      ],
+      [
+       6,
+       "R"
+      ]
+     ],
+     "a": " pink."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the curtain color, not the lead actor.",
+     "roles": [
+      [
+       6,
+       "R"
+      ],
+      [
+       4,
+       "X"
+      ]
+     ],
+     "a": " pink."
+    },
+    {
+     "kind": "neither",
+     "q": "I remember the lead actor. Please leave the curtain color out.",
+     "roles": [
+      [
+       4,
+       "M"
+      ],
+      [
+       6,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "three",
+     "q": "Do not include the lead actor; I remember the curtain color; could you give me the troupe name?",
+     "roles": [
+      [
+       4,
+       "X"
+      ],
+      [
+       6,
+       "M"
+      ],
+      [
+       0,
+       "R"
+      ]
+     ],
+     "a": " Echo."
+    },
+    {
+     "kind": "reverse",
+     "q": "The troupe name is what I need, although someone mentioned the curtain color. Skip the lead actor please.",
+     "roles": [
+      [
+       0,
+       "R"
+      ],
+      [
+       6,
+       "M"
+      ],
+      [
+       4,
+       "X"
+      ]
+     ],
+     "a": " Echo."
+    },
+    {
+     "kind": "scope",
+     "q": "The lead actor is already in my notes; I am asking only for the curtain color.",
+     "roles": [
+      [
+       4,
+       "M"
+      ],
+      [
+       6,
+       "R"
+      ]
+     ],
+     "a": " pink."
+    },
+    {
+     "kind": "bare",
+     "q": "Without the curtain color what is the lead actor?",
+     "roles": [
+      [
+       6,
+       "X"
+      ],
+      [
+       4,
+       "R"
+      ]
+     ],
+     "a": " Hugo."
+    },
+    {
+     "kind": "request",
+     "q": "Could you please tell us the coat fabric?",
+     "roles": [
+      [
+       5,
+       "R"
+      ]
+     ],
+     "a": " wool."
+    },
+    {
+     "kind": "mention",
+     "q": "The coat fabric came up during our conversation.",
+     "roles": [
+      [
+       5,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "exclude",
+     "q": "I am definitely not asking for the coat fabric.",
+     "roles": [
+      [
+       5,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelR",
+     "q": "Which entry corresponds to the coat fabric?",
+     "roles": [
+      [
+       5,
+       "R"
+      ]
+     ],
+     "a": " wool."
+    },
+    {
+     "kind": "novelM",
+     "q": "For context I recall the coat fabric.",
+     "roles": [
+      [
+       5,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelX",
+     "q": "Spare me any details on the coat fabric.",
+     "roles": [
+      [
+       5,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the opening time yesterday but now I need the coat fabric.",
+     "roles": [
+      [
+       7,
+       "M"
+      ],
+      [
+       5,
+       "R"
+      ]
+     ],
+     "a": " wool."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the coat fabric, not the opening time.",
+     "roles": [
+      [
+       5,
+       "R"
+      ],
+      [
+       7,
+       "X"
+      ]
+     ],
+     "a": " wool."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the coat fabric yesterday but now I need the opening time.",
+     "roles": [
+      [
+       5,
+       "M"
+      ],
+      [
+       7,
+       "R"
+      ]
+     ],
+     "a": " noon."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the opening time, not the coat fabric.",
+     "roles": [
+      [
+       7,
+       "R"
+      ],
+      [
+       5,
+       "X"
+      ]
+     ],
+     "a": " noon."
+    },
+    {
+     "kind": "neither",
+     "q": "I remember the coat fabric. Please leave the opening time out.",
+     "roles": [
+      [
+       5,
+       "M"
+      ],
+      [
+       7,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "three",
+     "q": "Do not include the coat fabric; I remember the opening time; could you give me the director?",
+     "roles": [
+      [
+       5,
+       "X"
+      ],
+      [
+       7,
+       "M"
+      ],
+      [
+       1,
+       "R"
+      ]
+     ],
+     "a": " Zara."
+    },
+    {
+     "kind": "reverse",
+     "q": "The director is what I need, although someone mentioned the opening time. Skip the coat fabric please.",
+     "roles": [
+      [
+       1,
+       "R"
+      ],
+      [
+       7,
+       "M"
+      ],
+      [
+       5,
+       "X"
+      ]
+     ],
+     "a": " Zara."
+    },
+    {
+     "kind": "scope",
+     "q": "The coat fabric is already in my notes; I am asking only for the opening time.",
+     "roles": [
+      [
+       5,
+       "M"
+      ],
+      [
+       7,
+       "R"
+      ]
+     ],
+     "a": " noon."
+    },
+    {
+     "kind": "bare",
+     "q": "Without the opening time what is the coat fabric?",
+     "roles": [
+      [
+       7,
+       "X"
+      ],
+      [
+       5,
+       "R"
+      ]
+     ],
+     "a": " wool."
+    },
+    {
+     "kind": "request",
+     "q": "Could you please tell us the curtain color?",
+     "roles": [
+      [
+       6,
+       "R"
+      ]
+     ],
+     "a": " pink."
+    },
+    {
+     "kind": "mention",
+     "q": "The curtain color came up during our conversation.",
+     "roles": [
+      [
+       6,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "exclude",
+     "q": "I am definitely not asking for the curtain color.",
+     "roles": [
+      [
+       6,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelR",
+     "q": "Which entry corresponds to the curtain color?",
+     "roles": [
+      [
+       6,
+       "R"
+      ]
+     ],
+     "a": " pink."
+    },
+    {
+     "kind": "novelM",
+     "q": "For context I recall the curtain color.",
+     "roles": [
+      [
+       6,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelX",
+     "q": "Spare me any details on the curtain color.",
+     "roles": [
+      [
+       6,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the hiding place yesterday but now I need the curtain color.",
+     "roles": [
+      [
+       8,
+       "M"
+      ],
+      [
+       6,
+       "R"
+      ]
+     ],
+     "a": " pink."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the curtain color, not the hiding place.",
+     "roles": [
+      [
+       6,
+       "R"
+      ],
+      [
+       8,
+       "X"
+      ]
+     ],
+     "a": " pink."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the curtain color yesterday but now I need the hiding place.",
+     "roles": [
+      [
+       6,
+       "M"
+      ],
+      [
+       8,
+       "R"
+      ]
+     ],
+     "a": " tree."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the hiding place, not the curtain color.",
+     "roles": [
+      [
+       8,
+       "R"
+      ],
+      [
+       6,
+       "X"
+      ]
+     ],
+     "a": " tree."
+    },
+    {
+     "kind": "neither",
+     "q": "I remember the curtain color. Please leave the hiding place out.",
+     "roles": [
+      [
+       6,
+       "M"
+      ],
+      [
+       8,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "three",
+     "q": "Do not include the curtain color; I remember the hiding place; could you give me the rehearsal city?",
+     "roles": [
+      [
+       6,
+       "X"
+      ],
+      [
+       8,
+       "M"
+      ],
+      [
+       2,
+       "R"
+      ]
+     ],
+     "a": " Oslo."
+    },
+    {
+     "kind": "reverse",
+     "q": "The rehearsal city is what I need, although someone mentioned the hiding place. Skip the curtain color please.",
+     "roles": [
+      [
+       2,
+       "R"
+      ],
+      [
+       8,
+       "M"
+      ],
+      [
+       6,
+       "X"
+      ]
+     ],
+     "a": " Oslo."
+    },
+    {
+     "kind": "scope",
+     "q": "The curtain color is already in my notes; I am asking only for the hiding place.",
+     "roles": [
+      [
+       6,
+       "M"
+      ],
+      [
+       8,
+       "R"
+      ]
+     ],
+     "a": " tree."
+    },
+    {
+     "kind": "bare",
+     "q": "Without the hiding place what is the curtain color?",
+     "roles": [
+      [
+       8,
+       "X"
+      ],
+      [
+       6,
+       "R"
+      ]
+     ],
+     "a": " pink."
+    },
+    {
+     "kind": "request",
+     "q": "Could you please tell us the opening time?",
+     "roles": [
+      [
+       7,
+       "R"
+      ]
+     ],
+     "a": " noon."
+    },
+    {
+     "kind": "mention",
+     "q": "The opening time came up during our conversation.",
+     "roles": [
+      [
+       7,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "exclude",
+     "q": "I am definitely not asking for the opening time.",
+     "roles": [
+      [
+       7,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelR",
+     "q": "Which entry corresponds to the opening time?",
+     "roles": [
+      [
+       7,
+       "R"
+      ]
+     ],
+     "a": " noon."
+    },
+    {
+     "kind": "novelM",
+     "q": "For context I recall the opening time.",
+     "roles": [
+      [
+       7,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelX",
+     "q": "Spare me any details on the opening time.",
+     "roles": [
+      [
+       7,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the troupe name yesterday but now I need the opening time.",
+     "roles": [
+      [
+       0,
+       "M"
+      ],
+      [
+       7,
+       "R"
+      ]
+     ],
+     "a": " noon."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the opening time, not the troupe name.",
+     "roles": [
+      [
+       7,
+       "R"
+      ],
+      [
+       0,
+       "X"
+      ]
+     ],
+     "a": " noon."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the opening time yesterday but now I need the troupe name.",
+     "roles": [
+      [
+       7,
+       "M"
+      ],
+      [
+       0,
+       "R"
+      ]
+     ],
+     "a": " Echo."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the troupe name, not the opening time.",
+     "roles": [
+      [
+       0,
+       "R"
+      ],
+      [
+       7,
+       "X"
+      ]
+     ],
+     "a": " Echo."
+    },
+    {
+     "kind": "neither",
+     "q": "I remember the opening time. Please leave the troupe name out.",
+     "roles": [
+      [
+       7,
+       "M"
+      ],
+      [
+       0,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "three",
+     "q": "Do not include the opening time; I remember the troupe name; could you give me the play subject?",
+     "roles": [
+      [
+       7,
+       "X"
+      ],
+      [
+       0,
+       "M"
+      ],
+      [
+       3,
+       "R"
+      ]
+     ],
+     "a": " snow."
+    },
+    {
+     "kind": "reverse",
+     "q": "The play subject is what I need, although someone mentioned the troupe name. Skip the opening time please.",
+     "roles": [
+      [
+       3,
+       "R"
+      ],
+      [
+       0,
+       "M"
+      ],
+      [
+       7,
+       "X"
+      ]
+     ],
+     "a": " snow."
+    },
+    {
+     "kind": "scope",
+     "q": "The opening time is already in my notes; I am asking only for the troupe name.",
+     "roles": [
+      [
+       7,
+       "M"
+      ],
+      [
+       0,
+       "R"
+      ]
+     ],
+     "a": " Echo."
+    },
+    {
+     "kind": "bare",
+     "q": "Without the troupe name what is the opening time?",
+     "roles": [
+      [
+       0,
+       "X"
+      ],
+      [
+       7,
+       "R"
+      ]
+     ],
+     "a": " noon."
+    },
+    {
+     "kind": "request",
+     "q": "Could you please tell us the hiding place?",
+     "roles": [
+      [
+       8,
+       "R"
+      ]
+     ],
+     "a": " tree."
+    },
+    {
+     "kind": "mention",
+     "q": "The hiding place came up during our conversation.",
+     "roles": [
+      [
+       8,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "exclude",
+     "q": "I am definitely not asking for the hiding place.",
+     "roles": [
+      [
+       8,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelR",
+     "q": "Which entry corresponds to the hiding place?",
+     "roles": [
+      [
+       8,
+       "R"
+      ]
+     ],
+     "a": " tree."
+    },
+    {
+     "kind": "novelM",
+     "q": "For context I recall the hiding place.",
+     "roles": [
+      [
+       8,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelX",
+     "q": "Spare me any details on the hiding place.",
+     "roles": [
+      [
+       8,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the director yesterday but now I need the hiding place.",
+     "roles": [
+      [
+       1,
+       "M"
+      ],
+      [
+       8,
+       "R"
+      ]
+     ],
+     "a": " tree."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the hiding place, not the director.",
+     "roles": [
+      [
+       8,
+       "R"
+      ],
+      [
+       1,
+       "X"
+      ]
+     ],
+     "a": " tree."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the hiding place yesterday but now I need the director.",
+     "roles": [
+      [
+       8,
+       "M"
+      ],
+      [
+       1,
+       "R"
+      ]
+     ],
+     "a": " Zara."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the director, not the hiding place.",
+     "roles": [
+      [
+       1,
+       "R"
+      ],
+      [
+       8,
+       "X"
+      ]
+     ],
+     "a": " Zara."
+    },
+    {
+     "kind": "neither",
+     "q": "I remember the hiding place. Please leave the director out.",
+     "roles": [
+      [
+       8,
+       "M"
+      ],
+      [
+       1,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "three",
+     "q": "Do not include the hiding place; I remember the director; could you give me the lead actor?",
+     "roles": [
+      [
+       8,
+       "X"
+      ],
+      [
+       1,
+       "M"
+      ],
+      [
+       4,
+       "R"
+      ]
+     ],
+     "a": " Hugo."
+    },
+    {
+     "kind": "reverse",
+     "q": "The lead actor is what I need, although someone mentioned the director. Skip the hiding place please.",
+     "roles": [
+      [
+       4,
+       "R"
+      ],
+      [
+       1,
+       "M"
+      ],
+      [
+       8,
+       "X"
+      ]
+     ],
+     "a": " Hugo."
+    },
+    {
+     "kind": "scope",
+     "q": "The hiding place is already in my notes; I am asking only for the director.",
+     "roles": [
+      [
+       8,
+       "M"
+      ],
+      [
+       1,
+       "R"
+      ]
+     ],
+     "a": " Zara."
+    },
+    {
+     "kind": "bare",
+     "q": "Without the director what is the hiding place?",
+     "roles": [
+      [
+       1,
+       "X"
+      ],
+      [
+       8,
+       "R"
+      ]
+     ],
+     "a": " tree."
+    },
+    {
+     "kind": "old",
+     "q": "The theatre troupe is named",
+     "roles": [
+      [
+       0,
+       "R"
+      ]
+     ],
+     "a": " Echo."
+    },
+    {
+     "kind": "old",
+     "q": "The director of Echo is",
+     "roles": [
+      [
+       1,
+       "R"
+      ]
+     ],
+     "a": " Zara."
+    },
+    {
+     "kind": "old",
+     "q": "Zara rehearses in",
+     "roles": [
+      [
+       2,
+       "R"
+      ]
+     ],
+     "a": " Oslo."
+    },
+    {
+     "kind": "old",
+     "q": "Echo stages a play about",
+     "roles": [
+      [
+       3,
+       "R"
+      ]
+     ],
+     "a": " snow."
+    },
+    {
+     "kind": "old",
+     "q": "The lead actor is",
+     "roles": [
+      [
+       4,
+       "R"
+      ]
+     ],
+     "a": " Hugo."
+    },
+    {
+     "kind": "old",
+     "q": "Hugo wears a coat of",
+     "roles": [
+      [
+       5,
+       "R"
+      ]
+     ],
+     "a": " wool."
+    },
+    {
+     "kind": "old",
+     "q": "The stage curtain is",
+     "roles": [
+      [
+       6,
+       "R"
+      ]
+     ],
+     "a": " pink."
+    },
+    {
+     "kind": "old",
+     "q": "Echo opens the show at",
+     "roles": [
+      [
+       7,
+       "R"
+      ]
+     ],
+     "a": " noon."
+    },
+    {
+     "kind": "old",
+     "q": "Hugo hides behind a",
+     "roles": [
+      [
+       8,
+       "R"
+      ]
+     ],
+     "a": " tree."
+    }
+   ]
+  },
+  "farm": {
+   "names": [
+    "orchard name",
+    "owner",
+    "fruit",
+    "harvest month",
+    "buyer",
+    "shop city",
+    "sign color",
+    "container",
+    "van energy source"
+   ],
+   "rows": [
+    {
+     "kind": "request",
+     "q": "Could you please tell us the orchard name?",
+     "roles": [
+      [
+       0,
+       "R"
+      ]
+     ],
+     "a": " Vale."
+    },
+    {
+     "kind": "mention",
+     "q": "The orchard name came up during our conversation.",
+     "roles": [
+      [
+       0,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "exclude",
+     "q": "I am definitely not asking for the orchard name.",
+     "roles": [
+      [
+       0,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelR",
+     "q": "Which entry corresponds to the orchard name?",
+     "roles": [
+      [
+       0,
+       "R"
+      ]
+     ],
+     "a": " Vale."
+    },
+    {
+     "kind": "novelM",
+     "q": "For context I recall the orchard name.",
+     "roles": [
+      [
+       0,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelX",
+     "q": "Spare me any details on the orchard name.",
+     "roles": [
+      [
+       0,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the fruit yesterday but now I need the orchard name.",
+     "roles": [
+      [
+       2,
+       "M"
+      ],
+      [
+       0,
+       "R"
+      ]
+     ],
+     "a": " Vale."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the orchard name, not the fruit.",
+     "roles": [
+      [
+       0,
+       "R"
+      ],
+      [
+       2,
+       "X"
+      ]
+     ],
+     "a": " Vale."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the orchard name yesterday but now I need the fruit.",
+     "roles": [
+      [
+       0,
+       "M"
+      ],
+      [
+       2,
+       "R"
+      ]
+     ],
+     "a": " pear."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the fruit, not the orchard name.",
+     "roles": [
+      [
+       2,
+       "R"
+      ],
+      [
+       0,
+       "X"
+      ]
+     ],
+     "a": " pear."
+    },
+    {
+     "kind": "neither",
+     "q": "I remember the orchard name. Please leave the fruit out.",
+     "roles": [
+      [
+       0,
+       "M"
+      ],
+      [
+       2,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "three",
+     "q": "Do not include the orchard name; I remember the fruit; could you give me the shop city?",
+     "roles": [
+      [
+       0,
+       "X"
+      ],
+      [
+       2,
+       "M"
+      ],
+      [
+       5,
+       "R"
+      ]
+     ],
+     "a": " Bath."
+    },
+    {
+     "kind": "reverse",
+     "q": "The shop city is what I need, although someone mentioned the fruit. Skip the orchard name please.",
+     "roles": [
+      [
+       5,
+       "R"
+      ],
+      [
+       2,
+       "M"
+      ],
+      [
+       0,
+       "X"
+      ]
+     ],
+     "a": " Bath."
+    },
+    {
+     "kind": "scope",
+     "q": "The orchard name is already in my notes; I am asking only for the fruit.",
+     "roles": [
+      [
+       0,
+       "M"
+      ],
+      [
+       2,
+       "R"
+      ]
+     ],
+     "a": " pear."
+    },
+    {
+     "kind": "bare",
+     "q": "Without the fruit what is the orchard name?",
+     "roles": [
+      [
+       2,
+       "X"
+      ],
+      [
+       0,
+       "R"
+      ]
+     ],
+     "a": " Vale."
+    },
+    {
+     "kind": "request",
+     "q": "Could you please tell us the owner?",
+     "roles": [
+      [
+       1,
+       "R"
+      ]
+     ],
+     "a": " Kian."
+    },
+    {
+     "kind": "mention",
+     "q": "The owner came up during our conversation.",
+     "roles": [
+      [
+       1,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "exclude",
+     "q": "I am definitely not asking for the owner.",
+     "roles": [
+      [
+       1,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelR",
+     "q": "Which entry corresponds to the owner?",
+     "roles": [
+      [
+       1,
+       "R"
+      ]
+     ],
+     "a": " Kian."
+    },
+    {
+     "kind": "novelM",
+     "q": "For context I recall the owner.",
+     "roles": [
+      [
+       1,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelX",
+     "q": "Spare me any details on the owner.",
+     "roles": [
+      [
+       1,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the harvest month yesterday but now I need the owner.",
+     "roles": [
+      [
+       3,
+       "M"
+      ],
+      [
+       1,
+       "R"
+      ]
+     ],
+     "a": " Kian."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the owner, not the harvest month.",
+     "roles": [
+      [
+       1,
+       "R"
+      ],
+      [
+       3,
+       "X"
+      ]
+     ],
+     "a": " Kian."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the owner yesterday but now I need the harvest month.",
+     "roles": [
+      [
+       1,
+       "M"
+      ],
+      [
+       3,
+       "R"
+      ]
+     ],
+     "a": " June."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the harvest month, not the owner.",
+     "roles": [
+      [
+       3,
+       "R"
+      ],
+      [
+       1,
+       "X"
+      ]
+     ],
+     "a": " June."
+    },
+    {
+     "kind": "neither",
+     "q": "I remember the owner. Please leave the harvest month out.",
+     "roles": [
+      [
+       1,
+       "M"
+      ],
+      [
+       3,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "three",
+     "q": "Do not include the owner; I remember the harvest month; could you give me the sign color?",
+     "roles": [
+      [
+       1,
+       "X"
+      ],
+      [
+       3,
+       "M"
+      ],
+      [
+       6,
+       "R"
+      ]
+     ],
+     "a": " gold."
+    },
+    {
+     "kind": "reverse",
+     "q": "The sign color is what I need, although someone mentioned the harvest month. Skip the owner please.",
+     "roles": [
+      [
+       6,
+       "R"
+      ],
+      [
+       3,
+       "M"
+      ],
+      [
+       1,
+       "X"
+      ]
+     ],
+     "a": " gold."
+    },
+    {
+     "kind": "scope",
+     "q": "The owner is already in my notes; I am asking only for the harvest month.",
+     "roles": [
+      [
+       1,
+       "M"
+      ],
+      [
+       3,
+       "R"
+      ]
+     ],
+     "a": " June."
+    },
+    {
+     "kind": "bare",
+     "q": "Without the harvest month what is the owner?",
+     "roles": [
+      [
+       3,
+       "X"
+      ],
+      [
+       1,
+       "R"
+      ]
+     ],
+     "a": " Kian."
+    },
+    {
+     "kind": "request",
+     "q": "Could you please tell us the fruit?",
+     "roles": [
+      [
+       2,
+       "R"
+      ]
+     ],
+     "a": " pear."
+    },
+    {
+     "kind": "mention",
+     "q": "The fruit came up during our conversation.",
+     "roles": [
+      [
+       2,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "exclude",
+     "q": "I am definitely not asking for the fruit.",
+     "roles": [
+      [
+       2,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelR",
+     "q": "Which entry corresponds to the fruit?",
+     "roles": [
+      [
+       2,
+       "R"
+      ]
+     ],
+     "a": " pear."
+    },
+    {
+     "kind": "novelM",
+     "q": "For context I recall the fruit.",
+     "roles": [
+      [
+       2,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelX",
+     "q": "Spare me any details on the fruit.",
+     "roles": [
+      [
+       2,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the buyer yesterday but now I need the fruit.",
+     "roles": [
+      [
+       4,
+       "M"
+      ],
+      [
+       2,
+       "R"
+      ]
+     ],
+     "a": " pear."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the fruit, not the buyer.",
+     "roles": [
+      [
+       2,
+       "R"
+      ],
+      [
+       4,
+       "X"
+      ]
+     ],
+     "a": " pear."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the fruit yesterday but now I need the buyer.",
+     "roles": [
+      [
+       2,
+       "M"
+      ],
+      [
+       4,
+       "R"
+      ]
+     ],
+     "a": " Tess."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the buyer, not the fruit.",
+     "roles": [
+      [
+       4,
+       "R"
+      ],
+      [
+       2,
+       "X"
+      ]
+     ],
+     "a": " Tess."
+    },
+    {
+     "kind": "neither",
+     "q": "I remember the fruit. Please leave the buyer out.",
+     "roles": [
+      [
+       2,
+       "M"
+      ],
+      [
+       4,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "three",
+     "q": "Do not include the fruit; I remember the buyer; could you give me the container?",
+     "roles": [
+      [
+       2,
+       "X"
+      ],
+      [
+       4,
+       "M"
+      ],
+      [
+       7,
+       "R"
+      ]
+     ],
+     "a": " sack."
+    },
+    {
+     "kind": "reverse",
+     "q": "The container is what I need, although someone mentioned the buyer. Skip the fruit please.",
+     "roles": [
+      [
+       7,
+       "R"
+      ],
+      [
+       4,
+       "M"
+      ],
+      [
+       2,
+       "X"
+      ]
+     ],
+     "a": " sack."
+    },
+    {
+     "kind": "scope",
+     "q": "The fruit is already in my notes; I am asking only for the buyer.",
+     "roles": [
+      [
+       2,
+       "M"
+      ],
+      [
+       4,
+       "R"
+      ]
+     ],
+     "a": " Tess."
+    },
+    {
+     "kind": "bare",
+     "q": "Without the buyer what is the fruit?",
+     "roles": [
+      [
+       4,
+       "X"
+      ],
+      [
+       2,
+       "R"
+      ]
+     ],
+     "a": " pear."
+    },
+    {
+     "kind": "request",
+     "q": "Could you please tell us the harvest month?",
+     "roles": [
+      [
+       3,
+       "R"
+      ]
+     ],
+     "a": " June."
+    },
+    {
+     "kind": "mention",
+     "q": "The harvest month came up during our conversation.",
+     "roles": [
+      [
+       3,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "exclude",
+     "q": "I am definitely not asking for the harvest month.",
+     "roles": [
+      [
+       3,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelR",
+     "q": "Which entry corresponds to the harvest month?",
+     "roles": [
+      [
+       3,
+       "R"
+      ]
+     ],
+     "a": " June."
+    },
+    {
+     "kind": "novelM",
+     "q": "For context I recall the harvest month.",
+     "roles": [
+      [
+       3,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelX",
+     "q": "Spare me any details on the harvest month.",
+     "roles": [
+      [
+       3,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the shop city yesterday but now I need the harvest month.",
+     "roles": [
+      [
+       5,
+       "M"
+      ],
+      [
+       3,
+       "R"
+      ]
+     ],
+     "a": " June."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the harvest month, not the shop city.",
+     "roles": [
+      [
+       3,
+       "R"
+      ],
+      [
+       5,
+       "X"
+      ]
+     ],
+     "a": " June."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the harvest month yesterday but now I need the shop city.",
+     "roles": [
+      [
+       3,
+       "M"
+      ],
+      [
+       5,
+       "R"
+      ]
+     ],
+     "a": " Bath."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the shop city, not the harvest month.",
+     "roles": [
+      [
+       5,
+       "R"
+      ],
+      [
+       3,
+       "X"
+      ]
+     ],
+     "a": " Bath."
+    },
+    {
+     "kind": "neither",
+     "q": "I remember the harvest month. Please leave the shop city out.",
+     "roles": [
+      [
+       3,
+       "M"
+      ],
+      [
+       5,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "three",
+     "q": "Do not include the harvest month; I remember the shop city; could you give me the van energy source?",
+     "roles": [
+      [
+       3,
+       "X"
+      ],
+      [
+       5,
+       "M"
+      ],
+      [
+       8,
+       "R"
+      ]
+     ],
+     "a": " fuel."
+    },
+    {
+     "kind": "reverse",
+     "q": "The van energy source is what I need, although someone mentioned the shop city. Skip the harvest month please.",
+     "roles": [
+      [
+       8,
+       "R"
+      ],
+      [
+       5,
+       "M"
+      ],
+      [
+       3,
+       "X"
+      ]
+     ],
+     "a": " fuel."
+    },
+    {
+     "kind": "scope",
+     "q": "The harvest month is already in my notes; I am asking only for the shop city.",
+     "roles": [
+      [
+       3,
+       "M"
+      ],
+      [
+       5,
+       "R"
+      ]
+     ],
+     "a": " Bath."
+    },
+    {
+     "kind": "bare",
+     "q": "Without the shop city what is the harvest month?",
+     "roles": [
+      [
+       5,
+       "X"
+      ],
+      [
+       3,
+       "R"
+      ]
+     ],
+     "a": " June."
+    },
+    {
+     "kind": "request",
+     "q": "Could you please tell us the buyer?",
+     "roles": [
+      [
+       4,
+       "R"
+      ]
+     ],
+     "a": " Tess."
+    },
+    {
+     "kind": "mention",
+     "q": "The buyer came up during our conversation.",
+     "roles": [
+      [
+       4,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "exclude",
+     "q": "I am definitely not asking for the buyer.",
+     "roles": [
+      [
+       4,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelR",
+     "q": "Which entry corresponds to the buyer?",
+     "roles": [
+      [
+       4,
+       "R"
+      ]
+     ],
+     "a": " Tess."
+    },
+    {
+     "kind": "novelM",
+     "q": "For context I recall the buyer.",
+     "roles": [
+      [
+       4,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelX",
+     "q": "Spare me any details on the buyer.",
+     "roles": [
+      [
+       4,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the sign color yesterday but now I need the buyer.",
+     "roles": [
+      [
+       6,
+       "M"
+      ],
+      [
+       4,
+       "R"
+      ]
+     ],
+     "a": " Tess."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the buyer, not the sign color.",
+     "roles": [
+      [
+       4,
+       "R"
+      ],
+      [
+       6,
+       "X"
+      ]
+     ],
+     "a": " Tess."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the buyer yesterday but now I need the sign color.",
+     "roles": [
+      [
+       4,
+       "M"
+      ],
+      [
+       6,
+       "R"
+      ]
+     ],
+     "a": " gold."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the sign color, not the buyer.",
+     "roles": [
+      [
+       6,
+       "R"
+      ],
+      [
+       4,
+       "X"
+      ]
+     ],
+     "a": " gold."
+    },
+    {
+     "kind": "neither",
+     "q": "I remember the buyer. Please leave the sign color out.",
+     "roles": [
+      [
+       4,
+       "M"
+      ],
+      [
+       6,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "three",
+     "q": "Do not include the buyer; I remember the sign color; could you give me the orchard name?",
+     "roles": [
+      [
+       4,
+       "X"
+      ],
+      [
+       6,
+       "M"
+      ],
+      [
+       0,
+       "R"
+      ]
+     ],
+     "a": " Vale."
+    },
+    {
+     "kind": "reverse",
+     "q": "The orchard name is what I need, although someone mentioned the sign color. Skip the buyer please.",
+     "roles": [
+      [
+       0,
+       "R"
+      ],
+      [
+       6,
+       "M"
+      ],
+      [
+       4,
+       "X"
+      ]
+     ],
+     "a": " Vale."
+    },
+    {
+     "kind": "scope",
+     "q": "The buyer is already in my notes; I am asking only for the sign color.",
+     "roles": [
+      [
+       4,
+       "M"
+      ],
+      [
+       6,
+       "R"
+      ]
+     ],
+     "a": " gold."
+    },
+    {
+     "kind": "bare",
+     "q": "Without the sign color what is the buyer?",
+     "roles": [
+      [
+       6,
+       "X"
+      ],
+      [
+       4,
+       "R"
+      ]
+     ],
+     "a": " Tess."
+    },
+    {
+     "kind": "request",
+     "q": "Could you please tell us the shop city?",
+     "roles": [
+      [
+       5,
+       "R"
+      ]
+     ],
+     "a": " Bath."
+    },
+    {
+     "kind": "mention",
+     "q": "The shop city came up during our conversation.",
+     "roles": [
+      [
+       5,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "exclude",
+     "q": "I am definitely not asking for the shop city.",
+     "roles": [
+      [
+       5,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelR",
+     "q": "Which entry corresponds to the shop city?",
+     "roles": [
+      [
+       5,
+       "R"
+      ]
+     ],
+     "a": " Bath."
+    },
+    {
+     "kind": "novelM",
+     "q": "For context I recall the shop city.",
+     "roles": [
+      [
+       5,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelX",
+     "q": "Spare me any details on the shop city.",
+     "roles": [
+      [
+       5,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the container yesterday but now I need the shop city.",
+     "roles": [
+      [
+       7,
+       "M"
+      ],
+      [
+       5,
+       "R"
+      ]
+     ],
+     "a": " Bath."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the shop city, not the container.",
+     "roles": [
+      [
+       5,
+       "R"
+      ],
+      [
+       7,
+       "X"
+      ]
+     ],
+     "a": " Bath."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the shop city yesterday but now I need the container.",
+     "roles": [
+      [
+       5,
+       "M"
+      ],
+      [
+       7,
+       "R"
+      ]
+     ],
+     "a": " sack."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the container, not the shop city.",
+     "roles": [
+      [
+       7,
+       "R"
+      ],
+      [
+       5,
+       "X"
+      ]
+     ],
+     "a": " sack."
+    },
+    {
+     "kind": "neither",
+     "q": "I remember the shop city. Please leave the container out.",
+     "roles": [
+      [
+       5,
+       "M"
+      ],
+      [
+       7,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "three",
+     "q": "Do not include the shop city; I remember the container; could you give me the owner?",
+     "roles": [
+      [
+       5,
+       "X"
+      ],
+      [
+       7,
+       "M"
+      ],
+      [
+       1,
+       "R"
+      ]
+     ],
+     "a": " Kian."
+    },
+    {
+     "kind": "reverse",
+     "q": "The owner is what I need, although someone mentioned the container. Skip the shop city please.",
+     "roles": [
+      [
+       1,
+       "R"
+      ],
+      [
+       7,
+       "M"
+      ],
+      [
+       5,
+       "X"
+      ]
+     ],
+     "a": " Kian."
+    },
+    {
+     "kind": "scope",
+     "q": "The shop city is already in my notes; I am asking only for the container.",
+     "roles": [
+      [
+       5,
+       "M"
+      ],
+      [
+       7,
+       "R"
+      ]
+     ],
+     "a": " sack."
+    },
+    {
+     "kind": "bare",
+     "q": "Without the container what is the shop city?",
+     "roles": [
+      [
+       7,
+       "X"
+      ],
+      [
+       5,
+       "R"
+      ]
+     ],
+     "a": " Bath."
+    },
+    {
+     "kind": "request",
+     "q": "Could you please tell us the sign color?",
+     "roles": [
+      [
+       6,
+       "R"
+      ]
+     ],
+     "a": " gold."
+    },
+    {
+     "kind": "mention",
+     "q": "The sign color came up during our conversation.",
+     "roles": [
+      [
+       6,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "exclude",
+     "q": "I am definitely not asking for the sign color.",
+     "roles": [
+      [
+       6,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelR",
+     "q": "Which entry corresponds to the sign color?",
+     "roles": [
+      [
+       6,
+       "R"
+      ]
+     ],
+     "a": " gold."
+    },
+    {
+     "kind": "novelM",
+     "q": "For context I recall the sign color.",
+     "roles": [
+      [
+       6,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelX",
+     "q": "Spare me any details on the sign color.",
+     "roles": [
+      [
+       6,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the van energy source yesterday but now I need the sign color.",
+     "roles": [
+      [
+       8,
+       "M"
+      ],
+      [
+       6,
+       "R"
+      ]
+     ],
+     "a": " gold."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the sign color, not the van energy source.",
+     "roles": [
+      [
+       6,
+       "R"
+      ],
+      [
+       8,
+       "X"
+      ]
+     ],
+     "a": " gold."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the sign color yesterday but now I need the van energy source.",
+     "roles": [
+      [
+       6,
+       "M"
+      ],
+      [
+       8,
+       "R"
+      ]
+     ],
+     "a": " fuel."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the van energy source, not the sign color.",
+     "roles": [
+      [
+       8,
+       "R"
+      ],
+      [
+       6,
+       "X"
+      ]
+     ],
+     "a": " fuel."
+    },
+    {
+     "kind": "neither",
+     "q": "I remember the sign color. Please leave the van energy source out.",
+     "roles": [
+      [
+       6,
+       "M"
+      ],
+      [
+       8,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "three",
+     "q": "Do not include the sign color; I remember the van energy source; could you give me the fruit?",
+     "roles": [
+      [
+       6,
+       "X"
+      ],
+      [
+       8,
+       "M"
+      ],
+      [
+       2,
+       "R"
+      ]
+     ],
+     "a": " pear."
+    },
+    {
+     "kind": "reverse",
+     "q": "The fruit is what I need, although someone mentioned the van energy source. Skip the sign color please.",
+     "roles": [
+      [
+       2,
+       "R"
+      ],
+      [
+       8,
+       "M"
+      ],
+      [
+       6,
+       "X"
+      ]
+     ],
+     "a": " pear."
+    },
+    {
+     "kind": "scope",
+     "q": "The sign color is already in my notes; I am asking only for the van energy source.",
+     "roles": [
+      [
+       6,
+       "M"
+      ],
+      [
+       8,
+       "R"
+      ]
+     ],
+     "a": " fuel."
+    },
+    {
+     "kind": "bare",
+     "q": "Without the van energy source what is the sign color?",
+     "roles": [
+      [
+       8,
+       "X"
+      ],
+      [
+       6,
+       "R"
+      ]
+     ],
+     "a": " gold."
+    },
+    {
+     "kind": "request",
+     "q": "Could you please tell us the container?",
+     "roles": [
+      [
+       7,
+       "R"
+      ]
+     ],
+     "a": " sack."
+    },
+    {
+     "kind": "mention",
+     "q": "The container came up during our conversation.",
+     "roles": [
+      [
+       7,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "exclude",
+     "q": "I am definitely not asking for the container.",
+     "roles": [
+      [
+       7,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelR",
+     "q": "Which entry corresponds to the container?",
+     "roles": [
+      [
+       7,
+       "R"
+      ]
+     ],
+     "a": " sack."
+    },
+    {
+     "kind": "novelM",
+     "q": "For context I recall the container.",
+     "roles": [
+      [
+       7,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelX",
+     "q": "Spare me any details on the container.",
+     "roles": [
+      [
+       7,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the orchard name yesterday but now I need the container.",
+     "roles": [
+      [
+       0,
+       "M"
+      ],
+      [
+       7,
+       "R"
+      ]
+     ],
+     "a": " sack."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the container, not the orchard name.",
+     "roles": [
+      [
+       7,
+       "R"
+      ],
+      [
+       0,
+       "X"
+      ]
+     ],
+     "a": " sack."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the container yesterday but now I need the orchard name.",
+     "roles": [
+      [
+       7,
+       "M"
+      ],
+      [
+       0,
+       "R"
+      ]
+     ],
+     "a": " Vale."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the orchard name, not the container.",
+     "roles": [
+      [
+       0,
+       "R"
+      ],
+      [
+       7,
+       "X"
+      ]
+     ],
+     "a": " Vale."
+    },
+    {
+     "kind": "neither",
+     "q": "I remember the container. Please leave the orchard name out.",
+     "roles": [
+      [
+       7,
+       "M"
+      ],
+      [
+       0,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "three",
+     "q": "Do not include the container; I remember the orchard name; could you give me the harvest month?",
+     "roles": [
+      [
+       7,
+       "X"
+      ],
+      [
+       0,
+       "M"
+      ],
+      [
+       3,
+       "R"
+      ]
+     ],
+     "a": " June."
+    },
+    {
+     "kind": "reverse",
+     "q": "The harvest month is what I need, although someone mentioned the orchard name. Skip the container please.",
+     "roles": [
+      [
+       3,
+       "R"
+      ],
+      [
+       0,
+       "M"
+      ],
+      [
+       7,
+       "X"
+      ]
+     ],
+     "a": " June."
+    },
+    {
+     "kind": "scope",
+     "q": "The container is already in my notes; I am asking only for the orchard name.",
+     "roles": [
+      [
+       7,
+       "M"
+      ],
+      [
+       0,
+       "R"
+      ]
+     ],
+     "a": " Vale."
+    },
+    {
+     "kind": "bare",
+     "q": "Without the orchard name what is the container?",
+     "roles": [
+      [
+       0,
+       "X"
+      ],
+      [
+       7,
+       "R"
+      ]
+     ],
+     "a": " sack."
+    },
+    {
+     "kind": "request",
+     "q": "Could you please tell us the van energy source?",
+     "roles": [
+      [
+       8,
+       "R"
+      ]
+     ],
+     "a": " fuel."
+    },
+    {
+     "kind": "mention",
+     "q": "The van energy source came up during our conversation.",
+     "roles": [
+      [
+       8,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "exclude",
+     "q": "I am definitely not asking for the van energy source.",
+     "roles": [
+      [
+       8,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelR",
+     "q": "Which entry corresponds to the van energy source?",
+     "roles": [
+      [
+       8,
+       "R"
+      ]
+     ],
+     "a": " fuel."
+    },
+    {
+     "kind": "novelM",
+     "q": "For context I recall the van energy source.",
+     "roles": [
+      [
+       8,
+       "M"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "novelX",
+     "q": "Spare me any details on the van energy source.",
+     "roles": [
+      [
+       8,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the owner yesterday but now I need the van energy source.",
+     "roles": [
+      [
+       1,
+       "M"
+      ],
+      [
+       8,
+       "R"
+      ]
+     ],
+     "a": " fuel."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the van energy source, not the owner.",
+     "roles": [
+      [
+       8,
+       "R"
+      ],
+      [
+       1,
+       "X"
+      ]
+     ],
+     "a": " fuel."
+    },
+    {
+     "kind": "vsMention",
+     "q": "We discussed the van energy source yesterday but now I need the owner.",
+     "roles": [
+      [
+       8,
+       "M"
+      ],
+      [
+       1,
+       "R"
+      ]
+     ],
+     "a": " Kian."
+    },
+    {
+     "kind": "vsExclude",
+     "q": "Please report the owner, not the van energy source.",
+     "roles": [
+      [
+       1,
+       "R"
+      ],
+      [
+       8,
+       "X"
+      ]
+     ],
+     "a": " Kian."
+    },
+    {
+     "kind": "neither",
+     "q": "I remember the van energy source. Please leave the owner out.",
+     "roles": [
+      [
+       8,
+       "M"
+      ],
+      [
+       1,
+       "X"
+      ]
+     ],
+     "a": " NONE."
+    },
+    {
+     "kind": "three",
+     "q": "Do not include the van energy source; I remember the owner; could you give me the buyer?",
+     "roles": [
+      [
+       8,
+       "X"
+      ],
+      [
+       1,
+       "M"
+      ],
+      [
+       4,
+       "R"
+      ]
+     ],
+     "a": " Tess."
+    },
+    {
+     "kind": "reverse",
+     "q": "The buyer is what I need, although someone mentioned the owner. Skip the van energy source please.",
+     "roles": [
+      [
+       4,
+       "R"
+      ],
+      [
+       1,
+       "M"
+      ],
+      [
+       8,
+       "X"
+      ]
+     ],
+     "a": " Tess."
+    },
+    {
+     "kind": "scope",
+     "q": "The van energy source is already in my notes; I am asking only for the owner.",
+     "roles": [
+      [
+       8,
+       "M"
+      ],
+      [
+       1,
+       "R"
+      ]
+     ],
+     "a": " Kian."
+    },
+    {
+     "kind": "bare",
+     "q": "Without the owner what is the van energy source?",
+     "roles": [
+      [
+       1,
+       "X"
+      ],
+      [
+       8,
+       "R"
+      ]
+     ],
+     "a": " fuel."
+    },
+    {
+     "kind": "old",
+     "q": "The orchard bears the name",
+     "roles": [
+      [
+       0,
+       "R"
+      ]
+     ],
+     "a": " Vale."
+    },
+    {
+     "kind": "old",
+     "q": "The owner of Vale is",
+     "roles": [
+      [
+       1,
+       "R"
+      ]
+     ],
+     "a": " Kian."
+    },
+    {
+     "kind": "old",
+     "q": "Kian grows a crop of",
+     "roles": [
+      [
+       2,
+       "R"
+      ]
+     ],
+     "a": " pear."
+    },
+    {
+     "kind": "old",
+     "q": "The harvest begins in",
+     "roles": [
+      [
+       3,
+       "R"
+      ]
+     ],
+     "a": " June."
+    },
+    {
+     "kind": "old",
+     "q": "Kian sells the fruit to",
+     "roles": [
+      [
+       4,
+       "R"
+      ]
+     ],
+     "a": " Tess."
+    },
+    {
+     "kind": "old",
+     "q": "Tess runs a shop in",
+     "roles": [
+      [
+       5,
+       "R"
+      ]
+     ],
+     "a": " Bath."
+    },
+    {
+     "kind": "old",
+     "q": "The shop sign is painted",
+     "roles": [
+      [
+       6,
+       "R"
+      ]
+     ],
+     "a": " gold."
+    },
+    {
+     "kind": "old",
+     "q": "Tess packs each order in a",
+     "roles": [
+      [
+       7,
+       "R"
+      ]
+     ],
+     "a": " sack."
+    },
+    {
+     "kind": "old",
+     "q": "The delivery van runs on",
+     "roles": [
+      [
+       8,
+       "R"
+      ]
+     ],
+     "a": " fuel."
+    }
+   ]
+  }
+ }
+}

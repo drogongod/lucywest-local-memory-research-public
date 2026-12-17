@@ -1,0 +1,12 @@
+{"engine": "gdn", "p": 0, "step": 0, "outputs": [" Iris.", " Mira.", "dition", "s ip i", "f{hip ", "n ship", "n ship", "f{hip ", "f{hip ", "n ship"], "original": 2, "trained": 0}
+{"engine": "gdn", "p": 0, "step": 120, "outputs": [" Iris.", " Mira.", " Mira.", " Mira.", " Iris.", " repor", " repor", " Iris.", " Iris.", " repor"], "original": 2, "trained": 3}
+{"engine": "gdn", "p": 0, "step": 240, "outputs": [" Iris.", " name.", " Iris.", " Iris.", " Iris.", " Iris.", " Iris.", " Iris.", " Iris.", " Iris."], "original": 1, "trained": 4}
+{"engine": "gdn", "p": 1, "step": 0, "outputs": [" Lima.", " jade.", "s from", "s sail", "sails ", "ma sai", "ma sai", "sails ", "sails ", "ma sai"], "original": 2, "trained": 0}
+{"engine": "gdn", "p": 1, "step": 120, "outputs": [" Lima.", " s. fr", " jade.", " Lima.", " Give ", " Lima.", " Lima.", " Give ", " Give ", " Lima."], "original": 1, "trained": 1}
+{"engine": "gdn", "p": 1, "step": 240, "outputs": [" Lima.", " jargo", " repor", " Lima.", " Lima.", " jargo", " jargo", " Lima.", " Lima.", " jargo"], "original": 1, "trained": 2}
+{"engine": "gdn", "p": 2, "step": 0, "outputs": [" Oren.", " Nilo.", " Oren.", " Nilo.", " Nilo.", " Oren.", " Oren.", " Nilo.", " Nilo.", " Oren."], "original": 2, "trained": 4}
+{"engine": "gdn", "p": 2, "step": 120, "outputs": [" Oren.", " islan", " Nilo.", " Nilo.", " Nilo.", " Nilo.", " Nilo.", " Nilo.", " Nilo.", " Nilo."], "original": 1, "trained": 4}
+{"engine": "gdn", "p": 2, "step": 240, "outputs": [" Oren.", " rs th", " recip", " the i", " Nilo.", " Nilo.", " Nilo.", " Nilo.", " Nilo.", " Nilo."], "original": 1, "trained": 3}
+{"engine": "gdn", "p": 3, "step": 0, "outputs": [" blue.", " dawn.", " dawn.", " dawn.", " blue.", " blue.", " blue.", " blue.", " blue.", " blue."], "original": 2, "trained": 4}
+{"engine": "gdn", "p": 3, "step": 120, "outputs": [" blo b", " dil t", " blue.", " dawn.", " dawn.", " Give ", " Give ", " dawn.", " dawn.", " Give "], "original": 0, "trained": 3}
+{"engine": "gdn", "p": 3, "step": 240, "outputs": [" blor.", " blue.", " blue.", " s blu", " blor.", " Ignor", " Ignor", " blor.", " blor.", " Ignor"], "original": 0, "trained": 1}

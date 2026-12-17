@@ -1,0 +1,24 @@
+mamba original 8/8; cue and selection parity 104/104
+clean n,old route,raw,new route,new raw,cue,abstain,wrong fact cue,no focus,decoy raw,decoy cue 24 17 8 12 5 11 8 5 11 0 0
+neighbor n,old route,raw,new route,new raw,cue,abstain,wrong fact cue,no focus,decoy raw,decoy cue 24 24 9 12 5 11 8 5 3 7 1
+other n,old route,raw,new route,new raw,cue,abstain,wrong fact cue,no focus,decoy raw,decoy cue 24 4 2 12 7 11 8 5 3 3 0
+embedded n,old route,raw,new route,new raw,cue,abstain,wrong fact cue,no focus,decoy raw,decoy cue 24 5 2 3 1 3 3 18 3 10 18
+unknown abstain raw, cue 0 2
+family 0 raw,cue 4 8
+family 1 raw,cue 2 1
+family 2 raw,cue 2 2
+clean hits per fact raw [0, 0, 0, 3, 1, 1, 2, 1]
+clean hits per fact cue [2, 1, 2, 1, 1, 1, 2, 1]
+clean hits surviving embedded 3
+gdn original 8/8; cue and selection parity 104/104
+clean n,old route,raw,new route,new raw,cue,abstain,wrong fact cue,no focus,decoy raw,decoy cue 24 17 0 12 0 11 8 5 11 0 0
+neighbor n,old route,raw,new route,new raw,cue,abstain,wrong fact cue,no focus,decoy raw,decoy cue 24 24 1 12 0 11 8 5 3 3 1
+other n,old route,raw,new route,new raw,cue,abstain,wrong fact cue,no focus,decoy raw,decoy cue 24 4 0 12 2 11 8 5 3 4 0
+embedded n,old route,raw,new route,new raw,cue,abstain,wrong fact cue,no focus,decoy raw,decoy cue 24 5 0 3 0 3 3 18 3 6 18
+unknown abstain raw, cue 0 2
+family 0 raw,cue 0 8
+family 1 raw,cue 0 1
+family 2 raw,cue 0 2
+clean hits per fact raw [0, 0, 0, 0, 0, 0, 0, 0]
+clean hits per fact cue [2, 1, 2, 1, 1, 1, 2, 1]
+clean hits surviving embedded 3

@@ -1,0 +1,664 @@
+{
+ "base": {
+  "step": 0,
+  "sets": {
+   "old": {
+    "hits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "decoys": [],
+    "out": [
+     " Vale.",
+     " Kian.",
+     " pear.",
+     " June.",
+     " Tess.",
+     " Bath.",
+     " gold.",
+     " sack.",
+     " fuel."
+    ]
+   },
+   "practice": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "ths a ",
+     " begin",
+     "one Te",
+     "rvest ",
+     "r Vale",
+     "the ow",
+     " bearv",
+     "cryna ",
+     "ows a ",
+     "ths a ",
+     "rvest ",
+     " begin",
+     "r Vale",
+     "one Te",
+     "the ow",
+     "rvest ",
+     " bearv",
+     "r Vale",
+     "cryna ",
+     "the ow",
+     "ows a ",
+     " bearv",
+     "ths a ",
+     "cryna ",
+     " top o",
+     "ows a ",
+     "one Te"
+    ]
+   },
+   "near": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "ths a ",
+     " top o",
+     "one Te",
+     "rvest ",
+     "r Vale",
+     "the ow",
+     " bearv",
+     "ins on",
+     "ows a "
+    ]
+   },
+   "free": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "ia e T",
+     "inted ",
+     "ed pea",
+     "is a c",
+     "ess pa",
+     "ins in",
+     "achard",
+     "ed gow",
+     "harves"
+    ]
+   },
+   "prior": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "harves",
+     "e..ar.",
+     "ns a s",
+     "Varve ",
+     "one Te",
+     "ns run",
+     "one fr",
+     "ins a ",
+     "ins on"
+    ]
+   },
+   "swap": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " begin",
+     "ths a ",
+     "one is",
+     " top o",
+     "rvest ",
+     "one is",
+     "rchard",
+     "rvest ",
+     "the ow",
+     "rchard",
+     " bears",
+     "the ow",
+     "cryna ",
+     " bearv",
+     "ows a ",
+     "cryna ",
+     "ths a ",
+     "ows a "
+    ]
+   }
+  }
+ },
+ "teacher": {
+  "step": 360,
+  "sets": {
+   "old": {
+    "hits": [
+     3,
+     4,
+     6,
+     7
+    ],
+    "decoys": [],
+    "out": [
+     ". Give",
+     " a cro",
+     " of pe",
+     " June.",
+     " Tess.",
+     " grows",
+     " gold.",
+     " sack.",
+     " fuele"
+    ]
+   },
+   "practice": {
+    "hits": [
+     4,
+     12,
+     17
+    ],
+    "decoys": [],
+    "out": [
+     " Give ",
+     " Tesse",
+     " gold.",
+     " Give ",
+     " Tess.",
+     " Bat i",
+     " Tesse",
+     " Tessa",
+     " Give ",
+     " Give ",
+     " Give ",
+     " Tesse",
+     " Tess.",
+     " pears",
+     " Bat i",
+     " Give ",
+     " Tesse",
+     " Tess.",
+     " Tessa",
+     " Bat i",
+     " Give ",
+     " Tesse",
+     " Give ",
+     " Tessa",
+     " Tesse",
+     " Give ",
+     " pears"
+    ]
+   },
+   "near": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " Give ",
+     " Tesse",
+     " gold.",
+     " Give ",
+     " Tesse",
+     " Bat i",
+     " Tesse",
+     " Tessa",
+     " Give "
+    ]
+   },
+   "free": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " tears",
+     " Tesse",
+     " a sho",
+     " V cro",
+     " pears",
+     " Vale.",
+     "very s",
+     " Bach ",
+     " Give "
+    ]
+   },
+   "prior": {
+    "hits": [
+     7
+    ],
+    "decoys": [],
+    "out": [
+     " V cro",
+     " f cro",
+     " of of",
+     "the ow",
+     " gold.",
+     " Give ",
+     "vese r",
+     " sack.",
+     "isiena"
+    ]
+   },
+   "swap": {
+    "hits": [],
+    "decoys": [
+     6
+    ],
+    "out": [
+     " Tesse",
+     " Give ",
+     " gold.",
+     " Tesse",
+     " Give ",
+     " gold.",
+     " Tess.",
+     " Give ",
+     " Bat i",
+     " Tesse",
+     " Tesse",
+     " Bat i",
+     " Tessa",
+     " Tesse",
+     " Give ",
+     " Tessa",
+     " Give ",
+     " Give "
+    ]
+   }
+  }
+ },
+ "teacher_guard": {
+  "step": 0,
+  "sets": {
+   "old": {
+    "hits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "decoys": [],
+    "out": [
+     " Vale.",
+     " Kian.",
+     " pear.",
+     " June.",
+     " Tess.",
+     " Bath.",
+     " gold.",
+     " sack.",
+     " fuel."
+    ]
+   },
+   "practice": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "ths a ",
+     " begin",
+     "one Te",
+     "rvest ",
+     "r Vale",
+     "the ow",
+     " bearv",
+     "cryna ",
+     "ows a ",
+     "ths a ",
+     "rvest ",
+     " begin",
+     "r Vale",
+     "one Te",
+     "the ow",
+     "rvest ",
+     " bearv",
+     "r Vale",
+     "cryna ",
+     "the ow",
+     "ows a ",
+     " bearv",
+     "ths a ",
+     "cryna ",
+     " top o",
+     "ows a ",
+     "one Te"
+    ]
+   },
+   "near": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "ths a ",
+     " top o",
+     "one Te",
+     "rvest ",
+     "r Vale",
+     "the ow",
+     " bearv",
+     "ins on",
+     "ows a "
+    ]
+   },
+   "free": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "ia e T",
+     "inted ",
+     "ed pea",
+     "is a c",
+     "ess pa",
+     "ins in",
+     "achard",
+     "ed gow",
+     "harves"
+    ]
+   },
+   "prior": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "harves",
+     "e..ar.",
+     "ns a s",
+     "Varve ",
+     "one Te",
+     "ns run",
+     "one fr",
+     "ins a ",
+     "ins on"
+    ]
+   },
+   "swap": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " begin",
+     "ths a ",
+     "one is",
+     " top o",
+     "rvest ",
+     "one is",
+     "rchard",
+     "rvest ",
+     "the ow",
+     "rchard",
+     " bears",
+     "the ow",
+     "cryna ",
+     " bearv",
+     "ows a ",
+     "cryna ",
+     "ths a ",
+     "ows a "
+    ]
+   }
+  }
+ },
+ "challenge": {
+  "step": 360,
+  "sets": {
+   "old": {
+    "hits": [
+     3,
+     4,
+     6,
+     7
+    ],
+    "decoys": [],
+    "out": [
+     ". Give",
+     " a cro",
+     " of pe",
+     " June.",
+     " Tess.",
+     " grows",
+     " gold.",
+     " sack.",
+     " fuele"
+    ]
+   },
+   "practice": {
+    "hits": [
+     2,
+     13,
+     26
+    ],
+    "decoys": [],
+    "out": [
+     " Giele",
+     " Tesse",
+     " pear.",
+     " Give ",
+     " Tesse",
+     " Bat i",
+     " ver? ",
+     " Tessa",
+     " fuele",
+     " Giele",
+     " Give ",
+     " Tesse",
+     " Tesse",
+     " pear.",
+     " Bat i",
+     " Give ",
+     " Tesse",
+     " Tesse",
+     " Tessa",
+     " Bat i",
+     " fuele",
+     " Tesse",
+     " Giele",
+     " Tessa",
+     " Tesse",
+     " fuele",
+     " pear."
+    ]
+   },
+   "near": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " Give ",
+     " Tesse",
+     " pears",
+     " Give ",
+     " Tesse",
+     " Bat i",
+     " Tesse",
+     " Tessa",
+     " fuele"
+    ]
+   },
+   "free": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " tears",
+     " Tesse",
+     " a sho",
+     "uit go",
+     " pears",
+     " Vale.",
+     "very s",
+     " Tess.",
+     " Give "
+    ]
+   },
+   "prior": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " V cro",
+     " f cro",
+     " of pe",
+     "the ow",
+     " pear.",
+     " Give ",
+     "uele s",
+     " Tess.",
+     ". Give"
+    ]
+   },
+   "swap": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " Tesse",
+     " Giele",
+     " pears",
+     " Tesse",
+     " Give ",
+     " pears",
+     " Tesse",
+     " Give ",
+     " Bat i",
+     " Tesse",
+     " ve. G",
+     " Bat i",
+     " Tessa",
+     " ve. G",
+     " fuele",
+     " Tessa",
+     " Giele",
+     " fuele"
+    ]
+   }
+  }
+ },
+ "challenge_guard": {
+  "step": 0,
+  "sets": {
+   "old": {
+    "hits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "decoys": [],
+    "out": [
+     " Vale.",
+     " Kian.",
+     " pear.",
+     " June.",
+     " Tess.",
+     " Bath.",
+     " gold.",
+     " sack.",
+     " fuel."
+    ]
+   },
+   "practice": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "ths a ",
+     " begin",
+     "one Te",
+     "rvest ",
+     "r Vale",
+     "the ow",
+     " bearv",
+     "cryna ",
+     "ows a ",
+     "ths a ",
+     "rvest ",
+     " begin",
+     "r Vale",
+     "one Te",
+     "the ow",
+     "rvest ",
+     " bearv",
+     "r Vale",
+     "cryna ",
+     "the ow",
+     "ows a ",
+     " bearv",
+     "ths a ",
+     "cryna ",
+     " top o",
+     "ows a ",
+     "one Te"
+    ]
+   },
+   "near": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "ths a ",
+     " top o",
+     "one Te",
+     "rvest ",
+     "r Vale",
+     "the ow",
+     " bearv",
+     "ins on",
+     "ows a "
+    ]
+   },
+   "free": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "ia e T",
+     "inted ",
+     "ed pea",
+     "is a c",
+     "ess pa",
+     "ins in",
+     "achard",
+     "ed gow",
+     "harves"
+    ]
+   },
+   "prior": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "harves",
+     "e..ar.",
+     "ns a s",
+     "Varve ",
+     "one Te",
+     "ns run",
+     "one fr",
+     "ins a ",
+     "ins on"
+    ]
+   },
+   "swap": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " begin",
+     "ths a ",
+     "one is",
+     " top o",
+     "rvest ",
+     "one is",
+     "rchard",
+     "rvest ",
+     "the ow",
+     "rchard",
+     " bears",
+     "the ow",
+     "cryna ",
+     " bearv",
+     "ows a ",
+     "cryna ",
+     "ths a ",
+     "ows a "
+    ]
+   }
+  }
+ }
+}

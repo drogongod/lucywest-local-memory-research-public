@@ -1,0 +1,10 @@
+gdn branches 30 practice [3800, 3923]
+True True 810 726 743 27 44
+True False 405 270 243 45 18
+False True 810 523 632 0 109
+False False 657 522 468 90 36
+mamba branches 30 practice [3799, 3922]
+True True 810 714 722 8 16
+True False 405 324 216 117 9
+False True 810 374 570 0 196
+False False 657 513 495 99 81

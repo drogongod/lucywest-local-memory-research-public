@@ -1,0 +1,233 @@
+{
+  "job": [
+    "ship",
+    17,
+    128,
+    "mamba"
+  ],
+  "eight": [
+    {
+      "step": 1200,
+      "out": [
+        " Iris.",
+        " Mira.",
+        " Lira.",
+        " jade.",
+        " Oren.",
+        " Nilo.",
+        " blue.",
+        " dawn."
+      ],
+      "hits": 7
+    },
+    {
+      "step": 1360,
+      "out": [
+        " Iris.",
+        " Mira.",
+        " Lima.",
+        " jade.",
+        " Oren.",
+        " Nilo ",
+        " blue.",
+        " dawn."
+      ],
+      "hits": 7
+    },
+    {
+      "step": 1520,
+      "out": [
+        " Iris.",
+        " Mirap",
+        " Lima.",
+        " jade.",
+        " Oren.",
+        " Nilo.",
+        " blue.",
+        " dawn."
+      ],
+      "hits": 7
+    },
+    {
+      "step": 1680,
+      "out": [
+        " Iris.",
+        " Mira.",
+        " Lima.",
+        " jade.",
+        " Oren.",
+        " Nilo.",
+        " blue.",
+        " dawn."
+      ],
+      "hits": 8
+    },
+    {
+      "step": 1840,
+      "out": [
+        " Iris.",
+        " Mira.",
+        "aon th",
+        " jade.",
+        "f t Or",
+        " Nilo.",
+        " blue.",
+        " dawn."
+      ],
+      "hits": 6
+    },
+    {
+      "step": 2000,
+      "out": [
+        " Iris.",
+        " Mira.",
+        " Lima.",
+        " jade.",
+        " Oren ",
+        " Nislo",
+        " be.Ir",
+        " dawn."
+      ],
+      "hits": 5
+    }
+  ],
+  "base": {
+    "step": 1680,
+    "out": [
+      " Iris.",
+      " Mira.",
+      " Lima.",
+      " jade.",
+      " Oren.",
+      " Nilo.",
+      " blue.",
+      " dawn."
+    ],
+    "hits": 8
+  },
+  "nine": [
+    {
+      "step": 1770,
+      "out": [
+        " Iris.",
+        " Mira.",
+        " Lima.",
+        " jade.",
+        " Oren.",
+        " Nilo.",
+        " dawn.",
+        " dawn.",
+        " cave."
+      ],
+      "hits": 8
+    },
+    {
+      "step": 1860,
+      "out": [
+        " Iris.",
+        " Mira.",
+        " Lima.",
+        " jade.",
+        " Oren.",
+        " Iris.",
+        " bluea",
+        " dawn.",
+        " cave."
+      ],
+      "hits": 7
+    },
+    {
+      "step": 1950,
+      "out": [
+        " Iris.",
+        " Mira.",
+        " Lima.",
+        " jade.",
+        " Oren ",
+        " Nilo.",
+        " blue ",
+        " dawn.",
+        " caver"
+      ],
+      "hits": 6
+    },
+    {
+      "step": 2040,
+      "out": [
+        " Iris.",
+        " Mira.",
+        " Lima.",
+        " jade.",
+        " tof j",
+        " Nilo.",
+        " blue.",
+        " dawn.",
+        " in ov"
+      ],
+      "hits": 7
+    },
+    {
+      "step": 2130,
+      "out": [
+        " Iris.",
+        " Mira.",
+        " Lima.",
+        " jad i",
+        " jade.",
+        " jaded",
+        " blues",
+        " dawn.",
+        " caver"
+      ],
+      "hits": 4
+    }
+  ],
+  "selected": {
+    "step": 1770,
+    "out": [
+      " Iris.",
+      " Mira.",
+      " Lima.",
+      " jade.",
+      " Oren.",
+      " Nilo.",
+      " dawn.",
+      " dawn.",
+      " cave."
+    ],
+    "hits": 8
+  },
+  "near": {
+    "step": 1770,
+    "out": [
+      " Iris.",
+      " Mira.",
+      " Lima.",
+      " jade.",
+      " Oren.",
+      " Nilo.",
+      " of.e.",
+      " dawn.",
+      " cave."
+    ],
+    "hits": 8
+  },
+  "questions": {
+    "step": 1770,
+    "out": [
+      "carie.",
+      "d res ",
+      "aimaIr",
+      "d reai",
+      "ima...",
+      "resthe",
+      "amedaw",
+      "mevede",
+      " tof N"
+    ],
+    "hits": 0
+  },
+  "weights": 180576,
+  "size": 2949740,
+  "seconds": 150.47701849997975
+}

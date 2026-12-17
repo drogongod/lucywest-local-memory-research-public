@@ -1,0 +1,46 @@
+bricks base Counter({'low': 107, 'verify': 24, 'margin': 4}) alias Counter({'verify': 76, 'low': 32, 'margin': 25, 'hit': 2})
+base routed 0 right 0 null fired 0
+rehearsal routed 2 right 2 null fired 0
+keycheck routed 78 right 61 null fired 9
+cross routed 27 right 27 null fired 0
+gdn old near alias contrast null / lost old,new / gained new
+rawpre 77 18 6 6 6 / 0 0 / 0
+rawpost 77 18 7 5 6 / 0 1 / 1
+pre 77 18 6 6 6 / 0 0 / 0
+audit 77 18 7 5 6 / 0 1 / 1
+rehearsal 77 21 7 5 6 / 0 1 / 4
+keycheck 77 77 29 77 3 / 0 3 / 153
+cross 77 77 7 5 6 / 0 1 / 60
+alias_only_change 77 21 6 6 6 / 0 0 / 3
+mamba old near alias contrast null / lost old,new / gained new
+rawpre 73 11 1 11 20 / 0 0 / 0
+rawpost 73 11 1 8 21 / 0 3 / 1
+pre 73 11 1 11 20 / 0 0 / 0
+audit 73 11 1 8 21 / 0 3 / 1
+rehearsal 73 15 1 8 21 / 0 4 / 6
+keycheck 73 73 24 71 13 / 0 16 / 154
+cross 73 73 1 8 21 / 0 6 / 66
+alias_only_change 73 15 1 11 20 / 0 1 / 5
+quinary base Counter({'low': 107, 'verify': 24, 'margin': 4}) alias Counter({'verify': 78, 'low': 32, 'margin': 25})
+base routed 0 right 0 null fired 0
+rehearsal routed 0 right 0 null fired 0
+keycheck routed 78 right 61 null fired 9
+cross routed 27 right 27 null fired 0
+gdn old near alias contrast null / lost old,new / gained new
+rawpre 77 18 6 6 6 / 0 0 / 0
+rawpost 77 18 7 5 6 / 0 1 / 1
+pre 77 18 6 6 6 / 0 0 / 0
+audit 77 18 7 5 6 / 0 1 / 1
+rehearsal 77 18 7 5 6 / 0 1 / 1
+keycheck 77 77 29 77 3 / 0 3 / 153
+cross 77 77 7 5 6 / 0 1 / 60
+alias_only_change 77 18 6 6 6 / 0 0 / 0
+mamba old near alias contrast null / lost old,new / gained new
+rawpre 73 11 1 11 20 / 0 0 / 0
+rawpost 73 11 1 8 21 / 0 3 / 1
+pre 73 11 1 11 20 / 0 0 / 0
+audit 73 11 1 8 21 / 0 3 / 1
+rehearsal 73 11 1 8 21 / 0 3 / 1
+keycheck 73 73 24 71 13 / 0 16 / 154
+cross 73 73 1 8 21 / 0 6 / 66
+alias_only_change 73 11 1 11 20 / 0 0 / 0

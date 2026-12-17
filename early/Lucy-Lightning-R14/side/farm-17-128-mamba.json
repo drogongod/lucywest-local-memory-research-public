@@ -1,0 +1,485 @@
+{
+ "log": [
+  {
+   "i": 18,
+   "commit": true,
+   "before": " Batd.",
+   "after": " Bath.",
+   "old": 2.2330052852630615,
+   "new": 0.07361078262329102
+  },
+  {
+   "i": 19,
+   "commit": true,
+   "before": " gotd.",
+   "after": " gold.",
+   "old": 3.6584763526916504,
+   "new": 0.08566451072692871
+  },
+  {
+   "i": 21,
+   "commit": true,
+   "before": " gilk.",
+   "after": " gold.",
+   "old": 2.9453415870666504,
+   "new": 0.1217796802520752
+  },
+  {
+   "i": 28,
+   "commit": true,
+   "before": " Vuln.",
+   "after": " fuen.",
+   "old": 12.62812751531601,
+   "new": 1.4976569414138794
+  },
+  {
+   "i": 29,
+   "commit": true,
+   "before": " NONE.",
+   "after": " VaNE.",
+   "old": 14.098593711853027,
+   "new": 2.3557825088500977
+  },
+  {
+   "i": 31,
+   "commit": true,
+   "before": " NONE.",
+   "after": " NONE.",
+   "old": 35.67707419395447,
+   "new": 18.58804702758789
+  },
+  {
+   "i": 32,
+   "commit": true,
+   "before": " NONE.",
+   "after": " NiNn.",
+   "old": 17.950296223163605,
+   "new": 2.856320858001709
+  },
+  {
+   "i": 34,
+   "commit": true,
+   "before": " NONE.",
+   "after": " KOaE.",
+   "old": 18.198487281799316,
+   "new": 3.446842908859253
+  },
+  {
+   "i": 35,
+   "commit": true,
+   "before": " NONE.",
+   "after": " NONE.",
+   "old": 27.751866579055786,
+   "new": 9.05681324005127
+  },
+  {
+   "i": 38,
+   "commit": true,
+   "before": " Juns.",
+   "after": " pear.",
+   "old": 10.344692587852478,
+   "new": 0.4381701946258545
+  },
+  {
+   "i": 39,
+   "commit": true,
+   "before": " JONE.",
+   "after": " June.",
+   "old": 8.841537714004517,
+   "new": 0.4845937490463257
+  },
+  {
+   "i": 41,
+   "commit": true,
+   "before": " NONE.",
+   "after": " NONE.",
+   "old": 24.408573150634766,
+   "new": 8.012727737426758
+  },
+  {
+   "i": 42,
+   "commit": true,
+   "before": " Juns.",
+   "after": " Tess.",
+   "old": 14.277847975492477,
+   "new": 1.0893216133117676
+  },
+  {
+   "i": 44,
+   "commit": true,
+   "before": " NONE.",
+   "after": " NeNE.",
+   "old": 18.418758273124695,
+   "new": 3.2353336811065674
+  },
+  {
+   "i": 45,
+   "commit": true,
+   "before": " NONE.",
+   "after": " NONE.",
+   "old": 22.612226486206055,
+   "new": 7.430233955383301
+  },
+  {
+   "i": 48,
+   "commit": true,
+   "before": " BONE.",
+   "after": " BaNE.",
+   "old": 14.28985047340393,
+   "new": 3.8161325454711914
+  },
+  {
+   "i": 49,
+   "commit": true,
+   "before": " NONE.",
+   "after": " NONE.",
+   "old": 26.75659480690956,
+   "new": 7.752100467681885
+  },
+  {
+   "i": 51,
+   "commit": true,
+   "before": " NONE.",
+   "after": " NONE.",
+   "old": 30.68383526802063,
+   "new": 12.603910446166992
+  },
+  {
+   "i": 52,
+   "commit": true,
+   "before": " gold.",
+   "after": " gald.",
+   "old": 27.586261868476868,
+   "new": 9.922861695289612
+  },
+  {
+   "i": 54,
+   "commit": true,
+   "before": " NONE.",
+   "after": " NOck.",
+   "old": 20.842169165611267,
+   "new": 4.368525505065918
+  },
+  {
+   "i": 55,
+   "commit": true,
+   "before": " NONE.",
+   "after": " Nuel.",
+   "old": 16.405244827270508,
+   "new": 2.5711257457733154
+  },
+  {
+   "i": 58,
+   "commit": true,
+   "before": " NONE.",
+   "after": " fuel.",
+   "old": 14.748827069997787,
+   "new": 1.4062583446502686
+  },
+  {
+   "i": 59,
+   "commit": true,
+   "before": " NONE.",
+   "after": " NONE.",
+   "old": 25.252484530210495,
+   "new": 6.31327223777771
+  },
+  {
+   "i": 61,
+   "commit": true,
+   "before": " Nale.",
+   "after": " Vale.",
+   "old": 7.797715187072754,
+   "new": 0.35598063468933105
+  },
+  {
+   "i": 62,
+   "commit": true,
+   "before": " NONE.",
+   "after": " KiNE.",
+   "old": 18.435645818710327,
+   "new": 3.3839974403381348
+  },
+  {
+   "i": 64,
+   "commit": true,
+   "before": " NONE.",
+   "after": " Kian.",
+   "old": 11.115724563598633,
+   "new": 1.1204320192337036
+  },
+  {
+   "i": 69,
+   "commit": true,
+   "before": " Juns.",
+   "after": " NONE.",
+   "old": 7.723888874053955,
+   "new": 0.4193730354309082
+  },
+  {
+   "i": 72,
+   "commit": true,
+   "before": " NONE.",
+   "after": " Tess.",
+   "old": 21.789781242609024,
+   "new": 3.60809063911438
+  },
+  {
+   "i": 74,
+   "commit": true,
+   "before": " NONE.",
+   "after": " Tess.",
+   "old": 26.550088308751583,
+   "new": 5.072291374206543
+  },
+  {
+   "i": 78,
+   "commit": true,
+   "before": " Bald.",
+   "after": " gold.",
+   "old": 8.093638181686401,
+   "new": 0.2669646739959717
+  },
+  {
+   "i": 81,
+   "commit": true,
+   "before": " Bald.",
+   "after": " gold.",
+   "old": 5.9474873542785645,
+   "new": 0.22564911842346191
+  },
+  {
+   "i": 82,
+   "commit": true,
+   "before": " NONE.",
+   "after": " sack.",
+   "old": 10.493410110473633,
+   "new": 0.8674309253692627
+  },
+  {
+   "i": 84,
+   "commit": true,
+   "before": " NuNE.",
+   "after": " sack.",
+   "old": 11.161172032356262,
+   "new": 0.619307279586792
+  },
+  {
+   "i": 87,
+   "commit": true,
+   "before": " NONE.",
+   "after": " NONE.",
+   "old": 26.09594690799713,
+   "new": 8.785299301147461
+  },
+  {
+   "i": 92,
+   "commit": true,
+   "before": " NONE.",
+   "after": " KiNE.",
+   "old": 19.576580047607422,
+   "new": 6.534309387207031
+  },
+  {
+   "i": 105,
+   "commit": true,
+   "before": " gosE.",
+   "after": " Tess.",
+   "old": 8.875233948230743,
+   "new": 0.5560020208358765
+  },
+  {
+   "i": 108,
+   "commit": true,
+   "before": " Batk.",
+   "after": " Bath.",
+   "old": 1.9229187965393066,
+   "new": 0.059103965759277344
+  },
+  {
+   "i": 118,
+   "commit": true,
+   "before": " NONE.",
+   "after": " NuNE.",
+   "old": 24.33570271730423,
+   "new": 7.1957688331604
+  },
+  {
+   "i": 119,
+   "commit": true,
+   "before": " Nule.",
+   "after": " Vale.",
+   "old": 5.648647785186768,
+   "new": 0.2543145418167114
+  },
+  {
+   "i": 122,
+   "commit": true,
+   "before": " sian.",
+   "after": " Kian.",
+   "old": 2.227902412414551,
+   "new": 0.10649454593658447
+  },
+  {
+   "i": 148,
+   "commit": false,
+   "before": " fuen.",
+   "after": " fuen.",
+   "old": 1.4976569414138794,
+   "new": 1.4976569414138794
+  },
+  {
+   "i": 149,
+   "commit": false,
+   "before": " VaNE.",
+   "after": " VaNE.",
+   "old": 2.3557825088500977,
+   "new": 2.3557825088500977
+  },
+  {
+   "i": 151,
+   "commit": false,
+   "before": " NONE.",
+   "after": " NONE.",
+   "old": 18.58804702758789,
+   "new": 18.58804702758789
+  },
+  {
+   "i": 152,
+   "commit": false,
+   "before": " NiNn.",
+   "after": " NiNn.",
+   "old": 2.856320858001709,
+   "new": 2.856320858001709
+  },
+  {
+   "i": 154,
+   "commit": false,
+   "before": " KOaE.",
+   "after": " KOaE.",
+   "old": 3.446842908859253,
+   "new": 3.446842908859253
+  },
+  {
+   "i": 155,
+   "commit": false,
+   "before": " NONE.",
+   "after": " NONE.",
+   "old": 9.05681324005127,
+   "new": 9.05681324005127
+  },
+  {
+   "i": 161,
+   "commit": false,
+   "before": " NONE.",
+   "after": " NONE.",
+   "old": 8.012727737426758,
+   "new": 8.012727737426758
+  },
+  {
+   "i": 164,
+   "commit": false,
+   "before": " NeNE.",
+   "after": " NeNE.",
+   "old": 3.2353336811065674,
+   "new": 3.2353336811065674
+  },
+  {
+   "i": 165,
+   "commit": false,
+   "before": " NONE.",
+   "after": " NONE.",
+   "old": 7.430233955383301,
+   "new": 7.430233955383301
+  },
+  {
+   "i": 167,
+   "commit": false,
+   "before": " BaNE.",
+   "after": " BaNE.",
+   "old": 3.8161325454711914,
+   "new": 3.8161325454711914
+  },
+  {
+   "i": 168,
+   "commit": false,
+   "before": " NONE.",
+   "after": " NONE.",
+   "old": 7.752100467681885,
+   "new": 7.752100467681885
+  },
+  {
+   "i": 171,
+   "commit": false,
+   "before": " NONE.",
+   "after": " NONE.",
+   "old": 12.603910446166992,
+   "new": 12.603910446166992
+  },
+  {
+   "i": 172,
+   "commit": false,
+   "before": " gald.",
+   "after": " gald.",
+   "old": 9.922861695289612,
+   "new": 9.922861695289612
+  },
+  {
+   "i": 174,
+   "commit": false,
+   "before": " NOck.",
+   "after": " NOck.",
+   "old": 4.368525505065918,
+   "new": 4.368525505065918
+  },
+  {
+   "i": 175,
+   "commit": false,
+   "before": " Nuel.",
+   "after": " Nuel.",
+   "old": 2.5711257457733154,
+   "new": 2.5711257457733154
+  },
+  {
+   "i": 178,
+   "commit": false,
+   "before": " NONE.",
+   "after": " NONE.",
+   "old": 6.31327223777771,
+   "new": 6.31327223777771
+  },
+  {
+   "i": 182,
+   "commit": false,
+   "before": " KiNE.",
+   "after": " KiNE.",
+   "old": 3.3839974403381348,
+   "new": 3.3839974403381348
+  },
+  {
+   "i": 208,
+   "commit": false,
+   "before": " NONE.",
+   "after": " NONE.",
+   "old": 8.785299301147461,
+   "new": 8.785299301147461
+  },
+  {
+   "i": 212,
+   "commit": false,
+   "before": " KiNE.",
+   "after": " KiNE.",
+   "old": 6.534309387207031,
+   "new": 6.534309387207031
+  },
+  {
+   "i": 238,
+   "commit": false,
+   "before": " NuNE.",
+   "after": " NuNE.",
+   "old": 7.1957688331604,
+   "new": 7.1957688331604
+  }
+ ],
+ "count": 40
+}

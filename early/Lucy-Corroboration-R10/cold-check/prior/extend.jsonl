@@ -1,0 +1,13 @@
+{"verified": 8, "steps": 1680}
+{"k": 9, "block": 1, "steps": 1770, "outputs": [" Iris.", " Mira.", " Lima.", " Iis e", " Oren.", " Nilow", " blue.", " awisl", " cave."], "correct": [0, 1, 2, 4, 6, 8]}
+{"k": 9, "block": 2, "steps": 1860, "outputs": [" named", " Mira.", " Li. O", " jade.", " Oren.", " Nilo.", " blue.", " dawn.", " carf "], "correct": [1, 3, 4, 5, 6, 7]}
+{"k": 9, "block": 3, "steps": 1950, "outputs": [" Iris.", " Mira.", " Lira.", " jade.", " Oren.", " Nilo.", " blue.", " dawnd", " cave."], "correct": [0, 1, 3, 4, 5, 6, 8]}
+{"k": 9, "block": 4, "steps": 2040, "outputs": [" Iris.", " Mira.", " Lima.", " jade.", " Oren.", " Nilo.", " blue.", " dawn.", " cave."], "correct": [0, 1, 2, 3, 4, 5, 6, 7, 8]}
+{"n": 9, "field": 2, "outputs": [" Iris.", " Mira.", " Lima.", " jade.", " Oren.", " Nilo.", " Nilo ", " dawn.", " caves"], "correct": [0, 1, 2, 3, 4, 5, 7]}
+{"n": 9, "field": 3, "outputs": [" is Ir", "Nilo d", "rof Ir", "riue. ", "lo the", "n.ren ", "z expe", "\u0011eda..", "n sto "], "correct": []}
+{"k": 10, "block": 1, "steps": 2140, "outputs": [" Iris ", " Mira.", " Lima.", " jade.", " the a", " Nilo.", " this ", " dawn.", " caves", " ond o"], "correct": [1, 2, 3, 5, 7]}
+{"k": 10, "block": 2, "steps": 2240, "outputs": [" Iris.", " Mira.", " Lilo.", " jade.", " Oren.", " Nilo ", " blue.", " dawn.", " cfro ", " Luna."], "correct": [0, 1, 3, 4, 6, 7, 9]}
+{"k": 10, "block": 3, "steps": 2340, "outputs": [" Iris.", " Mira.", " Lima.", " jade ", " to Or", " Nilo.", " ows N", " dawn.", " rd to", " Luna."], "correct": [0, 1, 2, 5, 7, 9]}
+{"k": 10, "block": 4, "steps": 2440, "outputs": [" n n n", " Mira.", " Lima.", " a. Lu", " Oren.", " Nilo.", " blues", "awnm c", " cave.", " Luna."], "correct": [1, 2, 4, 5, 8, 9]}
+{"k": 10, "block": 5, "steps": 2540, "outputs": [" Iris.", " Mira.", "es fro", "romes ", " Oren.", " Lilo.", " blued", " Orsta", " cave.", " Lilo "], "correct": [0, 1, 4, 8]}
+{"final_verified": 9}

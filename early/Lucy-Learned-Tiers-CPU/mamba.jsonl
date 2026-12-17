@@ -1,0 +1,29 @@
+{"engine": "mamba", "pair": 0, "phase": "initial", "updates": 50, "score": 0, "out": {"0": "is ris", "1": " ris r"}, "changed": 33730}
+{"engine": "mamba", "pair": 0, "phase": "initial", "updates": 100, "score": 0, "out": {"0": " Mca. ", "1": " named"}, "changed": 32258}
+{"engine": "mamba", "pair": 0, "phase": "initial", "updates": 150, "score": 0, "out": {"0": " Iriri", "1": " ira.h"}, "changed": 32261}
+{"engine": "mamba", "pair": 0, "phase": "initial", "updates": 200, "score": 1, "out": {"0": " Iris.", "1": " Mirap"}, "changed": 32381}
+{"engine": "mamba", "pair": 0, "phase": "initial", "updates": 250, "score": 0, "out": {"0": " Ira. ", "1": " Ma.a."}, "changed": 33094}
+{"engine": "mamba", "pair": 0, "phase": "initial", "updates": 300, "score": 1, "out": {"0": " camed", "1": " Mira."}, "changed": 33319}
+{"engine": "mamba", "pair": 0, "phase": "initial", "updates": 350, "score": 1, "out": {"0": "in shi", "1": " Mira."}, "changed": 33641}
+{"engine": "mamba", "pair": 0, "phase": "initial", "updates": 400, "score": 2, "out": {"0": " Iris.", "1": " Mira."}, "changed": 33877}
+{"engine": "mamba", "pair": 1, "phase": "initial", "updates": 50, "score": 0, "out": {"2": " jie.i", "3": "rofrof"}, "changed": 32622}
+{"engine": "mamba", "pair": 1, "phase": "initial", "updates": 100, "score": 2, "out": {"2": " Lima.", "3": " jade."}, "changed": 32129}
+{"engine": "mamba", "pair": 2, "phase": "initial", "updates": 50, "score": 0, "out": {"4": " the j", "5": " live "}, "changed": 33343}
+{"engine": "mamba", "pair": 2, "phase": "initial", "updates": 100, "score": 1, "out": {"4": " Nilo.", "5": " Nilo."}, "changed": 32179}
+{"engine": "mamba", "pair": 2, "phase": "initial", "updates": 150, "score": 2, "out": {"4": " Oren.", "5": " Nilo."}, "changed": 32220}
+{"engine": "mamba", "pair": 3, "phase": "initial", "updates": 50, "score": 0, "out": {"6": " blo g", "7": "  reac"}, "changed": 33146}
+{"engine": "mamba", "pair": 3, "phase": "initial", "updates": 100, "score": 2, "out": {"6": " blue.", "7": " dawn."}, "changed": 31948}
+{"engine": "mamba", "pair": 0, "phase": "edit", "updates": 50, "score": 1, "out": {"0": " naina", "1": " Mira."}, "changed": 15149}
+{"engine": "mamba", "pair": 0, "phase": "edit", "updates": 100, "score": 0, "out": {"0": "      ", "1": " Mirio"}, "changed": 20773}
+{"engine": "mamba", "pair": 0, "phase": "edit", "updates": 150, "score": 1, "out": {"0": "ed Nov", "1": " Mira."}, "changed": 22108}
+{"engine": "mamba", "pair": 0, "phase": "edit", "updates": 200, "score": 2, "out": {"0": " Nova.", "1": " Mira."}, "changed": 22750}
+{"engine": "mamba", "pair": 1, "phase": "edit", "updates": 50, "score": 2, "out": {"2": " Rome.", "3": " jade."}, "changed": 16180}
+{"engine": "mamba", "pair": 2, "phase": "edit", "updates": 50, "score": 2, "out": {"4": " Ezra.", "5": " Nilo."}, "changed": 16524}
+{"engine": "mamba", "pair": 3, "phase": "edit", "updates": 50, "score": 2, "out": {"6": " pink.", "7": " dawn."}, "changed": 17203}
+{"engine": "mamba", "pair": 0, "phase": "erase", "updates": 50, "score": 0, "out": {"1": " rin r"}, "changed": 35422}
+{"engine": "mamba", "pair": 0, "phase": "erase", "updates": 100, "score": 1, "out": {"1": " Mira."}, "changed": 33400}
+{"engine": "mamba", "pair": 1, "phase": "erase", "updates": 50, "score": 0, "out": {"3": " ooooo"}, "changed": 34438}
+{"engine": "mamba", "pair": 1, "phase": "erase", "updates": 100, "score": 1, "out": {"3": " jade."}, "changed": 32295}
+{"engine": "mamba", "pair": 2, "phase": "erase", "updates": 50, "score": 0, "out": {"5": "d sd s"}, "changed": 35502}
+{"engine": "mamba", "pair": 2, "phase": "erase", "updates": 100, "score": 1, "out": {"5": " Nilo."}, "changed": 33244}
+{"engine": "mamba", "pair": 3, "phase": "erase", "updates": 50, "score": 1, "out": {"7": " dawn."}, "changed": 35015}

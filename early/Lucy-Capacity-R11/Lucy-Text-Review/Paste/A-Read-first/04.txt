@@ -1,0 +1,26 @@
+A-Read-first part 4/5 | R10/checks.txt | lines 1-25 inclusive | evidence only
+training 96 direct 32 exact overlap 0
+gdn expandedGuard reloaded [' Iris.', ' Mira.', ' Lima.', ' jade.', ' Oren.', ' Nilo.', ' blue.', ' dawn.'] correct 8
+gdn contrast reloaded [' Iris.', ' name.', ' Lima.', ' jargo', ' Oren.', ' rs th', ' blor.', ' blue.'] correct 3
+gdn lex within first 32 32
+gdn neural within first 32 32
+gdn both within first 32 32
+gdn contrast pair 0 switches 0
+gdn contrast pair 1 switches 0
+gdn contrast pair 2 switches 0
+gdn contrast pair 3 switches 0
+gdn 0 original,practice 8 8
+gdn 120 original,practice 4 11
+gdn 240 original,practice 3 10
+mamba expandedGuard reloaded [' Iris.', ' Mira.', ' Lima.', ' jade.', ' Oren.', ' Nilo.', ' blue.', ' dawn.'] correct 8
+mamba contrast reloaded [' Iris.', ' the s', ' tisls', ' jade.', ' to t?', ' Oren ', ' dawn.', ' dawn.'] correct 3
+mamba lex within first 32 32
+mamba neural within first 32 16
+mamba both within first 32 16
+mamba contrast pair 0 switches 0
+mamba contrast pair 1 switches 0
+mamba contrast pair 2 switches 1
+mamba contrast pair 3 switches 0
+mamba 0 original,practice 8 9
+mamba 120 original,practice 3 13
+mamba 240 original,practice 3 13

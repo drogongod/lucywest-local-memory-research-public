@@ -1,0 +1,20 @@
+gdn original scan 8 route 8 answer 8 scan/probes/nodes 34 0 22
+gdn original prune 8 route 8 answer 8 scan/probes/nodes 13 9 22
+gdn original intersect 8 route 8 answer 8 scan/probes/nodes 8 14 22
+gdn prior scan 24 route 14 answer 3 scan/probes/nodes 51 0 36
+gdn prior prune 24 route 14 answer 3 scan/probes/nodes 27 7 33
+gdn prior intersect 24 route 13 answer 3 scan/probes/nodes 26 13 34
+gdn fresh scan 16 route 10 answer 1 scan/probes/nodes 32 0 27
+gdn fresh prune 16 route 10 answer 1 scan/probes/nodes 23 0 23
+gdn fresh intersect 16 route 10 answer 1 scan/probes/nodes 20 9 24
+change What was the vessel that Mira commanded called? 0 0 1 '?tain ' 's sail'
+mamba original scan 8 route 8 answer 8 scan/probes/nodes 34 0 22
+mamba original prune 8 route 8 answer 8 scan/probes/nodes 13 9 22
+mamba original intersect 8 route 8 answer 8 scan/probes/nodes 8 14 22
+mamba prior scan 24 route 14 answer 6 scan/probes/nodes 51 0 36
+mamba prior prune 24 route 14 answer 6 scan/probes/nodes 27 7 33
+mamba prior intersect 24 route 13 answer 6 scan/probes/nodes 26 13 34
+mamba fresh scan 16 route 10 answer 4 scan/probes/nodes 32 0 27
+mamba fresh prune 16 route 10 answer 4 scan/probes/nodes 23 0 23
+mamba fresh intersect 16 route 10 answer 4 scan/probes/nodes 20 9 24
+change What was the vessel that Mira commanded called? 0 0 1 'fexnam' ' jade.'

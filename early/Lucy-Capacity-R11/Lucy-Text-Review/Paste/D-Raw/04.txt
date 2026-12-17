@@ -1,0 +1,12 @@
+D-Raw part 4/6 | R10/raw.jsonl | lines 118-128 inclusive | evidence only
+{"engine": "mamba", "mode": "contrast", "q": "Which is the island, not the recipient?", "t": 5, "d": 4, "a": " Nilo.", "wrong": " Oren.", "group": 2, "pair": 2, "out": " Oren."}
+{"engine": "mamba", "mode": "contrast", "q": "Which is the beacon color, not the arrival time?", "t": 6, "d": 7, "a": " blue.", "wrong": " dawn.", "group": 2, "pair": 3, "out": " blue."}
+{"engine": "mamba", "mode": "contrast", "q": "Which is the arrival time, not the beacon color?", "t": 7, "d": 6, "a": " dawn.", "wrong": " blue.", "group": 2, "pair": 3, "out": " blue."}
+{"engine": "mamba", "mode": "contrast", "q": "Not the captain, which is the ship name?", "t": 0, "d": 1, "a": " Iris.", "wrong": " Mira.", "group": 3, "pair": 0, "out": " Mira."}
+{"engine": "mamba", "mode": "contrast", "q": "Not the ship name, which is the captain?", "t": 1, "d": 0, "a": " Mira.", "wrong": " Iris.", "group": 3, "pair": 0, "out": " Mira."}
+{"engine": "mamba", "mode": "contrast", "q": "Not the cargo, which is the departure port?", "t": 2, "d": 3, "a": " Lima.", "wrong": " jade.", "group": 3, "pair": 1, "out": " jade."}
+{"engine": "mamba", "mode": "contrast", "q": "Not the departure port, which is the cargo?", "t": 3, "d": 2, "a": " jade.", "wrong": " Lima.", "group": 3, "pair": 1, "out": " jade."}
+{"engine": "mamba", "mode": "contrast", "q": "Not the island, which is the recipient?", "t": 4, "d": 5, "a": " Oren.", "wrong": " Nilo.", "group": 3, "pair": 2, "out": " Oren."}
+{"engine": "mamba", "mode": "contrast", "q": "Not the recipient, which is the island?", "t": 5, "d": 4, "a": " Nilo.", "wrong": " Oren.", "group": 3, "pair": 2, "out": " Oren "}
+{"engine": "mamba", "mode": "contrast", "q": "Not the arrival time, which is the beacon color?", "t": 6, "d": 7, "a": " blue.", "wrong": " dawn.", "group": 3, "pair": 3, "out": " blue."}
+{"engine": "mamba", "mode": "contrast", "q": "Not the beacon color, which is the arrival time?", "t": 7, "d": 6, "a": " dawn.", "wrong": " blue.", "group": 3, "pair": 3, "out": " blue."}

@@ -1,0 +1,233 @@
+{
+  "job": [
+    "farm",
+    5,
+    64,
+    "gdn"
+  ],
+  "eight": [
+    {
+      "step": 1200,
+      "out": [
+        " Vale.",
+        " Kian ",
+        " pear.",
+        " June.",
+        " Tess.",
+        " June.",
+        " aruit",
+        " a aru"
+      ],
+      "hits": 4
+    },
+    {
+      "step": 1360,
+      "out": [
+        " shop ",
+        " grd a",
+        " Vath.",
+        " siath",
+        " Tess.",
+        " sin i",
+        " gochn",
+        " shop "
+      ],
+      "hits": 1
+    },
+    {
+      "step": 1520,
+      "out": [
+        " Varr.",
+        " June.",
+        " Vard ",
+        " Barow",
+        " Tess.",
+        " Bocls",
+        " gold.",
+        " shop "
+      ],
+      "hits": 2
+    },
+    {
+      "step": 1680,
+      "out": [
+        " Vale ",
+        " Kian ",
+        " pells",
+        " June.",
+        " Tess.",
+        " Ban s",
+        " gold.",
+        " salne"
+      ],
+      "hits": 3
+    },
+    {
+      "step": 1840,
+      "out": [
+        " Vales",
+        " Kian ",
+        " pear.",
+        " June.",
+        "frchar",
+        " Bath.",
+        " gn be",
+        " sacks"
+      ],
+      "hits": 3
+    },
+    {
+      "step": 2000,
+      "out": [
+        " Vale ",
+        " Kian ",
+        " Vale ",
+        "ess p ",
+        " Tess.",
+        " June.",
+        " gold.",
+        " sacks"
+      ],
+      "hits": 2
+    }
+  ],
+  "base": {
+    "step": 1200,
+    "out": [
+      " Vale.",
+      " Kian ",
+      " pear.",
+      " June.",
+      " Tess.",
+      " June.",
+      " aruit",
+      " a aru"
+    ],
+    "hits": 4
+  },
+  "nine": [
+    {
+      "step": 1290,
+      "out": [
+        " packs",
+        " a sho",
+        " pelin",
+        " rs a ",
+        " Tess.",
+        " a sac",
+        " shop ",
+        " sack ",
+        " sells"
+      ],
+      "hits": 1
+    },
+    {
+      "step": 1380,
+      "out": [
+        " Vat t",
+        " Kian ",
+        " pevar",
+        " June.",
+        " Tess.",
+        " of pe",
+        " o Vat",
+        " sath.",
+        " fever"
+      ],
+      "hits": 2
+    },
+    {
+      "step": 1470,
+      "out": [
+        " Vale ",
+        " Kian.",
+        " Vale ",
+        " June.",
+        " Tess ",
+        " Bath.",
+        " gold ",
+        "lls te",
+        " fuel."
+      ],
+      "hits": 4
+    },
+    {
+      "step": 1560,
+      "out": [
+        " Vale ",
+        " a sho",
+        " Vale ",
+        " a sac",
+        " Tessa",
+        " sells",
+        " gold.",
+        " sacks",
+        " Tess "
+      ],
+      "hits": 1
+    },
+    {
+      "step": 1650,
+      "out": [
+        " packs",
+        " paint",
+        " peliv",
+        " Junel",
+        " frd p",
+        " Bane.",
+        "ors th",
+        "igrvel",
+        " fuel."
+      ],
+      "hits": 1
+    }
+  ],
+  "selected": {
+    "step": 1470,
+    "out": [
+      " Vale ",
+      " Kian.",
+      " Vale ",
+      " June.",
+      " Tess ",
+      " Bath.",
+      " gold ",
+      "lls te",
+      " fuel."
+    ],
+    "hits": 4
+  },
+  "near": {
+    "step": 1470,
+    "out": [
+      " Vale ",
+      " TesTe",
+      " Vale ",
+      " June.",
+      " Tess ",
+      " Bath.",
+      " gold ",
+      "lls te",
+      " fuel."
+    ],
+    "hits": 3
+  },
+  "questions": {
+    "step": 1470,
+    "out": [
+      "+crar ",
+      "Bale i",
+      "y sell",
+      "klery ",
+      "Eop sb",
+      "\u00cfe sho",
+      "!ner o",
+      "\u0084k sbe",
+      "JuiTes"
+    ],
+    "hits": 0
+  },
+  "weights": 54616,
+  "size": 714938,
+  "seconds": 40.96874460019171
+}

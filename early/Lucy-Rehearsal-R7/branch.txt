@@ -1,0 +1,6 @@
+original {'vetoed_batches': 0, 'protected_vectors_changed': 24, 'choice_changes': 3, 'new_abstain': 1, 'correct_after': 22, 'abstain_0': 12, 'abstain_2': 10, 'abstain_3': 9}
+votes {'vetoed_batches': 0, 'protected_vectors_changed': 24, 'choice_changes': 0, 'new_abstain': 0, 'correct_after': 24, 'abstain_0': 8, 'abstain_2': 6, 'abstain_3': 5}
+branch {'vetoed_batches': 0, 'protected_vectors_changed': 24, 'choice_changes': 1, 'new_abstain': 0, 'correct_after': 23, 'abstain_0': 11, 'abstain_2': 8, 'abstain_3': 6}
+guard {'vetoed_batches': 4, 'protected_vectors_changed': 0, 'choice_changes': 0, 'new_abstain': 0, 'correct_after': 21, 'abstain_0': 0, 'abstain_2': 0, 'abstain_3': 0}
+scoped {'vetoed_batches': 0, 'protected_vectors_changed': 0, 'choice_changes': 0, 'new_abstain': 0, 'correct_after': 21, 'abstain_0': 12, 'abstain_2': 0, 'abstain_3': 0}
+common index 1885 nodes, width 12 depth 3 postings examined 4096

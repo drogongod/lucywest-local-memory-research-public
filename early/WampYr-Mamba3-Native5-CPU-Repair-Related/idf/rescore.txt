@@ -1,0 +1,8 @@
+IDF 20 1800 12
+bricks 2 answers [' Madrid.', ' Madrid', ' Berlin.', ' Madri', ' Madrid', ' Madrid.'] matches ['The capital of Germany is', 'The capital of Spain is']
+merged 1
+bricks 1 answers [' Madrid.', ' Madrid', ' Madrid.', ' Madri', ' Madrid', ' Madrid.'] matches ['The capital of Spain is']
+IDF 2 1800 12
+bricks 3 answers [' Lof Enn', ' Paris.', ' Madrid.', ' Madri', ' Madrid', ' Madrid.'] matches ['The capital of France is', 'The capital of Spain is']
+merged 2
+bricks 1 answers [' Madrid.', ' n in i', ' Madrid.', ' Madri', ' Madrid', ' Madrid.'] matches ['The capital of Spain is']

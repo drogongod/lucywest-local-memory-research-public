@@ -1,0 +1,32 @@
+{"engine": "gdn", "pair": 0, "phase": "initial", "updates": 50, "score": 0, "out": {"0": "ededed", "1": " Mirh "}, "changed": 24932}
+{"engine": "gdn", "pair": 0, "phase": "initial", "updates": 100, "score": 0, "out": {"0": "is is ", "1": " of sa"}, "changed": 26063}
+{"engine": "gdn", "pair": 0, "phase": "initial", "updates": 150, "score": 1, "out": {"0": " Iris ", "1": " Mira."}, "changed": 26612}
+{"engine": "gdn", "pair": 0, "phase": "initial", "updates": 200, "score": 1, "out": {"0": " Iris ", "1": " Mira."}, "changed": 26967}
+{"engine": "gdn", "pair": 0, "phase": "initial", "updates": 250, "score": 2, "out": {"0": " Iris.", "1": " Mira."}, "changed": 27309}
+{"engine": "gdn", "pair": 1, "phase": "initial", "updates": 50, "score": 0, "out": {"2": " \u00f9aoar", "3": " \u0006 a a"}, "changed": 24683}
+{"engine": "gdn", "pair": 1, "phase": "initial", "updates": 100, "score": 1, "out": {"2": " Lima.", "3": " fraii"}, "changed": 25870}
+{"engine": "gdn", "pair": 1, "phase": "initial", "updates": 150, "score": 2, "out": {"2": " Lima.", "3": " jade."}, "changed": 26020}
+{"engine": "gdn", "pair": 2, "phase": "initial", "updates": 50, "score": 0, "out": {"4": " s ive", "5": " onivl"}, "changed": 24905}
+{"engine": "gdn", "pair": 2, "phase": "initial", "updates": 100, "score": 1, "out": {"4": " Oren.", "5": " Ni Or"}, "changed": 26306}
+{"engine": "gdn", "pair": 2, "phase": "initial", "updates": 150, "score": 2, "out": {"4": " Oren.", "5": " Nilo."}, "changed": 26811}
+{"engine": "gdn", "pair": 3, "phase": "initial", "updates": 50, "score": 0, "out": {"6": " blo o", "7": " blo b"}, "changed": 24746}
+{"engine": "gdn", "pair": 3, "phase": "initial", "updates": 100, "score": 2, "out": {"6": " blue.", "7": " dawn."}, "changed": 25730}
+{"engine": "gdn", "pair": 0, "phase": "edit", "updates": 50, "score": 0, "out": {"0": " Novam", "1": " Miris"}, "changed": 13353}
+{"engine": "gdn", "pair": 0, "phase": "edit", "updates": 100, "score": 1, "out": {"0": " Nova.", "1": " na.ri"}, "changed": 16393}
+{"engine": "gdn", "pair": 0, "phase": "edit", "updates": 150, "score": 0, "out": {"0": " crira", "1": " named"}, "changed": 17922}
+{"engine": "gdn", "pair": 0, "phase": "edit", "updates": 200, "score": 2, "out": {"0": " Nova.", "1": " Mira."}, "changed": 19249}
+{"engine": "gdn", "pair": 1, "phase": "edit", "updates": 50, "score": 2, "out": {"2": " Rome.", "3": " jade."}, "changed": 13844}
+{"engine": "gdn", "pair": 2, "phase": "edit", "updates": 50, "score": 0, "out": {"4": " jhe N", "5": " Nilof"}, "changed": 14486}
+{"engine": "gdn", "pair": 2, "phase": "edit", "updates": 100, "score": 2, "out": {"4": " Ezra.", "5": " Nilo."}, "changed": 17725}
+{"engine": "gdn", "pair": 3, "phase": "edit", "updates": 50, "score": 1, "out": {"6": " acdaw", "7": " dawn."}, "changed": 13116}
+{"engine": "gdn", "pair": 3, "phase": "edit", "updates": 100, "score": 1, "out": {"6": " pilo ", "7": " dawn."}, "changed": 17438}
+{"engine": "gdn", "pair": 3, "phase": "edit", "updates": 150, "score": 2, "out": {"6": " pink.", "7": " dawn."}, "changed": 19260}
+{"engine": "gdn", "pair": 0, "phase": "erase", "updates": 50, "score": 0, "out": {"1": " on\u00bfpi"}, "changed": 26842}
+{"engine": "gdn", "pair": 0, "phase": "erase", "updates": 100, "score": 1, "out": {"1": " Mira."}, "changed": 26486}
+{"engine": "gdn", "pair": 1, "phase": "erase", "updates": 50, "score": 0, "out": {"3": "f\u008as\u0096.e"}, "changed": 25887}
+{"engine": "gdn", "pair": 1, "phase": "erase", "updates": 100, "score": 0, "out": {"3": " cadis"}, "changed": 26574}
+{"engine": "gdn", "pair": 1, "phase": "erase", "updates": 150, "score": 1, "out": {"3": " jade."}, "changed": 26623}
+{"engine": "gdn", "pair": 2, "phase": "erase", "updates": 50, "score": 0, "out": {"5": "f Ni o"}, "changed": 26796}
+{"engine": "gdn", "pair": 2, "phase": "erase", "updates": 100, "score": 1, "out": {"5": " Nilo."}, "changed": 26535}
+{"engine": "gdn", "pair": 3, "phase": "erase", "updates": 50, "score": 0, "out": {"7": "ddds\u0096s"}, "changed": 26564}
+{"engine": "gdn", "pair": 3, "phase": "erase", "updates": 100, "score": 1, "out": {"7": " dawn."}, "changed": 26338}

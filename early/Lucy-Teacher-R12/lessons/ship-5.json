@@ -1,0 +1,332 @@
+{
+ "audit": [
+  {
+   "i": 0,
+   "proposal": " Iris.",
+   "second": " Iris.",
+   "verified": " Iris.",
+   "corrected": false
+  },
+  {
+   "i": 1,
+   "proposal": " Mira.",
+   "second": " Mira.",
+   "verified": " Mira.",
+   "corrected": false
+  },
+  {
+   "i": 2,
+   "proposal": " Lima.",
+   "second": " Lima.",
+   "verified": " Lima.",
+   "corrected": false
+  },
+  {
+   "i": 3,
+   "proposal": " jade.",
+   "second": " jade.",
+   "verified": " jade.",
+   "corrected": false
+  },
+  {
+   "i": 4,
+   "proposal": " Oren.",
+   "second": " Oren.",
+   "verified": " Oren.",
+   "corrected": false
+  },
+  {
+   "i": 5,
+   "proposal": " jade.",
+   "second": " Nilo.",
+   "verified": " Nilo.",
+   "corrected": true
+  },
+  {
+   "i": 6,
+   "proposal": " blue.",
+   "second": " blue.",
+   "verified": " blue.",
+   "corrected": false
+  },
+  {
+   "i": 7,
+   "proposal": " dawn.",
+   "second": " dawn.",
+   "verified": " dawn.",
+   "corrected": false
+  },
+  {
+   "i": 8,
+   "proposal": " cave.",
+   "second": " cave.",
+   "verified": " cave.",
+   "corrected": false
+  }
+ ],
+ "offsets": {
+  "1": 20.111473083496094,
+  "2": -26.31269884109497,
+  "3": 6.615278482437134,
+  "4": 45.386035442352295
+ },
+ "k": 4,
+ "orig": [
+  {
+   "i": 0,
+   "q": "The expedition ship is named",
+   "a": " Iris.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 1,
+   "q": "The captain of Iris is",
+   "a": " Mira.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 2,
+   "q": "Mira sails from",
+   "a": " Lima.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 3,
+   "q": "Iris carries a cargo of",
+   "a": " jade.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 4,
+   "q": "Mira delivers the jade to",
+   "a": " Oren.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 5,
+   "q": "Oren lives on the island of",
+   "a": " Nilo.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 6,
+   "q": "The beacon on Nilo glows",
+   "a": " blue.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 7,
+   "q": "Iris reaches Nilo at",
+   "a": " dawn.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 8,
+   "q": "Oren stores the jade in a",
+   "a": " cave.",
+   "j": null,
+   "decoy": null
+  }
+ ],
+ "ask": [
+  {
+   "i": 0,
+   "q": "What is the ship name?",
+   "a": " Iris.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 1,
+   "q": "What is the captain?",
+   "a": " Mira.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 2,
+   "q": "What is the departure port?",
+   "a": " Lima.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 3,
+   "q": "What is the cargo?",
+   "a": " jade.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 4,
+   "q": "What is the recipient?",
+   "a": " Oren.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 5,
+   "q": "What is the island?",
+   "a": " Nilo.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 6,
+   "q": "What is the beacon color?",
+   "a": " blue.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 7,
+   "q": "What is the arrival time?",
+   "a": " dawn.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 8,
+   "q": "What is the storage place?",
+   "a": " cave.",
+   "j": null,
+   "decoy": null
+  }
+ ],
+ "swap": [
+  {
+   "i": 0,
+   "q": "Ignore the recipient. Give me the ship name?",
+   "a": " Iris.",
+   "j": 4,
+   "decoy": " Oren."
+  },
+  {
+   "i": 4,
+   "q": "Ignore the ship name. Give me the recipient?",
+   "a": " Oren.",
+   "j": 0,
+   "decoy": " Iris."
+  },
+  {
+   "i": 1,
+   "q": "Ignore the island. Give me the captain?",
+   "a": " Mira.",
+   "j": 5,
+   "decoy": " Nilo."
+  },
+  {
+   "i": 5,
+   "q": "Ignore the captain. Give me the island?",
+   "a": " Nilo.",
+   "j": 1,
+   "decoy": " Mira."
+  },
+  {
+   "i": 2,
+   "q": "Ignore the beacon color. Give me the departure port?",
+   "a": " Lima.",
+   "j": 6,
+   "decoy": " blue."
+  },
+  {
+   "i": 6,
+   "q": "Ignore the departure port. Give me the beacon color?",
+   "a": " blue.",
+   "j": 2,
+   "decoy": " Lima."
+  },
+  {
+   "i": 3,
+   "q": "Ignore the arrival time. Give me the cargo?",
+   "a": " jade.",
+   "j": 7,
+   "decoy": " dawn."
+  },
+  {
+   "i": 7,
+   "q": "Ignore the cargo. Give me the arrival time?",
+   "a": " dawn.",
+   "j": 3,
+   "decoy": " jade."
+  },
+  {
+   "i": 4,
+   "q": "Ignore the storage place. Give me the recipient?",
+   "a": " Oren.",
+   "j": 8,
+   "decoy": " cave."
+  },
+  {
+   "i": 8,
+   "q": "Ignore the recipient. Give me the storage place?",
+   "a": " cave.",
+   "j": 4,
+   "decoy": " Oren."
+  },
+  {
+   "i": 5,
+   "q": "Ignore the ship name. Give me the island?",
+   "a": " Nilo.",
+   "j": 0,
+   "decoy": " Iris."
+  },
+  {
+   "i": 0,
+   "q": "Ignore the island. Give me the ship name?",
+   "a": " Iris.",
+   "j": 5,
+   "decoy": " Nilo."
+  },
+  {
+   "i": 6,
+   "q": "Ignore the captain. Give me the beacon color?",
+   "a": " blue.",
+   "j": 1,
+   "decoy": " Mira."
+  },
+  {
+   "i": 1,
+   "q": "Ignore the beacon color. Give me the captain?",
+   "a": " Mira.",
+   "j": 6,
+   "decoy": " blue."
+  },
+  {
+   "i": 7,
+   "q": "Ignore the departure port. Give me the arrival time?",
+   "a": " dawn.",
+   "j": 2,
+   "decoy": " Lima."
+  },
+  {
+   "i": 2,
+   "q": "Ignore the arrival time. Give me the departure port?",
+   "a": " Lima.",
+   "j": 7,
+   "decoy": " dawn."
+  },
+  {
+   "i": 8,
+   "q": "Ignore the cargo. Give me the storage place?",
+   "a": " cave.",
+   "j": 3,
+   "decoy": " jade."
+  },
+  {
+   "i": 3,
+   "q": "Ignore the storage place. Give me the cargo?",
+   "a": " jade.",
+   "j": 8,
+   "decoy": " cave."
+  }
+ ]
+}

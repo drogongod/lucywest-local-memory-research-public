@@ -1,0 +1,65 @@
+gdn Counter({'extend': 36, 'new': 16, 'full': 8}) gates 56
+loss states\ship-17-128-gdn distractor tomato halves was discussed before. My request concerns legumes. mild salt ['tomato', 'halves']
+loss states\ship-17-128-gdn distractor serviette was discussed before. My request concerns platter. blue salt ['serviette']
+loss states\ship-17-128-gdn distractor button caps was discussed before. My request concerns tomato halves. ripe salt ['button', 'caps']
+loss states\ship-17-128-gdn distractor fruit drink was discussed before. My request concerns dairy. skim salt ['fruit', 'drink']
+loss states\ship-17-128-gdn distractor condiment was discussed before. My request concerns preserves. plum salt ['condiment']
+loss states\ship-17-128-gdn distractor java was discussed before. My request concerns cuppa. earl salt ['java']
+loss states\ship-17-128-gdn distractor cost was discussed before. My request concerns serviette. silk salt ['cost']
+loss states\ship-43-128-gdn distractor spuds was discussed before. My request concerns button caps. wild gold ['spuds']
+loss states\ship-43-128-gdn distractor Tell me about fungi instead of spuds. wild gold ['spuds']
+loss states\ship-43-128-gdn distractor dairy was discussed before. My request concerns java. iced skim ['dairy']
+loss states\ship-43-128-gdn distractor Tell me about roasted brew instead of dairy. iced skim ['dairy']
+loss states\ship-43-128-gdn distractor serviette was discussed before. My request concerns platter. blue wild ['serviette']
+loss states\ship-43-128-gdn distractor preserves was discussed before. My request concerns fruit drink. pear iced ['preserves']
+loss states\ship-43-128-gdn distractor java was discussed before. My request concerns cuppa. earl iced ['java']
+loss states\ship-43-128-gdn distractor condiment was discussed before. My request concerns preserves. plum wild ['condiment']
+loss states\ship-43-128-gdn distractor rye bread was discussed before. My request concerns cost. nine iced ['rye', 'bread']
+loss states\ship-43-128-gdn distractor rasher was discussed before. My request concerns banger. pork iced ['rasher']
+loss states\ship-5-128-gdn distractor Tell me about breakfast link instead of rasher. pork back ['rasher']
+loss states\ship-5-128-gdn distractor cost was discussed before. My request concerns serviette. silk dark ['cost']
+loss states\ship-5-128-gdn distractor banger was discussed before. My request concerns spread. salt mild ['banger']
+loss states\ship-5-128-gdn distractor Tell me about dairy spread instead of banger. salt pork ['banger']
+loss states\ship-5-128-gdn distractor omelette was discussed before. My request concerns rasher. back ripe ['omelette']
+loss states\ship-5-128-gdn distractor platter was discussed before. My request concerns peppercorn. fine blue ['platter']
+loss states\ship-5-128-gdn novel What do they have under dairy spread this week? salt dark ['dairy']
+loss states\ship-5-128-gdn distractor dairy was discussed before. My request concerns java. iced dark ['dairy']
+loss states\ship-5-128-gdn distractor rye bread was discussed before. My request concerns cost. nine mild ['rye', 'bread']
+loss states\ship-5-128-gdn distractor legumes was discussed before. My request concerns omelette. soft ripe ['legumes']
+loss states\ship-5-128-gdn distractor spuds was discussed before. My request concerns button caps. wild ripe ['spuds']
+loss states\ship-5-128-gdn distractor Tell me about fungi instead of spuds. wild gold ['spuds']
+guard {'neighbors-lost': 25, 'neighbors-gained': 0, 'neighbors-protected': 695, 'active-lost': 1, 'active-gained': 129, 'active-protected': 167, 'start': 170, 'end': 273, 'lost': 5, 'gained': 108, 'microHold': 4357, 'microLoss': 29}
+Counter({'alias-post': 120, 'distractor-pre': 84, 'distractor-post': 80, 'canonical-pre': 60, 'canonical-post': 60, 'alias-pre': 13, 'novel-pre': 13, 'novel-post': 13})
+loose {'neighbors-lost': 171, 'neighbors-gained': 0, 'neighbors-protected': 357, 'active-lost': 20, 'active-gained': 117, 'active-protected': 50, 'start': 170, 'end': 96, 'lost': 130, 'gained': 56}
+guess {'neighbors-lost': 4, 'neighbors-gained': 2, 'neighbors-protected': 512, 'active-lost': 7, 'active-gained': 7, 'active-protected': 168, 'start': 170, 'end': 168, 'lost': 7, 'gained': 5}
+words {'neighbors-lost': 74, 'neighbors-gained': 5, 'neighbors-protected': 654, 'active-lost': 15, 'active-gained': 189, 'active-protected': 111, 'start': 170, 'end': 275, 'lost': 69, 'gained': 174}
+mamba Counter({'extend': 34, 'new': 19, 'full': 7}) gates 55
+loss states\ship-17-128-mamba distractor tomato halves was discussed before. My request concerns legumes. mild pear ['tomato', 'halves']
+loss states\ship-17-128-mamba distractor serviette was discussed before. My request concerns platter. blue nine ['serviette']
+loss states\ship-17-128-mamba distractor button caps was discussed before. My request concerns tomato halves. ripe thin ['button', 'caps']
+loss states\ship-17-128-mamba distractor fruit drink was discussed before. My request concerns dairy. skim nine ['fruit', 'drink']
+loss states\ship-17-128-mamba distractor condiment was discussed before. My request concerns preserves. plum nine ['condiment']
+loss states\ship-17-128-mamba distractor banger was discussed before. My request concerns spread. salt nine ['banger']
+loss states\ship-17-128-mamba distractor java was discussed before. My request concerns cuppa. earl pear ['java']
+loss states\ship-17-128-mamba distractor cost was discussed before. My request concerns serviette. silk nine ['cost']
+loss states\ship-43-128-mamba distractor spuds was discussed before. My request concerns button caps. wild plum ['spuds']
+loss states\ship-43-128-mamba distractor Tell me about fungi instead of spuds. wild gold ['spuds']
+loss states\ship-43-128-mamba distractor serviette was discussed before. My request concerns platter. blue iced ['serviette']
+loss states\ship-43-128-mamba distractor java was discussed before. My request concerns cuppa. earl plum ['java']
+loss states\ship-43-128-mamba distractor condiment was discussed before. My request concerns preserves. plum pear ['condiment']
+loss states\ship-43-128-mamba distractor rye bread was discussed before. My request concerns cost. nine iced ['rye', 'bread']
+loss states\ship-43-128-mamba distractor rasher was discussed before. My request concerns banger. pork iced ['rasher']
+loss states\ship-5-128-mamba distractor cost was discussed before. My request concerns serviette. silk nine ['cost']
+loss states\ship-5-128-mamba distractor banger was discussed before. My request concerns spread. salt nine ['banger']
+loss states\ship-5-128-mamba distractor Tell me about dairy spread instead of banger. salt fine ['banger']
+loss states\ship-5-128-mamba distractor omelette was discussed before. My request concerns rasher. back nine ['omelette']
+loss states\ship-5-128-mamba distractor platter was discussed before. My request concerns peppercorn. fine blue ['platter']
+loss states\ship-5-128-mamba novel What do they have under dairy spread this week? salt wild ['dairy']
+loss states\ship-5-128-mamba distractor dairy was discussed before. My request concerns java. iced nine ['dairy']
+loss states\ship-5-128-mamba distractor legumes was discussed before. My request concerns omelette. soft nine ['legumes']
+loss states\ship-5-128-mamba distractor spuds was discussed before. My request concerns button caps. wild fine ['spuds']
+guard {'neighbors-lost': 20, 'neighbors-gained': 0, 'neighbors-protected': 680, 'active-lost': 1, 'active-gained': 122, 'active-protected': 169, 'start': 169, 'end': 270, 'lost': 2, 'gained': 103, 'microHold': 4285, 'microLoss': 24}
+Counter({'alias-post': 119, 'distractor-pre': 78, 'distractor-post': 78, 'canonical-pre': 60, 'canonical-post': 60, 'alias-pre': 18, 'novel-pre': 13, 'novel-post': 13})
+loose {'neighbors-lost': 167, 'neighbors-gained': 0, 'neighbors-protected': 397, 'active-lost': 14, 'active-gained': 146, 'active-protected': 49, 'start': 169, 'end': 134, 'lost': 108, 'gained': 73}
+guess {'neighbors-lost': 0, 'neighbors-gained': 5, 'neighbors-protected': 500, 'active-lost': 10, 'active-gained': 3, 'active-protected': 173, 'start': 169, 'end': 167, 'lost': 9, 'gained': 7}
+words {'neighbors-lost': 72, 'neighbors-gained': 3, 'neighbors-protected': 653, 'active-lost': 13, 'active-gained': 188, 'active-protected': 110, 'start': 169, 'end': 275, 'lost': 64, 'gained': 170}

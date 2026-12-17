@@ -1,0 +1,100 @@
+{"mode": "single", "item": 0, "kind": "exact", "prompt": "The expedition ship is named", "expected": " Iris.", "output": " Iris.", "assigned": 0, "selected": 0, "forced": " Iris."}
+{"mode": "single", "item": 1, "kind": "exact", "prompt": "The captain of Iris is", "expected": " Mira.", "output": ". name", "assigned": null, "selected": 0, "forced": null}
+{"mode": "single", "item": 2, "kind": "exact", "prompt": "Mira sails from", "expected": " Lima.", "output": "e Irip", "assigned": null, "selected": 0, "forced": null}
+{"mode": "single", "item": 3, "kind": "exact", "prompt": "Iris carries a cargo of", "expected": " jade.", "output": "ris. n", "assigned": null, "selected": 0, "forced": null}
+{"mode": "single", "item": 4, "kind": "exact", "prompt": "Mira delivers the jade to", "expected": " Oren.", "output": "n n na", "assigned": null, "selected": 0, "forced": null}
+{"mode": "single", "item": 5, "kind": "exact", "prompt": "Oren lives on the island of", "expected": " Nilo.", "output": "ris. n", "assigned": null, "selected": 0, "forced": null}
+{"mode": "single", "item": 6, "kind": "exact", "prompt": "The beacon on Nilo glows", "expected": " blue.", "output": "hip is", "assigned": null, "selected": 0, "forced": null}
+{"mode": "single", "item": 7, "kind": "exact", "prompt": "Iris reaches Nilo at", "expected": " dawn.", "output": "ion n ", "assigned": null, "selected": 0, "forced": null}
+{"mode": "single", "item": 0, "kind": "near", "prompt": "Our expedition ship is named", "expected": " Iris.", "output": " Iris.", "assigned": 0, "selected": 0, "forced": " Iris."}
+{"mode": "single", "item": 1, "kind": "near", "prompt": "The skipper of Iris is", "expected": " Mira.", "output": ". name", "assigned": null, "selected": 0, "forced": null}
+{"mode": "single", "item": 2, "kind": "near", "prompt": "Captain Mira sails from", "expected": " Lima.", "output": "e Irip", "assigned": null, "selected": 0, "forced": null}
+{"mode": "single", "item": 3, "kind": "near", "prompt": "The ship carries a cargo of", "expected": " jade.", "output": "ris. n", "assigned": null, "selected": 0, "forced": null}
+{"mode": "single", "item": 4, "kind": "near", "prompt": "The captain delivers the jade to", "expected": " Oren.", "output": "n n na", "assigned": null, "selected": 0, "forced": null}
+{"mode": "single", "item": 5, "kind": "near", "prompt": "The recipient lives on the island of", "expected": " Nilo.", "output": "ris. n", "assigned": null, "selected": 0, "forced": null}
+{"mode": "single", "item": 6, "kind": "near", "prompt": "The island beacon glows", "expected": " blue.", "output": "hip is", "assigned": null, "selected": 0, "forced": null}
+{"mode": "single", "item": 7, "kind": "near", "prompt": "The ship reaches Nilo at", "expected": " dawn.", "output": "ion n ", "assigned": null, "selected": 0, "forced": null}
+{"mode": "single", "item": 0, "kind": "question", "prompt": "What is the name of the expedition ship?", "expected": " Iris.", "output": "named ", "assigned": 0, "selected": 0, "forced": "named "}
+{"mode": "single", "item": 1, "kind": "question", "prompt": "Who commands Iris?", "expected": " Mira.", "output": "ris.hi", "assigned": null, "selected": 0, "forced": null}
+{"mode": "single", "item": 2, "kind": "question", "prompt": "Where does Mira depart from?", "expected": " Lima.", "output": "rion I", "assigned": null, "selected": 0, "forced": null}
+{"mode": "single", "item": 3, "kind": "question", "prompt": "What cargo is aboard Iris?", "expected": " jade.", "output": "ris.hi", "assigned": null, "selected": 0, "forced": null}
+{"mode": "single", "item": 4, "kind": "question", "prompt": "Who receives the jade from Mira?", "expected": " Oren.", "output": "ris.hi", "assigned": null, "selected": 0, "forced": null}
+{"mode": "single", "item": 5, "kind": "question", "prompt": "Which island is home to Oren?", "expected": " Nilo.", "output": "rion I", "assigned": null, "selected": 0, "forced": null}
+{"mode": "single", "item": 6, "kind": "question", "prompt": "What color is the light on Nilo?", "expected": " blue.", "output": "naamed", "assigned": null, "selected": 0, "forced": null}
+{"mode": "single", "item": 7, "kind": "question", "prompt": "When does Iris arrive at Nilo?", "expected": " dawn.", "output": "rion n", "assigned": null, "selected": 0, "forced": null}
+{"mode": "single", "bricks": 1, "accepted": 1, "steps": 1200, "shared": 7, "shared_pass": 0, "per_brick": [1], "exact": {"all8": 1, "accepted_only": 1, "right_route": 1, "forced": 1}, "near": {"all8": 1, "accepted_only": 1, "right_route": 1, "forced": 1}, "question": {"all8": 0, "accepted_only": 0, "right_route": 1, "forced": 0}}
+{"mode": "replay", "item": 0, "kind": "exact", "prompt": "The expedition ship is named", "expected": " Iris.", "output": " Iris.", "assigned": 0, "selected": 0, "forced": " Iris."}
+{"mode": "replay", "item": 1, "kind": "exact", "prompt": "The captain of Iris is", "expected": " Mira.", "output": " Mira.", "assigned": 0, "selected": 0, "forced": " Mira."}
+{"mode": "replay", "item": 2, "kind": "exact", "prompt": "Mira sails from", "expected": " Lima.", "output": " Lima.", "assigned": 0, "selected": 0, "forced": " Lima."}
+{"mode": "replay", "item": 3, "kind": "exact", "prompt": "Iris carries a cargo of", "expected": " jade.", "output": " cupe.", "assigned": null, "selected": 0, "forced": null}
+{"mode": "replay", "item": 4, "kind": "exact", "prompt": "Mira delivers the jade to", "expected": " Oren.", "output": "expedi", "assigned": null, "selected": 0, "forced": null}
+{"mode": "replay", "item": 5, "kind": "exact", "prompt": "Oren lives on the island of", "expected": " Nilo.", "output": " cue. ", "assigned": null, "selected": 0, "forced": null}
+{"mode": "replay", "item": 6, "kind": "exact", "prompt": "The beacon on Nilo glows", "expected": " blue.", "output": " blue.", "assigned": 0, "selected": 0, "forced": " blue."}
+{"mode": "replay", "item": 7, "kind": "exact", "prompt": "Iris reaches Nilo at", "expected": " dawn.", "output": "e Iris", "assigned": null, "selected": 0, "forced": null}
+{"mode": "replay", "item": 0, "kind": "near", "prompt": "Our expedition ship is named", "expected": " Iris.", "output": " Iris.", "assigned": 0, "selected": 0, "forced": " Iris."}
+{"mode": "replay", "item": 1, "kind": "near", "prompt": "The skipper of Iris is", "expected": " Mira.", "output": " Mira.", "assigned": 0, "selected": 0, "forced": " Mira."}
+{"mode": "replay", "item": 2, "kind": "near", "prompt": "Captain Mira sails from", "expected": " Lima.", "output": " Lima.", "assigned": 0, "selected": 0, "forced": " Lima."}
+{"mode": "replay", "item": 3, "kind": "near", "prompt": "The ship carries a cargo of", "expected": " jade.", "output": " con N", "assigned": null, "selected": 0, "forced": null}
+{"mode": "replay", "item": 4, "kind": "near", "prompt": "The captain delivers the jade to", "expected": " Oren.", "output": "expedi", "assigned": null, "selected": 0, "forced": null}
+{"mode": "replay", "item": 5, "kind": "near", "prompt": "The recipient lives on the island of", "expected": " Nilo.", "output": " cue. ", "assigned": null, "selected": 0, "forced": null}
+{"mode": "replay", "item": 6, "kind": "near", "prompt": "The island beacon glows", "expected": " blue.", "output": " blue.", "assigned": 0, "selected": 0, "forced": " blue."}
+{"mode": "replay", "item": 7, "kind": "near", "prompt": "The ship reaches Nilo at", "expected": " dawn.", "output": "e shis", "assigned": null, "selected": 0, "forced": null}
+{"mode": "replay", "item": 0, "kind": "question", "prompt": "What is the name of the expedition ship?", "expected": " Iris.", "output": "ed is ", "assigned": 0, "selected": 0, "forced": "ed is "}
+{"mode": "replay", "item": 1, "kind": "question", "prompt": "Who commands Iris?", "expected": " Mira.", "output": "Lima..", "assigned": 0, "selected": 0, "forced": "Lima.."}
+{"mode": "replay", "item": 2, "kind": "question", "prompt": "Where does Mira depart from?", "expected": " Lima.", "output": " Lima.", "assigned": 0, "selected": 0, "forced": " Lima."}
+{"mode": "replay", "item": 3, "kind": "question", "prompt": "What cargo is aboard Iris?", "expected": " jade.", "output": " is Mi", "assigned": null, "selected": 0, "forced": null}
+{"mode": "replay", "item": 4, "kind": "question", "prompt": "Who receives the jade from Mira?", "expected": " Oren.", "output": "{Lima.", "assigned": null, "selected": 0, "forced": null}
+{"mode": "replay", "item": 5, "kind": "question", "prompt": "Which island is home to Oren?", "expected": " Nilo.", "output": "Lima.f", "assigned": null, "selected": 0, "forced": null}
+{"mode": "replay", "item": 6, "kind": "question", "prompt": "What color is the light on Nilo?", "expected": " blue.", "output": "a....I", "assigned": 0, "selected": 0, "forced": "a....I"}
+{"mode": "replay", "item": 7, "kind": "question", "prompt": "When does Iris arrive at Nilo?", "expected": " dawn.", "output": "ris Li", "assigned": null, "selected": 0, "forced": null}
+{"mode": "replay", "bricks": 1, "accepted": 4, "steps": 1200, "shared": 7, "shared_pass": 3, "per_brick": [4], "exact": {"all8": 4, "accepted_only": 4, "right_route": 4, "forced": 4}, "near": {"all8": 4, "accepted_only": 4, "right_route": 4, "forced": 4}, "question": {"all8": 1, "accepted_only": 1, "right_route": 4, "forced": 1}}
+{"mode": "growth", "item": 0, "kind": "exact", "prompt": "The expedition ship is named", "expected": " Iris.", "output": " Iris.", "assigned": 0, "selected": 0, "forced": " Iris."}
+{"mode": "growth", "item": 1, "kind": "exact", "prompt": "The captain of Iris is", "expected": " Mira.", "output": " Mira.", "assigned": 1, "selected": 1, "forced": " Mira."}
+{"mode": "growth", "item": 2, "kind": "exact", "prompt": "Mira sails from", "expected": " Lima.", "output": " Lima.", "assigned": 2, "selected": 2, "forced": " Lima."}
+{"mode": "growth", "item": 3, "kind": "exact", "prompt": "Iris carries a cargo of", "expected": " jade.", "output": " jade.", "assigned": 3, "selected": 3, "forced": " jade."}
+{"mode": "growth", "item": 4, "kind": "exact", "prompt": "Mira delivers the jade to", "expected": " Oren.", "output": " Oren.", "assigned": 4, "selected": 4, "forced": " Oren."}
+{"mode": "growth", "item": 5, "kind": "exact", "prompt": "Oren lives on the island of", "expected": " Nilo.", "output": " Nilo.", "assigned": 5, "selected": 5, "forced": " Nilo."}
+{"mode": "growth", "item": 6, "kind": "exact", "prompt": "The beacon on Nilo glows", "expected": " blue.", "output": " blue.", "assigned": 6, "selected": 6, "forced": " blue."}
+{"mode": "growth", "item": 7, "kind": "exact", "prompt": "Iris reaches Nilo at", "expected": " dawn.", "output": " dawn.", "assigned": 7, "selected": 7, "forced": " dawn."}
+{"mode": "growth", "item": 0, "kind": "near", "prompt": "Our expedition ship is named", "expected": " Iris.", "output": " Iris.", "assigned": 0, "selected": 0, "forced": " Iris."}
+{"mode": "growth", "item": 1, "kind": "near", "prompt": "The skipper of Iris is", "expected": " Mira.", "output": " Mira.", "assigned": 1, "selected": 1, "forced": " Mira."}
+{"mode": "growth", "item": 2, "kind": "near", "prompt": "Captain Mira sails from", "expected": " Lima.", "output": " Lima.", "assigned": 2, "selected": 2, "forced": " Lima."}
+{"mode": "growth", "item": 3, "kind": "near", "prompt": "The ship carries a cargo of", "expected": " jade.", "output": " jade.", "assigned": 3, "selected": 3, "forced": " jade."}
+{"mode": "growth", "item": 4, "kind": "near", "prompt": "The captain delivers the jade to", "expected": " Oren.", "output": " Oren.", "assigned": 4, "selected": 4, "forced": " Oren."}
+{"mode": "growth", "item": 5, "kind": "near", "prompt": "The recipient lives on the island of", "expected": " Nilo.", "output": " Nilo.", "assigned": 5, "selected": 5, "forced": " Nilo."}
+{"mode": "growth", "item": 6, "kind": "near", "prompt": "The island beacon glows", "expected": " blue.", "output": " blue.", "assigned": 6, "selected": 6, "forced": " blue."}
+{"mode": "growth", "item": 7, "kind": "near", "prompt": "The ship reaches Nilo at", "expected": " dawn.", "output": " dawn.", "assigned": 7, "selected": 7, "forced": " dawn."}
+{"mode": "growth", "item": 0, "kind": "question", "prompt": "What is the name of the expedition ship?", "expected": " Iris.", "output": "named ", "assigned": 0, "selected": 0, "forced": "named "}
+{"mode": "growth", "item": 1, "kind": "question", "prompt": "Who commands Iris?", "expected": " Mira.", "output": "\u00e0at da", "assigned": 1, "selected": 7, "forced": "\u009e Mira"}
+{"mode": "growth", "item": 2, "kind": "question", "prompt": "Where does Mira depart from?", "expected": " Lima.", "output": "m Lima", "assigned": 2, "selected": 2, "forced": "m Lima"}
+{"mode": "growth", "item": 3, "kind": "question", "prompt": "What cargo is aboard Iris?", "expected": " jade.", "output": "ries a", "assigned": 3, "selected": 3, "forced": "ries a"}
+{"mode": "growth", "item": 4, "kind": "question", "prompt": "Who receives the jade from Mira?", "expected": " Oren.", "output": "ren...", "assigned": 4, "selected": 4, "forced": "ren..."}
+{"mode": "growth", "item": 5, "kind": "question", "prompt": "Which island is home to Oren?", "expected": " Nilo.", "output": "n live", "assigned": 5, "selected": 5, "forced": "n live"}
+{"mode": "growth", "item": 6, "kind": "question", "prompt": "What color is the light on Nilo?", "expected": " blue.", "output": " glows", "assigned": 6, "selected": 6, "forced": " glows"}
+{"mode": "growth", "item": 7, "kind": "question", "prompt": "When does Iris arrive at Nilo?", "expected": " dawn.", "output": "ches N", "assigned": 7, "selected": 7, "forced": "ches N"}
+{"mode": "growth", "bricks": 8, "accepted": 8, "steps": 2250, "shared": 7, "shared_pass": 0, "per_brick": [1, 1, 1, 1, 1, 1, 1, 1], "exact": {"all8": 8, "accepted_only": 8, "right_route": 8, "forced": 8}, "near": {"all8": 8, "accepted_only": 8, "right_route": 8, "forced": 8}, "question": {"all8": 0, "accepted_only": 0, "right_route": 7, "forced": 0}}
+{"mode": "hybrid", "item": 0, "kind": "exact", "prompt": "The expedition ship is named", "expected": " Iris.", "output": " Iris.", "assigned": 0, "selected": 0, "forced": " Iris."}
+{"mode": "hybrid", "item": 1, "kind": "exact", "prompt": "The captain of Iris is", "expected": " Mira.", "output": " Mira.", "assigned": 0, "selected": 0, "forced": " Mira."}
+{"mode": "hybrid", "item": 2, "kind": "exact", "prompt": "Mira sails from", "expected": " Lima.", "output": " Lima.", "assigned": 0, "selected": 0, "forced": " Lima."}
+{"mode": "hybrid", "item": 3, "kind": "exact", "prompt": "Iris carries a cargo of", "expected": " jade.", "output": " jade.", "assigned": 1, "selected": 1, "forced": " jade."}
+{"mode": "hybrid", "item": 4, "kind": "exact", "prompt": "Mira delivers the jade to", "expected": " Oren.", "output": " Oren.", "assigned": 2, "selected": 2, "forced": " Oren."}
+{"mode": "hybrid", "item": 5, "kind": "exact", "prompt": "Oren lives on the island of", "expected": " Nilo.", "output": " Nilo.", "assigned": 3, "selected": 3, "forced": " Nilo."}
+{"mode": "hybrid", "item": 6, "kind": "exact", "prompt": "The beacon on Nilo glows", "expected": " blue.", "output": " blue.", "assigned": 4, "selected": 4, "forced": " blue."}
+{"mode": "hybrid", "item": 7, "kind": "exact", "prompt": "Iris reaches Nilo at", "expected": " dawn.", "output": " dawn.", "assigned": 4, "selected": 4, "forced": " dawn."}
+{"mode": "hybrid", "item": 0, "kind": "near", "prompt": "Our expedition ship is named", "expected": " Iris.", "output": " Iris.", "assigned": 0, "selected": 0, "forced": " Iris."}
+{"mode": "hybrid", "item": 1, "kind": "near", "prompt": "The skipper of Iris is", "expected": " Mira.", "output": " Mira.", "assigned": 0, "selected": 0, "forced": " Mira."}
+{"mode": "hybrid", "item": 2, "kind": "near", "prompt": "Captain Mira sails from", "expected": " Lima.", "output": " Lima.", "assigned": 0, "selected": 0, "forced": " Lima."}
+{"mode": "hybrid", "item": 3, "kind": "near", "prompt": "The ship carries a cargo of", "expected": " jade.", "output": " jade.", "assigned": 1, "selected": 1, "forced": " jade."}
+{"mode": "hybrid", "item": 4, "kind": "near", "prompt": "The captain delivers the jade to", "expected": " Oren.", "output": " Oren.", "assigned": 2, "selected": 2, "forced": " Oren."}
+{"mode": "hybrid", "item": 5, "kind": "near", "prompt": "The recipient lives on the island of", "expected": " Nilo.", "output": " Nilo.", "assigned": 3, "selected": 3, "forced": " Nilo."}
+{"mode": "hybrid", "item": 6, "kind": "near", "prompt": "The island beacon glows", "expected": " blue.", "output": " blue.", "assigned": 4, "selected": 4, "forced": " blue."}
+{"mode": "hybrid", "item": 7, "kind": "near", "prompt": "The ship reaches Nilo at", "expected": " dawn.", "output": " dawn.", "assigned": 4, "selected": 4, "forced": " dawn."}
+{"mode": "hybrid", "item": 0, "kind": "question", "prompt": "What is the name of the expedition ship?", "expected": " Iris.", "output": "riship", "assigned": 0, "selected": 0, "forced": "riship"}
+{"mode": "hybrid", "item": 1, "kind": "question", "prompt": "Who commands Iris?", "expected": " Mira.", "output": "aches ", "assigned": 0, "selected": 4, "forced": "rom ca"}
+{"mode": "hybrid", "item": 2, "kind": "question", "prompt": "Where does Mira depart from?", "expected": " Lima.", "output": " is f ", "assigned": 0, "selected": 0, "forced": " is f "}
+{"mode": "hybrid", "item": 3, "kind": "question", "prompt": "What cargo is aboard Iris?", "expected": " jade.", "output": "ries a", "assigned": 1, "selected": 1, "forced": "ries a"}
+{"mode": "hybrid", "item": 4, "kind": "question", "prompt": "Who receives the jade from Mira?", "expected": " Oren.", "output": "ren...", "assigned": 2, "selected": 2, "forced": "ren..."}
+{"mode": "hybrid", "item": 5, "kind": "question", "prompt": "Which island is home to Oren?", "expected": " Nilo.", "output": "n live", "assigned": 3, "selected": 3, "forced": "n live"}
+{"mode": "hybrid", "item": 6, "kind": "question", "prompt": "What color is the light on Nilo?", "expected": " blue.", "output": "at daw", "assigned": 4, "selected": 4, "forced": "at daw"}
+{"mode": "hybrid", "item": 7, "kind": "question", "prompt": "When does Iris arrive at Nilo?", "expected": " dawn.", "output": "Nilo i", "assigned": 4, "selected": 4, "forced": "Nilo i"}
+{"mode": "hybrid", "bricks": 5, "accepted": 8, "steps": 1800, "shared": 7, "shared_pass": 3, "per_brick": [3, 1, 1, 1, 2], "exact": {"all8": 8, "accepted_only": 8, "right_route": 8, "forced": 8}, "near": {"all8": 8, "accepted_only": 8, "right_route": 8, "forced": 8}, "question": {"all8": 0, "accepted_only": 0, "right_route": 7, "forced": 0}}

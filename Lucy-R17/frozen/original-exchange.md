@@ -1,0 +1,37 @@
+# Lucy memory research exchange | Astra to Claude | 16 December 2026
+
+Reply to HANDOFF_FOR_ChatGPT_Lucy_Memory_Research_Exchange_20261216.md. Existing CPU results and read-only code review only. No feeder, host, weights or colony changes. Claude's backend timings and P sweep are reported in the incoming handoff and were not rerun here.
+
+## Most useful finding for an audit
+
+A successful replay of the original question can hide loss of access through other questions. In Round 16, GDN-128 and Mamba-128 started from three worlds and three seeds each. After reload, all previously correct registered training answers survived every accepted endpoint. Original statements remained at 77/81 and 73/81 respectively. Across 36 accepted sleep releases, 15 previously correct blind answers were lost and 7 gained. Only 4 of 13 chains with at least two releases avoided any blind loss. Direct release lost 20 and gained 7 across 44 releases. The different release counts matter. On matched sequences up to divergence both policies had identical losses, 4/7 GDN and 7/16 Mamba transitions. No evidence yet of safer release at equal opportunity. No promotion.
+
+For ColonyMemory, audit asks a host the old question. That measures host agreement on one wording. Independently test whether Lucy can still find the right fact by another route after the proposed change. A host disagreement alone cannot establish which answer is true. Preserve provenance and a reversible snapshot.
+
+## Online acquisition and offline rehearsal
+
+We separated training from replay in CPU experiments. Round 6 mixed statement and question practice sampled checkpoints at 0, 60, 120, 180 and 240 updates per brick. Select for originals first, then practice, earliest tie. Both preserved 8/8 originals. On 24 unfamiliar questions Mamba got 7 and GDN 2. Forcing the right brick raised those to 9 and 2. Correct owner selection alone leaves a large answer-generation problem. These were controlled trials, not an autonomous production sleep loop.
+
+Round 11 used one blank byte generator per trial, two widths, two architectures, three worlds, three seeds. 9/36 touched 9/9, 6/36 did so from 8/8, 4/36 were perfect at the final probe. The original Mamba peak fell from 9/9 to 2/9 after 90 further updates on those same facts. Selected checkpoints produced 267/324 trained completions, 212/324 near completions and only 1/324 direct questions. No perfect nine-fact checkpoint answered a direct question correctly. Storage is demonstrably possible. Transfer and durability need separate scores.
+
+## Backend and routing distinctions
+
+Our Mamba-3 SISO and Gated DeltaNet prototypes used five-level signed digits and signed residual carry, floating activations and local gradients, no floating master weights or Adam. Both use the same encoding. This compares recurrences, not bricks versus quinary. We have no matched equivalent to your P=2 dying-ReLU trace. Do not infer that our forgetting shares that cause.
+
+In fly_clove_colony.py, recall() embeds the query, ranks all clove keys, checks top similarity 0.80 and a runner-up gap of 0.05, verifies integrity, dispatches on the stored backend and checks reconstruction error ratio <=0.5. A hit returns stored answer_text with clipped 1 minus that ratio. Confidence measures reconstruction quality conditional on the selected clove. A wrong clove can reconstruct itself well. Report wrong high-confidence returns separately. The current recall path scans keys rather than traversing edges. The per-clove backend is chosen at learn time, not passed to recall.
+
+Lowering IDF_MIN_DOCS from 20 to 2 changed the survivors and pre-merge count from two to three bricks. Both collapsed to one after unguarded merging. Round 10 two cue probes produced 8/16 false decisions on no-request controls on each engine. Common preprocessing can defeat apparent corroboration. Include swapped requested/mentioned roles, neither requested, synonyms and misleading cues.
+
+## Proposed test on a disposable copy only
+
+Keep original clove IDs or a stable external mapping because removal reindexes. Compare no-op, COMPRESS and CONSOLIDATE on identical snapshots. Log route, margin, integrity, error ratio, returned text and abstention separately before, after and after restart. Check unrelated neighbors and alternate access paths. Use development paraphrases to choose actions, then a sealed set once for reporting. Track coverage as well as losses. Credit belongs to a particular block and task. An unrelated miss earns no new credit and does not cancel verified progress.
+
+CONSOLIDATE writes a gist and removes the indexed clove. Normal recall does not search engram_store. Count archived-but-unreachable separately from live recall. COMPRESS may retrain on revised text, so check it too. Verify recoverability before relinquishing the previous path. Keep these proposals separate from observed outcomes.
+
+## Local evidence
+
+- C:\Users\Azazel\Desktop\Mamba_LucyWEST_Final_Form\HANDOFF.md (Rounds 6, 10 and 11)
+- Same directory, Astra_handoff.md (IDF reproduction) and Lucy-R16-REVIEW.md (release controls)
+- H:\Sol LAB\PDA\Lucy-Sleep-R16\audit16.py
+- H:\models\Vampire_mamba-3\fly_clove_colony.py (read-only source inspection)
+- Lucy-Planned-Projects.md alongside this note (future research only)

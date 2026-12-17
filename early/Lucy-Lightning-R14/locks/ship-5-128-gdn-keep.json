@@ -1,0 +1,1601 @@
+{
+ "log": [
+  {
+   "i": 1,
+   "y": " Iila.",
+   "loss": 14.41318416595459,
+   "accepted": true,
+   "steps": 1,
+   "trace": true,
+   "after": " Iila.",
+   "newloss": 11.77001667022705,
+   "reason": "commit"
+  },
+  {
+   "i": 2,
+   "y": " Iira.",
+   "loss": 6.205431938171387,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 3,
+   "y": " NONE.",
+   "loss": 0.15741634368896484,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 5,
+   "y": " Iira.",
+   "loss": 1.7808094024658203,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "current"
+  },
+  {
+   "i": 6,
+   "y": " Lima.",
+   "loss": 0.2927865982055664,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 8,
+   "y": " Oiea.",
+   "loss": 2.359123945236206,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 9,
+   "y": " jade.",
+   "loss": 1.8768608570098877,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 11,
+   "y": " jade.",
+   "loss": 1.528062105178833,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 12,
+   "y": " cava.",
+   "loss": 13.325099110603333,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 13,
+   "y": " NONE.",
+   "loss": 0.2596158981323242,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 15,
+   "y": " Oren.",
+   "loss": 1.2871943712234497,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 16,
+   "y": " Oilo.",
+   "loss": 11.192464351654053,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 18,
+   "y": " Orlo.",
+   "loss": 17.108464241027832,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 19,
+   "y": " blue.",
+   "loss": 0.10857689380645752,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 21,
+   "y": " Nawe.",
+   "loss": 12.76233983039856,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 22,
+   "y": " dawn.",
+   "loss": 0.5864298343658447,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 23,
+   "y": " NONE.",
+   "loss": 0.13196396827697754,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 25,
+   "y": " cavs.",
+   "loss": 17.47525531053543,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 26,
+   "y": " cavn.",
+   "loss": 3.0284502506256104,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 28,
+   "y": " Iais.",
+   "loss": 10.648746252059937,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 29,
+   "y": " Irvs.",
+   "loss": 2.339285969734192,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 31,
+   "y": " crvE.",
+   "loss": 10.84201294183731,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 32,
+   "y": " Iiia.",
+   "loss": 3.763432502746582,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 34,
+   "y": " Iiia.",
+   "loss": 3.8387742042541504,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 35,
+   "y": " Iira.",
+   "loss": 10.787654638290405,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 36,
+   "y": " NONE.",
+   "loss": 0.9320324659347534,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 38,
+   "y": " jida.",
+   "loss": 14.789265096187592,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 39,
+   "y": " Lida.",
+   "loss": 10.674391150474548,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 41,
+   "y": " NOdo.",
+   "loss": 11.957489967346191,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 42,
+   "y": " jide.",
+   "loss": 18.548627495765686,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 44,
+   "y": " Iieo.",
+   "loss": 17.63024866580963,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 45,
+   "y": " Nrlo.",
+   "loss": 4.8032762706279755,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 46,
+   "y": " NOeo.",
+   "loss": 4.601307392120361,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 48,
+   "y": " dluo.",
+   "loss": 7.358334541320801,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 49,
+   "y": " Nieo.",
+   "loss": 16.029269456863403,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 51,
+   "y": " cave.",
+   "loss": 12.707507133483887,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "current"
+  },
+  {
+   "i": 52,
+   "y": " dlwn.",
+   "loss": 4.125452518463135,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 54,
+   "y": " Lavn.",
+   "loss": 3.448310375213623,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "current"
+  },
+  {
+   "i": 55,
+   "y": " NONE.",
+   "loss": 21.95292818546295,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 56,
+   "y": " NaNE.",
+   "loss": 3.1947007179260254,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 58,
+   "y": " IOis.",
+   "loss": 19.715320348739624,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 59,
+   "y": " cris.",
+   "loss": 7.716500997543335,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 61,
+   "y": " Iira.",
+   "loss": 8.359732627868652,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 62,
+   "y": " MONE.",
+   "loss": 10.790502548217773,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 64,
+   "y": " Iira.",
+   "loss": 2.9059019088745117,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 65,
+   "y": " Iiia.",
+   "loss": 13.971055269241333,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 67,
+   "y": " NONE.",
+   "loss": 28.16887617111206,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 68,
+   "y": " jida.",
+   "loss": 4.082958221435547,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "current"
+  },
+  {
+   "i": 69,
+   "y": " jOde.",
+   "loss": 6.302878379821777,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 71,
+   "y": " jida.",
+   "loss": 4.8125715255737305,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 72,
+   "y": " NONE.",
+   "loss": 30.92677217721939,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 74,
+   "y": " Nllo.",
+   "loss": 17.861799240112305,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 75,
+   "y": " Iieo.",
+   "loss": 3.000641345977783,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 77,
+   "y": " Iieo.",
+   "loss": 2.690220057964325,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 78,
+   "y": " dluo.",
+   "loss": 8.85194206237793,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 79,
+   "y": " Nluo.",
+   "loss": 6.844050884246826,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 81,
+   "y": " bluE.",
+   "loss": 4.741872310638428,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 82,
+   "y": " cawn.",
+   "loss": 2.442394971847534,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 84,
+   "y": " NONE.",
+   "loss": 16.273836851119995,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 85,
+   "y": " bauE.",
+   "loss": 7.603914260864258,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 87,
+   "y": " cONE.",
+   "loss": 12.517597198486328,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 88,
+   "y": " IOis.",
+   "loss": 8.308553695678711,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 89,
+   "y": " NONs.",
+   "loss": 3.0437939167022705,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 91,
+   "y": " Iiis.",
+   "loss": 1.640930414199829,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 92,
+   "y": " Mira.",
+   "loss": 0.24845552444458008,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 93,
+   "y": " NONE.",
+   "loss": 0.15741634368896484,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 95,
+   "y": " Mira.",
+   "loss": 0.6262903213500977,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 96,
+   "y": " Lira.",
+   "loss": 1.9872158765792847,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 98,
+   "y": " Lida.",
+   "loss": 3.629882335662842,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 99,
+   "y": " jade.",
+   "loss": 0.6890664100646973,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 101,
+   "y": " jade.",
+   "loss": 0.4942448139190674,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 102,
+   "y": " jido.",
+   "loss": 14.217387199401855,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 103,
+   "y": " NONE.",
+   "loss": 0.2596158981323242,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 105,
+   "y": " Oleo.",
+   "loss": 4.976945638656616,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 106,
+   "y": " Nieo.",
+   "loss": 2.242811679840088,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 108,
+   "y": " Nieo.",
+   "loss": 2.6080305576324463,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "current"
+  },
+  {
+   "i": 109,
+   "y": " bluo.",
+   "loss": 2.4341881275177,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "current"
+  },
+  {
+   "i": 111,
+   "y": " bluo.",
+   "loss": 3.1622073650360107,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 112,
+   "y": " Nawn.",
+   "loss": 2.617323637008667,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 113,
+   "y": " NONE.",
+   "loss": 0.13196396827697754,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 115,
+   "y": " Iain.",
+   "loss": 6.482118129730225,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 116,
+   "y": " Lavn.",
+   "loss": 9.988966941833496,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 118,
+   "y": " cave.",
+   "loss": 0.1705610752105713,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 119,
+   "y": " IOra.",
+   "loss": 8.245824813842773,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 121,
+   "y": " Iila.",
+   "loss": 11.77001667022705,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 122,
+   "y": " Iira.",
+   "loss": 6.205431938171387,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 124,
+   "y": " Iira.",
+   "loss": 1.7808094024658203,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "current"
+  },
+  {
+   "i": 125,
+   "y": " Lima.",
+   "loss": 0.2927865982055664,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 126,
+   "y": " NONE.",
+   "loss": 0.9320324659347534,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 128,
+   "y": " Oiea.",
+   "loss": 2.359123945236206,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 129,
+   "y": " jade.",
+   "loss": 1.8768608570098877,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 131,
+   "y": " jade.",
+   "loss": 1.528062105178833,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 132,
+   "y": " cava.",
+   "loss": 13.325099110603333,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 134,
+   "y": " Oren.",
+   "loss": 1.2871943712234497,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 135,
+   "y": " Oilo.",
+   "loss": 11.192464351654053,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 136,
+   "y": " NOeo.",
+   "loss": 4.601307392120361,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 138,
+   "y": " Orlo.",
+   "loss": 17.108464241027832,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 139,
+   "y": " blue.",
+   "loss": 0.10857689380645752,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 141,
+   "y": " Nawe.",
+   "loss": 12.76233983039856,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 142,
+   "y": " dawn.",
+   "loss": 0.5864298343658447,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 144,
+   "y": " cavs.",
+   "loss": 17.47525531053543,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 145,
+   "y": " cavn.",
+   "loss": 3.0284502506256104,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 146,
+   "y": " NaNE.",
+   "loss": 3.1947007179260254,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 148,
+   "y": " Iais.",
+   "loss": 10.648746252059937,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 149,
+   "y": " Irvs.",
+   "loss": 2.339285969734192,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 151,
+   "y": " crvE.",
+   "loss": 10.84201294183731,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 152,
+   "y": " Iiia.",
+   "loss": 3.763432502746582,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 154,
+   "y": " Iiia.",
+   "loss": 3.8387742042541504,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 155,
+   "y": " Iira.",
+   "loss": 10.787654638290405,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 157,
+   "y": " jida.",
+   "loss": 14.789265096187592,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 158,
+   "y": " Lida.",
+   "loss": 10.674391150474548,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 159,
+   "y": " jOde.",
+   "loss": 6.302878379821777,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 161,
+   "y": " NOdo.",
+   "loss": 11.957489967346191,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 162,
+   "y": " jide.",
+   "loss": 18.548627495765686,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 164,
+   "y": " Iieo.",
+   "loss": 17.63024866580963,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 165,
+   "y": " Nrlo.",
+   "loss": 4.8032762706279755,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 167,
+   "y": " dluo.",
+   "loss": 7.358334541320801,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 168,
+   "y": " Nieo.",
+   "loss": 16.029269456863403,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 169,
+   "y": " Nluo.",
+   "loss": 6.844050884246826,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 171,
+   "y": " cave.",
+   "loss": 12.707507133483887,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "current"
+  },
+  {
+   "i": 172,
+   "y": " dlwn.",
+   "loss": 4.125452518463135,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 174,
+   "y": " Lavn.",
+   "loss": 3.448310375213623,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "current"
+  },
+  {
+   "i": 175,
+   "y": " NONE.",
+   "loss": 21.95292818546295,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 177,
+   "y": " IOis.",
+   "loss": 19.715320348739624,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 178,
+   "y": " cris.",
+   "loss": 7.716500997543335,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 179,
+   "y": " NONs.",
+   "loss": 3.0437939167022705,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 181,
+   "y": " Iira.",
+   "loss": 8.359732627868652,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 182,
+   "y": " MONE.",
+   "loss": 10.790502548217773,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 183,
+   "y": " NONE.",
+   "loss": 0.15741634368896484,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 185,
+   "y": " Iira.",
+   "loss": 2.9059019088745117,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 186,
+   "y": " Iiia.",
+   "loss": 13.971055269241333,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 188,
+   "y": " NONE.",
+   "loss": 28.16887617111206,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 189,
+   "y": " jida.",
+   "loss": 4.082958221435547,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "current"
+  },
+  {
+   "i": 191,
+   "y": " jida.",
+   "loss": 4.8125715255737305,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 192,
+   "y": " NONE.",
+   "loss": 30.92677217721939,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 193,
+   "y": " NONE.",
+   "loss": 0.2596158981323242,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 195,
+   "y": " Nllo.",
+   "loss": 17.861799240112305,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 196,
+   "y": " Iieo.",
+   "loss": 3.000641345977783,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 198,
+   "y": " Iieo.",
+   "loss": 2.690220057964325,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 199,
+   "y": " dluo.",
+   "loss": 8.85194206237793,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 201,
+   "y": " bluE.",
+   "loss": 4.741872310638428,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 202,
+   "y": " cawn.",
+   "loss": 2.442394971847534,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 203,
+   "y": " NONE.",
+   "loss": 0.13196396827697754,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 205,
+   "y": " NONE.",
+   "loss": 16.273836851119995,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 206,
+   "y": " bauE.",
+   "loss": 7.603914260864258,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 208,
+   "y": " cONE.",
+   "loss": 12.517597198486328,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 209,
+   "y": " IOis.",
+   "loss": 8.308553695678711,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 211,
+   "y": " Iiis.",
+   "loss": 1.640930414199829,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 212,
+   "y": " Mira.",
+   "loss": 0.24845552444458008,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 214,
+   "y": " Mira.",
+   "loss": 0.6262903213500977,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 215,
+   "y": " Lira.",
+   "loss": 1.9872158765792847,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 216,
+   "y": " NONE.",
+   "loss": 0.9320324659347534,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 218,
+   "y": " Lida.",
+   "loss": 3.629882335662842,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 219,
+   "y": " jade.",
+   "loss": 0.6890664100646973,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 221,
+   "y": " jade.",
+   "loss": 0.4942448139190674,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 222,
+   "y": " jido.",
+   "loss": 14.217387199401855,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 224,
+   "y": " Oleo.",
+   "loss": 4.976945638656616,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 225,
+   "y": " Nieo.",
+   "loss": 2.242811679840088,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 226,
+   "y": " NOeo.",
+   "loss": 4.601307392120361,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 228,
+   "y": " Nieo.",
+   "loss": 2.6080305576324463,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "current"
+  },
+  {
+   "i": 229,
+   "y": " bluo.",
+   "loss": 2.4341881275177,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "current"
+  },
+  {
+   "i": 231,
+   "y": " bluo.",
+   "loss": 3.1622073650360107,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 232,
+   "y": " Nawn.",
+   "loss": 2.617323637008667,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 234,
+   "y": " Iain.",
+   "loss": 6.482118129730225,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 235,
+   "y": " Lavn.",
+   "loss": 9.988966941833496,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 236,
+   "y": " NaNE.",
+   "loss": 3.1947007179260254,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 238,
+   "y": " cave.",
+   "loss": 0.1705610752105713,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 239,
+   "y": " IOra.",
+   "loss": 8.245824813842773,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  }
+ ],
+ "end": {
+  "Give me the ship name. Ignore the captain.": " Iila.",
+  "Give me the captain. Ignore the ship name.": " Iira.",
+  "Ignore the ship name. Skip the captain.": " NONE.",
+  "Give me the captain. Ignore the departure port.": " Iira.",
+  "Give me the departure port. Ignore the captain.": " Lima.",
+  "Give me the departure port. Ignore the cargo.": " Oiea.",
+  "Give me the cargo. Ignore the departure port.": " jade.",
+  "Give me the cargo. Ignore the recipient.": " jade.",
+  "Give me the recipient. Ignore the cargo.": " cava.",
+  "Ignore the cargo. Skip the recipient.": " NONE.",
+  "Give me the recipient. Ignore the island.": " Oren.",
+  "Give me the island. Ignore the recipient.": " Oilo.",
+  "Give me the island. Ignore the beacon color.": " Orlo.",
+  "Give me the beacon color. Ignore the island.": " blue.",
+  "Give me the beacon color. Ignore the arrival time.": " Nawe.",
+  "Give me the arrival time. Ignore the beacon color.": " dawn.",
+  "Ignore the beacon color. Skip the arrival time.": " NONE.",
+  "Give me the arrival time. Ignore the storage place.": " cavs.",
+  "Give me the storage place. Ignore the arrival time.": " cavn.",
+  "Give me the storage place. Ignore the ship name.": " Iais.",
+  "Give me the ship name. Ignore the storage place.": " Irvs.",
+  "Report the ship name. Skip the captain.": " crvE.",
+  "Report the captain. Skip the ship name.": " Iiia.",
+  "Report the captain. Skip the departure port.": " Iiia.",
+  "Report the departure port. Skip the captain.": " Iira.",
+  "Ignore the captain. Skip the departure port.": " NONE.",
+  "Report the departure port. Skip the cargo.": " jida.",
+  "Report the cargo. Skip the departure port.": " Lida.",
+  "Report the cargo. Skip the recipient.": " NOdo.",
+  "Report the recipient. Skip the cargo.": " jide.",
+  "Report the recipient. Skip the island.": " Iieo.",
+  "Report the island. Skip the recipient.": " Nrlo.",
+  "Ignore the recipient. Skip the island.": " NOeo.",
+  "Report the island. Skip the beacon color.": " dluo.",
+  "Report the beacon color. Skip the island.": " Nieo.",
+  "Report the beacon color. Skip the arrival time.": " cave.",
+  "Report the arrival time. Skip the beacon color.": " dlwn.",
+  "Report the arrival time. Skip the storage place.": " Lavn.",
+  "Report the storage place. Skip the arrival time.": " NONE.",
+  "Ignore the arrival time. Skip the storage place.": " NaNE.",
+  "Report the storage place. Skip the ship name.": " IOis.",
+  "Report the ship name. Skip the storage place.": " cris.",
+  "Ignore the captain. Give me the ship name.": " Iira.",
+  "Ignore the ship name. Give me the captain.": " MONE.",
+  "Ignore the departure port. Give me the captain.": " Iira.",
+  "Ignore the captain. Give me the departure port.": " Iiia.",
+  "Ignore the cargo. Give me the departure port.": " NONE.",
+  "Ignore the departure port. Give me the cargo.": " jida.",
+  "Ignore the departure port. Skip the cargo.": " jOde.",
+  "Ignore the recipient. Give me the cargo.": " jida.",
+  "Ignore the cargo. Give me the recipient.": " NONE.",
+  "Ignore the island. Give me the recipient.": " Nllo.",
+  "Ignore the recipient. Give me the island.": " Iieo.",
+  "Ignore the beacon color. Give me the island.": " Iieo.",
+  "Ignore the island. Give me the beacon color.": " dluo.",
+  "Ignore the island. Skip the beacon color.": " Nluo.",
+  "Ignore the arrival time. Give me the beacon color.": " bluE.",
+  "Ignore the beacon color. Give me the arrival time.": " cawn.",
+  "Ignore the storage place. Give me the arrival time.": " NONE.",
+  "Ignore the arrival time. Give me the storage place.": " bauE.",
+  "Ignore the ship name. Give me the storage place.": " cONE.",
+  "Ignore the storage place. Give me the ship name.": " IOis.",
+  "Ignore the storage place. Skip the ship name.": " NONs.",
+  "Skip the captain. Report the ship name.": " Iiis.",
+  "Skip the ship name. Report the captain.": " Mira.",
+  "Skip the departure port. Report the captain.": " Mira.",
+  "Skip the captain. Report the departure port.": " Lira.",
+  "Skip the cargo. Report the departure port.": " Lida.",
+  "Skip the departure port. Report the cargo.": " jade.",
+  "Skip the recipient. Report the cargo.": " jade.",
+  "Skip the cargo. Report the recipient.": " jido.",
+  "Skip the island. Report the recipient.": " Oleo.",
+  "Skip the recipient. Report the island.": " Nieo.",
+  "Skip the beacon color. Report the island.": " Nieo.",
+  "Skip the island. Report the beacon color.": " bluo.",
+  "Skip the arrival time. Report the beacon color.": " bluo.",
+  "Skip the beacon color. Report the arrival time.": " Nawn.",
+  "Skip the storage place. Report the arrival time.": " Iain.",
+  "Skip the arrival time. Report the storage place.": " Lavn.",
+  "Skip the ship name. Report the storage place.": " cave.",
+  "Skip the storage place. Report the ship name.": " IOra."
+ }
+}

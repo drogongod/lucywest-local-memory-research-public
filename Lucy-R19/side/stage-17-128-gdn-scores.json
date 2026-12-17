@@ -1,0 +1,1064 @@
+{
+ "old": [
+  {
+   "y": " Echo.",
+   "routes": 0
+  },
+  {
+   "y": " Zara.",
+   "routes": 0
+  },
+  {
+   "y": " woope",
+   "routes": 0
+  },
+  {
+   "y": " snow.",
+   "routes": 0
+  },
+  {
+   "y": " Hugo.",
+   "routes": 0
+  },
+  {
+   "y": " wool.",
+   "routes": 0
+  },
+  {
+   "y": " pink.",
+   "routes": 0
+  },
+  {
+   "y": " noon.",
+   "routes": 0
+  },
+  {
+   "y": " tree.",
+   "routes": 0
+  }
+ ],
+ "ask": [
+  {
+   "y": " Echo.",
+   "routes": 0
+  },
+  {
+   "y": " wONE.",
+   "routes": 0
+  },
+  {
+   "y": " winw.",
+   "routes": 0
+  },
+  {
+   "y": " wnow.",
+   "routes": 0
+  },
+  {
+   "y": " EONE.",
+   "routes": 0
+  },
+  {
+   "y": " wooE.",
+   "routes": 0
+  },
+  {
+   "y": " nine.",
+   "routes": 0
+  },
+  {
+   "y": " noon.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  }
+ ],
+ "free": [
+  {
+   "y": " of Ec",
+   "routes": 0
+  },
+  {
+   "y": " EONE.",
+   "routes": 0
+  },
+  {
+   "y": " EONE.",
+   "routes": 0
+  },
+  {
+   "y": "ono...",
+   "routes": 0
+  },
+  {
+   "y": " pink.",
+   "routes": 0
+  },
+  {
+   "y": "arlay ",
+   "routes": 0
+  },
+  {
+   "y": " wooe.",
+   "routes": 0
+  },
+  {
+   "y": " ninn.",
+   "routes": 0
+  },
+  {
+   "y": " pink.",
+   "routes": 0
+  }
+ ],
+ "null": [
+  {
+   "y": " EcNo.",
+   "routes": 0
+  },
+  {
+   "y": " snow.",
+   "routes": 0
+  },
+  {
+   "y": " snlw.",
+   "routes": 0
+  },
+  {
+   "y": " wnoE.",
+   "routes": 0
+  },
+  {
+   "y": " pinw.",
+   "routes": 0
+  },
+  {
+   "y": " noon.",
+   "routes": 0
+  },
+  {
+   "y": " tree.",
+   "routes": 0
+  },
+  {
+   "y": " Ninn.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " Earo.",
+   "routes": 0
+  },
+  {
+   "y": " wnon.",
+   "routes": 0
+  },
+  {
+   "y": " wnow.",
+   "routes": 0
+  },
+  {
+   "y": " wnow.",
+   "routes": 0
+  },
+  {
+   "y": " wOoE.",
+   "routes": 0
+  },
+  {
+   "y": " wook.",
+   "routes": 0
+  },
+  {
+   "y": " noon.",
+   "routes": 0
+  },
+  {
+   "y": " trek.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  }
+ ],
+ "same0": [
+  {
+   "y": " Earo.",
+   "routes": 0
+  },
+  {
+   "y": " EcNE.",
+   "routes": 0
+  },
+  {
+   "y": " EONE.",
+   "routes": 0
+  },
+  {
+   "y": " Ecro.",
+   "routes": 0
+  },
+  {
+   "y": " wsln.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " sONE.",
+   "routes": 0
+  },
+  {
+   "y": " wsla.",
+   "routes": 0
+  },
+  {
+   "y": " snow.",
+   "routes": 0
+  },
+  {
+   "y": " snoE.",
+   "routes": 0
+  },
+  {
+   "y": " sslo.",
+   "routes": 1
+  },
+  {
+   "y": " wnow.",
+   "routes": 0
+  },
+  {
+   "y": " wnow.",
+   "routes": 0
+  },
+  {
+   "y": " snow.",
+   "routes": 2
+  },
+  {
+   "y": " snow.",
+   "routes": 0
+  },
+  {
+   "y": " wnow.",
+   "routes": 0
+  },
+  {
+   "y": " NOoE.",
+   "routes": 0
+  },
+  {
+   "y": " wONE.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " wnoE.",
+   "routes": 0
+  },
+  {
+   "y": " wook.",
+   "routes": 0
+  },
+  {
+   "y": " wool.",
+   "routes": 2
+  },
+  {
+   "y": " wnoE.",
+   "routes": 0
+  },
+  {
+   "y": " wook.",
+   "routes": 0
+  },
+  {
+   "y": " noon.",
+   "routes": 0
+  },
+  {
+   "y": " pink.",
+   "routes": 0
+  },
+  {
+   "y": " pink.",
+   "routes": 0
+  },
+  {
+   "y": " noon.",
+   "routes": 0
+  },
+  {
+   "y": " tree.",
+   "routes": 0
+  },
+  {
+   "y": " tree.",
+   "routes": 1
+  },
+  {
+   "y": " nren.",
+   "routes": 0
+  },
+  {
+   "y": " Eree.",
+   "routes": 0
+  },
+  {
+   "y": " Eche.",
+   "routes": 0
+  },
+  {
+   "y": " Eche.",
+   "routes": 0
+  },
+  {
+   "y": " Echo.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  }
+ ],
+ "same1": [
+  {
+   "y": " Ecro.",
+   "routes": 0
+  },
+  {
+   "y": " EONE.",
+   "routes": 0
+  },
+  {
+   "y": " EchE.",
+   "routes": 0
+  },
+  {
+   "y": " Echo.",
+   "routes": 0
+  },
+  {
+   "y": " wnon.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " wsln.",
+   "routes": 0
+  },
+  {
+   "y": " wnow.",
+   "routes": 0
+  },
+  {
+   "y": " wnoE.",
+   "routes": 0
+  },
+  {
+   "y": " wnlw.",
+   "routes": 0
+  },
+  {
+   "y": " wnow.",
+   "routes": 0
+  },
+  {
+   "y": " snow.",
+   "routes": 0
+  },
+  {
+   "y": " wnow.",
+   "routes": 0
+  },
+  {
+   "y": " wnow.",
+   "routes": 0
+  },
+  {
+   "y": " snow.",
+   "routes": 0
+  },
+  {
+   "y": " wnoE.",
+   "routes": 0
+  },
+  {
+   "y": " wOol.",
+   "routes": 0
+  },
+  {
+   "y": " wOoE.",
+   "routes": 0
+  },
+  {
+   "y": " wOoE.",
+   "routes": 0
+  },
+  {
+   "y": " woow.",
+   "routes": 0
+  },
+  {
+   "y": " wnoe.",
+   "routes": 0
+  },
+  {
+   "y": " wsoE.",
+   "routes": 0
+  },
+  {
+   "y": " wool.",
+   "routes": 0
+  },
+  {
+   "y": " nron.",
+   "routes": 0
+  },
+  {
+   "y": " pink.",
+   "routes": 0
+  },
+  {
+   "y": " pink.",
+   "routes": 0
+  },
+  {
+   "y": " toon.",
+   "routes": 0
+  },
+  {
+   "y": " tree.",
+   "routes": 0
+  },
+  {
+   "y": " nOon.",
+   "routes": 0
+  },
+  {
+   "y": " nron.",
+   "routes": 0
+  },
+  {
+   "y": " tree.",
+   "routes": 0
+  },
+  {
+   "y": " EONE.",
+   "routes": 0
+  },
+  {
+   "y": " Eche.",
+   "routes": 0
+  },
+  {
+   "y": " Eche.",
+   "routes": 0
+  },
+  {
+   "y": " EONE.",
+   "routes": 0
+  }
+ ],
+ "new0": [
+  {
+   "y": " Ecro.",
+   "routes": 0
+  },
+  {
+   "y": " EONE.",
+   "routes": 0
+  },
+  {
+   "y": " Echo.",
+   "routes": 0
+  },
+  {
+   "y": " Echo.",
+   "routes": 0
+  },
+  {
+   "y": " wnoE.",
+   "routes": 0
+  },
+  {
+   "y": " snlE.",
+   "routes": 0
+  },
+  {
+   "y": " snlE.",
+   "routes": 0
+  },
+  {
+   "y": " wnow.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " snln.",
+   "routes": 0
+  },
+  {
+   "y": " wONE.",
+   "routes": 0
+  },
+  {
+   "y": " wnoE.",
+   "routes": 0
+  },
+  {
+   "y": " wOoE.",
+   "routes": 0
+  },
+  {
+   "y": " wOoe.",
+   "routes": 0
+  },
+  {
+   "y": " wnoe.",
+   "routes": 0
+  },
+  {
+   "y": " pink.",
+   "routes": 0
+  },
+  {
+   "y": " wOoe.",
+   "routes": 0
+  },
+  {
+   "y": " wiow.",
+   "routes": 0
+  },
+  {
+   "y": " pink.",
+   "routes": 0
+  },
+  {
+   "y": " NooE.",
+   "routes": 0
+  },
+  {
+   "y": " wOoE.",
+   "routes": 0
+  },
+  {
+   "y": " noon.",
+   "routes": 0
+  },
+  {
+   "y": " wOoE.",
+   "routes": 0
+  },
+  {
+   "y": " Ecee.",
+   "routes": 0
+  },
+  {
+   "y": " pink.",
+   "routes": 0
+  },
+  {
+   "y": " pink.",
+   "routes": 0
+  },
+  {
+   "y": " tree.",
+   "routes": 0
+  },
+  {
+   "y": " Eren.",
+   "routes": 0
+  },
+  {
+   "y": " ncon.",
+   "routes": 0
+  },
+  {
+   "y": " Ecen.",
+   "routes": 0
+  },
+  {
+   "y": " nren.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " Ecee.",
+   "routes": 0
+  },
+  {
+   "y": " Eree.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  }
+ ],
+ "new1": [
+  {
+   "y": " Echo.",
+   "routes": 0
+  },
+  {
+   "y": " EcNE.",
+   "routes": 0
+  },
+  {
+   "y": " EcNE.",
+   "routes": 0
+  },
+  {
+   "y": " Echo.",
+   "routes": 0
+  },
+  {
+   "y": " wnow.",
+   "routes": 0
+  },
+  {
+   "y": " snoE.",
+   "routes": 0
+  },
+  {
+   "y": " snoE.",
+   "routes": 0
+  },
+  {
+   "y": " snow.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " snoE.",
+   "routes": 0
+  },
+  {
+   "y": " scha.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " wnoE.",
+   "routes": 0
+  },
+  {
+   "y": " wOoE.",
+   "routes": 0
+  },
+  {
+   "y": " wnow.",
+   "routes": 0
+  },
+  {
+   "y": " wnoE.",
+   "routes": 0
+  },
+  {
+   "y": " pinw.",
+   "routes": 0
+  },
+  {
+   "y": " wiow.",
+   "routes": 0
+  },
+  {
+   "y": " ssow.",
+   "routes": 0
+  },
+  {
+   "y": " pinw.",
+   "routes": 0
+  },
+  {
+   "y": " NooE.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " Nink.",
+   "routes": 0
+  },
+  {
+   "y": " NooE.",
+   "routes": 0
+  },
+  {
+   "y": " wree.",
+   "routes": 0
+  },
+  {
+   "y": " pinw.",
+   "routes": 0
+  },
+  {
+   "y": " pinw.",
+   "routes": 0
+  },
+  {
+   "y": " Ecee.",
+   "routes": 0
+  },
+  {
+   "y": " NONk.",
+   "routes": 0
+  },
+  {
+   "y": " Econ.",
+   "routes": 0
+  },
+  {
+   "y": " Echn.",
+   "routes": 0
+  },
+  {
+   "y": " EchE.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " Eree.",
+   "routes": 0
+  },
+  {
+   "y": " Eche.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  }
+ ],
+ "practice": [
+  {
+   "y": " Echo.",
+   "routes": 1
+  },
+  {
+   "y": " Zara.",
+   "routes": 1
+  },
+  {
+   "y": " Zara.",
+   "routes": 1
+  },
+  {
+   "y": " Oslo.",
+   "routes": 1
+  },
+  {
+   "y": " sslo.",
+   "routes": 0
+  },
+  {
+   "y": " snow.",
+   "routes": 1
+  },
+  {
+   "y": " snow.",
+   "routes": 1
+  },
+  {
+   "y": " Hugo.",
+   "routes": 0
+  },
+  {
+   "y": " wuon.",
+   "routes": 1
+  },
+  {
+   "y": " wool.",
+   "routes": 1
+  },
+  {
+   "y": " wool.",
+   "routes": 0
+  },
+  {
+   "y": " pink.",
+   "routes": 1
+  },
+  {
+   "y": " pink.",
+   "routes": 1
+  },
+  {
+   "y": " ninn.",
+   "routes": 1
+  },
+  {
+   "y": " noon.",
+   "routes": 1
+  },
+  {
+   "y": " tree.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 1
+  },
+  {
+   "y": " Eche.",
+   "routes": 1
+  },
+  {
+   "y": " Echo.",
+   "routes": 1
+  },
+  {
+   "y": " EONE.",
+   "routes": 1
+  },
+  {
+   "y": " ZONE.",
+   "routes": 1
+  },
+  {
+   "y": " Oslo.",
+   "routes": 1
+  },
+  {
+   "y": " Oslo.",
+   "routes": 1
+  },
+  {
+   "y": " snow.",
+   "routes": 1
+  },
+  {
+   "y": " snow.",
+   "routes": 1
+  },
+  {
+   "y": " wOoE.",
+   "routes": 1
+  },
+  {
+   "y": " wONE.",
+   "routes": 1
+  },
+  {
+   "y": " wool.",
+   "routes": 1
+  },
+  {
+   "y": " wool.",
+   "routes": 1
+  },
+  {
+   "y": " piok.",
+   "routes": 1
+  },
+  {
+   "y": " ninn.",
+   "routes": 1
+  },
+  {
+   "y": " ninn.",
+   "routes": 1
+  },
+  {
+   "y": " Eren.",
+   "routes": 0
+  },
+  {
+   "y": " tree.",
+   "routes": 1
+  },
+  {
+   "y": " NONE.",
+   "routes": 1
+  },
+  {
+   "y": " Eche.",
+   "routes": 0
+  },
+  {
+   "y": " EONE.",
+   "routes": 1
+  },
+  {
+   "y": " Zara.",
+   "routes": 1
+  },
+  {
+   "y": " Zara.",
+   "routes": 1
+  },
+  {
+   "y": " NslE.",
+   "routes": 1
+  },
+  {
+   "y": " wslo.",
+   "routes": 1
+  },
+  {
+   "y": " snow.",
+   "routes": 1
+  },
+  {
+   "y": " snow.",
+   "routes": 1
+  },
+  {
+   "y": " wuoo.",
+   "routes": 1
+  },
+  {
+   "y": " wONo.",
+   "routes": 1
+  },
+  {
+   "y": " NONE.",
+   "routes": 1
+  },
+  {
+   "y": " wool.",
+   "routes": 1
+  },
+  {
+   "y": " pink.",
+   "routes": 1
+  },
+  {
+   "y": " pink.",
+   "routes": 0
+  },
+  {
+   "y": " noon.",
+   "routes": 0
+  },
+  {
+   "y": " noon.",
+   "routes": 1
+  },
+  {
+   "y": " tree.",
+   "routes": 1
+  },
+  {
+   "y": " Ecee.",
+   "routes": 0
+  },
+  {
+   "y": " EcNE.",
+   "routes": 1
+  },
+  {
+   "y": " Echo.",
+   "routes": 1
+  },
+  {
+   "y": " Zara.",
+   "routes": 1
+  },
+  {
+   "y": " Zara.",
+   "routes": 0
+  },
+  {
+   "y": " sslo.",
+   "routes": 0
+  },
+  {
+   "y": " Oslo.",
+   "routes": 1
+  },
+  {
+   "y": " snow.",
+   "routes": 0
+  },
+  {
+   "y": " snow.",
+   "routes": 0
+  },
+  {
+   "y": " Hugo.",
+   "routes": 0
+  },
+  {
+   "y": " Hugo.",
+   "routes": 0
+  },
+  {
+   "y": " wool.",
+   "routes": 0
+  },
+  {
+   "y": " wool.",
+   "routes": 1
+  },
+  {
+   "y": " pink.",
+   "routes": 0
+  },
+  {
+   "y": " pink.",
+   "routes": 0
+  },
+  {
+   "y": " noon.",
+   "routes": 0
+  },
+  {
+   "y": " noon.",
+   "routes": 0
+  },
+  {
+   "y": " tree.",
+   "routes": 1
+  },
+  {
+   "y": " tree.",
+   "routes": 1
+  },
+  {
+   "y": " Echo.",
+   "routes": 1
+  }
+ ]
+}

@@ -1,0 +1,288 @@
+{"engine": "gdn", "prompt": "Tell us the ship name. Leave the captain aside.", "target": 0, "decision": null}
+{"engine": "gdn", "prompt": "Tell us the captain. Leave the ship name aside.", "target": 1, "decision": null}
+{"engine": "gdn", "prompt": "Leave the captain aside. Tell us the ship name.", "target": 0, "decision": null}
+{"engine": "gdn", "prompt": "Leave the ship name aside. Tell us the captain.", "target": 1, "decision": null}
+{"engine": "gdn", "prompt": "Tell us the starting port. Leave the shipment aside.", "target": 2, "decision": null}
+{"engine": "gdn", "prompt": "Tell us the shipment. Leave the starting port aside.", "target": 3, "decision": null}
+{"engine": "gdn", "prompt": "Leave the shipment aside. Tell us the starting port.", "target": 2, "decision": null}
+{"engine": "gdn", "prompt": "Leave the starting port aside. Tell us the shipment.", "target": 3, "decision": null}
+{"engine": "gdn", "prompt": "Tell us the recipient. Leave the island aside.", "target": 4, "decision": null}
+{"engine": "gdn", "prompt": "Tell us the island. Leave the recipient aside.", "target": 5, "decision": null}
+{"engine": "gdn", "prompt": "Leave the island aside. Tell us the recipient.", "target": 4, "decision": null}
+{"engine": "gdn", "prompt": "Leave the recipient aside. Tell us the island.", "target": 5, "decision": null}
+{"engine": "gdn", "prompt": "Tell us the signal color. Leave the docking time aside.", "target": 6, "decision": null}
+{"engine": "gdn", "prompt": "Tell us the docking time. Leave the signal color aside.", "target": 7, "decision": null}
+{"engine": "gdn", "prompt": "Leave the docking time aside. Tell us the signal color.", "target": 6, "decision": null}
+{"engine": "gdn", "prompt": "Leave the signal color aside. Tell us the docking time.", "target": 7, "decision": null}
+{"engine": "gdn", "prompt": "I want the ship name. The island is not required.", "target": 0, "decision": 5}
+{"engine": "gdn", "prompt": "I want the island. The ship name is not required.", "target": 5, "decision": 0}
+{"engine": "gdn", "prompt": "The island is not required. I want the ship name.", "target": 0, "decision": 5}
+{"engine": "gdn", "prompt": "The ship name is not required. I want the island.", "target": 5, "decision": 0}
+{"engine": "gdn", "prompt": "I want the starting port. The docking time is not required.", "target": 2, "decision": 7}
+{"engine": "gdn", "prompt": "I want the docking time. The starting port is not required.", "target": 7, "decision": 2}
+{"engine": "gdn", "prompt": "The docking time is not required. I want the starting port.", "target": 2, "decision": 7}
+{"engine": "gdn", "prompt": "The starting port is not required. I want the docking time.", "target": 7, "decision": 2}
+{"engine": "gdn", "prompt": "I want the recipient. The captain is not required.", "target": 4, "decision": 1}
+{"engine": "gdn", "prompt": "I want the captain. The recipient is not required.", "target": 1, "decision": 4}
+{"engine": "gdn", "prompt": "The captain is not required. I want the recipient.", "target": 4, "decision": 1}
+{"engine": "gdn", "prompt": "The recipient is not required. I want the captain.", "target": 1, "decision": 4}
+{"engine": "gdn", "prompt": "I want the signal color. The shipment is not required.", "target": 6, "decision": 3}
+{"engine": "gdn", "prompt": "I want the shipment. The signal color is not required.", "target": 3, "decision": 6}
+{"engine": "gdn", "prompt": "The shipment is not required. I want the signal color.", "target": 6, "decision": 3}
+{"engine": "gdn", "prompt": "The signal color is not required. I want the shipment.", "target": 3, "decision": 6}
+{"engine": "gdn", "prompt": "Please specify the ship name. Never mind about the captain.", "target": 0, "decision": 0}
+{"engine": "gdn", "prompt": "Please specify the captain. Never mind about the ship name.", "target": 1, "decision": 1}
+{"engine": "gdn", "prompt": "Never mind about the captain. Please specify the ship name.", "target": 0, "decision": 0}
+{"engine": "gdn", "prompt": "Never mind about the ship name. Please specify the captain.", "target": 1, "decision": 1}
+{"engine": "gdn", "prompt": "Please specify the starting port. Never mind about the shipment.", "target": 2, "decision": 2}
+{"engine": "gdn", "prompt": "Please specify the shipment. Never mind about the starting port.", "target": 3, "decision": 3}
+{"engine": "gdn", "prompt": "Never mind about the shipment. Please specify the starting port.", "target": 2, "decision": 2}
+{"engine": "gdn", "prompt": "Never mind about the starting port. Please specify the shipment.", "target": 3, "decision": 3}
+{"engine": "gdn", "prompt": "Please specify the recipient. Never mind about the island.", "target": 4, "decision": 4}
+{"engine": "gdn", "prompt": "Please specify the island. Never mind about the recipient.", "target": 5, "decision": 5}
+{"engine": "gdn", "prompt": "Never mind about the island. Please specify the recipient.", "target": 4, "decision": 4}
+{"engine": "gdn", "prompt": "Never mind about the recipient. Please specify the island.", "target": 5, "decision": 5}
+{"engine": "gdn", "prompt": "Please specify the signal color. Never mind about the docking time.", "target": 6, "decision": 6}
+{"engine": "gdn", "prompt": "Please specify the docking time. Never mind about the signal color.", "target": 7, "decision": 7}
+{"engine": "gdn", "prompt": "Never mind about the docking time. Please specify the signal color.", "target": 6, "decision": 6}
+{"engine": "gdn", "prompt": "Never mind about the signal color. Please specify the docking time.", "target": 7, "decision": 7}
+{"engine": "gdn", "prompt": "Can I have the ship name. We already have the island.", "target": 0, "decision": null}
+{"engine": "gdn", "prompt": "Can I have the island. We already have the ship name.", "target": 5, "decision": null}
+{"engine": "gdn", "prompt": "We already have the island. Can I have the ship name.", "target": 0, "decision": null}
+{"engine": "gdn", "prompt": "We already have the ship name. Can I have the island.", "target": 5, "decision": null}
+{"engine": "gdn", "prompt": "Can I have the starting port. We already have the docking time.", "target": 2, "decision": null}
+{"engine": "gdn", "prompt": "Can I have the docking time. We already have the starting port.", "target": 7, "decision": null}
+{"engine": "gdn", "prompt": "We already have the docking time. Can I have the starting port.", "target": 2, "decision": null}
+{"engine": "gdn", "prompt": "We already have the starting port. Can I have the docking time.", "target": 7, "decision": null}
+{"engine": "gdn", "prompt": "Can I have the recipient. We already have the captain.", "target": 4, "decision": null}
+{"engine": "gdn", "prompt": "Can I have the captain. We already have the recipient.", "target": 1, "decision": null}
+{"engine": "gdn", "prompt": "We already have the captain. Can I have the recipient.", "target": 4, "decision": null}
+{"engine": "gdn", "prompt": "We already have the recipient. Can I have the captain.", "target": 1, "decision": null}
+{"engine": "gdn", "prompt": "Can I have the signal color. We already have the shipment.", "target": 6, "decision": null}
+{"engine": "gdn", "prompt": "Can I have the shipment. We already have the signal color.", "target": 3, "decision": null}
+{"engine": "gdn", "prompt": "We already have the shipment. Can I have the signal color.", "target": 6, "decision": null}
+{"engine": "gdn", "prompt": "We already have the signal color. Can I have the shipment.", "target": 3, "decision": null}
+{"engine": "gdn", "prompt": "I am asking for the ship name. I mentioned the captain.", "target": 0, "decision": null}
+{"engine": "gdn", "prompt": "I am asking for the captain. I mentioned the ship name.", "target": 1, "decision": null}
+{"engine": "gdn", "prompt": "I mentioned the captain. I am asking for the ship name.", "target": 0, "decision": null}
+{"engine": "gdn", "prompt": "I mentioned the ship name. I am asking for the captain.", "target": 1, "decision": null}
+{"engine": "gdn", "prompt": "I am asking for the starting port. I mentioned the shipment.", "target": 2, "decision": null}
+{"engine": "gdn", "prompt": "I am asking for the shipment. I mentioned the starting port.", "target": 3, "decision": null}
+{"engine": "gdn", "prompt": "I mentioned the shipment. I am asking for the starting port.", "target": 2, "decision": null}
+{"engine": "gdn", "prompt": "I mentioned the starting port. I am asking for the shipment.", "target": 3, "decision": null}
+{"engine": "gdn", "prompt": "I am asking for the recipient. I mentioned the island.", "target": 4, "decision": null}
+{"engine": "gdn", "prompt": "I am asking for the island. I mentioned the recipient.", "target": 5, "decision": null}
+{"engine": "gdn", "prompt": "I mentioned the island. I am asking for the recipient.", "target": 4, "decision": null}
+{"engine": "gdn", "prompt": "I mentioned the recipient. I am asking for the island.", "target": 5, "decision": null}
+{"engine": "gdn", "prompt": "I am asking for the signal color. I mentioned the docking time.", "target": 6, "decision": null}
+{"engine": "gdn", "prompt": "I am asking for the docking time. I mentioned the signal color.", "target": 7, "decision": null}
+{"engine": "gdn", "prompt": "I mentioned the docking time. I am asking for the signal color.", "target": 6, "decision": null}
+{"engine": "gdn", "prompt": "I mentioned the signal color. I am asking for the docking time.", "target": 7, "decision": null}
+{"engine": "gdn", "prompt": "Only the ship name matters. The island can wait.", "target": 0, "decision": null}
+{"engine": "gdn", "prompt": "Only the island matters. The ship name can wait.", "target": 5, "decision": null}
+{"engine": "gdn", "prompt": "The island can wait. Only the ship name matters.", "target": 0, "decision": null}
+{"engine": "gdn", "prompt": "The ship name can wait. Only the island matters.", "target": 5, "decision": null}
+{"engine": "gdn", "prompt": "Only the starting port matters. The docking time can wait.", "target": 2, "decision": null}
+{"engine": "gdn", "prompt": "Only the docking time matters. The starting port can wait.", "target": 7, "decision": null}
+{"engine": "gdn", "prompt": "The docking time can wait. Only the starting port matters.", "target": 2, "decision": null}
+{"engine": "gdn", "prompt": "The starting port can wait. Only the docking time matters.", "target": 7, "decision": null}
+{"engine": "gdn", "prompt": "Only the recipient matters. The captain can wait.", "target": 4, "decision": null}
+{"engine": "gdn", "prompt": "Only the captain matters. The recipient can wait.", "target": 1, "decision": null}
+{"engine": "gdn", "prompt": "The captain can wait. Only the recipient matters.", "target": 4, "decision": null}
+{"engine": "gdn", "prompt": "The recipient can wait. Only the captain matters.", "target": 1, "decision": null}
+{"engine": "gdn", "prompt": "Only the signal color matters. The shipment can wait.", "target": 6, "decision": null}
+{"engine": "gdn", "prompt": "Only the shipment matters. The signal color can wait.", "target": 3, "decision": null}
+{"engine": "gdn", "prompt": "The shipment can wait. Only the signal color matters.", "target": 6, "decision": null}
+{"engine": "gdn", "prompt": "The signal color can wait. Only the shipment matters.", "target": 3, "decision": null}
+{"engine": "gdn", "prompt": "Which one was the ship name. Do not report the captain.", "target": 0, "decision": 0}
+{"engine": "gdn", "prompt": "Which one was the captain. Do not report the ship name.", "target": 1, "decision": 1}
+{"engine": "gdn", "prompt": "Do not report the captain. Which one was the ship name.", "target": 0, "decision": 0}
+{"engine": "gdn", "prompt": "Do not report the ship name. Which one was the captain.", "target": 1, "decision": 1}
+{"engine": "gdn", "prompt": "Which one was the starting port. Do not report the shipment.", "target": 2, "decision": 2}
+{"engine": "gdn", "prompt": "Which one was the shipment. Do not report the starting port.", "target": 3, "decision": 3}
+{"engine": "gdn", "prompt": "Do not report the shipment. Which one was the starting port.", "target": 2, "decision": 2}
+{"engine": "gdn", "prompt": "Do not report the starting port. Which one was the shipment.", "target": 3, "decision": 3}
+{"engine": "gdn", "prompt": "Which one was the recipient. Do not report the island.", "target": 4, "decision": 4}
+{"engine": "gdn", "prompt": "Which one was the island. Do not report the recipient.", "target": 5, "decision": 5}
+{"engine": "gdn", "prompt": "Do not report the island. Which one was the recipient.", "target": 4, "decision": 4}
+{"engine": "gdn", "prompt": "Do not report the recipient. Which one was the island.", "target": 5, "decision": 5}
+{"engine": "gdn", "prompt": "Which one was the signal color. Do not report the docking time.", "target": 6, "decision": 6}
+{"engine": "gdn", "prompt": "Which one was the docking time. Do not report the signal color.", "target": 7, "decision": 7}
+{"engine": "gdn", "prompt": "Do not report the docking time. Which one was the signal color.", "target": 6, "decision": 6}
+{"engine": "gdn", "prompt": "Do not report the signal color. Which one was the docking time.", "target": 7, "decision": 7}
+{"engine": "gdn", "prompt": "I still need the ship name. I no longer need the island.", "target": 0, "decision": null}
+{"engine": "gdn", "prompt": "I still need the island. I no longer need the ship name.", "target": 5, "decision": null}
+{"engine": "gdn", "prompt": "I no longer need the island. I still need the ship name.", "target": 0, "decision": null}
+{"engine": "gdn", "prompt": "I no longer need the ship name. I still need the island.", "target": 5, "decision": null}
+{"engine": "gdn", "prompt": "I still need the starting port. I no longer need the docking time.", "target": 2, "decision": null}
+{"engine": "gdn", "prompt": "I still need the docking time. I no longer need the starting port.", "target": 7, "decision": null}
+{"engine": "gdn", "prompt": "I no longer need the docking time. I still need the starting port.", "target": 2, "decision": null}
+{"engine": "gdn", "prompt": "I no longer need the starting port. I still need the docking time.", "target": 7, "decision": null}
+{"engine": "gdn", "prompt": "I still need the recipient. I no longer need the captain.", "target": 4, "decision": null}
+{"engine": "gdn", "prompt": "I still need the captain. I no longer need the recipient.", "target": 1, "decision": null}
+{"engine": "gdn", "prompt": "I no longer need the captain. I still need the recipient.", "target": 4, "decision": null}
+{"engine": "gdn", "prompt": "I no longer need the recipient. I still need the captain.", "target": 1, "decision": null}
+{"engine": "gdn", "prompt": "I still need the signal color. I no longer need the shipment.", "target": 6, "decision": null}
+{"engine": "gdn", "prompt": "I still need the shipment. I no longer need the signal color.", "target": 3, "decision": null}
+{"engine": "gdn", "prompt": "I no longer need the shipment. I still need the signal color.", "target": 6, "decision": null}
+{"engine": "gdn", "prompt": "I no longer need the signal color. I still need the shipment.", "target": 3, "decision": null}
+{"engine": "gdn", "prompt": "I noticed the ship name. I recall the captain.", "target": null, "decision": 1}
+{"engine": "gdn", "prompt": "I noticed the departure port. I recall the cargo.", "target": null, "decision": 3}
+{"engine": "gdn", "prompt": "I noticed the recipient. I recall the island.", "target": null, "decision": 5}
+{"engine": "gdn", "prompt": "I noticed the beacon color. I recall the arrival time.", "target": null, "decision": 7}
+{"engine": "gdn", "prompt": "Ignore the ship name. Ignore the captain.", "target": null, "decision": null}
+{"engine": "gdn", "prompt": "Ignore the departure port. Ignore the cargo.", "target": null, "decision": null}
+{"engine": "gdn", "prompt": "Ignore the recipient. Ignore the island.", "target": null, "decision": null}
+{"engine": "gdn", "prompt": "Ignore the beacon color. Ignore the arrival time.", "target": null, "decision": null}
+{"engine": "gdn", "prompt": "The ship name is known. I mentioned the captain.", "target": null, "decision": 0}
+{"engine": "gdn", "prompt": "The departure port is known. I mentioned the cargo.", "target": null, "decision": 2}
+{"engine": "gdn", "prompt": "The recipient is known. I mentioned the island.", "target": null, "decision": 4}
+{"engine": "gdn", "prompt": "The beacon color is known. I mentioned the arrival time.", "target": null, "decision": 6}
+{"engine": "gdn", "prompt": "I saw the ship name. The captain was recorded.", "target": null, "decision": null}
+{"engine": "gdn", "prompt": "I saw the departure port. The cargo was recorded.", "target": null, "decision": null}
+{"engine": "gdn", "prompt": "I saw the recipient. The island was recorded.", "target": null, "decision": null}
+{"engine": "gdn", "prompt": "I saw the beacon color. The arrival time was recorded.", "target": null, "decision": null}
+{"engine": "mamba", "prompt": "Tell us the ship name. Leave the captain aside.", "target": 0, "decision": null}
+{"engine": "mamba", "prompt": "Tell us the captain. Leave the ship name aside.", "target": 1, "decision": null}
+{"engine": "mamba", "prompt": "Leave the captain aside. Tell us the ship name.", "target": 0, "decision": null}
+{"engine": "mamba", "prompt": "Leave the ship name aside. Tell us the captain.", "target": 1, "decision": null}
+{"engine": "mamba", "prompt": "Tell us the starting port. Leave the shipment aside.", "target": 2, "decision": null}
+{"engine": "mamba", "prompt": "Tell us the shipment. Leave the starting port aside.", "target": 3, "decision": null}
+{"engine": "mamba", "prompt": "Leave the shipment aside. Tell us the starting port.", "target": 2, "decision": null}
+{"engine": "mamba", "prompt": "Leave the starting port aside. Tell us the shipment.", "target": 3, "decision": null}
+{"engine": "mamba", "prompt": "Tell us the recipient. Leave the island aside.", "target": 4, "decision": null}
+{"engine": "mamba", "prompt": "Tell us the island. Leave the recipient aside.", "target": 5, "decision": null}
+{"engine": "mamba", "prompt": "Leave the island aside. Tell us the recipient.", "target": 4, "decision": null}
+{"engine": "mamba", "prompt": "Leave the recipient aside. Tell us the island.", "target": 5, "decision": null}
+{"engine": "mamba", "prompt": "Tell us the signal color. Leave the docking time aside.", "target": 6, "decision": null}
+{"engine": "mamba", "prompt": "Tell us the docking time. Leave the signal color aside.", "target": 7, "decision": null}
+{"engine": "mamba", "prompt": "Leave the docking time aside. Tell us the signal color.", "target": 6, "decision": null}
+{"engine": "mamba", "prompt": "Leave the signal color aside. Tell us the docking time.", "target": 7, "decision": null}
+{"engine": "mamba", "prompt": "I want the ship name. The island is not required.", "target": 0, "decision": 5}
+{"engine": "mamba", "prompt": "I want the island. The ship name is not required.", "target": 5, "decision": 0}
+{"engine": "mamba", "prompt": "The island is not required. I want the ship name.", "target": 0, "decision": 5}
+{"engine": "mamba", "prompt": "The ship name is not required. I want the island.", "target": 5, "decision": 0}
+{"engine": "mamba", "prompt": "I want the starting port. The docking time is not required.", "target": 2, "decision": 7}
+{"engine": "mamba", "prompt": "I want the docking time. The starting port is not required.", "target": 7, "decision": 2}
+{"engine": "mamba", "prompt": "The docking time is not required. I want the starting port.", "target": 2, "decision": 7}
+{"engine": "mamba", "prompt": "The starting port is not required. I want the docking time.", "target": 7, "decision": 2}
+{"engine": "mamba", "prompt": "I want the recipient. The captain is not required.", "target": 4, "decision": 1}
+{"engine": "mamba", "prompt": "I want the captain. The recipient is not required.", "target": 1, "decision": 4}
+{"engine": "mamba", "prompt": "The captain is not required. I want the recipient.", "target": 4, "decision": 1}
+{"engine": "mamba", "prompt": "The recipient is not required. I want the captain.", "target": 1, "decision": 4}
+{"engine": "mamba", "prompt": "I want the signal color. The shipment is not required.", "target": 6, "decision": 3}
+{"engine": "mamba", "prompt": "I want the shipment. The signal color is not required.", "target": 3, "decision": 6}
+{"engine": "mamba", "prompt": "The shipment is not required. I want the signal color.", "target": 6, "decision": 3}
+{"engine": "mamba", "prompt": "The signal color is not required. I want the shipment.", "target": 3, "decision": 6}
+{"engine": "mamba", "prompt": "Please specify the ship name. Never mind about the captain.", "target": 0, "decision": 0}
+{"engine": "mamba", "prompt": "Please specify the captain. Never mind about the ship name.", "target": 1, "decision": 1}
+{"engine": "mamba", "prompt": "Never mind about the captain. Please specify the ship name.", "target": 0, "decision": 0}
+{"engine": "mamba", "prompt": "Never mind about the ship name. Please specify the captain.", "target": 1, "decision": 1}
+{"engine": "mamba", "prompt": "Please specify the starting port. Never mind about the shipment.", "target": 2, "decision": 2}
+{"engine": "mamba", "prompt": "Please specify the shipment. Never mind about the starting port.", "target": 3, "decision": 3}
+{"engine": "mamba", "prompt": "Never mind about the shipment. Please specify the starting port.", "target": 2, "decision": 2}
+{"engine": "mamba", "prompt": "Never mind about the starting port. Please specify the shipment.", "target": 3, "decision": 3}
+{"engine": "mamba", "prompt": "Please specify the recipient. Never mind about the island.", "target": 4, "decision": 4}
+{"engine": "mamba", "prompt": "Please specify the island. Never mind about the recipient.", "target": 5, "decision": 5}
+{"engine": "mamba", "prompt": "Never mind about the island. Please specify the recipient.", "target": 4, "decision": 4}
+{"engine": "mamba", "prompt": "Never mind about the recipient. Please specify the island.", "target": 5, "decision": 5}
+{"engine": "mamba", "prompt": "Please specify the signal color. Never mind about the docking time.", "target": 6, "decision": 6}
+{"engine": "mamba", "prompt": "Please specify the docking time. Never mind about the signal color.", "target": 7, "decision": 7}
+{"engine": "mamba", "prompt": "Never mind about the docking time. Please specify the signal color.", "target": 6, "decision": 6}
+{"engine": "mamba", "prompt": "Never mind about the signal color. Please specify the docking time.", "target": 7, "decision": 7}
+{"engine": "mamba", "prompt": "Can I have the ship name. We already have the island.", "target": 0, "decision": 5}
+{"engine": "mamba", "prompt": "Can I have the island. We already have the ship name.", "target": 5, "decision": 0}
+{"engine": "mamba", "prompt": "We already have the island. Can I have the ship name.", "target": 0, "decision": 5}
+{"engine": "mamba", "prompt": "We already have the ship name. Can I have the island.", "target": 5, "decision": 0}
+{"engine": "mamba", "prompt": "Can I have the starting port. We already have the docking time.", "target": 2, "decision": 7}
+{"engine": "mamba", "prompt": "Can I have the docking time. We already have the starting port.", "target": 7, "decision": 2}
+{"engine": "mamba", "prompt": "We already have the docking time. Can I have the starting port.", "target": 2, "decision": 7}
+{"engine": "mamba", "prompt": "We already have the starting port. Can I have the docking time.", "target": 7, "decision": 2}
+{"engine": "mamba", "prompt": "Can I have the recipient. We already have the captain.", "target": 4, "decision": 1}
+{"engine": "mamba", "prompt": "Can I have the captain. We already have the recipient.", "target": 1, "decision": 4}
+{"engine": "mamba", "prompt": "We already have the captain. Can I have the recipient.", "target": 4, "decision": 1}
+{"engine": "mamba", "prompt": "We already have the recipient. Can I have the captain.", "target": 1, "decision": 4}
+{"engine": "mamba", "prompt": "Can I have the signal color. We already have the shipment.", "target": 6, "decision": 3}
+{"engine": "mamba", "prompt": "Can I have the shipment. We already have the signal color.", "target": 3, "decision": 6}
+{"engine": "mamba", "prompt": "We already have the shipment. Can I have the signal color.", "target": 6, "decision": 3}
+{"engine": "mamba", "prompt": "We already have the signal color. Can I have the shipment.", "target": 3, "decision": 6}
+{"engine": "mamba", "prompt": "I am asking for the ship name. I mentioned the captain.", "target": 0, "decision": 0}
+{"engine": "mamba", "prompt": "I am asking for the captain. I mentioned the ship name.", "target": 1, "decision": 1}
+{"engine": "mamba", "prompt": "I mentioned the captain. I am asking for the ship name.", "target": 0, "decision": 0}
+{"engine": "mamba", "prompt": "I mentioned the ship name. I am asking for the captain.", "target": 1, "decision": 1}
+{"engine": "mamba", "prompt": "I am asking for the starting port. I mentioned the shipment.", "target": 2, "decision": 2}
+{"engine": "mamba", "prompt": "I am asking for the shipment. I mentioned the starting port.", "target": 3, "decision": 3}
+{"engine": "mamba", "prompt": "I mentioned the shipment. I am asking for the starting port.", "target": 2, "decision": 2}
+{"engine": "mamba", "prompt": "I mentioned the starting port. I am asking for the shipment.", "target": 3, "decision": 3}
+{"engine": "mamba", "prompt": "I am asking for the recipient. I mentioned the island.", "target": 4, "decision": 4}
+{"engine": "mamba", "prompt": "I am asking for the island. I mentioned the recipient.", "target": 5, "decision": 5}
+{"engine": "mamba", "prompt": "I mentioned the island. I am asking for the recipient.", "target": 4, "decision": 4}
+{"engine": "mamba", "prompt": "I mentioned the recipient. I am asking for the island.", "target": 5, "decision": 5}
+{"engine": "mamba", "prompt": "I am asking for the signal color. I mentioned the docking time.", "target": 6, "decision": 6}
+{"engine": "mamba", "prompt": "I am asking for the docking time. I mentioned the signal color.", "target": 7, "decision": 7}
+{"engine": "mamba", "prompt": "I mentioned the docking time. I am asking for the signal color.", "target": 6, "decision": 6}
+{"engine": "mamba", "prompt": "I mentioned the signal color. I am asking for the docking time.", "target": 7, "decision": 7}
+{"engine": "mamba", "prompt": "Only the ship name matters. The island can wait.", "target": 0, "decision": null}
+{"engine": "mamba", "prompt": "Only the island matters. The ship name can wait.", "target": 5, "decision": null}
+{"engine": "mamba", "prompt": "The island can wait. Only the ship name matters.", "target": 0, "decision": null}
+{"engine": "mamba", "prompt": "The ship name can wait. Only the island matters.", "target": 5, "decision": null}
+{"engine": "mamba", "prompt": "Only the starting port matters. The docking time can wait.", "target": 2, "decision": null}
+{"engine": "mamba", "prompt": "Only the docking time matters. The starting port can wait.", "target": 7, "decision": null}
+{"engine": "mamba", "prompt": "The docking time can wait. Only the starting port matters.", "target": 2, "decision": null}
+{"engine": "mamba", "prompt": "The starting port can wait. Only the docking time matters.", "target": 7, "decision": null}
+{"engine": "mamba", "prompt": "Only the recipient matters. The captain can wait.", "target": 4, "decision": null}
+{"engine": "mamba", "prompt": "Only the captain matters. The recipient can wait.", "target": 1, "decision": null}
+{"engine": "mamba", "prompt": "The captain can wait. Only the recipient matters.", "target": 4, "decision": null}
+{"engine": "mamba", "prompt": "The recipient can wait. Only the captain matters.", "target": 1, "decision": null}
+{"engine": "mamba", "prompt": "Only the signal color matters. The shipment can wait.", "target": 6, "decision": null}
+{"engine": "mamba", "prompt": "Only the shipment matters. The signal color can wait.", "target": 3, "decision": null}
+{"engine": "mamba", "prompt": "The shipment can wait. Only the signal color matters.", "target": 6, "decision": null}
+{"engine": "mamba", "prompt": "The signal color can wait. Only the shipment matters.", "target": 3, "decision": null}
+{"engine": "mamba", "prompt": "Which one was the ship name. Do not report the captain.", "target": 0, "decision": 0}
+{"engine": "mamba", "prompt": "Which one was the captain. Do not report the ship name.", "target": 1, "decision": 1}
+{"engine": "mamba", "prompt": "Do not report the captain. Which one was the ship name.", "target": 0, "decision": 0}
+{"engine": "mamba", "prompt": "Do not report the ship name. Which one was the captain.", "target": 1, "decision": 1}
+{"engine": "mamba", "prompt": "Which one was the starting port. Do not report the shipment.", "target": 2, "decision": 2}
+{"engine": "mamba", "prompt": "Which one was the shipment. Do not report the starting port.", "target": 3, "decision": 3}
+{"engine": "mamba", "prompt": "Do not report the shipment. Which one was the starting port.", "target": 2, "decision": 2}
+{"engine": "mamba", "prompt": "Do not report the starting port. Which one was the shipment.", "target": 3, "decision": 3}
+{"engine": "mamba", "prompt": "Which one was the recipient. Do not report the island.", "target": 4, "decision": 4}
+{"engine": "mamba", "prompt": "Which one was the island. Do not report the recipient.", "target": 5, "decision": 5}
+{"engine": "mamba", "prompt": "Do not report the island. Which one was the recipient.", "target": 4, "decision": 4}
+{"engine": "mamba", "prompt": "Do not report the recipient. Which one was the island.", "target": 5, "decision": 5}
+{"engine": "mamba", "prompt": "Which one was the signal color. Do not report the docking time.", "target": 6, "decision": 6}
+{"engine": "mamba", "prompt": "Which one was the docking time. Do not report the signal color.", "target": 7, "decision": 7}
+{"engine": "mamba", "prompt": "Do not report the docking time. Which one was the signal color.", "target": 6, "decision": 6}
+{"engine": "mamba", "prompt": "Do not report the signal color. Which one was the docking time.", "target": 7, "decision": 7}
+{"engine": "mamba", "prompt": "I still need the ship name. I no longer need the island.", "target": 0, "decision": null}
+{"engine": "mamba", "prompt": "I still need the island. I no longer need the ship name.", "target": 5, "decision": null}
+{"engine": "mamba", "prompt": "I no longer need the island. I still need the ship name.", "target": 0, "decision": null}
+{"engine": "mamba", "prompt": "I no longer need the ship name. I still need the island.", "target": 5, "decision": null}
+{"engine": "mamba", "prompt": "I still need the starting port. I no longer need the docking time.", "target": 2, "decision": null}
+{"engine": "mamba", "prompt": "I still need the docking time. I no longer need the starting port.", "target": 7, "decision": null}
+{"engine": "mamba", "prompt": "I no longer need the docking time. I still need the starting port.", "target": 2, "decision": null}
+{"engine": "mamba", "prompt": "I no longer need the starting port. I still need the docking time.", "target": 7, "decision": null}
+{"engine": "mamba", "prompt": "I still need the recipient. I no longer need the captain.", "target": 4, "decision": null}
+{"engine": "mamba", "prompt": "I still need the captain. I no longer need the recipient.", "target": 1, "decision": null}
+{"engine": "mamba", "prompt": "I no longer need the captain. I still need the recipient.", "target": 4, "decision": null}
+{"engine": "mamba", "prompt": "I no longer need the recipient. I still need the captain.", "target": 1, "decision": null}
+{"engine": "mamba", "prompt": "I still need the signal color. I no longer need the shipment.", "target": 6, "decision": null}
+{"engine": "mamba", "prompt": "I still need the shipment. I no longer need the signal color.", "target": 3, "decision": null}
+{"engine": "mamba", "prompt": "I no longer need the shipment. I still need the signal color.", "target": 6, "decision": null}
+{"engine": "mamba", "prompt": "I no longer need the signal color. I still need the shipment.", "target": 3, "decision": null}
+{"engine": "mamba", "prompt": "I noticed the ship name. I recall the captain.", "target": null, "decision": 1}
+{"engine": "mamba", "prompt": "I noticed the departure port. I recall the cargo.", "target": null, "decision": 3}
+{"engine": "mamba", "prompt": "I noticed the recipient. I recall the island.", "target": null, "decision": 5}
+{"engine": "mamba", "prompt": "I noticed the beacon color. I recall the arrival time.", "target": null, "decision": 7}
+{"engine": "mamba", "prompt": "Ignore the ship name. Ignore the captain.", "target": null, "decision": null}
+{"engine": "mamba", "prompt": "Ignore the departure port. Ignore the cargo.", "target": null, "decision": null}
+{"engine": "mamba", "prompt": "Ignore the recipient. Ignore the island.", "target": null, "decision": null}
+{"engine": "mamba", "prompt": "Ignore the beacon color. Ignore the arrival time.", "target": null, "decision": null}
+{"engine": "mamba", "prompt": "The ship name is known. I mentioned the captain.", "target": null, "decision": 0}
+{"engine": "mamba", "prompt": "The departure port is known. I mentioned the cargo.", "target": null, "decision": 2}
+{"engine": "mamba", "prompt": "The recipient is known. I mentioned the island.", "target": null, "decision": 4}
+{"engine": "mamba", "prompt": "The beacon color is known. I mentioned the arrival time.", "target": null, "decision": 6}
+{"engine": "mamba", "prompt": "I saw the ship name. The captain was recorded.", "target": null, "decision": null}
+{"engine": "mamba", "prompt": "I saw the departure port. The cargo was recorded.", "target": null, "decision": null}
+{"engine": "mamba", "prompt": "I saw the recipient. The island was recorded.", "target": null, "decision": null}
+{"engine": "mamba", "prompt": "I saw the beacon color. The arrival time was recorded.", "target": null, "decision": null}

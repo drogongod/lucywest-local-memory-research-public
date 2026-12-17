@@ -1,0 +1,39 @@
+## Round 13 | 14 December 2026 | When learning stalls, can a branch find compatible corrections?
+
+**For Jonathan, Claude and independent reviewers.** Keep the original checkpoints. The branching system preserved every known original through explicit protection. At a 48-path ceiling, seeking compatible corrections outperformed random growth on practice and simple questions. The effect on competing requests was small and inconsistent. No tested 48-path run solved a pair in both directions and both clause orders. No deployment or promotion.
+
+### The strongest result and the strongest objection
+
+|Mode across 18 starts|Kept /150|Practice /648|Fresh direct /162|Older free questions /162|Swap singles /1296|Both directions /648|Decoy /1296|
+|---|---|---|---|---|---|---|---|
+|Random 24|150|114|9|2|47|4|50|
+|Seeking 24|150|133|12|1|47|1|46|
+|Random 48|150|165|17|3|74|4|78|
+|Seeking 48|150|302|43|8|99|11|104|
+|Frozen core, answer mask and margin|130|128|4|3|184|16|182|
+
+The higher limit and its matched random control were follow-ups after all 24-path runs filled. Seeking beat random on practice in 16 of 18 starts and direct questions in 14. On two-topic singles it won nine, tied one and lost eight. All eleven reversal successes in seek48 were in order B with the requested topic last. There were zero in order A. A last-mention shortcut remains plausible. Seeking at 48 produced the explicit null response on 44/324 no-request prompts and on 148/1296 real requests. Treating silence or garbled text as abstention would inflate performance.
+
+The best protection among the four ordinary controls came from freezing the core and masking the readout loss to the answer plus a margin. It still lost 20 old answers. The other controls lost 75 (frozen full), 117 (local full), and 78 (local margin). Freezing protected all core digits and carry fields. The objective comparison changes both masking and margin. It cannot attribute a gain to either alone. A failed arm cannot establish insufficient capacity.
+
+### Experiment
+
+* Two CPU architectures at width 128, ship, stage and farm, seeds 5, 17 and 43. These are the 18 original Round 11 starts carried forward in Round 12. Each contains all nine facts for its world, including some incorrect completions. Only within-brick competition. Repeated seeds and frames reuse facts, so counts are descriptive. Inputs and the four-arm control script were hashed before training. No test outputs enter branch selection.
+* Each run sees 240 ordered presentations. Eight cycles each have nine original replays, eighteen reversed questions and three no-request examples. Two practice families alternate, so order is confounded with wording in training. Evaluation crosses order within each family. Same uses practiced topic pairs with new phrasing. New changes both the partner and phrasing. Ask uses a new frame around known topic names. Free reuses Round 11 questions, unseen in these lessons but known to experimenters. A and B put the request first and last respectively. Both directions requires both exact six-byte answers as target and distractor trade places. Null is the exact six-byte string " NONE.".
+* The 2 by 2 crosses full readout loss or answer-only cross entropy plus a unit hinge against the competing initial, with a frozen or locally updated core. Answers share a space. The first differing byte is index one. Local core learning uses the unchanged fixed codebook objective. The readout stays detached. Frozen arms update a physically separate slice, so zero-gradient momentum cannot move the core. The two local conditions matched every final core digit and residual field.
+* The branch experiment freezes the base. A new path can appear when nothing responds or a wrong answer's error norm fails to shrink by more than 5 percent since that prompt's previous visit. The parent is chosen by activation and alignment of its learned output with the desired correction. Up to fourteen candidate routes use seven frozen feature views (whole, first and second clause, difference, two suffixes, last byte) and two thresholds. A period and space mark the split. The query key is quantized to five levels. A route gains credit if it activates on previous training prompts whose six-position correction gradients point the same way. Opposing gradients lower its score. The random arm shares the trigger and parent rule, choosing a random candidate instead. Fixed uses the first eligible view on scheduled distinct examples. Fixed1 is the one-path check.
+* A child inherits a soft influence from its parent. Multiple routes vote together. Each active node learns six parallel byte distributions using native five-level digits and integer carry with divisor one. The gate key and integer threshold are fixed at birth. No floating master weights, Adam, answer table or outside teacher. The prototype uses floating activations and gradients. The original four controls generate autoregressively with the original divisor. Branches use a different readout, extra storage and potentially many node updates per presentation. Compare seeking against random to isolate the choice of route, not against the controls to claim a pure branching effect.
+* Every gate threshold excludes all nine known original cues, including incorrect ones. No route means use the original generator. Original replays enforce this guard. This protects the exact strings by construction. It says nothing about all other memories. The system grows auxiliary paths above a frozen core. It does not rewire the recurrence or send credit through earlier time steps. Its keys may memorize individual examples. No pruning or long-term consolidation was tested.
+* 383/432 seeking paths at 24 and 792/841 at 48 followed stalls. The others filled uncovered inputs. At 48, 13/18 starts filled the budget. All 1,296 swap prompts activated multiple paths. At that limit the two policies used 23,911 vs 23,668 node updates. Similar cost here is observed, not enforced. Guarded recall and activity alone are poor evidence of understanding.
+
+### Verification and next decision
+
+Fresh processes reloaded the 72 control checkpoints, the 18 starters and 108 branch variants. Reloaded branch outputs reproduced training predictions before held-out scoring. The original outputs matched the recorded starts. The archive includes all keys, integer carry, predictions, event logs and sources. The text dossier excludes binary states.
+
+Next compare the same words in both clause orders during training. Keep gradient alignment, the number of paths and node updates matched. Require a gain in both orders, fewer distractor hits, and retention on protected and unprotected paraphrases. Use fresh worlds. A matched adversary that shuffles the previous gradient vectors would test whether alignment itself matters. Do not treat the exploratory 48-path advantage as confirmed.
+
+### Files and reproduction
+
+Windows laptop CPU, CUDA hidden, one Torch thread per worker. Folder H:\Sol LAB\PDA\Lucy-Fork-R13. In the extracted archive run python -B report.py and python -B compare.py to recount. To retrain, use a separate working copy with the root source files, worlds.json, protocol.json, base and LICENSE and empty controls, scores and forks directories. Run python -B followed by each of control.py, test_controls.py, fork.py, fork.py reload, extra.py, extra.py reload, random48.py, random48.py reload, report.py and compare.py in that order. control.py seal creates protocol.json only if absent. The included Python carry fallback needs no compiler. The optional build.cmd compiles the Round 11 accelerator on a configured Windows host. No DLL is distributed. publish.py is the local handoff writer only.
+
+Desktop files are Lucy-R13-START.txt, Lucy-R13-REVIEW.md, Lucy-R13-predictions.txt, Lucy-R13-review.zip and Lucy-R13-review.sha256. Rollback leaves this separate fork unused and reverts only the appended Round 13 section.

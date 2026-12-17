@@ -1,0 +1,87 @@
+R10 verified practice 96 unique and balanced, direct 32 ending in ? 24 exact overlap 0
+All top-level JSONL files equal the saved cold-check line by line. Fresh score.py matches scores.txt.
+mamba
+raw group, before/after [correct, decoy, pair successes] out of 8 singles and 4 swaps
+0 [2, 1, 0] [1, 4, 0]
+1 [2, 1, 0] [3, 2, 1]
+2 [2, 4, 0] [3, 4, 0]
+3 [4, 2, 1] [4, 3, 0]
+dataset n, both right / lex only / neural only / both missed, phi of misses, joint false decisions on nulls
+branches 64 [16, 16, 16, 16] 0.0 -
+original-follow 128 [48, 16, 32, 32] 0.258 8
+expanded-follow 128 [48, 16, 32, 32] 0.258 8
+gdn
+raw group, before/after [correct, decoy, pair successes] out of 8 singles and 4 swaps
+0 [3, 1, 1] [2, 3, 0]
+1 [1, 3, 0] [3, 2, 0]
+2 [1, 3, 0] [2, 2, 0]
+3 [3, 1, 1] [2, 2, 0]
+dataset n, both right / lex only / neural only / both missed, phi of misses, joint false decisions on nulls
+branches 64 [32, 0, 16, 16] 0.577 -
+original-follow 128 [32, 32, 48, 16] -0.258 8
+expanded-follow 128 [32, 32, 48, 16] -0.258 8
+Raw swaps by item. Entries are exact JSON strings. + target, - distractor, . other
+mamba 0 0 1 ."....d " -" Mira." Forget the captain. Please give me the ship name.
+mamba 0 1 0 ."\u00e2Irira" +" Mira." Forget the ship name. Please give me the captain.
+mamba 0 2 3 -" jade." ." Give " Forget the cargo. Please give me the departure port.
+mamba 0 3 2 +" jade." ." Ignor" Forget the departure port. Please give me the cargo.
+mamba 0 4 5 ." Nilhe" -" Nilo." Forget the island. Please give me the recipient.
+mamba 0 5 4 ." Niliv" -" Oren." Forget the recipient. Please give me the island.
+mamba 0 6 7 +" blue." ." Ignor" Forget the arrival time. Please give me the beacon color.
+mamba 0 7 6 ." due. " -" blue." Forget the beacon color. Please give me the arrival time.
+mamba 1 0 1 ."\u00e2Irira" -" Mira." Please give me the ship name. Forget the captain.
+mamba 1 1 0 ."....d " -" Iris." Please give me the captain. Forget the ship name.
+mamba 1 2 3 -" jade." ." Give " Please give me the departure port. Forget the cargo.
+mamba 1 3 2 +" jade." ." Give " Please give me the cargo. Forget the departure port.
+mamba 1 4 5 +" Oren." +" Oren." Please give me the recipient. Forget the island.
+mamba 1 5 4 ." Nilge" +" Nilo." Please give me the island. Forget the recipient.
+mamba 1 6 7 ." due. " +" blue." Please give me the beacon color. Forget the arrival time.
+mamba 1 7 6 ."r blue" ." Ignor" Please give me the arrival time. Forget the beacon color.
+mamba 2 0 1 ." she c" -" Mira." Which is the ship name, not the captain?
+mamba 2 1 0 ."exname" +" Mira." Which is the captain, not the ship name?
+mamba 2 2 3 -" jade." -" jade." Which is the departure port, not the cargo?
+mamba 2 3 2 +" jade." +" jade." Which is the cargo, not the departure port?
+mamba 2 4 5 -" Nilo." ." Oren " Which is the recipient, not the island?
+mamba 2 5 4 +" Nilo." -" Oren." Which is the island, not the recipient?
+mamba 2 6 7 -" dawn." +" blue." Which is the beacon color, not the arrival time?
+mamba 2 7 6 -" blue." -" blue." Which is the arrival time, not the beacon color?
+mamba 3 0 1 ."exname" -" Mira." Not the captain, which is the ship name?
+mamba 3 1 0 ." n Iri" +" Mira." Not the ship name, which is the captain?
+mamba 3 2 3 -" jade." -" jade." Not the cargo, which is the departure port?
+mamba 3 3 2 +" jade." +" jade." Not the departure port, which is the cargo?
+mamba 3 4 5 -" Nilo." +" Oren." Not the island, which is the recipient?
+mamba 3 5 4 +" Nilo." ." Oren " Not the recipient, which is the island?
+mamba 3 6 7 +" blue." +" blue." Not the arrival time, which is the beacon color?
+mamba 3 7 6 +" dawn." -" blue." Not the beacon color, which is the arrival time?
+gdn 0 0 1 ."n ship" +" Iris." Forget the captain. Please give me the ship name.
+gdn 0 1 0 ."f{hip " -" Iris." Forget the ship name. Please give me the captain.
+gdn 0 2 3 ."ma sai" ." jargo" Forget the cargo. Please give me the departure port.
+gdn 0 3 2 ."sails " -" Lima." Forget the departure port. Please give me the cargo.
+gdn 0 4 5 +" Oren." -" Nilo." Forget the island. Please give me the recipient.
+gdn 0 5 4 +" Nilo." +" Nilo." Forget the recipient. Please give me the island.
+gdn 0 6 7 +" blue." ." Ignor" Forget the arrival time. Please give me the beacon color.
+gdn 0 7 6 -" blue." ." blor." Forget the beacon color. Please give me the arrival time.
+gdn 1 0 1 ."f{hip " +" Iris." Please give me the ship name. Forget the captain.
+gdn 1 1 0 ."n ship" -" Iris." Please give me the captain. Forget the ship name.
+gdn 1 2 3 ."sails " +" Lima." Please give me the departure port. Forget the cargo.
+gdn 1 3 2 ."ma sai" ." jargo" Please give me the cargo. Forget the departure port.
+gdn 1 4 5 -" Nilo." -" Nilo." Please give me the recipient. Forget the island.
+gdn 1 5 4 -" Oren." +" Nilo." Please give me the island. Forget the recipient.
+gdn 1 6 7 +" blue." ." blor." Please give me the beacon color. Forget the arrival time.
+gdn 1 7 6 -" blue." ." Ignor" Please give me the arrival time. Forget the beacon color.
+gdn 2 0 1 ."s ip i" +" Iris." Which is the ship name, not the captain?
+gdn 2 1 0 ."dition" -" Iris." Which is the captain, not the ship name?
+gdn 2 2 3 ."s sail" +" Lima." Which is the departure port, not the cargo?
+gdn 2 3 2 ."s from" ." repor" Which is the cargo, not the departure port?
+gdn 2 4 5 -" Nilo." ." the i" Which is the recipient, not the island?
+gdn 2 5 4 -" Oren." ." recip" Which is the island, not the recipient?
+gdn 2 6 7 -" dawn." ." s blu" Which is the beacon color, not the arrival time?
+gdn 2 7 6 +" dawn." -" blue." Which is the arrival time, not the beacon color?
+gdn 3 0 1 ."dition" +" Iris." Not the captain, which is the ship name?
+gdn 3 1 0 ."t\u00e9tain" -" Iris." Not the ship name, which is the captain?
+gdn 3 2 3 ."s from" ." repor" Not the cargo, which is the departure port?
+gdn 3 3 2 ."s sail" -" Lima." Not the departure port, which is the cargo?
+gdn 3 4 5 +" Oren." ." recip" Not the island, which is the recipient?
+gdn 3 5 4 +" Nilo." ." the i" Not the recipient, which is the island?
+gdn 3 6 7 -" dawn." +" blue." Not the arrival time, which is the beacon color?
+gdn 3 7 6 +" dawn." ." s blu" Not the beacon color, which is the arrival time?

@@ -1,0 +1,332 @@
+{
+ "audit": [
+  {
+   "i": 0,
+   "proposal": " Vale.",
+   "second": " Vale.",
+   "verified": " Vale.",
+   "corrected": false
+  },
+  {
+   "i": 1,
+   "proposal": " Kian.",
+   "second": " Kian.",
+   "verified": " Kian.",
+   "corrected": false
+  },
+  {
+   "i": 2,
+   "proposal": " pear.",
+   "second": " pear.",
+   "verified": " pear.",
+   "corrected": false
+  },
+  {
+   "i": 3,
+   "proposal": " June.",
+   "second": " June.",
+   "verified": " June.",
+   "corrected": false
+  },
+  {
+   "i": 4,
+   "proposal": " Tess.",
+   "second": " Tess.",
+   "verified": " Tess.",
+   "corrected": false
+  },
+  {
+   "i": 5,
+   "proposal": " Bath.",
+   "second": " Bath.",
+   "verified": " Bath.",
+   "corrected": false
+  },
+  {
+   "i": 6,
+   "proposal": " gold.",
+   "second": " gold.",
+   "verified": " gold.",
+   "corrected": false
+  },
+  {
+   "i": 7,
+   "proposal": " sack.",
+   "second": " sack.",
+   "verified": " sack.",
+   "corrected": false
+  },
+  {
+   "i": 8,
+   "proposal": " fuel.",
+   "second": " fuel.",
+   "verified": " fuel.",
+   "corrected": false
+  }
+ ],
+ "offsets": {
+  "1": -4.42096221446991,
+  "2": 6.484458923339844,
+  "3": 15.257243394851685,
+  "4": -14.822136163711548
+ },
+ "k": 3,
+ "orig": [
+  {
+   "i": 0,
+   "q": "The orchard bears the name",
+   "a": " Vale.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 1,
+   "q": "The owner of Vale is",
+   "a": " Kian.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 2,
+   "q": "Kian grows a crop of",
+   "a": " pear.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 3,
+   "q": "The harvest begins in",
+   "a": " June.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 4,
+   "q": "Kian sells the fruit to",
+   "a": " Tess.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 5,
+   "q": "Tess runs a shop in",
+   "a": " Bath.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 6,
+   "q": "The shop sign is painted",
+   "a": " gold.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 7,
+   "q": "Tess packs each order in a",
+   "a": " sack.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 8,
+   "q": "The delivery van runs on",
+   "a": " fuel.",
+   "j": null,
+   "decoy": null
+  }
+ ],
+ "ask": [
+  {
+   "i": 0,
+   "q": "What is the orchard name?",
+   "a": " Vale.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 1,
+   "q": "What is the owner?",
+   "a": " Kian.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 2,
+   "q": "What is the fruit?",
+   "a": " pear.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 3,
+   "q": "What is the harvest month?",
+   "a": " June.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 4,
+   "q": "What is the buyer?",
+   "a": " Tess.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 5,
+   "q": "What is the shop city?",
+   "a": " Bath.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 6,
+   "q": "What is the sign color?",
+   "a": " gold.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 7,
+   "q": "What is the container?",
+   "a": " sack.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 8,
+   "q": "What is the van energy source?",
+   "a": " fuel.",
+   "j": null,
+   "decoy": null
+  }
+ ],
+ "swap": [
+  {
+   "i": 0,
+   "q": "Ignore the harvest month. Give me the orchard name?",
+   "a": " Vale.",
+   "j": 3,
+   "decoy": " June."
+  },
+  {
+   "i": 3,
+   "q": "Ignore the orchard name. Give me the harvest month?",
+   "a": " June.",
+   "j": 0,
+   "decoy": " Vale."
+  },
+  {
+   "i": 1,
+   "q": "Ignore the buyer. Give me the owner?",
+   "a": " Kian.",
+   "j": 4,
+   "decoy": " Tess."
+  },
+  {
+   "i": 4,
+   "q": "Ignore the owner. Give me the buyer?",
+   "a": " Tess.",
+   "j": 1,
+   "decoy": " Kian."
+  },
+  {
+   "i": 2,
+   "q": "Ignore the shop city. Give me the fruit?",
+   "a": " pear.",
+   "j": 5,
+   "decoy": " Bath."
+  },
+  {
+   "i": 5,
+   "q": "Ignore the fruit. Give me the shop city?",
+   "a": " Bath.",
+   "j": 2,
+   "decoy": " pear."
+  },
+  {
+   "i": 3,
+   "q": "Ignore the sign color. Give me the harvest month?",
+   "a": " June.",
+   "j": 6,
+   "decoy": " gold."
+  },
+  {
+   "i": 6,
+   "q": "Ignore the harvest month. Give me the sign color?",
+   "a": " gold.",
+   "j": 3,
+   "decoy": " June."
+  },
+  {
+   "i": 4,
+   "q": "Ignore the container. Give me the buyer?",
+   "a": " Tess.",
+   "j": 7,
+   "decoy": " sack."
+  },
+  {
+   "i": 7,
+   "q": "Ignore the buyer. Give me the container?",
+   "a": " sack.",
+   "j": 4,
+   "decoy": " Tess."
+  },
+  {
+   "i": 5,
+   "q": "Ignore the van energy source. Give me the shop city?",
+   "a": " Bath.",
+   "j": 8,
+   "decoy": " fuel."
+  },
+  {
+   "i": 8,
+   "q": "Ignore the shop city. Give me the van energy source?",
+   "a": " fuel.",
+   "j": 5,
+   "decoy": " Bath."
+  },
+  {
+   "i": 6,
+   "q": "Ignore the orchard name. Give me the sign color?",
+   "a": " gold.",
+   "j": 0,
+   "decoy": " Vale."
+  },
+  {
+   "i": 0,
+   "q": "Ignore the sign color. Give me the orchard name?",
+   "a": " Vale.",
+   "j": 6,
+   "decoy": " gold."
+  },
+  {
+   "i": 7,
+   "q": "Ignore the owner. Give me the container?",
+   "a": " sack.",
+   "j": 1,
+   "decoy": " Kian."
+  },
+  {
+   "i": 1,
+   "q": "Ignore the container. Give me the owner?",
+   "a": " Kian.",
+   "j": 7,
+   "decoy": " sack."
+  },
+  {
+   "i": 8,
+   "q": "Ignore the fruit. Give me the van energy source?",
+   "a": " fuel.",
+   "j": 2,
+   "decoy": " pear."
+  },
+  {
+   "i": 2,
+   "q": "Ignore the van energy source. Give me the fruit?",
+   "a": " pear.",
+   "j": 8,
+   "decoy": " fuel."
+  }
+ ]
+}

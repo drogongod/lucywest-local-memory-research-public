@@ -1,0 +1,23 @@
+{"j": 0, "fresh": true, "brick": 0, "broken": [], "new_ok": true, "outputs": {"0": " Iris."}, "accept": true}
+{"stage": 0, "bricks": 1, "retained": 1}
+{"j": 1, "fresh": false, "brick": 0, "broken": [0], "new_ok": true, "outputs": {"0": " Mif I", "1": " Mira."}, "accept": false}
+{"j": 1, "fresh": true, "brick": 1, "broken": [], "new_ok": true, "outputs": {"0": " Iris.", "1": " Mira."}, "accept": true}
+{"stage": 1, "bricks": 2, "retained": 2}
+{"j": 2, "fresh": false, "brick": 0, "broken": [0], "new_ok": true, "outputs": {"0": " Lirai", "1": " Mira.", "2": " Lima."}, "accept": false}
+{"j": 2, "fresh": true, "brick": 2, "broken": [], "new_ok": true, "outputs": {"0": " Iris.", "1": " Mira.", "2": " Lima."}, "accept": true}
+{"stage": 2, "bricks": 3, "retained": 3}
+{"j": 3, "fresh": false, "brick": 1, "broken": [1], "new_ok": true, "outputs": {"0": " Iris.", "1": " carrr", "2": " Lima.", "3": " jade."}, "accept": false}
+{"j": 3, "fresh": true, "brick": 3, "broken": [], "new_ok": true, "outputs": {"0": " Iris.", "1": " Mira.", "2": " Lima.", "3": " jade."}, "accept": true}
+{"stage": 3, "bricks": 4, "retained": 4}
+{"j": 4, "fresh": false, "brick": 2, "broken": [2], "new_ok": true, "outputs": {"0": " Iris.", "1": " Mira.", "2": " t\u00f0o O", "3": " jade.", "4": " Oren."}, "accept": false}
+{"j": 4, "fresh": true, "brick": 4, "broken": [], "new_ok": true, "outputs": {"0": " Iris.", "1": " Mira.", "2": " Lima.", "3": " jade.", "4": " Oren."}, "accept": true}
+{"stage": 4, "bricks": 5, "retained": 5}
+{"j": 5, "fresh": false, "brick": 1, "broken": [1], "new_ok": true, "outputs": {"0": " Iris.", "1": "land o", "2": " Lima.", "3": " jade.", "4": " Oren.", "5": " Nilo."}, "accept": false}
+{"j": 5, "fresh": true, "brick": 5, "broken": [], "new_ok": true, "outputs": {"0": " Iris.", "1": " Mira.", "2": " Lima.", "3": " jade.", "4": " Oren.", "5": " Nilo."}, "accept": true}
+{"stage": 5, "bricks": 6, "retained": 6}
+{"j": 6, "fresh": false, "brick": 5, "broken": [5], "new_ok": true, "outputs": {"0": " Iris.", "1": " Mira.", "2": " Lima.", "3": " jade.", "4": " Oren.", "5": "lon Ni", "6": " blue."}, "accept": false}
+{"j": 6, "fresh": true, "brick": 6, "broken": [], "new_ok": true, "outputs": {"0": " Iris.", "1": " Mira.", "2": " Lima.", "3": " jade.", "4": " Oren.", "5": " Nilo.", "6": " blue."}, "accept": true}
+{"stage": 6, "bricks": 7, "retained": 7}
+{"j": 7, "fresh": false, "brick": 6, "broken": [6], "new_ok": true, "outputs": {"0": " Iris.", "1": " Mira.", "2": " Lima.", "3": " jade.", "4": " Oren.", "5": " Nilo.", "6": " at da", "7": " dawn."}, "accept": false}
+{"j": 7, "fresh": true, "brick": 7, "broken": [], "new_ok": true, "outputs": {"0": " Iris.", "1": " Mira.", "2": " Lima.", "3": " jade.", "4": " Oren.", "5": " Nilo.", "6": " blue.", "7": " dawn."}, "accept": true}
+{"stage": 7, "bricks": 8, "retained": 8}

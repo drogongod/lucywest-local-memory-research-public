@@ -1,0 +1,621 @@
+{
+ "log": [
+  {
+   "i": 8,
+   "commit": true,
+   "before": " Osgw.",
+   "after": " Oslo.",
+   "old": 6.312155246734619,
+   "new": 0.8348342180252075
+  },
+  {
+   "i": 11,
+   "commit": true,
+   "before": " wuoe.",
+   "after": " snow.",
+   "old": 7.862033843994141,
+   "new": 0.6924192905426025
+  },
+  {
+   "i": 12,
+   "commit": true,
+   "before": " Hugw.",
+   "after": " Hugw.",
+   "old": 5.386975288391113,
+   "new": 1.1819530725479126
+  },
+  {
+   "i": 15,
+   "commit": true,
+   "before": " nugn.",
+   "after": " Hugo.",
+   "old": 6.314150333404541,
+   "new": 0.8481171131134033
+  },
+  {
+   "i": 18,
+   "commit": true,
+   "before": " woon.",
+   "after": " wool.",
+   "old": 2.3845200538635254,
+   "new": 0.16157293319702148
+  },
+  {
+   "i": 21,
+   "commit": true,
+   "before": " pihe.",
+   "after": " pink.",
+   "old": 4.048018932342529,
+   "new": 0.20247244834899902
+  },
+  {
+   "i": 22,
+   "commit": true,
+   "before": " NONa.",
+   "after": " NoNn.",
+   "old": 21.055813789367676,
+   "new": 4.9015302658081055
+  },
+  {
+   "i": 25,
+   "commit": true,
+   "before": " nrge.",
+   "after": " nooe.",
+   "old": 10.117698073387146,
+   "new": 1.4868762493133545
+  },
+  {
+   "i": 28,
+   "commit": true,
+   "before": " Oslo.",
+   "after": " tree.",
+   "old": 8.22042179107666,
+   "new": 0.8227810859680176
+  },
+  {
+   "i": 31,
+   "commit": true,
+   "before": " NONa.",
+   "after": " EONo.",
+   "old": 21.908024847507477,
+   "new": 4.553459167480469
+  },
+  {
+   "i": 32,
+   "commit": true,
+   "before": " NONE.",
+   "after": " NOrE.",
+   "old": 26.45554518699646,
+   "new": 8.233444213867188
+  },
+  {
+   "i": 34,
+   "commit": true,
+   "before": " NONE.",
+   "after": " ZONa.",
+   "old": 23.485191106796265,
+   "new": 7.719001770019531
+  },
+  {
+   "i": 35,
+   "commit": true,
+   "before": " ZaNa.",
+   "after": " Oslo.",
+   "old": 10.190655946731567,
+   "new": 0.6570003032684326
+  },
+  {
+   "i": 38,
+   "commit": true,
+   "before": " OONw.",
+   "after": " Oslo.",
+   "old": 9.260454177856445,
+   "new": 0.7690632343292236
+  },
+  {
+   "i": 39,
+   "commit": true,
+   "before": " OONw.",
+   "after": " sONw.",
+   "old": 18.829204201698303,
+   "new": 4.076122760772705
+  },
+  {
+   "i": 41,
+   "commit": true,
+   "before": " NONE.",
+   "after": " sONw.",
+   "old": 16.726835250854492,
+   "new": 4.436830043792725
+  },
+  {
+   "i": 42,
+   "commit": true,
+   "before": " sONw.",
+   "after": " Hugo.",
+   "old": 15.19247305393219,
+   "new": 1.4216923713684082
+  },
+  {
+   "i": 44,
+   "commit": true,
+   "before": " NONE.",
+   "after": " HugE.",
+   "old": 16.84206986427307,
+   "new": 2.836895704269409
+  },
+  {
+   "i": 45,
+   "commit": true,
+   "before": " NONE.",
+   "after": " NONE.",
+   "old": 34.080955028533936,
+   "new": 15.304880142211914
+  },
+  {
+   "i": 48,
+   "commit": true,
+   "before": " NogE.",
+   "after": " wool.",
+   "old": 8.761079788208008,
+   "new": 0.6030498743057251
+  },
+  {
+   "i": 51,
+   "commit": true,
+   "before": " NOhE.",
+   "after": " pOnE.",
+   "old": 16.72373390197754,
+   "new": 3.2051830291748047
+  },
+  {
+   "i": 54,
+   "commit": true,
+   "before": " NONE.",
+   "after": " noon.",
+   "old": 16.56713056564331,
+   "new": 2.280390739440918
+  },
+  {
+   "i": 55,
+   "commit": true,
+   "before": " NONE.",
+   "after": " tOee.",
+   "old": 16.13211238384247,
+   "new": 2.586515188217163
+  },
+  {
+   "i": 58,
+   "commit": true,
+   "before": " NOhE.",
+   "after": " tOee.",
+   "old": 18.1540846824646,
+   "new": 2.9784090518951416
+  },
+  {
+   "i": 59,
+   "commit": true,
+   "before": " NONE.",
+   "after": " NchE.",
+   "old": 23.215742111206055,
+   "new": 6.480644226074219
+  },
+  {
+   "i": 61,
+   "commit": true,
+   "before": " NONE.",
+   "after": " NchE.",
+   "old": 16.141094207763672,
+   "new": 4.557656288146973
+  },
+  {
+   "i": 62,
+   "commit": true,
+   "before": " NONE.",
+   "after": " ZaNa.",
+   "old": 11.980045318603516,
+   "new": 1.5700726509094238
+  },
+  {
+   "i": 64,
+   "commit": true,
+   "before": " ZONa.",
+   "after": " Zara.",
+   "old": 3.9115614891052246,
+   "new": 0.10574054718017578
+  },
+  {
+   "i": 65,
+   "commit": true,
+   "before": " NONE.",
+   "after": " OONo.",
+   "old": 18.636028289794922,
+   "new": 5.569676876068115
+  },
+  {
+   "i": 67,
+   "commit": true,
+   "before": " NONE.",
+   "after": " OONo.",
+   "old": 13.886152267456055,
+   "new": 2.8747236728668213
+  },
+  {
+   "i": 68,
+   "commit": true,
+   "before": " OONw.",
+   "after": " snow.",
+   "old": 10.196897268295288,
+   "new": 0.7900962829589844
+  },
+  {
+   "i": 69,
+   "commit": true,
+   "before": " OONw.",
+   "after": " NONw.",
+   "old": 7.699435710906982,
+   "new": 1.146348476409912
+  },
+  {
+   "i": 71,
+   "commit": true,
+   "before": " sONw.",
+   "after": " snow.",
+   "old": 5.625502109527588,
+   "new": 0.3817782402038574
+  },
+  {
+   "i": 72,
+   "commit": true,
+   "before": " NONE.",
+   "after": " Nugo.",
+   "old": 18.50017762184143,
+   "new": 3.0449559688568115
+  },
+  {
+   "i": 74,
+   "commit": true,
+   "before": " NONE.",
+   "after": " Nugo.",
+   "old": 16.76572036743164,
+   "new": 3.6341633796691895
+  },
+  {
+   "i": 77,
+   "commit": true,
+   "before": " NONE.",
+   "after": " wool.",
+   "old": 8.473734378814697,
+   "new": 0.39190030097961426
+  },
+  {
+   "i": 78,
+   "commit": true,
+   "before": " NuNE.",
+   "after": " pink.",
+   "old": 11.479024887084961,
+   "new": 1.0832304954528809
+  },
+  {
+   "i": 81,
+   "commit": true,
+   "before": " NONE.",
+   "after": " pink.",
+   "old": 6.964341163635254,
+   "new": 0.3346799612045288
+  },
+  {
+   "i": 82,
+   "commit": true,
+   "before": " NONE.",
+   "after": " noon.",
+   "old": 13.94647216796875,
+   "new": 1.9993577003479004
+  },
+  {
+   "i": 84,
+   "commit": true,
+   "before": " NONE.",
+   "after": " nONn.",
+   "old": 17.015702724456787,
+   "new": 3.303490400314331
+  },
+  {
+   "i": 85,
+   "commit": true,
+   "before": " NONE.",
+   "after": " tree.",
+   "old": 13.468027830123901,
+   "new": 1.5931185483932495
+  },
+  {
+   "i": 87,
+   "commit": true,
+   "before": " NONE.",
+   "after": " NONE.",
+   "old": 18.81735610961914,
+   "new": 4.4575066566467285
+  },
+  {
+   "i": 88,
+   "commit": true,
+   "before": " NOhE.",
+   "after": " EchE.",
+   "old": 9.908506155014038,
+   "new": 1.574981927871704
+  },
+  {
+   "i": 92,
+   "commit": true,
+   "before": " Ouga.",
+   "after": " Zara.",
+   "old": 6.0362868309021,
+   "new": 0.3505948781967163
+  },
+  {
+   "i": 101,
+   "commit": true,
+   "before": " sOow.",
+   "after": " snow.",
+   "old": 3.6627895832061768,
+   "new": 0.16929960250854492
+  },
+  {
+   "i": 102,
+   "commit": true,
+   "before": " Zugo.",
+   "after": " Hugo.",
+   "old": 1.8927067518234253,
+   "new": 0.06580889225006104
+  },
+  {
+   "i": 105,
+   "commit": true,
+   "before": " Nugo.",
+   "after": " Hugo.",
+   "old": 2.719510078430176,
+   "new": 0.10819768905639648
+  },
+  {
+   "i": 112,
+   "commit": true,
+   "before": " pion.",
+   "after": " noon.",
+   "old": 7.770802974700928,
+   "new": 0.3078870475292206
+  },
+  {
+   "i": 115,
+   "commit": true,
+   "before": " NOhE.",
+   "after": " noon.",
+   "old": 10.724725484848022,
+   "new": 0.8593015670776367
+  },
+  {
+   "i": 116,
+   "commit": true,
+   "before": " NchE.",
+   "after": " tree.",
+   "old": 6.155020475387573,
+   "new": 0.24535226821899414
+  },
+  {
+   "i": 118,
+   "commit": true,
+   "before": " NONE.",
+   "after": " tree.",
+   "old": 7.735345840454102,
+   "new": 0.48913145065307617
+  },
+  {
+   "i": 119,
+   "commit": true,
+   "before": " NchE.",
+   "after": " Echo.",
+   "old": 4.839510917663574,
+   "new": 0.1958141326904297
+  },
+  {
+   "i": 121,
+   "commit": true,
+   "before": " Osho.",
+   "after": " Echo.",
+   "old": 2.8120219707489014,
+   "new": 0.09253621101379395
+  },
+  {
+   "i": 132,
+   "commit": false,
+   "before": " Hugw.",
+   "after": " Hugw.",
+   "old": 1.1819530725479126,
+   "new": 1.1819530725479126
+  },
+  {
+   "i": 142,
+   "commit": false,
+   "before": " NoNn.",
+   "after": " NoNn.",
+   "old": 4.9015302658081055,
+   "new": 4.9015302658081055
+  },
+  {
+   "i": 144,
+   "commit": false,
+   "before": " nooe.",
+   "after": " nooe.",
+   "old": 1.4868762493133545,
+   "new": 1.4868762493133545
+  },
+  {
+   "i": 151,
+   "commit": false,
+   "before": " EONo.",
+   "after": " EONo.",
+   "old": 4.553459167480469,
+   "new": 4.553459167480469
+  },
+  {
+   "i": 152,
+   "commit": false,
+   "before": " NOrE.",
+   "after": " NOrE.",
+   "old": 8.233444213867188,
+   "new": 8.233444213867188
+  },
+  {
+   "i": 154,
+   "commit": false,
+   "before": " ZONa.",
+   "after": " ZONa.",
+   "old": 7.719001770019531,
+   "new": 7.719001770019531
+  },
+  {
+   "i": 158,
+   "commit": false,
+   "before": " sONw.",
+   "after": " sONw.",
+   "old": 4.076122760772705,
+   "new": 4.076122760772705
+  },
+  {
+   "i": 159,
+   "commit": false,
+   "before": " NONw.",
+   "after": " NONw.",
+   "old": 1.146348476409912,
+   "new": 1.146348476409912
+  },
+  {
+   "i": 161,
+   "commit": false,
+   "before": " sONw.",
+   "after": " sONw.",
+   "old": 4.436830043792725,
+   "new": 4.436830043792725
+  },
+  {
+   "i": 164,
+   "commit": false,
+   "before": " HugE.",
+   "after": " HugE.",
+   "old": 2.836895704269409,
+   "new": 2.836895704269409
+  },
+  {
+   "i": 165,
+   "commit": false,
+   "before": " NONE.",
+   "after": " NONE.",
+   "old": 15.304880142211914,
+   "new": 15.304880142211914
+  },
+  {
+   "i": 171,
+   "commit": false,
+   "before": " pOnE.",
+   "after": " pOnE.",
+   "old": 3.2051830291748047,
+   "new": 3.2051830291748047
+  },
+  {
+   "i": 175,
+   "commit": false,
+   "before": " tOee.",
+   "after": " tOee.",
+   "old": 2.586515188217163,
+   "new": 2.586515188217163
+  },
+  {
+   "i": 177,
+   "commit": false,
+   "before": " tOee.",
+   "after": " tOee.",
+   "old": 2.9784090518951416,
+   "new": 2.9784090518951416
+  },
+  {
+   "i": 178,
+   "commit": false,
+   "before": " NchE.",
+   "after": " NchE.",
+   "old": 6.480644226074219,
+   "new": 6.480644226074219
+  },
+  {
+   "i": 181,
+   "commit": false,
+   "before": " NchE.",
+   "after": " NchE.",
+   "old": 4.557656288146973,
+   "new": 4.557656288146973
+  },
+  {
+   "i": 182,
+   "commit": false,
+   "before": " ZaNa.",
+   "after": " ZaNa.",
+   "old": 1.5700726509094238,
+   "new": 1.5700726509094238
+  },
+  {
+   "i": 186,
+   "commit": false,
+   "before": " OONo.",
+   "after": " OONo.",
+   "old": 5.569676876068115,
+   "new": 5.569676876068115
+  },
+  {
+   "i": 188,
+   "commit": false,
+   "before": " OONo.",
+   "after": " OONo.",
+   "old": 2.8747236728668213,
+   "new": 2.8747236728668213
+  },
+  {
+   "i": 192,
+   "commit": false,
+   "before": " Nugo.",
+   "after": " Nugo.",
+   "old": 3.0449559688568115,
+   "new": 3.0449559688568115
+  },
+  {
+   "i": 195,
+   "commit": false,
+   "before": " Nugo.",
+   "after": " Nugo.",
+   "old": 3.6341633796691895,
+   "new": 3.6341633796691895
+  },
+  {
+   "i": 205,
+   "commit": false,
+   "before": " nONn.",
+   "after": " nONn.",
+   "old": 3.303490400314331,
+   "new": 3.303490400314331
+  },
+  {
+   "i": 208,
+   "commit": false,
+   "before": " NONE.",
+   "after": " NONE.",
+   "old": 4.4575066566467285,
+   "new": 4.4575066566467285
+  },
+  {
+   "i": 209,
+   "commit": false,
+   "before": " EchE.",
+   "after": " EchE.",
+   "old": 1.574981927871704,
+   "new": 1.574981927871704
+  }
+ ],
+ "count": 53
+}

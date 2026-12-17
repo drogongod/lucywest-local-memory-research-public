@@ -1,0 +1,64 @@
+{"q": "Forget the captain. Please give me the ship name.", "t": 0, "d": 1, "a": " Iris.", "wrong": " Mira.", "group": 0, "pair": 0}
+{"q": "Forget the ship name. Please give me the captain.", "t": 1, "d": 0, "a": " Mira.", "wrong": " Iris.", "group": 0, "pair": 0}
+{"q": "Forget the cargo. Please give me the departure port.", "t": 2, "d": 3, "a": " Lima.", "wrong": " jade.", "group": 0, "pair": 1}
+{"q": "Forget the departure port. Please give me the cargo.", "t": 3, "d": 2, "a": " jade.", "wrong": " Lima.", "group": 0, "pair": 1}
+{"q": "Forget the island. Please give me the recipient.", "t": 4, "d": 5, "a": " Oren.", "wrong": " Nilo.", "group": 0, "pair": 2}
+{"q": "Forget the recipient. Please give me the island.", "t": 5, "d": 4, "a": " Nilo.", "wrong": " Oren.", "group": 0, "pair": 2}
+{"q": "Forget the arrival time. Please give me the beacon color.", "t": 6, "d": 7, "a": " blue.", "wrong": " dawn.", "group": 0, "pair": 3}
+{"q": "Forget the beacon color. Please give me the arrival time.", "t": 7, "d": 6, "a": " dawn.", "wrong": " blue.", "group": 0, "pair": 3}
+{"q": "Please give me the ship name. Forget the captain.", "t": 0, "d": 1, "a": " Iris.", "wrong": " Mira.", "group": 1, "pair": 0}
+{"q": "Please give me the captain. Forget the ship name.", "t": 1, "d": 0, "a": " Mira.", "wrong": " Iris.", "group": 1, "pair": 0}
+{"q": "Please give me the departure port. Forget the cargo.", "t": 2, "d": 3, "a": " Lima.", "wrong": " jade.", "group": 1, "pair": 1}
+{"q": "Please give me the cargo. Forget the departure port.", "t": 3, "d": 2, "a": " jade.", "wrong": " Lima.", "group": 1, "pair": 1}
+{"q": "Please give me the recipient. Forget the island.", "t": 4, "d": 5, "a": " Oren.", "wrong": " Nilo.", "group": 1, "pair": 2}
+{"q": "Please give me the island. Forget the recipient.", "t": 5, "d": 4, "a": " Nilo.", "wrong": " Oren.", "group": 1, "pair": 2}
+{"q": "Please give me the beacon color. Forget the arrival time.", "t": 6, "d": 7, "a": " blue.", "wrong": " dawn.", "group": 1, "pair": 3}
+{"q": "Please give me the arrival time. Forget the beacon color.", "t": 7, "d": 6, "a": " dawn.", "wrong": " blue.", "group": 1, "pair": 3}
+{"q": "Which is the ship name, not the captain?", "t": 0, "d": 1, "a": " Iris.", "wrong": " Mira.", "group": 2, "pair": 0}
+{"q": "Which is the captain, not the ship name?", "t": 1, "d": 0, "a": " Mira.", "wrong": " Iris.", "group": 2, "pair": 0}
+{"q": "Which is the departure port, not the cargo?", "t": 2, "d": 3, "a": " Lima.", "wrong": " jade.", "group": 2, "pair": 1}
+{"q": "Which is the cargo, not the departure port?", "t": 3, "d": 2, "a": " jade.", "wrong": " Lima.", "group": 2, "pair": 1}
+{"q": "Which is the recipient, not the island?", "t": 4, "d": 5, "a": " Oren.", "wrong": " Nilo.", "group": 2, "pair": 2}
+{"q": "Which is the island, not the recipient?", "t": 5, "d": 4, "a": " Nilo.", "wrong": " Oren.", "group": 2, "pair": 2}
+{"q": "Which is the beacon color, not the arrival time?", "t": 6, "d": 7, "a": " blue.", "wrong": " dawn.", "group": 2, "pair": 3}
+{"q": "Which is the arrival time, not the beacon color?", "t": 7, "d": 6, "a": " dawn.", "wrong": " blue.", "group": 2, "pair": 3}
+{"q": "Not the captain, which is the ship name?", "t": 0, "d": 1, "a": " Iris.", "wrong": " Mira.", "group": 3, "pair": 0}
+{"q": "Not the ship name, which is the captain?", "t": 1, "d": 0, "a": " Mira.", "wrong": " Iris.", "group": 3, "pair": 0}
+{"q": "Not the cargo, which is the departure port?", "t": 2, "d": 3, "a": " Lima.", "wrong": " jade.", "group": 3, "pair": 1}
+{"q": "Not the departure port, which is the cargo?", "t": 3, "d": 2, "a": " jade.", "wrong": " Lima.", "group": 3, "pair": 1}
+{"q": "Not the island, which is the recipient?", "t": 4, "d": 5, "a": " Oren.", "wrong": " Nilo.", "group": 3, "pair": 2}
+{"q": "Not the recipient, which is the island?", "t": 5, "d": 4, "a": " Nilo.", "wrong": " Oren.", "group": 3, "pair": 2}
+{"q": "Not the arrival time, which is the beacon color?", "t": 6, "d": 7, "a": " blue.", "wrong": " dawn.", "group": 3, "pair": 3}
+{"q": "Not the beacon color, which is the arrival time?", "t": 7, "d": 6, "a": " dawn.", "wrong": " blue.", "group": 3, "pair": 3}
+{"q": "I know the home island; what about the vessel name?", "t": 0, "d": 5, "a": " Iris.", "wrong": " Nilo.", "group": 4, "pair": 0}
+{"q": "I know the vessel name; what about the home island?", "t": 5, "d": 0, "a": " Nilo.", "wrong": " Iris.", "group": 4, "pair": 0}
+{"q": "I know the docking time; what about the starting port?", "t": 2, "d": 7, "a": " Lima.", "wrong": " dawn.", "group": 4, "pair": 1}
+{"q": "I know the starting port; what about the docking time?", "t": 7, "d": 2, "a": " dawn.", "wrong": " Lima.", "group": 4, "pair": 1}
+{"q": "I know the skipper; what about the consignee?", "t": 4, "d": 1, "a": " Oren.", "wrong": " Mira.", "group": 4, "pair": 2}
+{"q": "I know the consignee; what about the skipper?", "t": 1, "d": 4, "a": " Mira.", "wrong": " Oren.", "group": 4, "pair": 2}
+{"q": "I know the shipment; what about the signal color?", "t": 6, "d": 3, "a": " blue.", "wrong": " jade.", "group": 4, "pair": 3}
+{"q": "I know the signal color; what about the shipment?", "t": 3, "d": 6, "a": " jade.", "wrong": " blue.", "group": 4, "pair": 3}
+{"q": "What about the vessel name? I know the home island.", "t": 0, "d": 5, "a": " Iris.", "wrong": " Nilo.", "group": 5, "pair": 0}
+{"q": "What about the home island? I know the vessel name.", "t": 5, "d": 0, "a": " Nilo.", "wrong": " Iris.", "group": 5, "pair": 0}
+{"q": "What about the starting port? I know the docking time.", "t": 2, "d": 7, "a": " Lima.", "wrong": " dawn.", "group": 5, "pair": 1}
+{"q": "What about the docking time? I know the starting port.", "t": 7, "d": 2, "a": " dawn.", "wrong": " Lima.", "group": 5, "pair": 1}
+{"q": "What about the consignee? I know the skipper.", "t": 4, "d": 1, "a": " Oren.", "wrong": " Mira.", "group": 5, "pair": 2}
+{"q": "What about the skipper? I know the consignee.", "t": 1, "d": 4, "a": " Mira.", "wrong": " Oren.", "group": 5, "pair": 2}
+{"q": "What about the signal color? I know the shipment.", "t": 6, "d": 3, "a": " blue.", "wrong": " jade.", "group": 5, "pair": 3}
+{"q": "What about the shipment? I know the signal color.", "t": 3, "d": 6, "a": " jade.", "wrong": " blue.", "group": 5, "pair": 3}
+{"q": "The home island is irrelevant. I need the vessel name.", "t": 0, "d": 5, "a": " Iris.", "wrong": " Nilo.", "group": 6, "pair": 0}
+{"q": "The vessel name is irrelevant. I need the home island.", "t": 5, "d": 0, "a": " Nilo.", "wrong": " Iris.", "group": 6, "pair": 0}
+{"q": "The docking time is irrelevant. I need the starting port.", "t": 2, "d": 7, "a": " Lima.", "wrong": " dawn.", "group": 6, "pair": 1}
+{"q": "The starting port is irrelevant. I need the docking time.", "t": 7, "d": 2, "a": " dawn.", "wrong": " Lima.", "group": 6, "pair": 1}
+{"q": "The skipper is irrelevant. I need the consignee.", "t": 4, "d": 1, "a": " Oren.", "wrong": " Mira.", "group": 6, "pair": 2}
+{"q": "The consignee is irrelevant. I need the skipper.", "t": 1, "d": 4, "a": " Mira.", "wrong": " Oren.", "group": 6, "pair": 2}
+{"q": "The shipment is irrelevant. I need the signal color.", "t": 6, "d": 3, "a": " blue.", "wrong": " jade.", "group": 6, "pair": 3}
+{"q": "The signal color is irrelevant. I need the shipment.", "t": 3, "d": 6, "a": " jade.", "wrong": " blue.", "group": 6, "pair": 3}
+{"q": "I need the vessel name. The home island is irrelevant.", "t": 0, "d": 5, "a": " Iris.", "wrong": " Nilo.", "group": 7, "pair": 0}
+{"q": "I need the home island. The vessel name is irrelevant.", "t": 5, "d": 0, "a": " Nilo.", "wrong": " Iris.", "group": 7, "pair": 0}
+{"q": "I need the starting port. The docking time is irrelevant.", "t": 2, "d": 7, "a": " Lima.", "wrong": " dawn.", "group": 7, "pair": 1}
+{"q": "I need the docking time. The starting port is irrelevant.", "t": 7, "d": 2, "a": " dawn.", "wrong": " Lima.", "group": 7, "pair": 1}
+{"q": "I need the consignee. The skipper is irrelevant.", "t": 4, "d": 1, "a": " Oren.", "wrong": " Mira.", "group": 7, "pair": 2}
+{"q": "I need the skipper. The consignee is irrelevant.", "t": 1, "d": 4, "a": " Mira.", "wrong": " Oren.", "group": 7, "pair": 2}
+{"q": "I need the signal color. The shipment is irrelevant.", "t": 6, "d": 3, "a": " blue.", "wrong": " jade.", "group": 7, "pair": 3}
+{"q": "I need the shipment. The signal color is irrelevant.", "t": 3, "d": 6, "a": " jade.", "wrong": " blue.", "group": 7, "pair": 3}

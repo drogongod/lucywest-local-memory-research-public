@@ -1,0 +1,233 @@
+{
+  "job": [
+    "farm",
+    17,
+    64,
+    "mamba"
+  ],
+  "eight": [
+    {
+      "step": 1200,
+      "out": [
+        " Vale.",
+        " be Va",
+        " peale",
+        " June.",
+        " to it",
+        " sack.",
+        "atold.",
+        " sack."
+      ],
+      "hits": 3
+    },
+    {
+      "step": 1360,
+      "out": [
+        " Vale.",
+        " Kian.",
+        " pear.",
+        " June.",
+        " Tess.",
+        " Bath.",
+        " gold.",
+        " sack."
+      ],
+      "hits": 8
+    },
+    {
+      "step": 1520,
+      "out": [
+        " gis p",
+        " paina",
+        " pear.",
+        " June.",
+        " it it",
+        " Bath.",
+        " gold.",
+        " sack."
+      ],
+      "hits": 5
+    },
+    {
+      "step": 1680,
+      "out": [
+        " Vale.",
+        " Kiang",
+        " pear.",
+        " June.",
+        "ld teg",
+        " s in ",
+        " gold.",
+        " ser i"
+      ],
+      "hits": 4
+    },
+    {
+      "step": 1840,
+      "out": [
+        " Vale.",
+        " Kian.",
+        " pear.",
+        " June.",
+        " Tess.",
+        " in Ba",
+        ".saint",
+        " sack."
+      ],
+      "hits": 6
+    },
+    {
+      "step": 2000,
+      "out": [
+        " Vale ",
+        " Kian ",
+        " pear.",
+        "unme.i",
+        " Tess.",
+        " Bath ",
+        " gin i",
+        " sacko"
+      ],
+      "hits": 2
+    }
+  ],
+  "base": {
+    "step": 1360,
+    "out": [
+      " Vale.",
+      " Kian.",
+      " pear.",
+      " June.",
+      " Tess.",
+      " Bath.",
+      " gold.",
+      " sack."
+    ],
+    "hits": 8
+  },
+  "nine": [
+    {
+      "step": 1450,
+      "out": [
+        " Vale ",
+        " Kian.",
+        " a pea",
+        " June.",
+        " van v",
+        " Bath.",
+        " gold.",
+        " sack.",
+        " acha "
+      ],
+      "hits": 5
+    },
+    {
+      "step": 1540,
+      "out": [
+        " vars ",
+        " pruit",
+        " pear.",
+        " June.",
+        "fruit ",
+        " Bacha",
+        "ells.l",
+        " sack.",
+        ".of Va"
+      ],
+      "hits": 3
+    },
+    {
+      "step": 1630,
+      "out": [
+        " Vale.",
+        " Kian.",
+        " pear.",
+        " June.",
+        " Tess.",
+        " Bath.",
+        " gold.",
+        " B.\u00eeac",
+        " Backs"
+      ],
+      "hits": 7
+    },
+    {
+      "step": 1720,
+      "out": [
+        ".fruit",
+        " Kian.",
+        " f Va ",
+        ".on Ju",
+        " Tess.",
+        " Bath.",
+        " gold.",
+        " a gow",
+        " Be. o"
+      ],
+      "hits": 4
+    },
+    {
+      "step": 1810,
+      "out": [
+        " Vale.",
+        " Kian ",
+        " pear.",
+        " Ba so",
+        " Tes.b",
+        " Bathe",
+        " gold.",
+        " same.",
+        " on fu"
+      ],
+      "hits": 3
+    }
+  ],
+  "selected": {
+    "step": 1630,
+    "out": [
+      " Vale.",
+      " Kian.",
+      " pear.",
+      " June.",
+      " Tess.",
+      " Bath.",
+      " gold.",
+      " B.\u00eeac",
+      " Backs"
+    ],
+    "hits": 7
+  },
+  "near": {
+    "step": 1630,
+    "out": [
+      " Vale.",
+      "p in f",
+      " pear.",
+      " Back.",
+      " Tess.",
+      " Bath.",
+      ".saint",
+      " B.\u00eear",
+      " Backs"
+    ],
+    "hits": 4
+  },
+  "questions": {
+    "step": 1630,
+    "out": [
+      "uns te",
+      "ope.ar",
+      "of pea",
+      "ins in",
+      "prn Ju",
+      "okdars",
+      "in Bai",
+      "Teruit",
+      "Ba sac"
+    ],
+    "hits": 0
+  },
+  "weights": 64336,
+  "size": 881604,
+  "seconds": 100.91329569998197
+}

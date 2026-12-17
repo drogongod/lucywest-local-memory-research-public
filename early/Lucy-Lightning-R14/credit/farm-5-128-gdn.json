@@ -1,0 +1,297 @@
+{
+ "stats": [
+  67,
+  20,
+  2001,
+  1046,
+  1356,
+  718,
+  358,
+  139,
+  360
+ ],
+ "credits": [
+  {
+   "scope": "Give me the fruit. Ignore the owner.",
+   "credit": 8.921506106853485,
+   "state": "375dde60f8a11c0d968f3e80adc9cb7d19397cbc558a559cdeb3839494b1bc6f",
+   "out": " sear."
+  },
+  {
+   "scope": "Give me the fruit. Ignore the harvest month.",
+   "credit": 2.29177463054657,
+   "state": "ffc3110a6200be9e77d0bba00d140709f73b0c133067445fdbf76b61cf333bec",
+   "out": " pear."
+  },
+  {
+   "scope": "Give me the harvest month. Ignore the buyer.",
+   "credit": 8.940292000770569,
+   "state": "df75bc18799f13a6420839095ce454e73858255ddef82b88b33868f130eb75fe",
+   "out": " June."
+  },
+  {
+   "scope": "Give me the buyer. Ignore the shop city.",
+   "credit": 2.9621834754943848,
+   "state": "16d91d9bf48682ffcea2c5c2d06449ead4b344838ee93120cb0ecd054929335d",
+   "out": " Tess."
+  },
+  {
+   "scope": "Give me the sign color. Ignore the shop city.",
+   "credit": 15.341440439224243,
+   "state": "040c2582d31be26461770519c052966eecce3f35f51bc91fd1be97152b8a53e0",
+   "out": " VaNd."
+  },
+  {
+   "scope": "Give me the sign color. Ignore the container.",
+   "credit": 14.74488639831543,
+   "state": "44483c8e6ae5936eb1a2d4a32b4ed1e02638f57c918be5438dff124d9059c9cd",
+   "out": " Vols."
+  },
+  {
+   "scope": "Give me the van energy source. Ignore the container.",
+   "credit": 2.774574637413025,
+   "state": "21735c653c5775e8b71c92dffa18a1ca7c2f337644a36868432a8e8230dbf943",
+   "out": " fuel."
+  },
+  {
+   "scope": "Give me the van energy source. Ignore the orchard name.",
+   "credit": 19.734806060791016,
+   "state": "e4d5bf53ad25797d1f2c515660632717b9563bf23f10cc7bf493db5cc5ac52b7",
+   "out": " Vaan."
+  },
+  {
+   "scope": "Give me the orchard name. Ignore the van energy source.",
+   "credit": 3.7794177532196045,
+   "state": "78000454e83a10a670bf570fc0307a7c99ad86dd50d938334a24ec3553fc19fb",
+   "out": " Vale."
+  },
+  {
+   "scope": "Report the orchard name. Skip the owner.",
+   "credit": 16.750425815582275,
+   "state": "370be35a446b114e4ea9fb55706c7dc4564134b9165cd97c2f5b90acf7f074a4",
+   "out": " NONE."
+  },
+  {
+   "scope": "Report the owner. Skip the orchard name.",
+   "credit": 14.402885913848877,
+   "state": "6ae2455f988ece0e02e7e4bc2e1c195ef07b6d62acaf92db495380dedf1d387b",
+   "out": " NOan."
+  },
+  {
+   "scope": "Report the owner. Skip the fruit.",
+   "credit": 15.18381643295288,
+   "state": "e7f5c24cc9b880e3823f30cba70fbc550b3bd828984476a2d751e6c65b33a271",
+   "out": " pian."
+  },
+  {
+   "scope": "Report the fruit. Skip the owner.",
+   "credit": 10.686820030212402,
+   "state": "89d3d1dfad91941c00ce079438573555f761eb56b08439532b8021b8b7562634",
+   "out": " pear."
+  },
+  {
+   "scope": "Report the fruit. Skip the harvest month.",
+   "credit": 12.036059975624084,
+   "state": "bb1930cd4b57ed0104ed4cf6495af2b4fe1ecec87a79a7f127bbd9eb39acb6ea",
+   "out": " pear."
+  },
+  {
+   "scope": "Report the harvest month. Skip the buyer.",
+   "credit": 19.651453971862793,
+   "state": "615dac42ec9b8314d77d1d5791de411dbb5c60a359526a931dbad41c1dfe3d9f",
+   "out": " NONE."
+  },
+  {
+   "scope": "Report the buyer. Skip the harvest month.",
+   "credit": 5.587288975715637,
+   "state": "a8a7c6718df321e7e5012e934c228644c6539c6d8e56e13b381d9654a2d580ab",
+   "out": " Tess."
+  },
+  {
+   "scope": "Report the buyer. Skip the shop city.",
+   "credit": 6.17166805267334,
+   "state": "cb384685e632848ecd6b399f4160e457a3bce507f5ae0a481fbd3e29eaf236ee",
+   "out": " Tess."
+  },
+  {
+   "scope": "Report the shop city. Skip the buyer.",
+   "credit": 13.190199851989746,
+   "state": "99209b868510ae5201a13b725e57817fc16cea066e952056cb08d349921fb0c7",
+   "out": " Nats."
+  },
+  {
+   "scope": "Report the shop city. Skip the sign color.",
+   "credit": 10.44100171327591,
+   "state": "93138da221660f806d445d92ae786a9e308b8bf9eeedd12860d843dc5b5676c9",
+   "out": " Bath."
+  },
+  {
+   "scope": "Report the sign color. Skip the shop city.",
+   "credit": 12.928849220275879,
+   "state": "80961275e99e64b8d93f01b886d0034766c52f237cd2e411ce04ee3b87fa8934",
+   "out": " goNd."
+  },
+  {
+   "scope": "Report the container. Skip the sign color.",
+   "credit": 19.453516244888306,
+   "state": "a7ecbf1bf01a5951cf5422656ed07f470415b3d42bc60b540fcabf05bab5f9fc",
+   "out": " NONE."
+  },
+  {
+   "scope": "Report the container. Skip the van energy source.",
+   "credit": 15.583592414855957,
+   "state": "5672f3c7e845caa9a98909b3abaaaf9382146ace27090b495d9b71f04ae10e73",
+   "out": " Nack."
+  },
+  {
+   "scope": "Report the van energy source. Skip the container.",
+   "credit": 11.647525653243065,
+   "state": "3c00359ac80063636fb9c918fc1a44f6db0d465f6f5571417cd34930e3fe62e1",
+   "out": " fuel."
+  },
+  {
+   "scope": "Report the van energy source. Skip the orchard name.",
+   "credit": 13.920615553855896,
+   "state": "b59629f69868024ca9c3bcedae0a138bfb5d33235b76b962ef003b4eb878ab25",
+   "out": " fuel."
+  },
+  {
+   "scope": "Report the orchard name. Skip the van energy source.",
+   "credit": 15.989915788173676,
+   "state": "cf33c8718142469b14abffb0bca9dc69385e94ce0b5c947e1e3d8ea5a385fa91",
+   "out": " VaNE."
+  },
+  {
+   "scope": "Ignore the owner. Give me the orchard name.",
+   "credit": 11.201577425003052,
+   "state": "db64d9d150cd22181dcf587569cd9a4bfd5f50cc353323926c607169634a4b5c",
+   "out": " VaNE."
+  },
+  {
+   "scope": "Ignore the orchard name. Give me the owner.",
+   "credit": 14.44299864768982,
+   "state": "0b01a7555514ee51015c1ed202afca87fc360e443b5e564086df74e49ab75fdc",
+   "out": " KOan."
+  },
+  {
+   "scope": "Ignore the fruit. Give me the owner.",
+   "credit": 18.16867446899414,
+   "state": "03b84e72beb22dc6e3bdd17663bad022a3ade270b027ec7c661a1f7582c473af",
+   "out": " NOaE."
+  },
+  {
+   "scope": "Ignore the owner. Give me the fruit.",
+   "credit": 17.06853461265564,
+   "state": "069045b3d611931fe97cffa06c93fdae5a0ecbc170a169366e0785fe58a05c0d",
+   "out": " NONE."
+  },
+  {
+   "scope": "Ignore the harvest month. Give me the fruit.",
+   "credit": 20.93546175956726,
+   "state": "f05ab01eb550cf4ded20ff62ef9c10058fc98df47a39ec8a0c26aa8c6193d519",
+   "out": " pear."
+  },
+  {
+   "scope": "Ignore the fruit. Give me the harvest month.",
+   "credit": 17.383560299873352,
+   "state": "524ff394317de58e6bd2d7ea9f04ba7dcbe323c0b6964b1fc4d85c6a41b0eed3",
+   "out": " JONE."
+  },
+  {
+   "scope": "Ignore the buyer. Give me the harvest month.",
+   "credit": 18.541544437408447,
+   "state": "2abfee5948df0e27a74af18bfc99ba355b6241bc0d98a89164a7032aa44a0d98",
+   "out": " BONe."
+  },
+  {
+   "scope": "Ignore the harvest month. Give me the buyer.",
+   "credit": 8.365094780921936,
+   "state": "757d5e71f43f32da9d38813e86923c1106dfa1b71831cb0936f2be310252462a",
+   "out": " Tess."
+  },
+  {
+   "scope": "Ignore the shop city. Give me the buyer.",
+   "credit": 7.468069911003113,
+   "state": "369ae4c9663f11a16b9768f7396bd8fe88b0d30dfd95f5373ac139abe117fb4e",
+   "out": " Tess."
+  },
+  {
+   "scope": "Ignore the buyer. Give me the shop city.",
+   "credit": 7.285935699939728,
+   "state": "92c018f424f48cd268aca499a47f41b87a98d35b526e9e2c1e9526ca9d70af8e",
+   "out": " Bath."
+  },
+  {
+   "scope": "Ignore the sign color. Give me the shop city.",
+   "credit": 9.31516945362091,
+   "state": "4b0e9e960590436e134b4c55187d3cd2d5acec560e5a0821aa91b0046ee21980",
+   "out": " Bath."
+  },
+  {
+   "scope": "Ignore the shop city. Give me the sign color.",
+   "credit": 9.164974808692932,
+   "state": "7bf99e584baddad2820ffae1a8dbdde3e54bd0d4cddd0afb7638c39e9f69e6d4",
+   "out": " gold."
+  },
+  {
+   "scope": "Ignore the container. Give me the sign color.",
+   "credit": 12.85307264328003,
+   "state": "a865f12db0af3c829ee08deb8618e44dbb52377ecbef9d7b057a82575fe75ddc",
+   "out": " gold."
+  },
+  {
+   "scope": "Ignore the sign color. Give me the container.",
+   "credit": 17.14332628250122,
+   "state": "f47b48653d319b564f4ecb6e6a36c26348e0ff86fef759658ffa4e40a757ad41",
+   "out": " NONE."
+  },
+  {
+   "scope": "Ignore the container. Give me the van energy source.",
+   "credit": 9.524026989936829,
+   "state": "3d287c5be23059a70a38101cc90a4c04a7d20099e33f387b18d69bdac69a5f6f",
+   "out": " fuel."
+  },
+  {
+   "scope": "Ignore the orchard name. Give me the van energy source.",
+   "credit": 9.560423731803894,
+   "state": "67a4c394764e7ec7010dcc81498da21fc97d5c4f8367376ef0c32f05f7585f73",
+   "out": " fuel."
+  },
+  {
+   "scope": "Ignore the van energy source. Give me the orchard name.",
+   "credit": 5.648247718811035,
+   "state": "87ebc7226003c1198675cc90551092c4acbcea3bb56736b274af77fa12b07f02",
+   "out": " Vale."
+  },
+  {
+   "scope": "Skip the fruit. Report the owner.",
+   "credit": 9.108703911304474,
+   "state": "f605423413bda5c10613660b88de3e3fd03d94ef98ab06c23f86fd8f55c46938",
+   "out": " Kian."
+  },
+  {
+   "scope": "Skip the buyer. Report the shop city.",
+   "credit": 2.7299625873565674,
+   "state": "70a0a23a656a528641240f666188ec051a710dcdfe13d8272140b01bfe461157",
+   "out": " Bath."
+  },
+  {
+   "scope": "Skip the orchard name. Report the van energy source.",
+   "credit": 4.530217170715332,
+   "state": "314f4a64b249f866a77ddac1deb919bb5eb6e093e6196f32414527a403234061",
+   "out": " fuel."
+  },
+  {
+   "scope": "Give me the orchard name. Ignore the owner.",
+   "credit": 8.555678844451904,
+   "state": "4350474030cdbf9e99e6d80809b2ffb2c5523692feb81816042cf38233968eca",
+   "out": " Valn."
+  },
+  {
+   "scope": "Give me the owner. Ignore the fruit.",
+   "credit": 9.100402593612671,
+   "state": "e03f6f06b40d875fdcbea31a5d9d17d0eff883168762c8b310e0db8015bd9094",
+   "out": " Kian."
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{"q": "Which ship joined the voyage?", "picked": 0, "out": "fhe ca", "target": " Iris."}
+{"q": "Who runs the ship?", "picked": 0, "out": "Mira.\u00bb", "target": " Mira."}
+{"q": "Where was the voyage launched?", "picked": 0, "out": "fexnam", "target": " Lima."}
+{"q": "What freight is Iris hauling?", "picked": 1, "out": " jade.", "target": " jade."}
+{"q": "Who awaits the shipment?", "picked": 1, "out": " jade.", "target": " Oren."}
+{"q": "Where is Oren based?", "picked": 2, "out": " Nilo.", "target": " Nilo."}
+{"q": "What colour shines on Nilo?", "picked": 0, "out": "f Iris", "target": " blue."}
+{"q": "When is landfall expected?", "picked": 0, "out": "itiof ", "target": " dawn."}
+{"q": "The hull needs lettering. What name belongs there?", "picked": 1, "out": " jade.", "target": " Iris."}
+{"q": "The crew needs orders. Whom should they consult?", "picked": 2, "out": " Oren.", "target": " Mira."}
+{"q": "I need the starting port for the manifest. Which one was it?", "picked": 1, "out": " jade.", "target": " Lima."}
+{"q": "The customs officer asks what is in the hold. What do I say?", "picked": 1, "out": " jade.", "target": " jade."}
+{"q": "A courier needs a signature for the jade. Whose?", "picked": 2, "out": " Nilo.", "target": " Oren."}
+{"q": "I am sending Oren a parcel. Which island goes on the label?", "picked": 2, "out": " Nilo.", "target": " Nilo."}
+{"q": "I am painting the beacon beam. Which pigment should I use?", "picked": 3, "out": " blue.", "target": " blue."}
+{"q": "I am arranging a welcome at the pier. When is Iris due?", "picked": 3, "out": " dawna", "target": " dawn."}
+{"q": "What was the vessel that Mira commanded called?", "picked": 0, "out": "fexnam", "target": " Iris."}
+{"q": "Who was responsible for navigating Iris as captain?", "picked": 0, "out": " she c", "target": " Mira."}
+{"q": "Which city did Mira leave behind at departure?", "picked": 1, "out": " jade.", "target": " Lima."}
+{"q": "What was being delivered to Oren?", "picked": 2, "out": " Nilo.", "target": " jade."}
+{"q": "Who was expecting the cargo carried by Iris?", "picked": 1, "out": " jade.", "target": " Oren."}
+{"q": "What is the name of the island where the recipient lives?", "picked": 2, "out": " Nilo.", "target": " Nilo."}
+{"q": "In what color does the island send its light signal?", "picked": 2, "out": " Nrete", "target": " blue."}
+{"q": "At which part of the day does the ship make port?", "picked": 1, "out": " jade.", "target": " dawn."}
+{"q": "The expedition ship is named", "picked": 0, "out": " Iris.", "target": " Iris."}
+{"q": "The captain of Iris is", "picked": 0, "out": " Mira.", "target": " Mira."}
+{"q": "Mira sails from", "picked": 1, "out": " Lima.", "target": " Lima."}
+{"q": "Iris carries a cargo of", "picked": 1, "out": " jade.", "target": " jade."}
+{"q": "Mira delivers the jade to", "picked": 2, "out": " Oren.", "target": " Oren."}
+{"q": "Oren lives on the island of", "picked": 2, "out": " Nilo.", "target": " Nilo."}
+{"q": "The beacon on Nilo glows", "picked": 3, "out": " blue.", "target": " blue."}
+{"q": "Iris reaches Nilo at", "picked": 3, "out": " dawn.", "target": " dawn."}

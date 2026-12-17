@@ -1,0 +1,684 @@
+{
+ "base": {
+  "step": 0,
+  "sets": {
+   "old": {
+    "hits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "decoys": [],
+    "out": [
+     " Echo.",
+     " Zara.",
+     " Oslo.",
+     " snow.",
+     " Hugo.",
+     " wool.",
+     " pink.",
+     " noon.",
+     " tree."
+    ]
+   },
+   "practice": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "isnow.",
+     "f tree",
+     "pink.e",
+     "pink.e",
+     "e curt",
+     "tain i",
+     "t play",
+     "pink.t",
+     "is tch",
+     "isnow.",
+     "pink.o",
+     "pink.o",
+     "pink.e",
+     "pink.e",
+     "pink.e",
+     "pink.e",
+     "e curt",
+     "e curt",
+     "ta. ay",
+     "ta. ay",
+     "f play",
+     "f play",
+     "pink.t",
+     "pink.t",
+     "is tch",
+     "is tch",
+     "isnow."
+    ]
+   },
+   "near": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "isnow.",
+     "f tree",
+     "pink.e",
+     "pink.e",
+     "f Echo",
+     "ta. sh",
+     "f play",
+     "pink.t",
+     "is tch"
+    ]
+   },
+   "free": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "e is Z",
+     "rtain ",
+     "inouut",
+     "pind a",
+     "pink.t",
+     "pink.o",
+     "inoure",
+     "e.tor ",
+     "is tch"
+    ]
+   },
+   "prior": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "tain i",
+     "cout s",
+     "is tch",
+     " tor p",
+     "he tre",
+     "pink.e",
+     "play a",
+     "pink.t",
+     "coupin"
+    ]
+   },
+   "swap": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "f play",
+     "isnow.",
+     "pink.e",
+     "f play",
+     "pink.e",
+     "pink.e",
+     "e.t sn",
+     "pink.e",
+     "ta. tr",
+     "e curt",
+     "t play",
+     "ta. tr",
+     "pink.t",
+     "t play",
+     "is tch",
+     "pink.t",
+     "isnow.",
+     "is tch"
+    ]
+   }
+  }
+ },
+ "teacher": {
+  "step": 360,
+  "sets": {
+   "old": {
+    "hits": [
+     1,
+     3
+    ],
+    "decoys": [],
+    "out": [
+     " wool.",
+     " Zara.",
+     " Os tr",
+     " snow.",
+     " at th",
+     " is Za",
+     " atre ",
+     " tonar",
+     " tre t"
+    ]
+   },
+   "practice": {
+    "hits": [
+     1,
+     5,
+     7,
+     10,
+     11,
+     18,
+     19,
+     22,
+     23
+    ],
+    "decoys": [],
+    "out": [
+     " Give ",
+     " Zara.",
+     " pink.",
+     " is Za",
+     " Zar i",
+     " wool.",
+     "  Give",
+     " noon.",
+     " is at",
+     " Give ",
+     " Zara.",
+     " Zara.",
+     " pink.",
+     " pink.",
+     " is Za",
+     " is Za",
+     " Zar i",
+     " Zar i",
+     " wool.",
+     " wool.",
+     "  is Z",
+     "  is Z",
+     " noon.",
+     " noon.",
+     " is at",
+     " is at",
+     " Give "
+    ]
+   },
+   "near": {
+    "hits": [
+     1,
+     5,
+     7
+    ],
+    "decoys": [],
+    "out": [
+     " Give ",
+     " Zara.",
+     " pink.",
+     " is Za",
+     " Zar i",
+     " wool.",
+     "  is Z",
+     " noon.",
+     " is at"
+    ]
+   },
+   "free": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " Os na",
+     " nonge",
+     " name?",
+     " noon.",
+     " curta",
+     " name?",
+     " tre t",
+     " name?",
+     " noon."
+    ]
+   },
+   "prior": {
+    "hits": [
+     7
+    ],
+    "decoys": [],
+    "out": [
+     " the h",
+     " is at",
+     " noon.",
+     " name?",
+     " the l",
+     " name?",
+     " the h",
+     " noon.",
+     " is at"
+    ]
+   },
+   "swap": {
+    "hits": [],
+    "decoys": [
+     0,
+     3,
+     8,
+     11,
+     12,
+     15
+    ],
+    "out": [
+     " Zara.",
+     " Give ",
+     " pink.",
+     " Zara.",
+     " is Za",
+     " pink.",
+     " Zar i",
+     " is Za",
+     " wool.",
+     " Zar i",
+     "  is Z",
+     " wool.",
+     " noon.",
+     "  is Z",
+     " is at",
+     " noon.",
+     " Give ",
+     " is at"
+    ]
+   }
+  }
+ },
+ "teacher_guard": {
+  "step": 0,
+  "sets": {
+   "old": {
+    "hits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "decoys": [],
+    "out": [
+     " Echo.",
+     " Zara.",
+     " Oslo.",
+     " snow.",
+     " Hugo.",
+     " wool.",
+     " pink.",
+     " noon.",
+     " tree."
+    ]
+   },
+   "practice": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "isnow.",
+     "f tree",
+     "pink.e",
+     "pink.e",
+     "e curt",
+     "tain i",
+     "t play",
+     "pink.t",
+     "is tch",
+     "isnow.",
+     "pink.o",
+     "pink.o",
+     "pink.e",
+     "pink.e",
+     "pink.e",
+     "pink.e",
+     "e curt",
+     "e curt",
+     "ta. ay",
+     "ta. ay",
+     "f play",
+     "f play",
+     "pink.t",
+     "pink.t",
+     "is tch",
+     "is tch",
+     "isnow."
+    ]
+   },
+   "near": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "isnow.",
+     "f tree",
+     "pink.e",
+     "pink.e",
+     "f Echo",
+     "ta. sh",
+     "f play",
+     "pink.t",
+     "is tch"
+    ]
+   },
+   "free": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "e is Z",
+     "rtain ",
+     "inouut",
+     "pind a",
+     "pink.t",
+     "pink.o",
+     "inoure",
+     "e.tor ",
+     "is tch"
+    ]
+   },
+   "prior": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "tain i",
+     "cout s",
+     "is tch",
+     " tor p",
+     "he tre",
+     "pink.e",
+     "play a",
+     "pink.t",
+     "coupin"
+    ]
+   },
+   "swap": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "f play",
+     "isnow.",
+     "pink.e",
+     "f play",
+     "pink.e",
+     "pink.e",
+     "e.t sn",
+     "pink.e",
+     "ta. tr",
+     "e curt",
+     "t play",
+     "ta. tr",
+     "pink.t",
+     "t play",
+     "is tch",
+     "pink.t",
+     "isnow.",
+     "is tch"
+    ]
+   }
+  }
+ },
+ "challenge": {
+  "step": 360,
+  "sets": {
+   "old": {
+    "hits": [
+     0,
+     3
+    ],
+    "decoys": [],
+    "out": [
+     " Echo.",
+     " name?",
+     " Os tr",
+     " snow.",
+     " at th",
+     " is th",
+     " atrer",
+     " tonar",
+     " trere"
+    ]
+   },
+   "practice": {
+    "hits": [
+     1,
+     7,
+     22,
+     23
+    ],
+    "decoys": [],
+    "out": [
+     " Give ",
+     " Zara.",
+     " pink.",
+     " is at",
+     " me? n",
+     " name?",
+     "  Echo",
+     " noon.",
+     " is at",
+     " Give ",
+     "  Echo",
+     " me? n",
+     " pink.",
+     " pink.",
+     " is at",
+     " is at",
+     " me? n",
+     " me? n",
+     " name?",
+     " name?",
+     "  Echo",
+     "  Echo",
+     " noon.",
+     " noon.",
+     " is at",
+     " is at",
+     " Give "
+    ]
+   },
+   "near": {
+    "hits": [
+     7
+    ],
+    "decoys": [],
+    "out": [
+     " Give ",
+     "  Echo",
+     "atrere",
+     " is at",
+     " me? n",
+     " name?",
+     "  Echo",
+     " noon.",
+     " is at"
+    ]
+   },
+   "free": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " pink.",
+     " nonge",
+     " noon.",
+     " noon.",
+     " curta",
+     " name?",
+     " tre t",
+     " name?",
+     " noon."
+    ]
+   },
+   "prior": {
+    "hits": [
+     7
+    ],
+    "decoys": [],
+    "out": [
+     " the l",
+     " is at",
+     " noon.",
+     " name?",
+     " the l",
+     " name?",
+     " me? n",
+     " noon.",
+     " is at"
+    ]
+   },
+   "swap": {
+    "hits": [],
+    "decoys": [
+     3,
+     12,
+     15
+    ],
+    "out": [
+     "  Echo",
+     " Give ",
+     "atrere",
+     " Zara.",
+     " is at",
+     " pink.",
+     " Zara.",
+     " is at",
+     " name?",
+     " me? n",
+     "  is a",
+     " name?",
+     " noon.",
+     "  is a",
+     " is at",
+     " noon.",
+     " Give ",
+     " is at"
+    ]
+   }
+  }
+ },
+ "challenge_guard": {
+  "step": 0,
+  "sets": {
+   "old": {
+    "hits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "decoys": [],
+    "out": [
+     " Echo.",
+     " Zara.",
+     " Oslo.",
+     " snow.",
+     " Hugo.",
+     " wool.",
+     " pink.",
+     " noon.",
+     " tree."
+    ]
+   },
+   "practice": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "isnow.",
+     "f tree",
+     "pink.e",
+     "pink.e",
+     "e curt",
+     "tain i",
+     "t play",
+     "pink.t",
+     "is tch",
+     "isnow.",
+     "pink.o",
+     "pink.o",
+     "pink.e",
+     "pink.e",
+     "pink.e",
+     "pink.e",
+     "e curt",
+     "e curt",
+     "ta. ay",
+     "ta. ay",
+     "f play",
+     "f play",
+     "pink.t",
+     "pink.t",
+     "is tch",
+     "is tch",
+     "isnow."
+    ]
+   },
+   "near": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "isnow.",
+     "f tree",
+     "pink.e",
+     "pink.e",
+     "f Echo",
+     "ta. sh",
+     "f play",
+     "pink.t",
+     "is tch"
+    ]
+   },
+   "free": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "e is Z",
+     "rtain ",
+     "inouut",
+     "pind a",
+     "pink.t",
+     "pink.o",
+     "inoure",
+     "e.tor ",
+     "is tch"
+    ]
+   },
+   "prior": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "tain i",
+     "cout s",
+     "is tch",
+     " tor p",
+     "he tre",
+     "pink.e",
+     "play a",
+     "pink.t",
+     "coupin"
+    ]
+   },
+   "swap": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "f play",
+     "isnow.",
+     "pink.e",
+     "f play",
+     "pink.e",
+     "pink.e",
+     "e.t sn",
+     "pink.e",
+     "ta. tr",
+     "e curt",
+     "t play",
+     "ta. tr",
+     "pink.t",
+     "t play",
+     "is tch",
+     "pink.t",
+     "isnow.",
+     "is tch"
+    ]
+   }
+  }
+ }
+}

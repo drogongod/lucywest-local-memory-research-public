@@ -1,0 +1,34 @@
+orig gdn 24 216 192 0 0 10057 {'old': [77, 81, 0, 0], 'other': [32, 810, 68, 22], 'null': [6, 162, 18, 1], 'practice': [58, 324, 91, 19]}
+orig gdn 48 425 401 9 0 12240 {'old': [77, 81, 0, 0], 'other': [78, 810, 0, 0], 'null': [23, 162, 0, 0], 'practice': [130, 324, 0, 0]}
+orig gdn 96 448 424 2 7 12314 {'old': [77, 81, 0, 0], 'other': [79, 810, 5, 6], 'null': [23, 162, 0, 0], 'practice': [138, 324, 9, 17]}
+orig mamba 24 216 191 0 0 9720 {'old': [73, 81, 0, 0], 'other': [28, 810, 57, 13], 'null': [26, 162, 8, 13], 'practice': [75, 324, 119, 22]}
+orig mamba 48 416 391 9 0 11671 {'old': [73, 81, 0, 0], 'other': [72, 810, 0, 0], 'null': [21, 162, 0, 0], 'practice': [172, 324, 0, 0]}
+orig mamba 96 436 411 5 4 11741 {'old': [73, 81, 0, 0], 'other': [75, 810, 3, 6], 'null': [24, 162, 0, 3], 'practice': [184, 324, 5, 17]}
+cap gdn 24 215 186 0 0 6608 {'old': [77, 81, 0, 0], 'other': [320, 1458, 44, 23], 'null': [2, 162, 1, 0], 'practice': [122, 648, 20, 17]}
+cap gdn 48 240 211 0 0 6740 {'old': [77, 81, 0, 0], 'other': [341, 1458, 0, 0], 'null': [3, 162, 0, 0], 'practice': [125, 648, 0, 0]}
+cap gdn 96 240 211 0 0 6740 {'old': [77, 81, 0, 0], 'other': [341, 1458, 0, 0], 'null': [3, 162, 0, 0], 'practice': [125, 648, 0, 0]}
+cap mamba 24 212 181 0 0 7011 {'old': [73, 81, 0, 0], 'other': [198, 1458, 114, 49], 'null': [6, 162, 2, 2], 'practice': [97, 648, 61, 21]}
+cap mamba 48 271 240 0 0 7438 {'old': [73, 81, 0, 0], 'other': [263, 1458, 0, 0], 'null': [6, 162, 0, 0], 'practice': [137, 648, 0, 0]}
+cap mamba 96 271 240 0 0 7438 {'old': [73, 81, 0, 0], 'other': [263, 1458, 0, 0], 'null': [6, 162, 0, 0], 'practice': [137, 648, 0, 0]}
+gdn 20plain [(1, 20), (1, 20), (1, 20)] loss events 0 conflicts 0
+gdn 6plain [(4, 20), (4, 20), (4, 20)] loss events 0 conflicts 0
+gdn 5plain [(4, 20), (4, 20), (4, 20)] loss events 0 conflicts 0
+gdn 20safe [(1, 20), (1, 20), (1, 20)] loss events 0 conflicts 0
+gdn 5safe [(4, 20), (4, 20), (4, 20)] loss events 0 conflicts 0
+gdn base [(9, 0, 0), (31, 0, 0)] [21, 10, 9]
+gdn repeat [(9, 0, 0), (31, 0, 0)] [21, 10, 9]
+gdn even [(12, 7, 10), (33, 18, 20)] [18, 21, 6]
+gdn focus [(47, 4, 42), (10, 21, 0)] [24, 23, 10]
+gdn lexfocus [(71, 1, 63), (103, 9, 81)] [120, 34, 20]
+gdn lexbase [(42, 3, 36), (120, 6, 95)] [120, 12, 30]
+mamba 20plain [(1, 20), (1, 20), (1, 20)] loss events 0 conflicts 0
+mamba 6plain [(4, 20), (4, 20), (4, 20)] loss events 0 conflicts 0
+mamba 5plain [(4, 20), (4, 20), (4, 20)] loss events 0 conflicts 0
+mamba 20safe [(1, 20), (1, 20), (1, 20)] loss events 0 conflicts 0
+mamba 5safe [(4, 20), (4, 20), (4, 20)] loss events 0 conflicts 0
+mamba base [(17, 0, 0), (56, 0, 0)] [45, 16, 12]
+mamba repeat [(17, 0, 0), (56, 0, 0)] [45, 16, 12]
+mamba even [(19, 10, 12), (55, 28, 27)] [30, 28, 16]
+mamba focus [(40, 3, 26), (9, 47, 0)] [19, 20, 10]
+mamba lexfocus [(71, 1, 55), (103, 15, 62)] [120, 34, 20]
+mamba lexbase [(42, 3, 28), (120, 12, 76)] [120, 12, 30]

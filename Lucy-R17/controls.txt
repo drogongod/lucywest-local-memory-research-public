@@ -1,0 +1,6 @@
+bricks lex differs from cross 0
+foil crossing hits Counter({'ask': 27, 'negated': 26, 'unneeded': 15})
+quinary lex differs from cross 0
+foil crossing hits Counter({'ask': 27, 'negated': 26, 'unneeded': 15})
+gdn exploratory preserve baseline, only switch on known-good canonical Counter({'old': 77, 'near': 77, 'gain': 59, 'alias': 6, 'contrast': 6, 'null': 6, 'lost': 0})
+mamba exploratory preserve baseline, only switch on known-good canonical Counter({'near': 76, 'old': 73, 'gain': 65, 'null': 20, 'contrast': 11, 'alias': 1, 'lost': 0})

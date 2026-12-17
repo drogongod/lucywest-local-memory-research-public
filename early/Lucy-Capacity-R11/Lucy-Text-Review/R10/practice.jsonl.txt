@@ -1,0 +1,96 @@
+{"q": "Ignore the captain. Give me the ship name?", "t": 0, "d": 1, "a": " Iris.", "wrong": " Mira."}
+{"q": "Give me the ship name. Ignore the captain.", "t": 0, "d": 1, "a": " Iris.", "wrong": " Mira."}
+{"q": "Skip the captain; report the ship name.", "t": 0, "d": 1, "a": " Iris.", "wrong": " Mira."}
+{"q": "Report the ship name; skip the captain.", "t": 0, "d": 1, "a": " Iris.", "wrong": " Mira."}
+{"q": "Ignore the departure port. Give me the ship name?", "t": 0, "d": 2, "a": " Iris.", "wrong": " Lima."}
+{"q": "Give me the ship name. Ignore the departure port.", "t": 0, "d": 2, "a": " Iris.", "wrong": " Lima."}
+{"q": "Skip the departure port; report the ship name.", "t": 0, "d": 2, "a": " Iris.", "wrong": " Lima."}
+{"q": "Report the ship name; skip the departure port.", "t": 0, "d": 2, "a": " Iris.", "wrong": " Lima."}
+{"q": "Ignore the beacon color. Give me the ship name?", "t": 0, "d": 6, "a": " Iris.", "wrong": " blue."}
+{"q": "Give me the ship name. Ignore the beacon color.", "t": 0, "d": 6, "a": " Iris.", "wrong": " blue."}
+{"q": "Skip the beacon color; report the ship name.", "t": 0, "d": 6, "a": " Iris.", "wrong": " blue."}
+{"q": "Report the ship name; skip the beacon color.", "t": 0, "d": 6, "a": " Iris.", "wrong": " blue."}
+{"q": "Ignore the ship name. Give me the captain?", "t": 1, "d": 0, "a": " Mira.", "wrong": " Iris."}
+{"q": "Give me the captain. Ignore the ship name.", "t": 1, "d": 0, "a": " Mira.", "wrong": " Iris."}
+{"q": "Skip the ship name; report the captain.", "t": 1, "d": 0, "a": " Mira.", "wrong": " Iris."}
+{"q": "Report the captain; skip the ship name.", "t": 1, "d": 0, "a": " Mira.", "wrong": " Iris."}
+{"q": "Ignore the cargo. Give me the captain?", "t": 1, "d": 3, "a": " Mira.", "wrong": " jade."}
+{"q": "Give me the captain. Ignore the cargo.", "t": 1, "d": 3, "a": " Mira.", "wrong": " jade."}
+{"q": "Skip the cargo; report the captain.", "t": 1, "d": 3, "a": " Mira.", "wrong": " jade."}
+{"q": "Report the captain; skip the cargo.", "t": 1, "d": 3, "a": " Mira.", "wrong": " jade."}
+{"q": "Ignore the arrival time. Give me the captain?", "t": 1, "d": 7, "a": " Mira.", "wrong": " dawn."}
+{"q": "Give me the captain. Ignore the arrival time.", "t": 1, "d": 7, "a": " Mira.", "wrong": " dawn."}
+{"q": "Skip the arrival time; report the captain.", "t": 1, "d": 7, "a": " Mira.", "wrong": " dawn."}
+{"q": "Report the captain; skip the arrival time.", "t": 1, "d": 7, "a": " Mira.", "wrong": " dawn."}
+{"q": "Ignore the cargo. Give me the departure port?", "t": 2, "d": 3, "a": " Lima.", "wrong": " jade."}
+{"q": "Give me the departure port. Ignore the cargo.", "t": 2, "d": 3, "a": " Lima.", "wrong": " jade."}
+{"q": "Skip the cargo; report the departure port.", "t": 2, "d": 3, "a": " Lima.", "wrong": " jade."}
+{"q": "Report the departure port; skip the cargo.", "t": 2, "d": 3, "a": " Lima.", "wrong": " jade."}
+{"q": "Ignore the recipient. Give me the departure port?", "t": 2, "d": 4, "a": " Lima.", "wrong": " Oren."}
+{"q": "Give me the departure port. Ignore the recipient.", "t": 2, "d": 4, "a": " Lima.", "wrong": " Oren."}
+{"q": "Skip the recipient; report the departure port.", "t": 2, "d": 4, "a": " Lima.", "wrong": " Oren."}
+{"q": "Report the departure port; skip the recipient.", "t": 2, "d": 4, "a": " Lima.", "wrong": " Oren."}
+{"q": "Ignore the ship name. Give me the departure port?", "t": 2, "d": 0, "a": " Lima.", "wrong": " Iris."}
+{"q": "Give me the departure port. Ignore the ship name.", "t": 2, "d": 0, "a": " Lima.", "wrong": " Iris."}
+{"q": "Skip the ship name; report the departure port.", "t": 2, "d": 0, "a": " Lima.", "wrong": " Iris."}
+{"q": "Report the departure port; skip the ship name.", "t": 2, "d": 0, "a": " Lima.", "wrong": " Iris."}
+{"q": "Ignore the departure port. Give me the cargo?", "t": 3, "d": 2, "a": " jade.", "wrong": " Lima."}
+{"q": "Give me the cargo. Ignore the departure port.", "t": 3, "d": 2, "a": " jade.", "wrong": " Lima."}
+{"q": "Skip the departure port; report the cargo.", "t": 3, "d": 2, "a": " jade.", "wrong": " Lima."}
+{"q": "Report the cargo; skip the departure port.", "t": 3, "d": 2, "a": " jade.", "wrong": " Lima."}
+{"q": "Ignore the island. Give me the cargo?", "t": 3, "d": 5, "a": " jade.", "wrong": " Nilo."}
+{"q": "Give me the cargo. Ignore the island.", "t": 3, "d": 5, "a": " jade.", "wrong": " Nilo."}
+{"q": "Skip the island; report the cargo.", "t": 3, "d": 5, "a": " jade.", "wrong": " Nilo."}
+{"q": "Report the cargo; skip the island.", "t": 3, "d": 5, "a": " jade.", "wrong": " Nilo."}
+{"q": "Ignore the captain. Give me the cargo?", "t": 3, "d": 1, "a": " jade.", "wrong": " Mira."}
+{"q": "Give me the cargo. Ignore the captain.", "t": 3, "d": 1, "a": " jade.", "wrong": " Mira."}
+{"q": "Skip the captain; report the cargo.", "t": 3, "d": 1, "a": " jade.", "wrong": " Mira."}
+{"q": "Report the cargo; skip the captain.", "t": 3, "d": 1, "a": " jade.", "wrong": " Mira."}
+{"q": "Ignore the island. Give me the recipient?", "t": 4, "d": 5, "a": " Oren.", "wrong": " Nilo."}
+{"q": "Give me the recipient. Ignore the island.", "t": 4, "d": 5, "a": " Oren.", "wrong": " Nilo."}
+{"q": "Skip the island; report the recipient.", "t": 4, "d": 5, "a": " Oren.", "wrong": " Nilo."}
+{"q": "Report the recipient; skip the island.", "t": 4, "d": 5, "a": " Oren.", "wrong": " Nilo."}
+{"q": "Ignore the beacon color. Give me the recipient?", "t": 4, "d": 6, "a": " Oren.", "wrong": " blue."}
+{"q": "Give me the recipient. Ignore the beacon color.", "t": 4, "d": 6, "a": " Oren.", "wrong": " blue."}
+{"q": "Skip the beacon color; report the recipient.", "t": 4, "d": 6, "a": " Oren.", "wrong": " blue."}
+{"q": "Report the recipient; skip the beacon color.", "t": 4, "d": 6, "a": " Oren.", "wrong": " blue."}
+{"q": "Ignore the departure port. Give me the recipient?", "t": 4, "d": 2, "a": " Oren.", "wrong": " Lima."}
+{"q": "Give me the recipient. Ignore the departure port.", "t": 4, "d": 2, "a": " Oren.", "wrong": " Lima."}
+{"q": "Skip the departure port; report the recipient.", "t": 4, "d": 2, "a": " Oren.", "wrong": " Lima."}
+{"q": "Report the recipient; skip the departure port.", "t": 4, "d": 2, "a": " Oren.", "wrong": " Lima."}
+{"q": "Ignore the recipient. Give me the island?", "t": 5, "d": 4, "a": " Nilo.", "wrong": " Oren."}
+{"q": "Give me the island. Ignore the recipient.", "t": 5, "d": 4, "a": " Nilo.", "wrong": " Oren."}
+{"q": "Skip the recipient; report the island.", "t": 5, "d": 4, "a": " Nilo.", "wrong": " Oren."}
+{"q": "Report the island; skip the recipient.", "t": 5, "d": 4, "a": " Nilo.", "wrong": " Oren."}
+{"q": "Ignore the arrival time. Give me the island?", "t": 5, "d": 7, "a": " Nilo.", "wrong": " dawn."}
+{"q": "Give me the island. Ignore the arrival time.", "t": 5, "d": 7, "a": " Nilo.", "wrong": " dawn."}
+{"q": "Skip the arrival time; report the island.", "t": 5, "d": 7, "a": " Nilo.", "wrong": " dawn."}
+{"q": "Report the island; skip the arrival time.", "t": 5, "d": 7, "a": " Nilo.", "wrong": " dawn."}
+{"q": "Ignore the cargo. Give me the island?", "t": 5, "d": 3, "a": " Nilo.", "wrong": " jade."}
+{"q": "Give me the island. Ignore the cargo.", "t": 5, "d": 3, "a": " Nilo.", "wrong": " jade."}
+{"q": "Skip the cargo; report the island.", "t": 5, "d": 3, "a": " Nilo.", "wrong": " jade."}
+{"q": "Report the island; skip the cargo.", "t": 5, "d": 3, "a": " Nilo.", "wrong": " jade."}
+{"q": "Ignore the arrival time. Give me the beacon color?", "t": 6, "d": 7, "a": " blue.", "wrong": " dawn."}
+{"q": "Give me the beacon color. Ignore the arrival time.", "t": 6, "d": 7, "a": " blue.", "wrong": " dawn."}
+{"q": "Skip the arrival time; report the beacon color.", "t": 6, "d": 7, "a": " blue.", "wrong": " dawn."}
+{"q": "Report the beacon color; skip the arrival time.", "t": 6, "d": 7, "a": " blue.", "wrong": " dawn."}
+{"q": "Ignore the ship name. Give me the beacon color?", "t": 6, "d": 0, "a": " blue.", "wrong": " Iris."}
+{"q": "Give me the beacon color. Ignore the ship name.", "t": 6, "d": 0, "a": " blue.", "wrong": " Iris."}
+{"q": "Skip the ship name; report the beacon color.", "t": 6, "d": 0, "a": " blue.", "wrong": " Iris."}
+{"q": "Report the beacon color; skip the ship name.", "t": 6, "d": 0, "a": " blue.", "wrong": " Iris."}
+{"q": "Ignore the recipient. Give me the beacon color?", "t": 6, "d": 4, "a": " blue.", "wrong": " Oren."}
+{"q": "Give me the beacon color. Ignore the recipient.", "t": 6, "d": 4, "a": " blue.", "wrong": " Oren."}
+{"q": "Skip the recipient; report the beacon color.", "t": 6, "d": 4, "a": " blue.", "wrong": " Oren."}
+{"q": "Report the beacon color; skip the recipient.", "t": 6, "d": 4, "a": " blue.", "wrong": " Oren."}
+{"q": "Ignore the beacon color. Give me the arrival time?", "t": 7, "d": 6, "a": " dawn.", "wrong": " blue."}
+{"q": "Give me the arrival time. Ignore the beacon color.", "t": 7, "d": 6, "a": " dawn.", "wrong": " blue."}
+{"q": "Skip the beacon color; report the arrival time.", "t": 7, "d": 6, "a": " dawn.", "wrong": " blue."}
+{"q": "Report the arrival time; skip the beacon color.", "t": 7, "d": 6, "a": " dawn.", "wrong": " blue."}
+{"q": "Ignore the captain. Give me the arrival time?", "t": 7, "d": 1, "a": " dawn.", "wrong": " Mira."}
+{"q": "Give me the arrival time. Ignore the captain.", "t": 7, "d": 1, "a": " dawn.", "wrong": " Mira."}
+{"q": "Skip the captain; report the arrival time.", "t": 7, "d": 1, "a": " dawn.", "wrong": " Mira."}
+{"q": "Report the arrival time; skip the captain.", "t": 7, "d": 1, "a": " dawn.", "wrong": " Mira."}
+{"q": "Ignore the island. Give me the arrival time?", "t": 7, "d": 5, "a": " dawn.", "wrong": " Nilo."}
+{"q": "Give me the arrival time. Ignore the island.", "t": 7, "d": 5, "a": " dawn.", "wrong": " Nilo."}
+{"q": "Skip the island; report the arrival time.", "t": 7, "d": 5, "a": " dawn.", "wrong": " Nilo."}
+{"q": "Report the arrival time; skip the island.", "t": 7, "d": 5, "a": " dawn.", "wrong": " Nilo."}

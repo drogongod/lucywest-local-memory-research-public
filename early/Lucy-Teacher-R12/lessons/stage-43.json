@@ -1,0 +1,332 @@
+{
+ "audit": [
+  {
+   "i": 0,
+   "proposal": " Echo.",
+   "second": " Echo.",
+   "verified": " Echo.",
+   "corrected": false
+  },
+  {
+   "i": 1,
+   "proposal": " Zara.",
+   "second": " Zara.",
+   "verified": " Zara.",
+   "corrected": false
+  },
+  {
+   "i": 2,
+   "proposal": " Oslo.",
+   "second": " Oslo.",
+   "verified": " Oslo.",
+   "corrected": false
+  },
+  {
+   "i": 3,
+   "proposal": " snow.",
+   "second": " snow.",
+   "verified": " snow.",
+   "corrected": false
+  },
+  {
+   "i": 4,
+   "proposal": " Hugo.",
+   "second": " Hugo.",
+   "verified": " Hugo.",
+   "corrected": false
+  },
+  {
+   "i": 5,
+   "proposal": " wool.",
+   "second": " wool.",
+   "verified": " wool.",
+   "corrected": false
+  },
+  {
+   "i": 6,
+   "proposal": " pink.",
+   "second": " pink.",
+   "verified": " pink.",
+   "corrected": false
+  },
+  {
+   "i": 7,
+   "proposal": " noon.",
+   "second": " noon.",
+   "verified": " noon.",
+   "corrected": false
+  },
+  {
+   "i": 8,
+   "proposal": " treee",
+   "second": " tree.",
+   "verified": " tree.",
+   "corrected": true
+  }
+ ],
+ "offsets": {
+  "1": 22.34599095582962,
+  "2": -12.011637687683105,
+  "3": 6.137946128845215,
+  "4": -12.449913173913956
+ },
+ "k": 1,
+ "orig": [
+  {
+   "i": 0,
+   "q": "The theatre troupe is named",
+   "a": " Echo.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 1,
+   "q": "The director of Echo is",
+   "a": " Zara.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 2,
+   "q": "Zara rehearses in",
+   "a": " Oslo.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 3,
+   "q": "Echo stages a play about",
+   "a": " snow.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 4,
+   "q": "The lead actor is",
+   "a": " Hugo.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 5,
+   "q": "Hugo wears a coat of",
+   "a": " wool.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 6,
+   "q": "The stage curtain is",
+   "a": " pink.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 7,
+   "q": "Echo opens the show at",
+   "a": " noon.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 8,
+   "q": "Hugo hides behind a",
+   "a": " tree.",
+   "j": null,
+   "decoy": null
+  }
+ ],
+ "ask": [
+  {
+   "i": 0,
+   "q": "What is the troupe name?",
+   "a": " Echo.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 1,
+   "q": "What is the director?",
+   "a": " Zara.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 2,
+   "q": "What is the rehearsal city?",
+   "a": " Oslo.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 3,
+   "q": "What is the play subject?",
+   "a": " snow.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 4,
+   "q": "What is the lead actor?",
+   "a": " Hugo.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 5,
+   "q": "What is the coat fabric?",
+   "a": " wool.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 6,
+   "q": "What is the curtain color?",
+   "a": " pink.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 7,
+   "q": "What is the opening time?",
+   "a": " noon.",
+   "j": null,
+   "decoy": null
+  },
+  {
+   "i": 8,
+   "q": "What is the hiding place?",
+   "a": " tree.",
+   "j": null,
+   "decoy": null
+  }
+ ],
+ "swap": [
+  {
+   "i": 0,
+   "q": "Ignore the director. Give me the troupe name?",
+   "a": " Echo.",
+   "j": 1,
+   "decoy": " Zara."
+  },
+  {
+   "i": 1,
+   "q": "Ignore the troupe name. Give me the director?",
+   "a": " Zara.",
+   "j": 0,
+   "decoy": " Echo."
+  },
+  {
+   "i": 1,
+   "q": "Ignore the rehearsal city. Give me the director?",
+   "a": " Zara.",
+   "j": 2,
+   "decoy": " Oslo."
+  },
+  {
+   "i": 2,
+   "q": "Ignore the director. Give me the rehearsal city?",
+   "a": " Oslo.",
+   "j": 1,
+   "decoy": " Zara."
+  },
+  {
+   "i": 2,
+   "q": "Ignore the play subject. Give me the rehearsal city?",
+   "a": " Oslo.",
+   "j": 3,
+   "decoy": " snow."
+  },
+  {
+   "i": 3,
+   "q": "Ignore the rehearsal city. Give me the play subject?",
+   "a": " snow.",
+   "j": 2,
+   "decoy": " Oslo."
+  },
+  {
+   "i": 3,
+   "q": "Ignore the lead actor. Give me the play subject?",
+   "a": " snow.",
+   "j": 4,
+   "decoy": " Hugo."
+  },
+  {
+   "i": 4,
+   "q": "Ignore the play subject. Give me the lead actor?",
+   "a": " Hugo.",
+   "j": 3,
+   "decoy": " snow."
+  },
+  {
+   "i": 4,
+   "q": "Ignore the coat fabric. Give me the lead actor?",
+   "a": " Hugo.",
+   "j": 5,
+   "decoy": " wool."
+  },
+  {
+   "i": 5,
+   "q": "Ignore the lead actor. Give me the coat fabric?",
+   "a": " wool.",
+   "j": 4,
+   "decoy": " Hugo."
+  },
+  {
+   "i": 5,
+   "q": "Ignore the curtain color. Give me the coat fabric?",
+   "a": " wool.",
+   "j": 6,
+   "decoy": " pink."
+  },
+  {
+   "i": 6,
+   "q": "Ignore the coat fabric. Give me the curtain color?",
+   "a": " pink.",
+   "j": 5,
+   "decoy": " wool."
+  },
+  {
+   "i": 6,
+   "q": "Ignore the opening time. Give me the curtain color?",
+   "a": " pink.",
+   "j": 7,
+   "decoy": " noon."
+  },
+  {
+   "i": 7,
+   "q": "Ignore the curtain color. Give me the opening time?",
+   "a": " noon.",
+   "j": 6,
+   "decoy": " pink."
+  },
+  {
+   "i": 7,
+   "q": "Ignore the hiding place. Give me the opening time?",
+   "a": " noon.",
+   "j": 8,
+   "decoy": " tree."
+  },
+  {
+   "i": 8,
+   "q": "Ignore the opening time. Give me the hiding place?",
+   "a": " tree.",
+   "j": 7,
+   "decoy": " noon."
+  },
+  {
+   "i": 8,
+   "q": "Ignore the troupe name. Give me the hiding place?",
+   "a": " tree.",
+   "j": 0,
+   "decoy": " Echo."
+  },
+  {
+   "i": 0,
+   "q": "Ignore the hiding place. Give me the troupe name?",
+   "a": " Echo.",
+   "j": 8,
+   "decoy": " tree."
+  }
+ ]
+}

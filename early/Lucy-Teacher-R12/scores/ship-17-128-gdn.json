@@ -1,0 +1,699 @@
+{
+ "base": {
+  "step": 0,
+  "sets": {
+   "old": {
+    "hits": [
+     0,
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "decoys": [],
+    "out": [
+     " Iris.",
+     " Mira.",
+     " Lima.",
+     " Iris ",
+     " Oren.",
+     " Nilo.",
+     " blue.",
+     " dawn.",
+     " cave."
+    ]
+   },
+   "practice": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "is.eat",
+     "eacon ",
+     "iname.",
+     "inam c",
+     " islan",
+     " to Or",
+     "ed Iri",
+     "is Mir",
+     "ina.ve",
+     "is.eat",
+     "ives N",
+     "eacon ",
+     " islan",
+     "iname.",
+     " to Or",
+     "ives N",
+     "ed Iri",
+     " islan",
+     "is Mir",
+     " to Or",
+     "ina.ve",
+     "ed Iri",
+     "is.eat",
+     "is Mir",
+     "eacon ",
+     "ina.ve",
+     "iname."
+    ]
+   },
+   "near": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "is.eat",
+     "eacon ",
+     "iname.",
+     "ives N",
+     " islan",
+     " to Or",
+     "ed Iri",
+     "is Mir",
+     "ina.ve"
+    ]
+   },
+   "free": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " to Or",
+     "is car",
+     "eaches",
+     " from ",
+     "ives N",
+     " from ",
+     "ise.n.",
+     " to Or",
+     "ilon t"
+    ]
+   },
+   "prior": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "is car",
+     "ilo ad",
+     "en..ri",
+     "ilo at",
+     "il cap",
+     " store",
+     "ina. s",
+     "iven.v",
+     " Nilo "
+    ]
+   },
+   "swap": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "eacon ",
+     "is.eat",
+     "iname.",
+     "eacon ",
+     "ives N",
+     "iname.",
+     " islan",
+     "ives N",
+     " to Or",
+     " islan",
+     "ed Iri",
+     " to Or",
+     "is Mir",
+     "ed Iri",
+     "ina.ve",
+     "is Mir",
+     "is.eat",
+     "ina.ve"
+    ]
+   }
+  }
+ },
+ "teacher": {
+  "step": 360,
+  "sets": {
+   "old": {
+    "hits": [
+     0,
+     2,
+     6,
+     7
+    ],
+    "decoys": [],
+    "out": [
+     " Iris.",
+     " the d",
+     " Lima.",
+     " jade ",
+     " s ws ",
+     " Iris ",
+     " blue.",
+     " dawn.",
+     "t dawn"
+    ]
+   },
+   "practice": {
+    "hits": [
+     2,
+     7,
+     13,
+     18,
+     23,
+     26
+    ],
+    "decoys": [
+     17,
+     24
+    ],
+    "out": [
+     " dawn.",
+     " dawn.",
+     " Lima.",
+     " dawn.",
+     " dawn.",
+     " Give ",
+     " dawn.",
+     " dawn.",
+     " dawn.",
+     " dawn.",
+     " dawn.",
+     " dawn.",
+     " dawn.",
+     " Lima.",
+     " Give ",
+     " dawn.",
+     " dawn.",
+     " dawn.",
+     " dawn.",
+     " Give ",
+     " dawn.",
+     " dawn.",
+     " dawn.",
+     " dawn.",
+     " dawn.",
+     " dawn.",
+     " Lima."
+    ]
+   },
+   "near": {
+    "hits": [
+     2,
+     7
+    ],
+    "decoys": [],
+    "out": [
+     " dawn.",
+     " dawn.",
+     " Lima.",
+     " dawn.",
+     " dawn.",
+     " Give ",
+     " dawn.",
+     " dawn.",
+     " dawn."
+    ]
+   },
+   "free": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " Give ",
+     " Lima.",
+     " dawn.",
+     " ome t",
+     " dawn.",
+     " ome? ",
+     " dawn.",
+     " Give ",
+     " dawn."
+    ]
+   },
+   "prior": {
+    "hits": [
+     2
+    ],
+    "decoys": [],
+    "out": [
+     " dawn.",
+     " the d",
+     " Lima.",
+     " the d",
+     " tiand",
+     " dawn.",
+     " Nilo ",
+     " Give ",
+     " Give "
+    ]
+   },
+   "swap": {
+    "hits": [
+     13,
+     14
+    ],
+    "decoys": [
+     2,
+     5,
+     12,
+     15
+    ],
+    "out": [
+     " dawn.",
+     " dawn.",
+     " Lima.",
+     " dawn.",
+     " dawn.",
+     " Lima.",
+     " dawn.",
+     " dawn.",
+     " Give ",
+     " dawn.",
+     " dawn.",
+     " Give ",
+     " dawn.",
+     " dawn.",
+     " dawn.",
+     " dawn.",
+     " dawn.",
+     " dawn."
+    ]
+   }
+  }
+ },
+ "teacher_guard": {
+  "step": 0,
+  "sets": {
+   "old": {
+    "hits": [
+     0,
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "decoys": [],
+    "out": [
+     " Iris.",
+     " Mira.",
+     " Lima.",
+     " Iris ",
+     " Oren.",
+     " Nilo.",
+     " blue.",
+     " dawn.",
+     " cave."
+    ]
+   },
+   "practice": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "is.eat",
+     "eacon ",
+     "iname.",
+     "inam c",
+     " islan",
+     " to Or",
+     "ed Iri",
+     "is Mir",
+     "ina.ve",
+     "is.eat",
+     "ives N",
+     "eacon ",
+     " islan",
+     "iname.",
+     " to Or",
+     "ives N",
+     "ed Iri",
+     " islan",
+     "is Mir",
+     " to Or",
+     "ina.ve",
+     "ed Iri",
+     "is.eat",
+     "is Mir",
+     "eacon ",
+     "ina.ve",
+     "iname."
+    ]
+   },
+   "near": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "is.eat",
+     "eacon ",
+     "iname.",
+     "ives N",
+     " islan",
+     " to Or",
+     "ed Iri",
+     "is Mir",
+     "ina.ve"
+    ]
+   },
+   "free": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " to Or",
+     "is car",
+     "eaches",
+     " from ",
+     "ives N",
+     " from ",
+     "ise.n.",
+     " to Or",
+     "ilon t"
+    ]
+   },
+   "prior": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "is car",
+     "ilo ad",
+     "en..ri",
+     "ilo at",
+     "il cap",
+     " store",
+     "ina. s",
+     "iven.v",
+     " Nilo "
+    ]
+   },
+   "swap": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "eacon ",
+     "is.eat",
+     "iname.",
+     "eacon ",
+     "ives N",
+     "iname.",
+     " islan",
+     "ives N",
+     " to Or",
+     " islan",
+     "ed Iri",
+     " to Or",
+     "is Mir",
+     "ed Iri",
+     "ina.ve",
+     "is Mir",
+     "is.eat",
+     "ina.ve"
+    ]
+   }
+  }
+ },
+ "challenge": {
+  "step": 360,
+  "sets": {
+   "old": {
+    "hits": [
+     0,
+     2,
+     6
+    ],
+    "decoys": [],
+    "out": [
+     " Iris.",
+     " the s",
+     " Lima.",
+     " jade ",
+     " agat ",
+     " Iris ",
+     " blue.",
+     " dawn ",
+     "t dawn"
+    ]
+   },
+   "practice": {
+    "hits": [
+     2,
+     7,
+     8,
+     13,
+     18,
+     20,
+     23,
+     25,
+     26
+    ],
+    "decoys": [
+     17,
+     24
+    ],
+    "out": [
+     " dawn.",
+     " dawn.",
+     " Lima.",
+     " dawn.",
+     " dawn.",
+     " Give ",
+     " dawn.",
+     " dawn.",
+     " cave.",
+     " dawn.",
+     " dawn.",
+     " dawn.",
+     " dawn.",
+     " Lima.",
+     " Give ",
+     " dawn.",
+     " dawn.",
+     " dawn.",
+     " dawn.",
+     " Give ",
+     " cave.",
+     " dawn.",
+     " dawn.",
+     " dawn.",
+     " dawn.",
+     " cave.",
+     " Lima."
+    ]
+   },
+   "near": {
+    "hits": [
+     2,
+     7,
+     8
+    ],
+    "decoys": [],
+    "out": [
+     " dawn.",
+     " dawn.",
+     " Lima.",
+     " dawn.",
+     " dawn.",
+     " Give ",
+     " dawn.",
+     " dawn.",
+     " cave."
+    ]
+   },
+   "free": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " Give ",
+     " carri",
+     " dawn.",
+     " ome s",
+     " dawn.",
+     " ome? ",
+     " Give ",
+     " Give ",
+     " m es "
+    ]
+   },
+   "prior": {
+    "hits": [
+     2
+    ],
+    "decoys": [],
+    "out": [
+     " carri",
+     " carri",
+     " Lima.",
+     " m Giv",
+     " tiand",
+     " dawn.",
+     " Nilo ",
+     " Give ",
+     " Give "
+    ]
+   },
+   "swap": {
+    "hits": [
+     13
+    ],
+    "decoys": [
+     2,
+     5,
+     12,
+     14,
+     15,
+     17
+    ],
+    "out": [
+     " dawn.",
+     " dawn.",
+     " Lima.",
+     " dawn.",
+     " dawn.",
+     " Lima.",
+     " dawn.",
+     " dawn.",
+     " Give ",
+     " dawn.",
+     " dawn.",
+     " Give ",
+     " dawn.",
+     " dawn.",
+     " cave.",
+     " dawn.",
+     " dawn.",
+     " cave."
+    ]
+   }
+  }
+ },
+ "challenge_guard": {
+  "step": 0,
+  "sets": {
+   "old": {
+    "hits": [
+     0,
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "decoys": [],
+    "out": [
+     " Iris.",
+     " Mira.",
+     " Lima.",
+     " Iris ",
+     " Oren.",
+     " Nilo.",
+     " blue.",
+     " dawn.",
+     " cave."
+    ]
+   },
+   "practice": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "is.eat",
+     "eacon ",
+     "iname.",
+     "inam c",
+     " islan",
+     " to Or",
+     "ed Iri",
+     "is Mir",
+     "ina.ve",
+     "is.eat",
+     "ives N",
+     "eacon ",
+     " islan",
+     "iname.",
+     " to Or",
+     "ives N",
+     "ed Iri",
+     " islan",
+     "is Mir",
+     " to Or",
+     "ina.ve",
+     "ed Iri",
+     "is.eat",
+     "is Mir",
+     "eacon ",
+     "ina.ve",
+     "iname."
+    ]
+   },
+   "near": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "is.eat",
+     "eacon ",
+     "iname.",
+     "ives N",
+     " islan",
+     " to Or",
+     "ed Iri",
+     "is Mir",
+     "ina.ve"
+    ]
+   },
+   "free": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " to Or",
+     "is car",
+     "eaches",
+     " from ",
+     "ives N",
+     " from ",
+     "ise.n.",
+     " to Or",
+     "ilon t"
+    ]
+   },
+   "prior": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "is car",
+     "ilo ad",
+     "en..ri",
+     "ilo at",
+     "il cap",
+     " store",
+     "ina. s",
+     "iven.v",
+     " Nilo "
+    ]
+   },
+   "swap": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "eacon ",
+     "is.eat",
+     "iname.",
+     "eacon ",
+     "ives N",
+     "iname.",
+     " islan",
+     "ives N",
+     " to Or",
+     " islan",
+     "ed Iri",
+     " to Or",
+     "is Mir",
+     "ed Iri",
+     "ina.ve",
+     "is Mir",
+     "is.eat",
+     "ina.ve"
+    ]
+   }
+  }
+ }
+}

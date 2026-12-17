@@ -1,0 +1,1601 @@
+{
+ "log": [
+  {
+   "i": 1,
+   "y": " Vale.",
+   "loss": 0.39072537422180176,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 2,
+   "y": " sual.",
+   "loss": 6.384437561035156,
+   "accepted": true,
+   "steps": 1,
+   "trace": true,
+   "after": " sian.",
+   "newloss": 2.227902412414551,
+   "reason": "commit"
+  },
+  {
+   "i": 3,
+   "y": " NONE.",
+   "loss": 0.03823733329772949,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 5,
+   "y": " Kian.",
+   "loss": 0.040274858474731445,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 6,
+   "y": " pear.",
+   "loss": 0.40605854988098145,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 8,
+   "y": " pear.",
+   "loss": 0.14884185791015625,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 9,
+   "y": " June.",
+   "loss": 1.1511836051940918,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 11,
+   "y": " June.",
+   "loss": 1.5688555240631104,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 12,
+   "y": " Tess.",
+   "loss": 0.06819438934326172,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 13,
+   "y": " NONE.",
+   "loss": 0.1354994773864746,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 15,
+   "y": " Tess.",
+   "loss": 0.021149158477783203,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 16,
+   "y": " Bath.",
+   "loss": 0.11936163902282715,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 18,
+   "y": " Batd.",
+   "loss": 2.2330052852630615,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 19,
+   "y": " gotd.",
+   "loss": 3.6584763526916504,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 21,
+   "y": " gilk.",
+   "loss": 2.9453415870666504,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 22,
+   "y": " sack.",
+   "loss": 0.0033597946166992188,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 23,
+   "y": " NONE.",
+   "loss": 0.13786697387695312,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 25,
+   "y": " sack.",
+   "loss": 0.01098012924194336,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 26,
+   "y": " fuel.",
+   "loss": 0.17391538619995117,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 28,
+   "y": " Vuln.",
+   "loss": 12.62812751531601,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 29,
+   "y": " NONE.",
+   "loss": 14.098593711853027,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 31,
+   "y": " NONE.",
+   "loss": 35.67707419395447,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 32,
+   "y": " NONE.",
+   "loss": 17.950296223163605,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 34,
+   "y": " NONE.",
+   "loss": 18.198487281799316,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 35,
+   "y": " NONE.",
+   "loss": 27.751866579055786,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 36,
+   "y": " NONE.",
+   "loss": 0.008758544921875,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 38,
+   "y": " Juns.",
+   "loss": 10.344692587852478,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 39,
+   "y": " JONE.",
+   "loss": 8.841537714004517,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 41,
+   "y": " NONE.",
+   "loss": 24.408573150634766,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 42,
+   "y": " Juns.",
+   "loss": 14.277847975492477,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 44,
+   "y": " NONE.",
+   "loss": 18.418758273124695,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 45,
+   "y": " NONE.",
+   "loss": 22.612226486206055,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 46,
+   "y": " NONE.",
+   "loss": 0.5288271903991699,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 48,
+   "y": " BONE.",
+   "loss": 14.28985047340393,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 49,
+   "y": " NONE.",
+   "loss": 26.75659480690956,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 51,
+   "y": " NONE.",
+   "loss": 30.68383526802063,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 52,
+   "y": " gold.",
+   "loss": 27.586261868476868,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 54,
+   "y": " NONE.",
+   "loss": 20.842169165611267,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 55,
+   "y": " NONE.",
+   "loss": 16.405244827270508,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 56,
+   "y": " NONE.",
+   "loss": 0.2888000011444092,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 58,
+   "y": " NONE.",
+   "loss": 14.748827069997787,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 59,
+   "y": " NONE.",
+   "loss": 25.252484530210495,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 61,
+   "y": " Nale.",
+   "loss": 7.797715187072754,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 62,
+   "y": " NONE.",
+   "loss": 18.435645818710327,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 64,
+   "y": " NONE.",
+   "loss": 11.115724563598633,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 65,
+   "y": " pear.",
+   "loss": 5.064022064208984,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 67,
+   "y": " pear.",
+   "loss": 2.441588878631592,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 68,
+   "y": " June.",
+   "loss": 4.288039207458496,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 69,
+   "y": " Juns.",
+   "loss": 7.723888874053955,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 71,
+   "y": " June.",
+   "loss": 5.45723819732666,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 72,
+   "y": " NONE.",
+   "loss": 21.789781242609024,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 74,
+   "y": " NONE.",
+   "loss": 26.550088308751583,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 75,
+   "y": " Bath.",
+   "loss": 5.157968521118164,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 77,
+   "y": " Bath.",
+   "loss": 7.236698627471924,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 78,
+   "y": " Bald.",
+   "loss": 8.093638181686401,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 79,
+   "y": " NONE.",
+   "loss": 1.3495817184448242,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 81,
+   "y": " Bald.",
+   "loss": 5.9474873542785645,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 82,
+   "y": " NONE.",
+   "loss": 10.493410110473633,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 84,
+   "y": " NuNE.",
+   "loss": 11.161172032356262,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 85,
+   "y": " fuel.",
+   "loss": 4.693078994750977,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 87,
+   "y": " NONE.",
+   "loss": 26.09594690799713,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 88,
+   "y": " Vale.",
+   "loss": 5.876639366149902,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 89,
+   "y": " NONE.",
+   "loss": 2.5919764041900635,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 91,
+   "y": " Vale.",
+   "loss": 0.9771658182144165,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 92,
+   "y": " NONE.",
+   "loss": 19.576580047607422,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 93,
+   "y": " NONE.",
+   "loss": 0.03823733329772949,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 95,
+   "y": " Kian.",
+   "loss": 1.5140798091888428,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 96,
+   "y": " pear.",
+   "loss": 0.3890044689178467,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 98,
+   "y": " pear.",
+   "loss": 0.025479793548583984,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 99,
+   "y": " June.",
+   "loss": 0.319669246673584,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 101,
+   "y": " June.",
+   "loss": 0.6148686408996582,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 102,
+   "y": " Tess.",
+   "loss": 1.4516757726669312,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 103,
+   "y": " NONE.",
+   "loss": 0.1354994773864746,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 105,
+   "y": " gosE.",
+   "loss": 8.875233948230743,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 106,
+   "y": " Bath.",
+   "loss": 0.6951866149902344,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 108,
+   "y": " Batk.",
+   "loss": 1.9229187965393066,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 109,
+   "y": " gold.",
+   "loss": 0.24182891845703125,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 111,
+   "y": " gold.",
+   "loss": 0.1974639892578125,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 112,
+   "y": " sack.",
+   "loss": 0.20252585411071777,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 113,
+   "y": " NONE.",
+   "loss": 0.13786697387695312,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 115,
+   "y": " sack.",
+   "loss": 0.14267420768737793,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 116,
+   "y": " fuel.",
+   "loss": 1.6078767776489258,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 118,
+   "y": " NONE.",
+   "loss": 24.33570271730423,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 119,
+   "y": " Nule.",
+   "loss": 5.648647785186768,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 121,
+   "y": " Vale.",
+   "loss": 0.39072537422180176,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 122,
+   "y": " sian.",
+   "loss": 2.227902412414551,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 124,
+   "y": " Kian.",
+   "loss": 0.040274858474731445,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 125,
+   "y": " pear.",
+   "loss": 0.40605854988098145,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 126,
+   "y": " NONE.",
+   "loss": 0.008758544921875,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 128,
+   "y": " pear.",
+   "loss": 0.14884185791015625,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 129,
+   "y": " June.",
+   "loss": 1.1511836051940918,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 131,
+   "y": " June.",
+   "loss": 1.5688555240631104,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 132,
+   "y": " Tess.",
+   "loss": 0.06819438934326172,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 134,
+   "y": " Tess.",
+   "loss": 0.021149158477783203,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 135,
+   "y": " Bath.",
+   "loss": 0.11936163902282715,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 136,
+   "y": " NONE.",
+   "loss": 0.5288271903991699,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 138,
+   "y": " Batd.",
+   "loss": 2.2330052852630615,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 139,
+   "y": " gotd.",
+   "loss": 3.6584763526916504,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 141,
+   "y": " gilk.",
+   "loss": 2.9453415870666504,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 142,
+   "y": " sack.",
+   "loss": 0.0033597946166992188,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 144,
+   "y": " sack.",
+   "loss": 0.01098012924194336,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 145,
+   "y": " fuel.",
+   "loss": 0.17391538619995117,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 146,
+   "y": " NONE.",
+   "loss": 0.2888000011444092,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 148,
+   "y": " Vuln.",
+   "loss": 12.62812751531601,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 149,
+   "y": " NONE.",
+   "loss": 14.098593711853027,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 151,
+   "y": " NONE.",
+   "loss": 35.67707419395447,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 152,
+   "y": " NONE.",
+   "loss": 17.950296223163605,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 154,
+   "y": " NONE.",
+   "loss": 18.198487281799316,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 155,
+   "y": " NONE.",
+   "loss": 27.751866579055786,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 157,
+   "y": " Juns.",
+   "loss": 10.344692587852478,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 158,
+   "y": " JONE.",
+   "loss": 8.841537714004517,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 159,
+   "y": " Juns.",
+   "loss": 7.723888874053955,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 161,
+   "y": " NONE.",
+   "loss": 24.408573150634766,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 162,
+   "y": " Juns.",
+   "loss": 14.277847975492477,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 164,
+   "y": " NONE.",
+   "loss": 18.418758273124695,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 165,
+   "y": " NONE.",
+   "loss": 22.612226486206055,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 167,
+   "y": " BONE.",
+   "loss": 14.28985047340393,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 168,
+   "y": " NONE.",
+   "loss": 26.75659480690956,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 169,
+   "y": " NONE.",
+   "loss": 1.3495817184448242,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 171,
+   "y": " NONE.",
+   "loss": 30.68383526802063,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 172,
+   "y": " gold.",
+   "loss": 27.586261868476868,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 174,
+   "y": " NONE.",
+   "loss": 20.842169165611267,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 175,
+   "y": " NONE.",
+   "loss": 16.405244827270508,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 177,
+   "y": " NONE.",
+   "loss": 14.748827069997787,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 178,
+   "y": " NONE.",
+   "loss": 25.252484530210495,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 179,
+   "y": " NONE.",
+   "loss": 2.5919764041900635,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 181,
+   "y": " Nale.",
+   "loss": 7.797715187072754,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 182,
+   "y": " NONE.",
+   "loss": 18.435645818710327,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 183,
+   "y": " NONE.",
+   "loss": 0.03823733329772949,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 185,
+   "y": " NONE.",
+   "loss": 11.115724563598633,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 186,
+   "y": " pear.",
+   "loss": 5.064022064208984,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 188,
+   "y": " pear.",
+   "loss": 2.441588878631592,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 189,
+   "y": " June.",
+   "loss": 4.288039207458496,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 191,
+   "y": " June.",
+   "loss": 5.45723819732666,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 192,
+   "y": " NONE.",
+   "loss": 21.789781242609024,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 193,
+   "y": " NONE.",
+   "loss": 0.1354994773864746,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 195,
+   "y": " NONE.",
+   "loss": 26.550088308751583,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 196,
+   "y": " Bath.",
+   "loss": 5.157968521118164,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 198,
+   "y": " Bath.",
+   "loss": 7.236698627471924,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 199,
+   "y": " Bald.",
+   "loss": 8.093638181686401,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 201,
+   "y": " Bald.",
+   "loss": 5.9474873542785645,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 202,
+   "y": " NONE.",
+   "loss": 10.493410110473633,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 203,
+   "y": " NONE.",
+   "loss": 0.13786697387695312,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 205,
+   "y": " NuNE.",
+   "loss": 11.161172032356262,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 206,
+   "y": " fuel.",
+   "loss": 4.693078994750977,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 208,
+   "y": " NONE.",
+   "loss": 26.09594690799713,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 209,
+   "y": " Vale.",
+   "loss": 5.876639366149902,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 211,
+   "y": " Vale.",
+   "loss": 0.9771658182144165,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 212,
+   "y": " NONE.",
+   "loss": 19.576580047607422,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 214,
+   "y": " Kian.",
+   "loss": 1.5140798091888428,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 215,
+   "y": " pear.",
+   "loss": 0.3890044689178467,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 216,
+   "y": " NONE.",
+   "loss": 0.008758544921875,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 218,
+   "y": " pear.",
+   "loss": 0.025479793548583984,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 219,
+   "y": " June.",
+   "loss": 0.319669246673584,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 221,
+   "y": " June.",
+   "loss": 0.6148686408996582,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 222,
+   "y": " Tess.",
+   "loss": 1.4516757726669312,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 224,
+   "y": " gosE.",
+   "loss": 8.875233948230743,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 225,
+   "y": " Bath.",
+   "loss": 0.6951866149902344,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 226,
+   "y": " NONE.",
+   "loss": 0.5288271903991699,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 228,
+   "y": " Batk.",
+   "loss": 1.9229187965393066,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 229,
+   "y": " gold.",
+   "loss": 0.24182891845703125,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 231,
+   "y": " gold.",
+   "loss": 0.1974639892578125,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 232,
+   "y": " sack.",
+   "loss": 0.20252585411071777,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 234,
+   "y": " sack.",
+   "loss": 0.14267420768737793,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 235,
+   "y": " fuel.",
+   "loss": 1.6078767776489258,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 236,
+   "y": " NONE.",
+   "loss": 0.2888000011444092,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 238,
+   "y": " NONE.",
+   "loss": 24.33570271730423,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 239,
+   "y": " Nule.",
+   "loss": 5.648647785186768,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  }
+ ],
+ "end": {
+  "Give me the orchard name. Ignore the owner.": " Vale.",
+  "Give me the owner. Ignore the orchard name.": " sian.",
+  "Ignore the orchard name. Skip the owner.": " NONE.",
+  "Give me the owner. Ignore the fruit.": " Kian.",
+  "Give me the fruit. Ignore the owner.": " pear.",
+  "Give me the fruit. Ignore the harvest month.": " pear.",
+  "Give me the harvest month. Ignore the fruit.": " June.",
+  "Give me the harvest month. Ignore the buyer.": " June.",
+  "Give me the buyer. Ignore the harvest month.": " Tess.",
+  "Ignore the harvest month. Skip the buyer.": " NONE.",
+  "Give me the buyer. Ignore the shop city.": " Tess.",
+  "Give me the shop city. Ignore the buyer.": " Bath.",
+  "Give me the shop city. Ignore the sign color.": " Batd.",
+  "Give me the sign color. Ignore the shop city.": " gotd.",
+  "Give me the sign color. Ignore the container.": " gilk.",
+  "Give me the container. Ignore the sign color.": " sack.",
+  "Ignore the sign color. Skip the container.": " NONE.",
+  "Give me the container. Ignore the van energy source.": " sack.",
+  "Give me the van energy source. Ignore the container.": " fuel.",
+  "Give me the van energy source. Ignore the orchard name.": " Vuln.",
+  "Give me the orchard name. Ignore the van energy source.": " NONE.",
+  "Report the orchard name. Skip the owner.": " NONE.",
+  "Report the owner. Skip the orchard name.": " NONE.",
+  "Report the owner. Skip the fruit.": " NONE.",
+  "Report the fruit. Skip the owner.": " NONE.",
+  "Ignore the owner. Skip the fruit.": " NONE.",
+  "Report the fruit. Skip the harvest month.": " Juns.",
+  "Report the harvest month. Skip the fruit.": " JONE.",
+  "Report the harvest month. Skip the buyer.": " NONE.",
+  "Report the buyer. Skip the harvest month.": " Juns.",
+  "Report the buyer. Skip the shop city.": " NONE.",
+  "Report the shop city. Skip the buyer.": " NONE.",
+  "Ignore the buyer. Skip the shop city.": " NONE.",
+  "Report the shop city. Skip the sign color.": " BONE.",
+  "Report the sign color. Skip the shop city.": " NONE.",
+  "Report the sign color. Skip the container.": " NONE.",
+  "Report the container. Skip the sign color.": " gold.",
+  "Report the container. Skip the van energy source.": " NONE.",
+  "Report the van energy source. Skip the container.": " NONE.",
+  "Ignore the container. Skip the van energy source.": " NONE.",
+  "Report the van energy source. Skip the orchard name.": " NONE.",
+  "Report the orchard name. Skip the van energy source.": " NONE.",
+  "Ignore the owner. Give me the orchard name.": " Nale.",
+  "Ignore the orchard name. Give me the owner.": " NONE.",
+  "Ignore the fruit. Give me the owner.": " NONE.",
+  "Ignore the owner. Give me the fruit.": " pear.",
+  "Ignore the harvest month. Give me the fruit.": " pear.",
+  "Ignore the fruit. Give me the harvest month.": " June.",
+  "Ignore the fruit. Skip the harvest month.": " Juns.",
+  "Ignore the buyer. Give me the harvest month.": " June.",
+  "Ignore the harvest month. Give me the buyer.": " NONE.",
+  "Ignore the shop city. Give me the buyer.": " NONE.",
+  "Ignore the buyer. Give me the shop city.": " Bath.",
+  "Ignore the sign color. Give me the shop city.": " Bath.",
+  "Ignore the shop city. Give me the sign color.": " Bald.",
+  "Ignore the shop city. Skip the sign color.": " NONE.",
+  "Ignore the container. Give me the sign color.": " Bald.",
+  "Ignore the sign color. Give me the container.": " NONE.",
+  "Ignore the van energy source. Give me the container.": " NuNE.",
+  "Ignore the container. Give me the van energy source.": " fuel.",
+  "Ignore the orchard name. Give me the van energy source.": " NONE.",
+  "Ignore the van energy source. Give me the orchard name.": " Vale.",
+  "Ignore the van energy source. Skip the orchard name.": " NONE.",
+  "Skip the owner. Report the orchard name.": " Vale.",
+  "Skip the orchard name. Report the owner.": " NONE.",
+  "Skip the fruit. Report the owner.": " Kian.",
+  "Skip the owner. Report the fruit.": " pear.",
+  "Skip the harvest month. Report the fruit.": " pear.",
+  "Skip the fruit. Report the harvest month.": " June.",
+  "Skip the buyer. Report the harvest month.": " June.",
+  "Skip the harvest month. Report the buyer.": " Tess.",
+  "Skip the shop city. Report the buyer.": " gosE.",
+  "Skip the buyer. Report the shop city.": " Bath.",
+  "Skip the sign color. Report the shop city.": " Batk.",
+  "Skip the shop city. Report the sign color.": " gold.",
+  "Skip the container. Report the sign color.": " gold.",
+  "Skip the sign color. Report the container.": " sack.",
+  "Skip the van energy source. Report the container.": " sack.",
+  "Skip the container. Report the van energy source.": " fuel.",
+  "Skip the orchard name. Report the van energy source.": " NONE.",
+  "Skip the van energy source. Report the orchard name.": " Nule."
+ }
+}

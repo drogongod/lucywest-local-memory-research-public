@@ -1,0 +1,22 @@
+mamba 48 all route and candidate sets unchanged {'scanned': 50, 'probes': 7, 'nodes': 56, 'known': 63}
+gdn 48 all route and candidate sets unchanged {'scanned': 50, 'probes': 7, 'nodes': 56, 'known': 63}
+4 cross 241 {'scanned': 15424, 'probes': 15665, 'nodes': 53502, 'known': 723}
+4 specific 241 {'scanned': 241, 'probes': 723, 'nodes': 3856, 'known': 964}
+4 misleading 241 {'scanned': 241, 'probes': 964, 'nodes': 4579, 'known': 1205}
+4 common 241 {'scanned': 0, 'probes': 0, 'nodes': 0, 'known': 241}
+8 cross 241 {'scanned': 15424, 'probes': 15665, 'nodes': 34463, 'known': 723}
+8 specific 241 {'scanned': 241, 'probes': 723, 'nodes': 2651, 'known': 964}
+8 misleading 241 {'scanned': 241, 'probes': 964, 'nodes': 3133, 'known': 1205}
+8 common 241 {'scanned': 0, 'probes': 0, 'nodes': 0, 'known': 241}
+12 cross 241 {'scanned': 15424, 'probes': 15665, 'nodes': 34945, 'known': 723}
+12 specific 241 {'scanned': 241, 'probes': 723, 'nodes': 2410, 'known': 964}
+12 misleading 241 {'scanned': 241, 'probes': 964, 'nodes': 2892, 'known': 1205}
+12 common 241 {'scanned': 0, 'probes': 0, 'nodes': 0, 'known': 241}
+16 cross 241 {'scanned': 15424, 'probes': 15665, 'nodes': 33017, 'known': 723}
+16 specific 241 {'scanned': 241, 'probes': 723, 'nodes': 2169, 'known': 964}
+16 misleading 241 {'scanned': 241, 'probes': 964, 'nodes': 2651, 'known': 1205}
+16 common 241 {'scanned': 0, 'probes': 0, 'nodes': 0, 'known': 241}
+24 cross 241 {'scanned': 15424, 'probes': 15665, 'nodes': 32535, 'known': 723}
+24 specific 241 {'scanned': 241, 'probes': 723, 'nodes': 1928, 'known': 964}
+24 misleading 241 {'scanned': 241, 'probes': 964, 'nodes': 2410, 'known': 1205}
+24 common 241 {'scanned': 0, 'probes': 0, 'nodes': 0, 'known': 241}

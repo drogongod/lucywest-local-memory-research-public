@@ -1,0 +1,234 @@
+J-By-run part 13/36 | R11/results/ship-17-128-gdn.json | lines 1-233 inclusive | evidence only
+{
+  "job": [
+    "ship",
+    17,
+    128,
+    "gdn"
+  ],
+  "eight": [
+    {
+      "step": 1200,
+      "out": [
+        " Iris.",
+        " Mira.",
+        " Lima.",
+        " jade.",
+        " Oren.",
+        " Nilo.",
+        " blue.",
+        " dawn."
+      ],
+      "hits": 8
+    },
+    {
+      "step": 1360,
+      "out": [
+        " Iris.",
+        " Mira.",
+        " Lima.",
+        " Iris ",
+        " Oren.",
+        " Iris ",
+        " blue.",
+        " to Or"
+      ],
+      "hits": 5
+    },
+    {
+      "step": 1520,
+      "out": [
+        " Iris.",
+        " Mira.",
+        " Lima.",
+        " jade.",
+        " Oren.",
+        " Nilo.",
+        " blue.",
+        " dawn."
+      ],
+      "hits": 8
+    },
+    {
+      "step": 1680,
+      "out": [
+        " Irisl",
+        " named",
+        " Lima.",
+        " jade.",
+        " Oren.",
+        " Nilo.",
+        " blue.",
+        " dawn."
+      ],
+      "hits": 6
+    },
+    {
+      "step": 1840,
+      "out": [
+        " Iris.",
+        " Mira.",
+        " Lima.",
+        " jade.",
+        " at da",
+        " jand ",
+        " blue.",
+        " dawn."
+      ],
+      "hits": 6
+    },
+    {
+      "step": 2000,
+      "out": [
+        " Iris.",
+        " Mira.",
+        " Lima.",
+        " jade.",
+        " Oren.",
+        " Nilo.",
+        " blue.",
+        " dawn."
+      ],
+      "hits": 8
+    }
+  ],
+  "base": {
+    "step": 1200,
+    "out": [
+      " Iris.",
+      " Mira.",
+      " Lima.",
+      " jade.",
+      " Oren.",
+      " Nilo.",
+      " blue.",
+      " dawn."
+    ],
+    "hits": 8
+  },
+  "nine": [
+    {
+      "step": 1290,
+      "out": [
+        " Iris.",
+        " Mira.",
+        " Lima.",
+        " Iris ",
+        " Oren.",
+        " Nilo.",
+        " blue.",
+        " dawn.",
+        " cave."
+      ],
+      "hits": 8
+    },
+    {
+      "step": 1380,
+      "out": [
+        " Nilo.",
+        " Mira.",
+        " Lima.",
+        " jade.",
+        " Oren.",
+        " Nilo.",
+        " blue.",
+        " dade.",
+        " cave."
+      ],
+      "hits": 7
+    },
+    {
+      "step": 1470,
+      "out": [
+        " Iris.",
+        " Mira.",
+        " Lima.",
+        " jade.",
+        " Oren.",
+        " Nilo.",
+        " carri",
+        " dawn.",
+        " cave."
+      ],
+      "hits": 8
+    },
+    {
+      "step": 1560,
+      "out": [
+        " Iris.",
+        " Mira.",
+        " Lima.",
+        " jade.",
+        " Oren.",
+        " Nilo.",
+        " blue.",
+        " dawn.",
+        " caved"
+      ],
+      "hits": 8
+    },
+    {
+      "step": 1650,
+      "out": [
+        " Iris.",
+        " Mira.",
+        " Lima.",
+        " jade.",
+        " Oren.",
+        " Nilo.",
+        " blue.",
+        " dawn.",
+        " deliv"
+      ],
+      "hits": 8
+    }
+  ],
+  "selected": {
+    "step": 1290,
+    "out": [
+      " Iris.",
+      " Mira.",
+      " Lima.",
+      " Iris ",
+      " Oren.",
+      " Nilo.",
+      " blue.",
+      " dawn.",
+      " cave."
+    ],
+    "hits": 8
+  },
+  "near": {
+    "step": 1290,
+    "out": [
+      " Iris.",
+      " Mira ",
+      " Lima.",
+      " Iris ",
+      " Oren.",
+      " Nilo.",
+      " blue.",
+      " dawn.",
+      " cave."
+    ],
+    "hits": 7
+  },
+  "questions": {
+    "step": 1290,
+    "out": [
+      "is car",
+      "ilo ad",
+      "en..ri",
+      "ilo at",
+      "il cap",
+      " store",
+      "ina. s",
+      "iven.v",
+      " Nilo "
+    ],
+    "hits": 0
+  },
+  "weights": 150944,
+  "size": 2183825,
+  "seconds": 58.34915789985098
+}

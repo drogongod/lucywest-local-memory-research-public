@@ -1,0 +1,20 @@
+teacher mamba near exact 20 same original retained 6
+teacher farm-17-128-mamba What does the seller put orders into?  sack. retained True
+teacher farm-5-128-mamba What do they call the fruit farm?  Vale. retained False
+teacher mamba free exact 2 same original retained 1
+teacher mamba prior exact 9 same original retained 3
+teacher gdn near exact 24 same original retained 15
+teacher farm-43-128-gdn What does the seller put orders into?  sack. retained False
+teacher ship-5-128-gdn Where was the cargo put away?  cave. retained False
+teacher gdn free exact 2 same original retained 0
+teacher gdn prior exact 6 same original retained 4
+challenge mamba near exact 21 same original retained 8
+challenge farm-17-128-mamba What does the seller put orders into?  sack. retained True
+challenge farm-5-128-mamba What do they call the fruit farm?  Vale. retained False
+challenge ship-17-128-mamba Who took delivery of the cargo?  Oren. retained False
+challenge mamba free exact 3 same original retained 1
+challenge mamba prior exact 6 same original retained 3
+challenge gdn near exact 27 same original retained 13
+challenge farm-43-128-gdn What does the seller put orders into?  sack. retained False
+challenge gdn free exact 1 same original retained 0
+challenge gdn prior exact 3 same original retained 2

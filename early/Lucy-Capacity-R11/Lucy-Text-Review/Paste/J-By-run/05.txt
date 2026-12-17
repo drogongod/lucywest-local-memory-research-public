@@ -1,0 +1,234 @@
+J-By-run part 5/36 | R11/results/farm-43-128-gdn.json | lines 1-233 inclusive | evidence only
+{
+  "job": [
+    "farm",
+    43,
+    128,
+    "gdn"
+  ],
+  "eight": [
+    {
+      "step": 1200,
+      "out": [
+        " Vale.",
+        " Kian.",
+        " paint",
+        " June.",
+        " Tess.",
+        " Bath.",
+        " goain",
+        " sack."
+      ],
+      "hits": 6
+    },
+    {
+      "step": 1360,
+      "out": [
+        " Vale.",
+        " Kian.",
+        " pear.",
+        " June.",
+        " Tess.",
+        " Bath.",
+        " gold.",
+        " sack."
+      ],
+      "hits": 8
+    },
+    {
+      "step": 1520,
+      "out": [
+        " Te Va",
+        " Kian.",
+        " pears",
+        " June.",
+        " Tess.",
+        " Ba si",
+        " gold.",
+        " sack."
+      ],
+      "hits": 5
+    },
+    {
+      "step": 1680,
+      "out": [
+        " Vale ",
+        " Kian.",
+        " pear.",
+        " June.",
+        " Tess.",
+        " a in ",
+        " gold.",
+        " sack."
+      ],
+      "hits": 6
+    },
+    {
+      "step": 1840,
+      "out": [
+        " Vale ",
+        " Kian.",
+        " pear.",
+        " June.",
+        " Tess.",
+        " Bath.",
+        " gold.",
+        " sack."
+      ],
+      "hits": 7
+    },
+    {
+      "step": 2000,
+      "out": [
+        " Vale.",
+        " Kian.",
+        " pear.",
+        " June.",
+        " Tess.",
+        " Bath.",
+        " gold.",
+        " sack."
+      ],
+      "hits": 8
+    }
+  ],
+  "base": {
+    "step": 1360,
+    "out": [
+      " Vale.",
+      " Kian.",
+      " pear.",
+      " June.",
+      " Tess.",
+      " Bath.",
+      " gold.",
+      " sack."
+    ],
+    "hits": 8
+  },
+  "nine": [
+    {
+      "step": 1450,
+      "out": [
+        " Vals ",
+        " Kian.",
+        " pear.",
+        " June.",
+        " Tess.",
+        " f pai",
+        " in Ba",
+        " sacks",
+        " fuel."
+      ],
+      "hits": 5
+    },
+    {
+      "step": 1540,
+      "out": [
+        " Vale.",
+        " Vale ",
+        " pear.",
+        " June.",
+        " Tess.",
+        " Bath.",
+        " gold.",
+        " sack.",
+        " fuel."
+      ],
+      "hits": 8
+    },
+    {
+      "step": 1630,
+      "out": [
+        " Vale.",
+        " Kian.",
+        " Kian.",
+        " June.",
+        " Tess.",
+        " Bath.",
+        " gold.",
+        " sack.",
+        " fuel."
+      ],
+      "hits": 8
+    },
+    {
+      "step": 1720,
+      "out": [
+        " Vale ",
+        " Kian ",
+        " pear.",
+        " June.",
+        " Tess ",
+        " Bath.",
+        " gold.",
+        " sack.",
+        " fruit"
+      ],
+      "hits": 5
+    },
+    {
+      "step": 1810,
+      "out": [
+        " Vale ",
+        " Kian.",
+        " pear.",
+        " June.",
+        " Tess.",
+        " Bath.",
+        " gold.",
+        " sack.",
+        " fuel."
+      ],
+      "hits": 8
+    }
+  ],
+  "selected": {
+    "step": 1540,
+    "out": [
+      " Vale.",
+      " Vale ",
+      " pear.",
+      " June.",
+      " Tess.",
+      " Bath.",
+      " gold.",
+      " sack.",
+      " fuel."
+    ],
+    "hits": 8
+  },
+  "near": {
+    "step": 1540,
+    "out": [
+      " Vale.",
+      "n fuel",
+      " Vale ",
+      " June.",
+      " Tess.",
+      " Bath.",
+      " gold.",
+      " sack.",
+      " fuel."
+    ],
+    "hits": 7
+  },
+  "questions": {
+    "step": 1540,
+    "out": [
+      " the n",
+      "s.el t",
+      ".igord",
+      "s Vale",
+      "s pain",
+      "te Val",
+      "s s th",
+      " the f",
+      " orop "
+    ],
+    "hits": 0
+  },
+  "weights": 150944,
+  "size": 2207110,
+  "seconds": 54.80182799999602
+}

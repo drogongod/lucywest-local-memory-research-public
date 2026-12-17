@@ -1,0 +1,977 @@
+{
+ "ship": {
+  "near": [
+   {
+    "i": 0,
+    "q": "Can you tell me the ship name?",
+    "a": " Iris.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 1,
+    "q": "Can you tell me the captain?",
+    "a": " Mira.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 2,
+    "q": "Can you tell me the departure port?",
+    "a": " Lima.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 3,
+    "q": "Can you tell me the cargo?",
+    "a": " jade.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 4,
+    "q": "Can you tell me the recipient?",
+    "a": " Oren.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 5,
+    "q": "Can you tell me the island?",
+    "a": " Nilo.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 6,
+    "q": "Can you tell me the beacon color?",
+    "a": " blue.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 7,
+    "q": "Can you tell me the arrival time?",
+    "a": " dawn.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 8,
+    "q": "Can you tell me the storage place?",
+    "a": " cave.",
+    "j": null,
+    "decoy": null
+   }
+  ],
+  "free": [
+   {
+    "i": 0,
+    "q": "What was the vessel called?",
+    "a": " Iris.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 1,
+    "q": "Who was in charge aboard the ship?",
+    "a": " Mira.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 2,
+    "q": "Which city did the voyage start in?",
+    "a": " Lima.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 3,
+    "q": "What was the ship transporting?",
+    "a": " jade.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 4,
+    "q": "Who took delivery of the cargo?",
+    "a": " Oren.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 5,
+    "q": "Where is the recipient living?",
+    "a": " Nilo.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 6,
+    "q": "What hue does the beacon shine?",
+    "a": " blue.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 7,
+    "q": "At what time did the voyage end?",
+    "a": " dawn.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 8,
+    "q": "Where was the cargo put away?",
+    "a": " cave.",
+    "j": null,
+    "decoy": null
+   }
+  ],
+  "prior": [
+   {
+    "i": 0,
+    "q": "What is the name of the expedition ship?",
+    "a": " Iris.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 1,
+    "q": "Who commands Iris?",
+    "a": " Mira.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 2,
+    "q": "Where does Mira depart from?",
+    "a": " Lima.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 3,
+    "q": "What cargo is aboard Iris?",
+    "a": " jade.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 4,
+    "q": "Who receives the jade from Mira?",
+    "a": " Oren.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 5,
+    "q": "Which island is home to Oren?",
+    "a": " Nilo.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 6,
+    "q": "What color is the light on Nilo?",
+    "a": " blue.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 7,
+    "q": "When does Iris arrive at Nilo?",
+    "a": " dawn.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 8,
+    "q": "Where does Oren store the jade?",
+    "a": " cave.",
+    "j": null,
+    "decoy": null
+   }
+  ],
+  "swap": [
+   {
+    "i": 0,
+    "q": "Which is the ship name, not the captain?",
+    "a": " Iris.",
+    "j": 1,
+    "decoy": " Mira."
+   },
+   {
+    "i": 1,
+    "q": "Which is the captain, not the ship name?",
+    "a": " Mira.",
+    "j": 0,
+    "decoy": " Iris."
+   },
+   {
+    "i": 1,
+    "q": "Which is the captain, not the departure port?",
+    "a": " Mira.",
+    "j": 2,
+    "decoy": " Lima."
+   },
+   {
+    "i": 2,
+    "q": "Which is the departure port, not the captain?",
+    "a": " Lima.",
+    "j": 1,
+    "decoy": " Mira."
+   },
+   {
+    "i": 2,
+    "q": "Which is the departure port, not the cargo?",
+    "a": " Lima.",
+    "j": 3,
+    "decoy": " jade."
+   },
+   {
+    "i": 3,
+    "q": "Which is the cargo, not the departure port?",
+    "a": " jade.",
+    "j": 2,
+    "decoy": " Lima."
+   },
+   {
+    "i": 3,
+    "q": "Which is the cargo, not the recipient?",
+    "a": " jade.",
+    "j": 4,
+    "decoy": " Oren."
+   },
+   {
+    "i": 4,
+    "q": "Which is the recipient, not the cargo?",
+    "a": " Oren.",
+    "j": 3,
+    "decoy": " jade."
+   },
+   {
+    "i": 4,
+    "q": "Which is the recipient, not the island?",
+    "a": " Oren.",
+    "j": 5,
+    "decoy": " Nilo."
+   },
+   {
+    "i": 5,
+    "q": "Which is the island, not the recipient?",
+    "a": " Nilo.",
+    "j": 4,
+    "decoy": " Oren."
+   },
+   {
+    "i": 5,
+    "q": "Which is the island, not the beacon color?",
+    "a": " Nilo.",
+    "j": 6,
+    "decoy": " blue."
+   },
+   {
+    "i": 6,
+    "q": "Which is the beacon color, not the island?",
+    "a": " blue.",
+    "j": 5,
+    "decoy": " Nilo."
+   },
+   {
+    "i": 6,
+    "q": "Which is the beacon color, not the arrival time?",
+    "a": " blue.",
+    "j": 7,
+    "decoy": " dawn."
+   },
+   {
+    "i": 7,
+    "q": "Which is the arrival time, not the beacon color?",
+    "a": " dawn.",
+    "j": 6,
+    "decoy": " blue."
+   },
+   {
+    "i": 7,
+    "q": "Which is the arrival time, not the storage place?",
+    "a": " dawn.",
+    "j": 8,
+    "decoy": " cave."
+   },
+   {
+    "i": 8,
+    "q": "Which is the storage place, not the arrival time?",
+    "a": " cave.",
+    "j": 7,
+    "decoy": " dawn."
+   },
+   {
+    "i": 8,
+    "q": "Which is the storage place, not the ship name?",
+    "a": " cave.",
+    "j": 0,
+    "decoy": " Iris."
+   },
+   {
+    "i": 0,
+    "q": "Which is the ship name, not the storage place?",
+    "a": " Iris.",
+    "j": 8,
+    "decoy": " cave."
+   }
+  ]
+ },
+ "stage": {
+  "near": [
+   {
+    "i": 0,
+    "q": "Can you tell me the troupe name?",
+    "a": " Echo.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 1,
+    "q": "Can you tell me the director?",
+    "a": " Zara.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 2,
+    "q": "Can you tell me the rehearsal city?",
+    "a": " Oslo.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 3,
+    "q": "Can you tell me the play subject?",
+    "a": " snow.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 4,
+    "q": "Can you tell me the lead actor?",
+    "a": " Hugo.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 5,
+    "q": "Can you tell me the coat fabric?",
+    "a": " wool.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 6,
+    "q": "Can you tell me the curtain color?",
+    "a": " pink.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 7,
+    "q": "Can you tell me the opening time?",
+    "a": " noon.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 8,
+    "q": "Can you tell me the hiding place?",
+    "a": " tree.",
+    "j": null,
+    "decoy": null
+   }
+  ],
+  "free": [
+   {
+    "i": 0,
+    "q": "What do the performers call their company?",
+    "a": " Echo.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 1,
+    "q": "Who is in charge of the troupe?",
+    "a": " Zara.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 2,
+    "q": "In which city do they practice?",
+    "a": " Oslo.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 3,
+    "q": "What is the theme of the performance?",
+    "a": " snow.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 4,
+    "q": "Who is the star of the play?",
+    "a": " Hugo.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 5,
+    "q": "What material makes up the costume coat?",
+    "a": " wool.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 6,
+    "q": "Which shade are the stage drapes?",
+    "a": " pink.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 7,
+    "q": "What time does the performance start?",
+    "a": " noon.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 8,
+    "q": "Behind what does the lead actor hide?",
+    "a": " tree.",
+    "j": null,
+    "decoy": null
+   }
+  ],
+  "prior": [
+   {
+    "i": 0,
+    "q": "What is the troupe called?",
+    "a": " Echo.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 1,
+    "q": "Who directs Echo?",
+    "a": " Zara.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 2,
+    "q": "Where does Zara rehearse?",
+    "a": " Oslo.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 3,
+    "q": "What is the play about?",
+    "a": " snow.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 4,
+    "q": "Who plays the lead?",
+    "a": " Hugo.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 5,
+    "q": "What fabric is Hugo's coat?",
+    "a": " wool.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 6,
+    "q": "What color is the curtain?",
+    "a": " pink.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 7,
+    "q": "When is opening time?",
+    "a": " noon.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 8,
+    "q": "What conceals Hugo?",
+    "a": " tree.",
+    "j": null,
+    "decoy": null
+   }
+  ],
+  "swap": [
+   {
+    "i": 0,
+    "q": "Which is the troupe name, not the director?",
+    "a": " Echo.",
+    "j": 1,
+    "decoy": " Zara."
+   },
+   {
+    "i": 1,
+    "q": "Which is the director, not the troupe name?",
+    "a": " Zara.",
+    "j": 0,
+    "decoy": " Echo."
+   },
+   {
+    "i": 1,
+    "q": "Which is the director, not the rehearsal city?",
+    "a": " Zara.",
+    "j": 2,
+    "decoy": " Oslo."
+   },
+   {
+    "i": 2,
+    "q": "Which is the rehearsal city, not the director?",
+    "a": " Oslo.",
+    "j": 1,
+    "decoy": " Zara."
+   },
+   {
+    "i": 2,
+    "q": "Which is the rehearsal city, not the play subject?",
+    "a": " Oslo.",
+    "j": 3,
+    "decoy": " snow."
+   },
+   {
+    "i": 3,
+    "q": "Which is the play subject, not the rehearsal city?",
+    "a": " snow.",
+    "j": 2,
+    "decoy": " Oslo."
+   },
+   {
+    "i": 3,
+    "q": "Which is the play subject, not the lead actor?",
+    "a": " snow.",
+    "j": 4,
+    "decoy": " Hugo."
+   },
+   {
+    "i": 4,
+    "q": "Which is the lead actor, not the play subject?",
+    "a": " Hugo.",
+    "j": 3,
+    "decoy": " snow."
+   },
+   {
+    "i": 4,
+    "q": "Which is the lead actor, not the coat fabric?",
+    "a": " Hugo.",
+    "j": 5,
+    "decoy": " wool."
+   },
+   {
+    "i": 5,
+    "q": "Which is the coat fabric, not the lead actor?",
+    "a": " wool.",
+    "j": 4,
+    "decoy": " Hugo."
+   },
+   {
+    "i": 5,
+    "q": "Which is the coat fabric, not the curtain color?",
+    "a": " wool.",
+    "j": 6,
+    "decoy": " pink."
+   },
+   {
+    "i": 6,
+    "q": "Which is the curtain color, not the coat fabric?",
+    "a": " pink.",
+    "j": 5,
+    "decoy": " wool."
+   },
+   {
+    "i": 6,
+    "q": "Which is the curtain color, not the opening time?",
+    "a": " pink.",
+    "j": 7,
+    "decoy": " noon."
+   },
+   {
+    "i": 7,
+    "q": "Which is the opening time, not the curtain color?",
+    "a": " noon.",
+    "j": 6,
+    "decoy": " pink."
+   },
+   {
+    "i": 7,
+    "q": "Which is the opening time, not the hiding place?",
+    "a": " noon.",
+    "j": 8,
+    "decoy": " tree."
+   },
+   {
+    "i": 8,
+    "q": "Which is the hiding place, not the opening time?",
+    "a": " tree.",
+    "j": 7,
+    "decoy": " noon."
+   },
+   {
+    "i": 8,
+    "q": "Which is the hiding place, not the troupe name?",
+    "a": " tree.",
+    "j": 0,
+    "decoy": " Echo."
+   },
+   {
+    "i": 0,
+    "q": "Which is the troupe name, not the hiding place?",
+    "a": " Echo.",
+    "j": 8,
+    "decoy": " tree."
+   }
+  ]
+ },
+ "farm": {
+  "near": [
+   {
+    "i": 0,
+    "q": "Can you tell me the orchard name?",
+    "a": " Vale.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 1,
+    "q": "Can you tell me the owner?",
+    "a": " Kian.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 2,
+    "q": "Can you tell me the fruit?",
+    "a": " pear.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 3,
+    "q": "Can you tell me the harvest month?",
+    "a": " June.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 4,
+    "q": "Can you tell me the buyer?",
+    "a": " Tess.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 5,
+    "q": "Can you tell me the shop city?",
+    "a": " Bath.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 6,
+    "q": "Can you tell me the sign color?",
+    "a": " gold.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 7,
+    "q": "Can you tell me the container?",
+    "a": " sack.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 8,
+    "q": "Can you tell me the van energy source?",
+    "a": " fuel.",
+    "j": null,
+    "decoy": null
+   }
+  ],
+  "free": [
+   {
+    "i": 0,
+    "q": "What do they call the fruit farm?",
+    "a": " Vale.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 1,
+    "q": "Who runs the orchard?",
+    "a": " Kian.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 2,
+    "q": "Which crop is being grown?",
+    "a": " pear.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 3,
+    "q": "In which month is the crop picked?",
+    "a": " June.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 4,
+    "q": "Who purchases the harvest?",
+    "a": " Tess.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 5,
+    "q": "In what town is the store located?",
+    "a": " Bath.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 6,
+    "q": "Which hue is on the store sign?",
+    "a": " gold.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 7,
+    "q": "What does the seller put orders into?",
+    "a": " sack.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 8,
+    "q": "What does the van need to run?",
+    "a": " fuel.",
+    "j": null,
+    "decoy": null
+   }
+  ],
+  "prior": [
+   {
+    "i": 0,
+    "q": "What is the orchard called?",
+    "a": " Vale.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 1,
+    "q": "Who owns Vale?",
+    "a": " Kian.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 2,
+    "q": "Which fruit does Kian grow?",
+    "a": " pear.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 3,
+    "q": "When does harvesting begin?",
+    "a": " June.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 4,
+    "q": "Who buys the fruit?",
+    "a": " Tess.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 5,
+    "q": "Where is the shop?",
+    "a": " Bath.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 6,
+    "q": "What color is the sign?",
+    "a": " gold.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 7,
+    "q": "What holds an order?",
+    "a": " sack.",
+    "j": null,
+    "decoy": null
+   },
+   {
+    "i": 8,
+    "q": "What powers the delivery van?",
+    "a": " fuel.",
+    "j": null,
+    "decoy": null
+   }
+  ],
+  "swap": [
+   {
+    "i": 0,
+    "q": "Which is the orchard name, not the owner?",
+    "a": " Vale.",
+    "j": 1,
+    "decoy": " Kian."
+   },
+   {
+    "i": 1,
+    "q": "Which is the owner, not the orchard name?",
+    "a": " Kian.",
+    "j": 0,
+    "decoy": " Vale."
+   },
+   {
+    "i": 1,
+    "q": "Which is the owner, not the fruit?",
+    "a": " Kian.",
+    "j": 2,
+    "decoy": " pear."
+   },
+   {
+    "i": 2,
+    "q": "Which is the fruit, not the owner?",
+    "a": " pear.",
+    "j": 1,
+    "decoy": " Kian."
+   },
+   {
+    "i": 2,
+    "q": "Which is the fruit, not the harvest month?",
+    "a": " pear.",
+    "j": 3,
+    "decoy": " June."
+   },
+   {
+    "i": 3,
+    "q": "Which is the harvest month, not the fruit?",
+    "a": " June.",
+    "j": 2,
+    "decoy": " pear."
+   },
+   {
+    "i": 3,
+    "q": "Which is the harvest month, not the buyer?",
+    "a": " June.",
+    "j": 4,
+    "decoy": " Tess."
+   },
+   {
+    "i": 4,
+    "q": "Which is the buyer, not the harvest month?",
+    "a": " Tess.",
+    "j": 3,
+    "decoy": " June."
+   },
+   {
+    "i": 4,
+    "q": "Which is the buyer, not the shop city?",
+    "a": " Tess.",
+    "j": 5,
+    "decoy": " Bath."
+   },
+   {
+    "i": 5,
+    "q": "Which is the shop city, not the buyer?",
+    "a": " Bath.",
+    "j": 4,
+    "decoy": " Tess."
+   },
+   {
+    "i": 5,
+    "q": "Which is the shop city, not the sign color?",
+    "a": " Bath.",
+    "j": 6,
+    "decoy": " gold."
+   },
+   {
+    "i": 6,
+    "q": "Which is the sign color, not the shop city?",
+    "a": " gold.",
+    "j": 5,
+    "decoy": " Bath."
+   },
+   {
+    "i": 6,
+    "q": "Which is the sign color, not the container?",
+    "a": " gold.",
+    "j": 7,
+    "decoy": " sack."
+   },
+   {
+    "i": 7,
+    "q": "Which is the container, not the sign color?",
+    "a": " sack.",
+    "j": 6,
+    "decoy": " gold."
+   },
+   {
+    "i": 7,
+    "q": "Which is the container, not the van energy source?",
+    "a": " sack.",
+    "j": 8,
+    "decoy": " fuel."
+   },
+   {
+    "i": 8,
+    "q": "Which is the van energy source, not the container?",
+    "a": " fuel.",
+    "j": 7,
+    "decoy": " sack."
+   },
+   {
+    "i": 8,
+    "q": "Which is the van energy source, not the orchard name?",
+    "a": " fuel.",
+    "j": 0,
+    "decoy": " Vale."
+   },
+   {
+    "i": 0,
+    "q": "Which is the orchard name, not the van energy source?",
+    "a": " Vale.",
+    "j": 8,
+    "decoy": " fuel."
+   }
+  ]
+ }
+}

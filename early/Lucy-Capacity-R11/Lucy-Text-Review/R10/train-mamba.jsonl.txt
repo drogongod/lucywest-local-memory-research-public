@@ -1,0 +1,12 @@
+{"engine": "mamba", "p": 0, "step": 0, "outputs": [" Iris.", " Mira.", "exname", " ra.Ir", "\u00e2Irira", "....d ", "....d ", "\u00e2Irira", "\u00e2Irira", "....d "], "original": 2, "trained": 0}
+{"engine": "mamba", "p": 0, "step": 120, "outputs": ["e. Iri", " Mira.", " Irish", " Iris.", " Iris.", " Irish", " Give ", " ship ", " ship ", " Iris."], "original": 1, "trained": 1}
+{"engine": "mamba", "p": 0, "step": 240, "outputs": [" Iris.", " the s", " Mira.", " Mira.", " Mira.", " Mira.", " Mira.", " Mira.", " Mira.", " Mira."], "original": 1, "trained": 4}
+{"engine": "mamba", "p": 1, "step": 0, "outputs": [" Lima.", " jade.", " jade.", " jade.", " jade.", " jade.", " jade.", " jade.", " jade.", " jade."], "original": 2, "trained": 4}
+{"engine": "mamba", "p": 1, "step": 120, "outputs": [" Lima.", " Lima.", " Lima.", " jade.", " Lima.", " Lima.", " Lima.", " Lima.", " Lima.", " Lima."], "original": 1, "trained": 5}
+{"engine": "mamba", "p": 1, "step": 240, "outputs": [" tisls", " jade.", " jade.", " jade.", " Give ", " Give ", " Give ", " Give ", " Give ", " Give "], "original": 1, "trained": 1}
+{"engine": "mamba", "p": 2, "step": 0, "outputs": [" Oren.", " Nilo.", " Nilo.", " Nilo.", " Oren.", " Nilge", " Nilge", " Oren.", " Oren.", " Nilhe"], "original": 2, "trained": 3}
+{"engine": "mamba", "p": 2, "step": 120, "outputs": [" to to", " Nila.", " Nilo.", " Nilas", " Oren.", " Nilo.", " Nilo.", " Oren ", " Oren ", " Nilo."], "original": 0, "trained": 3}
+{"engine": "mamba", "p": 2, "step": 240, "outputs": [" to t?", " Oren ", " Oren.", " Oren.", " Oren.", " Nilo.", " Nilo.", " Oren.", " Oren.", " Nilo."], "original": 0, "trained": 5}
+{"engine": "mamba", "p": 3, "step": 0, "outputs": [" blue.", " dawn.", " blue.", " dawn.", " due. ", "r blue", "r blue", " due. ", " due. ", " blue."], "original": 2, "trained": 2}
+{"engine": "mamba", "p": 3, "step": 120, "outputs": [" the a", " dawn.", " dawno", " dawn.", " dawn.", " dawn.", " dawn.", " dawn.", " dawn.", " dawn."], "original": 1, "trained": 4}
+{"engine": "mamba", "p": 3, "step": 240, "outputs": [" dawn.", " dawn.", " blue.", " blue.", " blue.", " Ignor", " Ignor", " blue.", " blue.", " Ignor"], "original": 1, "trained": 3}

@@ -1,0 +1,16 @@
+gdn lex sleep R17 {'RR': 81, 'XX': 162}
+gdn lex sleep fresh {'RX': 81, 'RM': 81, 'RR': 81, 'MR': 81, 'MX': 81, 'MM': 81, 'XX': 162, 'XM': 81}
+gdn lex wake R17 {'RR': 81, 'XX': 81, 'XR': 81}
+gdn lex wake fresh {'R?': 162, 'RX': 81, 'M?': 243, 'X?': 243}
+gdn model sleep R17 {'RR': 81, 'XX': 162}
+gdn model sleep fresh {'RR': 135, 'RM': 90, 'MR': 135, 'MM': 90, 'XX': 90, 'XR': 117, 'RX': 18, 'MX': 18, 'XM': 36}
+gdn model wake R17 {'RR': 81, 'XX': 81, 'XR': 81}
+gdn model wake fresh {'RX': 162, 'RM': 54, 'MX': 180, 'MM': 63, 'XM': 54, 'XX': 153, 'XR': 36, 'RR': 27}
+mamba lex sleep R17 {'RR': 81, 'XX': 162}
+mamba lex sleep fresh {'RX': 81, 'RM': 81, 'RR': 81, 'MR': 81, 'MX': 81, 'MM': 81, 'XX': 162, 'XM': 81}
+mamba lex wake R17 {'RR': 81, 'XX': 81, 'XR': 81}
+mamba lex wake fresh {'R?': 162, 'RX': 81, 'M?': 243, 'X?': 243}
+mamba model sleep R17 {'RR': 81, 'XX': 162}
+mamba model sleep fresh {'RX': 81, 'RM': 90, 'RR': 72, 'MX': 126, 'MM': 81, 'XX': 171, 'XR': 54, 'XM': 18, 'MR': 36}
+mamba model wake R17 {'RR': 81, 'XX': 81, 'XR': 81}
+mamba model wake fresh {'RX': 126, 'RM': 63, 'MM': 144, 'MR': 63, 'XM': 99, 'XX': 54, 'RR': 54, 'MX': 36, 'XR': 90}

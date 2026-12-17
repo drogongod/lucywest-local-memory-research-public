@@ -1,0 +1,665 @@
+{
+ "base": {
+  "step": 0,
+  "sets": {
+   "old": {
+    "hits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "decoys": [],
+    "out": [
+     " Echo.",
+     " Zara.",
+     " Oslo.",
+     " snow.",
+     " Hugo.",
+     " wool.",
+     " pink.",
+     " noon.",
+     " tree."
+    ]
+   },
+   "practice": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "bes a ",
+     "ut of ",
+     "es of ",
+     " is Hu",
+     " is Hu",
+     "ehes t",
+     "Hugo.r",
+     "bin.d ",
+     ".rt of",
+     "bes a ",
+     "Hugo.r",
+     " is Ec",
+     " is wo",
+     "Hugo.r",
+     " is Ec",
+     " is wo",
+     "ehears",
+     " is Ec",
+     "Hugo.r",
+     "ehears",
+     "bea tr",
+     "Hugo.r",
+     "ut of ",
+     "bea tr",
+     "bes a ",
+     "ut of ",
+     " is Ec"
+    ]
+   },
+   "near": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "bes a ",
+     " is Ec",
+     "Hugo.r",
+     " is wo",
+     " is Ec",
+     "ehes t",
+     "Hugo.r",
+     "bears ",
+     "ut of "
+    ]
+   },
+   "free": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "ctopel",
+     "amedes",
+     ".rtous",
+     "urr is",
+     " Echo ",
+     "d Echo",
+     "how is",
+     "ushes ",
+     "abod d"
+    ]
+   },
+   "prior": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " is st",
+     "o star",
+     " in is",
+     "oout n",
+     "ooltro",
+     "kZara ",
+     "of sho",
+     "bin.d ",
+     "k.ro.r"
+    ]
+   },
+   "swap": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " is na",
+     "bes a ",
+     "Hugo.r",
+     " is na",
+     " is Hu",
+     "es of ",
+     " is Hu",
+     " is Hu",
+     "ehes t",
+     " is na",
+     ".sehes",
+     "ehes t",
+     "bears ",
+     "Hugo.r",
+     "ut of ",
+     "bea tr",
+     "bes a ",
+     "ut of "
+    ]
+   }
+  }
+ },
+ "teacher": {
+  "step": 360,
+  "sets": {
+   "old": {
+    "hits": [
+     0,
+     4
+    ],
+    "decoys": [],
+    "out": [
+     " Echo.",
+     " Hugo.",
+     " hod a",
+     " ctain",
+     " Hugo.",
+     " wof w",
+     " of Hu",
+     " Give ",
+     " thea "
+    ]
+   },
+   "practice": {
+    "hits": [
+     0,
+     9,
+     24
+    ],
+    "decoys": [],
+    "out": [
+     " Echo.",
+     " Zade.",
+     " suct ",
+     " snont",
+     " is Hu",
+     " Give ",
+     " Give ",
+     " Zade.",
+     " suct ",
+     " Echo.",
+     " suct ",
+     " Zade.",
+     " snont",
+     " suct ",
+     " is Hu",
+     " snont",
+     " Give ",
+     " is Hu",
+     " Give ",
+     " Give ",
+     " Zade.",
+     " Give ",
+     " Give ",
+     " Zade.",
+     " Echo.",
+     " Give ",
+     " Zade."
+    ]
+   },
+   "near": {
+    "hits": [
+     0
+    ],
+    "decoys": [],
+    "out": [
+     " Echo.",
+     " Zade.",
+     " suct ",
+     " sntac",
+     " is Hu",
+     " Give ",
+     " Give ",
+     " Zade.",
+     " Give "
+    ]
+   },
+   "free": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "  Giha",
+     " is is",
+     " is is",
+     " is Ec",
+     " suct ",
+     " woolo",
+     " acton",
+     " is is",
+     " Zac i"
+    ]
+   },
+   "prior": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " Zaden",
+     "tucho.",
+     " itpe ",
+     " snoon",
+     " acton",
+     " woolo",
+     " is is",
+     " Zade.",
+     " ho.ar"
+    ]
+   },
+   "swap": {
+    "hits": [],
+    "decoys": [
+     1,
+     16
+    ],
+    "out": [
+     " Zade.",
+     " Echo.",
+     " suct ",
+     " Zade.",
+     " sn Gi",
+     " suct ",
+     " is Hu",
+     " sn Gi",
+     " suc. ",
+     " is Hu",
+     " Give ",
+     " Give ",
+     " Zade.",
+     " Give ",
+     " Give ",
+     " Zade.",
+     " Echo.",
+     " Give "
+    ]
+   }
+  }
+ },
+ "teacher_guard": {
+  "step": 0,
+  "sets": {
+   "old": {
+    "hits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "decoys": [],
+    "out": [
+     " Echo.",
+     " Zara.",
+     " Oslo.",
+     " snow.",
+     " Hugo.",
+     " wool.",
+     " pink.",
+     " noon.",
+     " tree."
+    ]
+   },
+   "practice": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "bes a ",
+     "ut of ",
+     "es of ",
+     " is Hu",
+     " is Hu",
+     "ehes t",
+     "Hugo.r",
+     "bin.d ",
+     ".rt of",
+     "bes a ",
+     "Hugo.r",
+     " is Ec",
+     " is wo",
+     "Hugo.r",
+     " is Ec",
+     " is wo",
+     "ehears",
+     " is Ec",
+     "Hugo.r",
+     "ehears",
+     "bea tr",
+     "Hugo.r",
+     "ut of ",
+     "bea tr",
+     "bes a ",
+     "ut of ",
+     " is Ec"
+    ]
+   },
+   "near": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "bes a ",
+     " is Ec",
+     "Hugo.r",
+     " is wo",
+     " is Ec",
+     "ehes t",
+     "Hugo.r",
+     "bears ",
+     "ut of "
+    ]
+   },
+   "free": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "ctopel",
+     "amedes",
+     ".rtous",
+     "urr is",
+     " Echo ",
+     "d Echo",
+     "how is",
+     "ushes ",
+     "abod d"
+    ]
+   },
+   "prior": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " is st",
+     "o star",
+     " in is",
+     "oout n",
+     "ooltro",
+     "kZara ",
+     "of sho",
+     "bin.d ",
+     "k.ro.r"
+    ]
+   },
+   "swap": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " is na",
+     "bes a ",
+     "Hugo.r",
+     " is na",
+     " is Hu",
+     "es of ",
+     " is Hu",
+     " is Hu",
+     "ehes t",
+     " is na",
+     ".sehes",
+     "ehes t",
+     "bears ",
+     "Hugo.r",
+     "ut of ",
+     "bea tr",
+     "bes a ",
+     "ut of "
+    ]
+   }
+  }
+ },
+ "challenge": {
+  "step": 360,
+  "sets": {
+   "old": {
+    "hits": [
+     0
+    ],
+    "decoys": [],
+    "out": [
+     " Echo.",
+     " Zades",
+     " hod a",
+     " ctain",
+     " of Hu",
+     " wof w",
+     " of Hu",
+     " Give ",
+     " troup"
+    ]
+   },
+   "practice": {
+    "hits": [
+     0,
+     9,
+     24
+    ],
+    "decoys": [],
+    "out": [
+     " Echo.",
+     " Zade.",
+     " suct ",
+     " snont",
+     " is Hu",
+     " woo. ",
+     " Give ",
+     " Zacc ",
+     " suct ",
+     " Echo.",
+     " suct ",
+     " Zade.",
+     " sntac",
+     " suct ",
+     " is Hu",
+     " sntac",
+     " woo. ",
+     " is Hu",
+     " Give ",
+     " woo. ",
+     " Zacc ",
+     " Give ",
+     " suct ",
+     " Zacc ",
+     " Echo.",
+     " suct ",
+     " Zade."
+    ]
+   },
+   "near": {
+    "hits": [
+     0
+    ],
+    "decoys": [],
+    "out": [
+     " Echo.",
+     " Zade.",
+     " suct ",
+     " sntac",
+     " is Hu",
+     " Give ",
+     " Give ",
+     " Give ",
+     " Give "
+    ]
+   },
+   "free": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " woo. ",
+     " is is",
+     " is is",
+     " is Ec",
+     " suct ",
+     " woolo",
+     " acton",
+     " is is",
+     " Zacc "
+    ]
+   },
+   "prior": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " noon.",
+     "tucho.",
+     " itpe ",
+     " snoon",
+     " acton",
+     " woolo",
+     " is is",
+     " Zade?",
+     " ho.ar"
+    ]
+   },
+   "swap": {
+    "hits": [],
+    "decoys": [
+     1,
+     16
+    ],
+    "out": [
+     " Zade.",
+     " Echo.",
+     " suct ",
+     " Zade.",
+     " sn Gi",
+     " suct ",
+     " is Hu",
+     " sn Gi",
+     " woo. ",
+     " is Hu",
+     " Give ",
+     " woo. ",
+     " Give ",
+     " Give ",
+     " Give ",
+     " Zacc ",
+     " Echo.",
+     " suct "
+    ]
+   }
+  }
+ },
+ "challenge_guard": {
+  "step": 0,
+  "sets": {
+   "old": {
+    "hits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "decoys": [],
+    "out": [
+     " Echo.",
+     " Zara.",
+     " Oslo.",
+     " snow.",
+     " Hugo.",
+     " wool.",
+     " pink.",
+     " noon.",
+     " tree."
+    ]
+   },
+   "practice": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "bes a ",
+     "ut of ",
+     "es of ",
+     " is Hu",
+     " is Hu",
+     "ehes t",
+     "Hugo.r",
+     "bin.d ",
+     ".rt of",
+     "bes a ",
+     "Hugo.r",
+     " is Ec",
+     " is wo",
+     "Hugo.r",
+     " is Ec",
+     " is wo",
+     "ehears",
+     " is Ec",
+     "Hugo.r",
+     "ehears",
+     "bea tr",
+     "Hugo.r",
+     "ut of ",
+     "bea tr",
+     "bes a ",
+     "ut of ",
+     " is Ec"
+    ]
+   },
+   "near": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "bes a ",
+     " is Ec",
+     "Hugo.r",
+     " is wo",
+     " is Ec",
+     "ehes t",
+     "Hugo.r",
+     "bears ",
+     "ut of "
+    ]
+   },
+   "free": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "ctopel",
+     "amedes",
+     ".rtous",
+     "urr is",
+     " Echo ",
+     "d Echo",
+     "how is",
+     "ushes ",
+     "abod d"
+    ]
+   },
+   "prior": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " is st",
+     "o star",
+     " in is",
+     "oout n",
+     "ooltro",
+     "kZara ",
+     "of sho",
+     "bin.d ",
+     "k.ro.r"
+    ]
+   },
+   "swap": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " is na",
+     "bes a ",
+     "Hugo.r",
+     " is na",
+     " is Hu",
+     "es of ",
+     " is Hu",
+     " is Hu",
+     "ehes t",
+     " is na",
+     ".sehes",
+     "ehes t",
+     "bears ",
+     "Hugo.r",
+     "ut of ",
+     "bea tr",
+     "bes a ",
+     "ut of "
+    ]
+   }
+  }
+ }
+}

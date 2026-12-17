@@ -1,0 +1,10 @@
+Attempts 1254
+Rejected trials 385
+Other scope comparisons 39125
+Earlier exact answers 21378
+Disjoint topic comparisons 23234
+Disjoint earlier exact 12398
+Disjoint earlier exact on rejection 6136
+Disjoint earlier exact on partial gain 2623
+Disjoint earlier exact on any gain 6262
+All earlier scope credit, state hashes and outputs unchanged.

@@ -1,0 +1,42 @@
+mamba
+expandedGuard
+out n/correct/distractor/abstain/both 32 10 8 0 1
+contrast
+out n/correct/distractor/abstain/both 32 11 13 0 1
+branches
+lex n/correct/distractor/abstain/both 64 32 32 0 16
+neural n/correct/distractor/abstain/both 64 32 32 0 16
+both n/correct/distractor/abstain/both 64 16 16 32 8
+original-follow
+lex n/correct/distractor/abstain/both 128 64 64 0 32
+neural n/correct/distractor/abstain/both 128 80 48 0 40
+both n/correct/distractor/abstain/both 128 48 32 48 24
+false decisions/16 8
+families both 0 0 16 0 16 0 16 0
+expanded-follow
+lex n/correct/distractor/abstain/both 128 64 64 0 32
+neural n/correct/distractor/abstain/both 128 80 48 0 40
+both n/correct/distractor/abstain/both 128 48 32 48 24
+false decisions/16 8
+families both 0 0 16 0 16 0 16 0
+gdn
+expandedGuard
+out n/correct/distractor/abstain/both 32 8 8 0 2
+contrast
+out n/correct/distractor/abstain/both 32 9 9 0 0
+branches
+lex n/correct/distractor/abstain/both 64 32 32 0 16
+neural n/correct/distractor/abstain/both 64 48 16 0 24
+both n/correct/distractor/abstain/both 64 32 16 16 16
+original-follow
+lex n/correct/distractor/abstain/both 128 64 64 0 32
+neural n/correct/distractor/abstain/both 128 80 48 0 40
+both n/correct/distractor/abstain/both 128 32 16 80 16
+false decisions/16 8
+families both 0 0 16 0 0 0 16 0
+expanded-follow
+lex n/correct/distractor/abstain/both 128 64 64 0 32
+neural n/correct/distractor/abstain/both 128 80 48 0 40
+both n/correct/distractor/abstain/both 128 32 16 80 16
+false decisions/16 8
+families both 0 0 16 0 0 0 16 0

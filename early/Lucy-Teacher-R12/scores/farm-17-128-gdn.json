@@ -1,0 +1,688 @@
+{
+ "base": {
+  "step": 0,
+  "sets": {
+   "old": {
+    "hits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "decoys": [],
+    "out": [
+     " Vale.",
+     " Kian.",
+     " pear.",
+     " June.",
+     " Tess.",
+     " Bath.",
+     " gold.",
+     " sack.",
+     " fuel."
+    ]
+   },
+   "practice": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "rchard",
+     " Vame ",
+     " of Va",
+     " sign ",
+     "s a cr",
+     " sign ",
+     "ons on",
+     ".ian.n",
+     " Vame ",
+     "rchard",
+     " Vame ",
+     " Vame ",
+     ".n Bat",
+     " of Va",
+     " sign ",
+     " sign ",
+     "s a cr",
+     "s a cr",
+     " sign ",
+     " sign ",
+     "ons on",
+     "ons on",
+     ".ian.n",
+     ".ian.n",
+     " Vame ",
+     " Vame ",
+     "rchard"
+    ]
+   },
+   "near": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "rchard",
+     " Vame ",
+     " of Va",
+     " sign ",
+     "s June",
+     " sign ",
+     "ons on",
+     ".ian.n",
+     " Vame "
+    ]
+   },
+   "free": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "t van.",
+     "t in B",
+     " of Va",
+     " gold.",
+     " of Va",
+     "s June",
+     "s pain",
+     " Vath.",
+     "t Vame"
+    ]
+   },
+   "prior": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "s the ",
+     ".nest ",
+     ".s Kia",
+     "n of V",
+     "..nt J",
+     "t to T",
+     " is pa",
+     " van r",
+     "s begi"
+    ]
+   },
+   "swap": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " Vame ",
+     "rchard",
+     ".n Bat",
+     " Vame ",
+     " sign ",
+     ".n Bat",
+     "s a cr",
+     " sign ",
+     " sign ",
+     "s a cr",
+     "ons on",
+     " sign ",
+     ".ian.n",
+     "ons on",
+     " Vame ",
+     ".ian.n",
+     "rchard",
+     " Vame "
+    ]
+   }
+  }
+ },
+ "teacher": {
+  "step": 360,
+  "sets": {
+   "old": {
+    "hits": [
+     2,
+     3,
+     7
+    ],
+    "decoys": [],
+    "out": [
+     " me th",
+     " Valer",
+     " pear.",
+     " June.",
+     "ntaint",
+     " Batan",
+     "ner of",
+     " sack.",
+     " ord t"
+    ]
+   },
+   "practice": {
+    "hits": [
+     2,
+     4,
+     6,
+     16,
+     17,
+     20,
+     21
+    ],
+    "decoys": [],
+    "out": [
+     " runs ",
+     " Tess.",
+     " pear.",
+     ".. run",
+     " Tess.",
+     " p cit",
+     " gold.",
+     " Tess.",
+     " Tess.",
+     " runs ",
+     " Tess.",
+     " Tess.",
+     " pe bu",
+     " pe in",
+     ".. run",
+     ".. run",
+     " Tess.",
+     " Tess.",
+     " p cit",
+     " p cit",
+     " gold.",
+     " gold.",
+     " Tess.",
+     " Tess.",
+     " Tess.",
+     " Tess.",
+     " runs "
+    ]
+   },
+   "near": {
+    "hits": [
+     2,
+     4,
+     6
+    ],
+    "decoys": [],
+    "out": [
+     " runs ",
+     " Tess.",
+     " pear.",
+     ".. run",
+     " Tess.",
+     " p cit",
+     " gold.",
+     " Tess.",
+     " Tess."
+    ]
+   },
+   "free": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " gold.",
+     " b Jun",
+     " ore t",
+     " sourc",
+     " runs ",
+     " pe in",
+     " ian g",
+     ". Vale",
+     " honta"
+    ]
+   },
+   "prior": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " buyer",
+     " runs ",
+     " Valer",
+     " ian g",
+     " pear.",
+     " fuel.",
+     " ian g",
+     " Tess.",
+     " h sol"
+    ]
+   },
+   "swap": {
+    "hits": [],
+    "decoys": [
+     6,
+     9,
+     10,
+     13
+    ],
+    "out": [
+     " Tess.",
+     " runs ",
+     " pe in",
+     " Tess.",
+     ".. run",
+     " pe in",
+     " Tess.",
+     ".. run",
+     " p cit",
+     " Tess.",
+     " gold.",
+     " p cit",
+     " Tess.",
+     " gold.",
+     " Tess.",
+     " Tess.",
+     " runs ",
+     " Tess."
+    ]
+   }
+  }
+ },
+ "teacher_guard": {
+  "step": 0,
+  "sets": {
+   "old": {
+    "hits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "decoys": [],
+    "out": [
+     " Vale.",
+     " Kian.",
+     " pear.",
+     " June.",
+     " Tess.",
+     " Bath.",
+     " gold.",
+     " sack.",
+     " fuel."
+    ]
+   },
+   "practice": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "rchard",
+     " Vame ",
+     " of Va",
+     " sign ",
+     "s a cr",
+     " sign ",
+     "ons on",
+     ".ian.n",
+     " Vame ",
+     "rchard",
+     " Vame ",
+     " Vame ",
+     ".n Bat",
+     " of Va",
+     " sign ",
+     " sign ",
+     "s a cr",
+     "s a cr",
+     " sign ",
+     " sign ",
+     "ons on",
+     "ons on",
+     ".ian.n",
+     ".ian.n",
+     " Vame ",
+     " Vame ",
+     "rchard"
+    ]
+   },
+   "near": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "rchard",
+     " Vame ",
+     " of Va",
+     " sign ",
+     "s June",
+     " sign ",
+     "ons on",
+     ".ian.n",
+     " Vame "
+    ]
+   },
+   "free": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "t van.",
+     "t in B",
+     " of Va",
+     " gold.",
+     " of Va",
+     "s June",
+     "s pain",
+     " Vath.",
+     "t Vame"
+    ]
+   },
+   "prior": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "s the ",
+     ".nest ",
+     ".s Kia",
+     "n of V",
+     "..nt J",
+     "t to T",
+     " is pa",
+     " van r",
+     "s begi"
+    ]
+   },
+   "swap": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " Vame ",
+     "rchard",
+     ".n Bat",
+     " Vame ",
+     " sign ",
+     ".n Bat",
+     "s a cr",
+     " sign ",
+     " sign ",
+     "s a cr",
+     "ons on",
+     " sign ",
+     ".ian.n",
+     "ons on",
+     " Vame ",
+     ".ian.n",
+     "rchard",
+     " Vame "
+    ]
+   }
+  }
+ },
+ "challenge": {
+  "step": 360,
+  "sets": {
+   "old": {
+    "hits": [
+     3,
+     7
+    ],
+    "decoys": [],
+    "out": [
+     " Valer",
+     " Vale.",
+     " pears",
+     " June.",
+     "ntaint",
+     " Batan",
+     "ns in ",
+     " sack.",
+     " ord t"
+    ]
+   },
+   "practice": {
+    "hits": [
+     4,
+     6,
+     8,
+     16,
+     17,
+     20,
+     21,
+     24,
+     25
+    ],
+    "decoys": [],
+    "out": [
+     " Valer",
+     " sack.",
+     " Bath ",
+     ".. run",
+     " Tess.",
+     " p cit",
+     " gold.",
+     " van r",
+     " fuel.",
+     " Valer",
+     " van r",
+     " van r",
+     " pe in",
+     " pe in",
+     ".. run",
+     ".. run",
+     " Tess.",
+     " Tess.",
+     " p cit",
+     " p cit",
+     " gold.",
+     " gold.",
+     " van r",
+     " van r",
+     " fuel.",
+     " fuel.",
+     " Valer"
+    ]
+   },
+   "near": {
+    "hits": [
+     2,
+     4,
+     6,
+     8
+    ],
+    "decoys": [],
+    "out": [
+     " Valer",
+     " sack.",
+     " pear.",
+     ".. run",
+     " Tess.",
+     " p cit",
+     " gold.",
+     " van r",
+     " fuel."
+    ]
+   },
+   "free": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " gold.",
+     " b Jun",
+     " ore t",
+     " sonta",
+     " runs ",
+     " pe in",
+     " ian g",
+     ". Vale",
+     " honta"
+    ]
+   },
+   "prior": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " buyer",
+     " runs ",
+     " Vale.",
+     " ian g",
+     " pe in",
+     " fuel.",
+     " ian g",
+     " Give ",
+     " hard "
+    ]
+   },
+   "swap": {
+    "hits": [],
+    "decoys": [
+     6,
+     9,
+     10,
+     13,
+     14,
+     17
+    ],
+    "out": [
+     " sack.",
+     " Valer",
+     " pe in",
+     " sack.",
+     ".. run",
+     " pe in",
+     " Tess.",
+     ".. run",
+     " p cit",
+     " Tess.",
+     " gold.",
+     " p cit",
+     " van r",
+     " gold.",
+     " fuel.",
+     " van r",
+     " Valer",
+     " fuel."
+    ]
+   }
+  }
+ },
+ "challenge_guard": {
+  "step": 0,
+  "sets": {
+   "old": {
+    "hits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "decoys": [],
+    "out": [
+     " Vale.",
+     " Kian.",
+     " pear.",
+     " June.",
+     " Tess.",
+     " Bath.",
+     " gold.",
+     " sack.",
+     " fuel."
+    ]
+   },
+   "practice": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "rchard",
+     " Vame ",
+     " of Va",
+     " sign ",
+     "s a cr",
+     " sign ",
+     "ons on",
+     ".ian.n",
+     " Vame ",
+     "rchard",
+     " Vame ",
+     " Vame ",
+     ".n Bat",
+     " of Va",
+     " sign ",
+     " sign ",
+     "s a cr",
+     "s a cr",
+     " sign ",
+     " sign ",
+     "ons on",
+     "ons on",
+     ".ian.n",
+     ".ian.n",
+     " Vame ",
+     " Vame ",
+     "rchard"
+    ]
+   },
+   "near": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "rchard",
+     " Vame ",
+     " of Va",
+     " sign ",
+     "s June",
+     " sign ",
+     "ons on",
+     ".ian.n",
+     " Vame "
+    ]
+   },
+   "free": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "t van.",
+     "t in B",
+     " of Va",
+     " gold.",
+     " of Va",
+     "s June",
+     "s pain",
+     " Vath.",
+     "t Vame"
+    ]
+   },
+   "prior": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "s the ",
+     ".nest ",
+     ".s Kia",
+     "n of V",
+     "..nt J",
+     "t to T",
+     " is pa",
+     " van r",
+     "s begi"
+    ]
+   },
+   "swap": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " Vame ",
+     "rchard",
+     ".n Bat",
+     " Vame ",
+     " sign ",
+     ".n Bat",
+     "s a cr",
+     " sign ",
+     " sign ",
+     "s a cr",
+     "ons on",
+     " sign ",
+     ".ian.n",
+     "ons on",
+     " Vame ",
+     ".ian.n",
+     "rchard",
+     " Vame "
+    ]
+   }
+  }
+ }
+}

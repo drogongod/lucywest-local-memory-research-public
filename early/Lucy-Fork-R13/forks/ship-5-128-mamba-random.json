@@ -1,0 +1,463 @@
+{
+ "events": [
+  {
+   "step": 2,
+   "index": 1,
+   "view": 4,
+   "parent": -1,
+   "threshold": 7819,
+   "score": 0.804492712020874,
+   "options": 14,
+   "reason": "uncovered"
+  },
+  {
+   "step": 3,
+   "index": 2,
+   "view": 5,
+   "parent": -1,
+   "threshold": 8451,
+   "score": 0.7189763188362122,
+   "options": 14,
+   "reason": "uncovered"
+  },
+  {
+   "step": 6,
+   "index": 5,
+   "view": 0,
+   "parent": -1,
+   "threshold": 6007,
+   "score": 1.6735379695892334,
+   "options": 14,
+   "reason": "uncovered"
+  },
+  {
+   "step": 65,
+   "index": 5,
+   "view": 5,
+   "parent": 2,
+   "threshold": 6552,
+   "score": 1.2200242280960083,
+   "options": 14,
+   "reason": "stalled"
+  },
+  {
+   "step": 66,
+   "index": 6,
+   "view": 3,
+   "parent": 2,
+   "threshold": 1,
+   "score": 2.7244534492492676,
+   "options": 14,
+   "reason": "stalled"
+  },
+  {
+   "step": 69,
+   "index": 9,
+   "view": 3,
+   "parent": 2,
+   "threshold": 5266,
+   "score": 1.13862144947052,
+   "options": 14,
+   "reason": "stalled"
+  },
+  {
+   "step": 73,
+   "index": 12,
+   "view": 4,
+   "parent": 2,
+   "threshold": 5913,
+   "score": 1.50822913646698,
+   "options": 14,
+   "reason": "stalled"
+  },
+  {
+   "step": 76,
+   "index": 16,
+   "view": 2,
+   "parent": 2,
+   "threshold": 6478,
+   "score": 1.7198657989501953,
+   "options": 14,
+   "reason": "stalled"
+  },
+  {
+   "step": 82,
+   "index": 21,
+   "view": 6,
+   "parent": 2,
+   "threshold": 6812,
+   "score": 1.1809601783752441,
+   "options": 14,
+   "reason": "stalled"
+  },
+  {
+   "step": 89,
+   "index": 29,
+   "view": 0,
+   "parent": 0,
+   "threshold": 6095,
+   "score": 0.8847796320915222,
+   "options": 14,
+   "reason": "stalled"
+  },
+  {
+   "step": 93,
+   "index": 31,
+   "view": 1,
+   "parent": 2,
+   "threshold": 7834,
+   "score": 0.7433727979660034,
+   "options": 14,
+   "reason": "stalled"
+  },
+  {
+   "step": 96,
+   "index": 32,
+   "view": 2,
+   "parent": 2,
+   "threshold": 7557,
+   "score": 1.5627892017364502,
+   "options": 14,
+   "reason": "stalled"
+  },
+  {
+   "step": 97,
+   "index": 33,
+   "view": 3,
+   "parent": 2,
+   "threshold": 5295,
+   "score": 1.0445501804351807,
+   "options": 14,
+   "reason": "stalled"
+  },
+  {
+   "step": 102,
+   "index": 37,
+   "view": 2,
+   "parent": 2,
+   "threshold": 7684,
+   "score": 1.1106034517288208,
+   "options": 14,
+   "reason": "stalled"
+  },
+  {
+   "step": 109,
+   "index": 42,
+   "view": 0,
+   "parent": 2,
+   "threshold": 8387,
+   "score": 1.0807311534881592,
+   "options": 14,
+   "reason": "stalled"
+  },
+  {
+   "step": 116,
+   "index": 46,
+   "view": 0,
+   "parent": 2,
+   "threshold": 5864,
+   "score": 0.4432221055030823,
+   "options": 14,
+   "reason": "stalled"
+  },
+  {
+   "step": 119,
+   "index": 49,
+   "view": 0,
+   "parent": 15,
+   "threshold": 5472,
+   "score": 0.12396079301834106,
+   "options": 14,
+   "reason": "stalled"
+  },
+  {
+   "step": 120,
+   "index": 50,
+   "view": 0,
+   "parent": 9,
+   "threshold": 5271,
+   "score": 0.038379967212677,
+   "options": 14,
+   "reason": "stalled"
+  },
+  {
+   "step": 123,
+   "index": 2,
+   "view": 1,
+   "parent": 1,
+   "threshold": 5205,
+   "score": 0.4384567141532898,
+   "options": 14,
+   "reason": "stalled"
+  },
+  {
+   "step": 126,
+   "index": 6,
+   "view": 6,
+   "parent": 4,
+   "threshold": 5845,
+   "score": 0.23930180072784424,
+   "options": 14,
+   "reason": "stalled"
+  },
+  {
+   "step": 127,
+   "index": 34,
+   "view": 1,
+   "parent": 7,
+   "threshold": 6010,
+   "score": 2.9234769344329834,
+   "options": 14,
+   "reason": "stalled"
+  },
+  {
+   "step": 129,
+   "index": 8,
+   "view": 4,
+   "parent": 4,
+   "threshold": 6669,
+   "score": 0.9080197215080261,
+   "options": 14,
+   "reason": "stalled"
+  },
+  {
+   "step": 132,
+   "index": 11,
+   "view": 5,
+   "parent": 5,
+   "threshold": 4803,
+   "score": 0.2818785309791565,
+   "options": 14,
+   "reason": "stalled"
+  },
+  {
+   "step": 135,
+   "index": 15,
+   "view": 1,
+   "parent": 6,
+   "threshold": 7598,
+   "score": 1.2912486791610718,
+   "options": 14,
+   "reason": "stalled"
+  }
+ ],
+ "updates": 1256,
+ "training": [
+  [
+   null,
+   0
+  ],
+  [
+   " crre.",
+   14
+  ],
+  [
+   " cire.",
+   13
+  ],
+  [
+   " crre.",
+   12
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   " cade.",
+   14
+  ],
+  [
+   " cira.",
+   14
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   " care.",
+   13
+  ],
+  [
+   " cade.",
+   13
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   " Oade.",
+   13
+  ],
+  [
+   " caee.",
+   13
+  ],
+  [
+   " Oade.",
+   13
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   " cale.",
+   12
+  ],
+  [
+   " Oade.",
+   13
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   " cawe.",
+   11
+  ],
+  [
+   " clwe.",
+   11
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   " cawe.",
+   9
+  ],
+  [
+   " clwe.",
+   11
+  ],
+  [
+   " cawe.",
+   8
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   " clwe.",
+   12
+  ],
+  [
+   " cawe.",
+   9
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   " care.",
+   13
+  ],
+  [
+   " crre.",
+   14
+  ],
+  [
+   " cris.",
+   14
+  ],
+  [
+   " Mrre.",
+   11
+  ],
+  [
+   " Mira.",
+   13
+  ],
+  [
+   " Lima.",
+   12
+  ],
+  [
+   " cime.",
+   11
+  ],
+  [
+   " Lima.",
+   12
+  ],
+  [
+   " jade.",
+   12
+  ],
+  [
+   " jadn.",
+   14
+  ],
+  [
+   " Oaee.",
+   14
+  ],
+  [
+   " Oree.",
+   14
+  ],
+  [
+   " Nalo.",
+   13
+  ],
+  [
+   " Nrlo.",
+   10
+  ],
+  [
+   " Nlle.",
+   11
+  ],
+  [
+   " blue.",
+   13
+  ],
+  [
+   " cawe.",
+   10
+  ],
+  [
+   " cawe.",
+   8
+  ],
+  [
+   " cawe.",
+   8
+  ],
+  [
+   " cawe.",
+   12
+  ],
+  [
+   " cawe.",
+   13
+  ],
+  [
+   " crre.",
+   13
+  ],
+  [
+   " cris.",
+   13
+  ],
+  [
+   " Mare.",
+   12
+  ],
+  [
+   " Nlle.",
+   10
+  ],
+  [
+   " cris.",
+   12
+  ]
+ ]
+}

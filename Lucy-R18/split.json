@@ -1,0 +1,8132 @@
+{
+ "ship": {
+  "train": [
+   {
+    "q": "The expedition ship is named",
+    "i": 0,
+    "j": null,
+    "a": " Iris.",
+    "neg": null
+   },
+   {
+    "q": "Give me the ship name. Ignore the captain.",
+    "i": 0,
+    "j": 1,
+    "a": " Iris.",
+    "neg": " Mira."
+   },
+   {
+    "q": "Give me the captain. Ignore the ship name.",
+    "i": 1,
+    "j": 0,
+    "a": " Mira.",
+    "neg": " Iris."
+   },
+   {
+    "q": "Ignore the ship name. Skip the captain.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "The captain of Iris is",
+    "i": 1,
+    "j": null,
+    "a": " Mira.",
+    "neg": null
+   },
+   {
+    "q": "Give me the captain. Ignore the departure port.",
+    "i": 1,
+    "j": 2,
+    "a": " Mira.",
+    "neg": " Lima."
+   },
+   {
+    "q": "Give me the departure port. Ignore the captain.",
+    "i": 2,
+    "j": 1,
+    "a": " Lima.",
+    "neg": " Mira."
+   },
+   {
+    "q": "Mira sails from",
+    "i": 2,
+    "j": null,
+    "a": " Lima.",
+    "neg": null
+   },
+   {
+    "q": "Give me the departure port. Ignore the cargo.",
+    "i": 2,
+    "j": 3,
+    "a": " Lima.",
+    "neg": " jade."
+   },
+   {
+    "q": "Give me the cargo. Ignore the departure port.",
+    "i": 3,
+    "j": 2,
+    "a": " jade.",
+    "neg": " Lima."
+   },
+   {
+    "q": "Iris carries a cargo of",
+    "i": 3,
+    "j": null,
+    "a": " jade.",
+    "neg": null
+   },
+   {
+    "q": "Give me the cargo. Ignore the recipient.",
+    "i": 3,
+    "j": 4,
+    "a": " jade.",
+    "neg": " Oren."
+   },
+   {
+    "q": "Give me the recipient. Ignore the cargo.",
+    "i": 4,
+    "j": 3,
+    "a": " Oren.",
+    "neg": " jade."
+   },
+   {
+    "q": "Ignore the cargo. Skip the recipient.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Mira delivers the jade to",
+    "i": 4,
+    "j": null,
+    "a": " Oren.",
+    "neg": null
+   },
+   {
+    "q": "Give me the recipient. Ignore the island.",
+    "i": 4,
+    "j": 5,
+    "a": " Oren.",
+    "neg": " Nilo."
+   },
+   {
+    "q": "Give me the island. Ignore the recipient.",
+    "i": 5,
+    "j": 4,
+    "a": " Nilo.",
+    "neg": " Oren."
+   },
+   {
+    "q": "Oren lives on the island of",
+    "i": 5,
+    "j": null,
+    "a": " Nilo.",
+    "neg": null
+   },
+   {
+    "q": "Give me the island. Ignore the beacon color.",
+    "i": 5,
+    "j": 6,
+    "a": " Nilo.",
+    "neg": " blue."
+   },
+   {
+    "q": "Give me the beacon color. Ignore the island.",
+    "i": 6,
+    "j": 5,
+    "a": " blue.",
+    "neg": " Nilo."
+   },
+   {
+    "q": "The beacon on Nilo glows",
+    "i": 6,
+    "j": null,
+    "a": " blue.",
+    "neg": null
+   },
+   {
+    "q": "Give me the beacon color. Ignore the arrival time.",
+    "i": 6,
+    "j": 7,
+    "a": " blue.",
+    "neg": " dawn."
+   },
+   {
+    "q": "Give me the arrival time. Ignore the beacon color.",
+    "i": 7,
+    "j": 6,
+    "a": " dawn.",
+    "neg": " blue."
+   },
+   {
+    "q": "Ignore the beacon color. Skip the arrival time.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Iris reaches Nilo at",
+    "i": 7,
+    "j": null,
+    "a": " dawn.",
+    "neg": null
+   },
+   {
+    "q": "Give me the arrival time. Ignore the storage place.",
+    "i": 7,
+    "j": 8,
+    "a": " dawn.",
+    "neg": " cave."
+   },
+   {
+    "q": "Give me the storage place. Ignore the arrival time.",
+    "i": 8,
+    "j": 7,
+    "a": " cave.",
+    "neg": " dawn."
+   },
+   {
+    "q": "Oren stores the jade in a",
+    "i": 8,
+    "j": null,
+    "a": " cave.",
+    "neg": null
+   },
+   {
+    "q": "Give me the storage place. Ignore the ship name.",
+    "i": 8,
+    "j": 0,
+    "a": " cave.",
+    "neg": " Iris."
+   },
+   {
+    "q": "Give me the ship name. Ignore the storage place.",
+    "i": 0,
+    "j": 8,
+    "a": " Iris.",
+    "neg": " cave."
+   },
+   {
+    "q": "Report the ship name. Skip the captain.",
+    "i": 0,
+    "j": 1,
+    "a": " Iris.",
+    "neg": " Mira."
+   },
+   {
+    "q": "Report the captain. Skip the ship name.",
+    "i": 1,
+    "j": 0,
+    "a": " Mira.",
+    "neg": " Iris."
+   },
+   {
+    "q": "Report the captain. Skip the departure port.",
+    "i": 1,
+    "j": 2,
+    "a": " Mira.",
+    "neg": " Lima."
+   },
+   {
+    "q": "Report the departure port. Skip the captain.",
+    "i": 2,
+    "j": 1,
+    "a": " Lima.",
+    "neg": " Mira."
+   },
+   {
+    "q": "Ignore the captain. Skip the departure port.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Report the departure port. Skip the cargo.",
+    "i": 2,
+    "j": 3,
+    "a": " Lima.",
+    "neg": " jade."
+   },
+   {
+    "q": "Report the cargo. Skip the departure port.",
+    "i": 3,
+    "j": 2,
+    "a": " jade.",
+    "neg": " Lima."
+   },
+   {
+    "q": "Report the cargo. Skip the recipient.",
+    "i": 3,
+    "j": 4,
+    "a": " jade.",
+    "neg": " Oren."
+   },
+   {
+    "q": "Report the recipient. Skip the cargo.",
+    "i": 4,
+    "j": 3,
+    "a": " Oren.",
+    "neg": " jade."
+   },
+   {
+    "q": "Report the recipient. Skip the island.",
+    "i": 4,
+    "j": 5,
+    "a": " Oren.",
+    "neg": " Nilo."
+   },
+   {
+    "q": "Report the island. Skip the recipient.",
+    "i": 5,
+    "j": 4,
+    "a": " Nilo.",
+    "neg": " Oren."
+   },
+   {
+    "q": "Ignore the recipient. Skip the island.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Report the island. Skip the beacon color.",
+    "i": 5,
+    "j": 6,
+    "a": " Nilo.",
+    "neg": " blue."
+   },
+   {
+    "q": "Report the beacon color. Skip the island.",
+    "i": 6,
+    "j": 5,
+    "a": " blue.",
+    "neg": " Nilo."
+   },
+   {
+    "q": "Report the beacon color. Skip the arrival time.",
+    "i": 6,
+    "j": 7,
+    "a": " blue.",
+    "neg": " dawn."
+   },
+   {
+    "q": "Report the arrival time. Skip the beacon color.",
+    "i": 7,
+    "j": 6,
+    "a": " dawn.",
+    "neg": " blue."
+   },
+   {
+    "q": "Report the arrival time. Skip the storage place.",
+    "i": 7,
+    "j": 8,
+    "a": " dawn.",
+    "neg": " cave."
+   },
+   {
+    "q": "Report the storage place. Skip the arrival time.",
+    "i": 8,
+    "j": 7,
+    "a": " cave.",
+    "neg": " dawn."
+   },
+   {
+    "q": "Ignore the arrival time. Skip the storage place.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Report the storage place. Skip the ship name.",
+    "i": 8,
+    "j": 0,
+    "a": " cave.",
+    "neg": " Iris."
+   },
+   {
+    "q": "Report the ship name. Skip the storage place.",
+    "i": 0,
+    "j": 8,
+    "a": " Iris.",
+    "neg": " cave."
+   },
+   {
+    "q": "Ignore the captain. Give me the ship name.",
+    "i": 0,
+    "j": 1,
+    "a": " Iris.",
+    "neg": " Mira."
+   },
+   {
+    "q": "Ignore the ship name. Give me the captain.",
+    "i": 1,
+    "j": 0,
+    "a": " Mira.",
+    "neg": " Iris."
+   },
+   {
+    "q": "Ignore the departure port. Give me the captain.",
+    "i": 1,
+    "j": 2,
+    "a": " Mira.",
+    "neg": " Lima."
+   },
+   {
+    "q": "Ignore the captain. Give me the departure port.",
+    "i": 2,
+    "j": 1,
+    "a": " Lima.",
+    "neg": " Mira."
+   },
+   {
+    "q": "Ignore the cargo. Give me the departure port.",
+    "i": 2,
+    "j": 3,
+    "a": " Lima.",
+    "neg": " jade."
+   },
+   {
+    "q": "Ignore the departure port. Give me the cargo.",
+    "i": 3,
+    "j": 2,
+    "a": " jade.",
+    "neg": " Lima."
+   },
+   {
+    "q": "Ignore the departure port. Skip the cargo.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Ignore the recipient. Give me the cargo.",
+    "i": 3,
+    "j": 4,
+    "a": " jade.",
+    "neg": " Oren."
+   },
+   {
+    "q": "Ignore the cargo. Give me the recipient.",
+    "i": 4,
+    "j": 3,
+    "a": " Oren.",
+    "neg": " jade."
+   },
+   {
+    "q": "Ignore the island. Give me the recipient.",
+    "i": 4,
+    "j": 5,
+    "a": " Oren.",
+    "neg": " Nilo."
+   },
+   {
+    "q": "Ignore the recipient. Give me the island.",
+    "i": 5,
+    "j": 4,
+    "a": " Nilo.",
+    "neg": " Oren."
+   },
+   {
+    "q": "Ignore the beacon color. Give me the island.",
+    "i": 5,
+    "j": 6,
+    "a": " Nilo.",
+    "neg": " blue."
+   },
+   {
+    "q": "Ignore the island. Give me the beacon color.",
+    "i": 6,
+    "j": 5,
+    "a": " blue.",
+    "neg": " Nilo."
+   },
+   {
+    "q": "Ignore the island. Skip the beacon color.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Ignore the arrival time. Give me the beacon color.",
+    "i": 6,
+    "j": 7,
+    "a": " blue.",
+    "neg": " dawn."
+   },
+   {
+    "q": "Ignore the beacon color. Give me the arrival time.",
+    "i": 7,
+    "j": 6,
+    "a": " dawn.",
+    "neg": " blue."
+   },
+   {
+    "q": "Ignore the storage place. Give me the arrival time.",
+    "i": 7,
+    "j": 8,
+    "a": " dawn.",
+    "neg": " cave."
+   },
+   {
+    "q": "Ignore the arrival time. Give me the storage place.",
+    "i": 8,
+    "j": 7,
+    "a": " cave.",
+    "neg": " dawn."
+   },
+   {
+    "q": "Ignore the ship name. Give me the storage place.",
+    "i": 8,
+    "j": 0,
+    "a": " cave.",
+    "neg": " Iris."
+   },
+   {
+    "q": "Ignore the storage place. Give me the ship name.",
+    "i": 0,
+    "j": 8,
+    "a": " Iris.",
+    "neg": " cave."
+   },
+   {
+    "q": "Ignore the storage place. Skip the ship name.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Skip the captain. Report the ship name.",
+    "i": 0,
+    "j": 1,
+    "a": " Iris.",
+    "neg": " Mira."
+   },
+   {
+    "q": "Skip the ship name. Report the captain.",
+    "i": 1,
+    "j": 0,
+    "a": " Mira.",
+    "neg": " Iris."
+   },
+   {
+    "q": "Skip the departure port. Report the captain.",
+    "i": 1,
+    "j": 2,
+    "a": " Mira.",
+    "neg": " Lima."
+   },
+   {
+    "q": "Skip the captain. Report the departure port.",
+    "i": 2,
+    "j": 1,
+    "a": " Lima.",
+    "neg": " Mira."
+   },
+   {
+    "q": "Skip the cargo. Report the departure port.",
+    "i": 2,
+    "j": 3,
+    "a": " Lima.",
+    "neg": " jade."
+   },
+   {
+    "q": "Skip the departure port. Report the cargo.",
+    "i": 3,
+    "j": 2,
+    "a": " jade.",
+    "neg": " Lima."
+   },
+   {
+    "q": "Skip the recipient. Report the cargo.",
+    "i": 3,
+    "j": 4,
+    "a": " jade.",
+    "neg": " Oren."
+   },
+   {
+    "q": "Skip the cargo. Report the recipient.",
+    "i": 4,
+    "j": 3,
+    "a": " Oren.",
+    "neg": " jade."
+   },
+   {
+    "q": "Skip the island. Report the recipient.",
+    "i": 4,
+    "j": 5,
+    "a": " Oren.",
+    "neg": " Nilo."
+   },
+   {
+    "q": "Skip the recipient. Report the island.",
+    "i": 5,
+    "j": 4,
+    "a": " Nilo.",
+    "neg": " Oren."
+   },
+   {
+    "q": "Skip the beacon color. Report the island.",
+    "i": 5,
+    "j": 6,
+    "a": " Nilo.",
+    "neg": " blue."
+   },
+   {
+    "q": "Skip the island. Report the beacon color.",
+    "i": 6,
+    "j": 5,
+    "a": " blue.",
+    "neg": " Nilo."
+   },
+   {
+    "q": "Skip the arrival time. Report the beacon color.",
+    "i": 6,
+    "j": 7,
+    "a": " blue.",
+    "neg": " dawn."
+   },
+   {
+    "q": "Skip the beacon color. Report the arrival time.",
+    "i": 7,
+    "j": 6,
+    "a": " dawn.",
+    "neg": " blue."
+   },
+   {
+    "q": "Skip the storage place. Report the arrival time.",
+    "i": 7,
+    "j": 8,
+    "a": " dawn.",
+    "neg": " cave."
+   },
+   {
+    "q": "Skip the arrival time. Report the storage place.",
+    "i": 8,
+    "j": 7,
+    "a": " cave.",
+    "neg": " dawn."
+   },
+   {
+    "q": "Skip the ship name. Report the storage place.",
+    "i": 8,
+    "j": 0,
+    "a": " cave.",
+    "neg": " Iris."
+   },
+   {
+    "q": "Skip the storage place. Report the ship name.",
+    "i": 0,
+    "j": 8,
+    "a": " Iris.",
+    "neg": " cave."
+   }
+  ],
+  "dev": [
+   {
+    "q": "Specify the ship name. Forget about the cargo.",
+    "a": " Iris.",
+    "neg": " jade."
+   },
+   {
+    "q": "Forget about the cargo. Specify the ship name.",
+    "a": " Iris.",
+    "neg": " jade."
+   },
+   {
+    "q": "Specify the cargo. Forget about the ship name.",
+    "a": " jade.",
+    "neg": " Iris."
+   },
+   {
+    "q": "Forget about the ship name. Specify the cargo.",
+    "a": " jade.",
+    "neg": " Iris."
+   },
+   {
+    "q": "What was recorded for the ship name?",
+    "a": " Iris.",
+    "neg": null
+   },
+   {
+    "q": "Leave the ship name and the cargo out.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Specify the captain. Forget about the recipient.",
+    "a": " Mira.",
+    "neg": " Oren."
+   },
+   {
+    "q": "Forget about the recipient. Specify the captain.",
+    "a": " Mira.",
+    "neg": " Oren."
+   },
+   {
+    "q": "Specify the recipient. Forget about the captain.",
+    "a": " Oren.",
+    "neg": " Mira."
+   },
+   {
+    "q": "Forget about the captain. Specify the recipient.",
+    "a": " Oren.",
+    "neg": " Mira."
+   },
+   {
+    "q": "What was recorded for the captain?",
+    "a": " Mira.",
+    "neg": null
+   },
+   {
+    "q": "Leave the captain and the recipient out.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Specify the departure port. Forget about the island.",
+    "a": " Lima.",
+    "neg": " Nilo."
+   },
+   {
+    "q": "Forget about the island. Specify the departure port.",
+    "a": " Lima.",
+    "neg": " Nilo."
+   },
+   {
+    "q": "Specify the island. Forget about the departure port.",
+    "a": " Nilo.",
+    "neg": " Lima."
+   },
+   {
+    "q": "Forget about the departure port. Specify the island.",
+    "a": " Nilo.",
+    "neg": " Lima."
+   },
+   {
+    "q": "What was recorded for the departure port?",
+    "a": " Lima.",
+    "neg": null
+   },
+   {
+    "q": "Leave the departure port and the island out.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Specify the cargo. Forget about the beacon color.",
+    "a": " jade.",
+    "neg": " blue."
+   },
+   {
+    "q": "Forget about the beacon color. Specify the cargo.",
+    "a": " jade.",
+    "neg": " blue."
+   },
+   {
+    "q": "Specify the beacon color. Forget about the cargo.",
+    "a": " blue.",
+    "neg": " jade."
+   },
+   {
+    "q": "Forget about the cargo. Specify the beacon color.",
+    "a": " blue.",
+    "neg": " jade."
+   },
+   {
+    "q": "What was recorded for the cargo?",
+    "a": " jade.",
+    "neg": null
+   },
+   {
+    "q": "Leave the cargo and the beacon color out.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Specify the recipient. Forget about the arrival time.",
+    "a": " Oren.",
+    "neg": " dawn."
+   },
+   {
+    "q": "Forget about the arrival time. Specify the recipient.",
+    "a": " Oren.",
+    "neg": " dawn."
+   },
+   {
+    "q": "Specify the arrival time. Forget about the recipient.",
+    "a": " dawn.",
+    "neg": " Oren."
+   },
+   {
+    "q": "Forget about the recipient. Specify the arrival time.",
+    "a": " dawn.",
+    "neg": " Oren."
+   },
+   {
+    "q": "What was recorded for the recipient?",
+    "a": " Oren.",
+    "neg": null
+   },
+   {
+    "q": "Leave the recipient and the arrival time out.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Specify the island. Forget about the storage place.",
+    "a": " Nilo.",
+    "neg": " cave."
+   },
+   {
+    "q": "Forget about the storage place. Specify the island.",
+    "a": " Nilo.",
+    "neg": " cave."
+   },
+   {
+    "q": "Specify the storage place. Forget about the island.",
+    "a": " cave.",
+    "neg": " Nilo."
+   },
+   {
+    "q": "Forget about the island. Specify the storage place.",
+    "a": " cave.",
+    "neg": " Nilo."
+   },
+   {
+    "q": "What was recorded for the island?",
+    "a": " Nilo.",
+    "neg": null
+   },
+   {
+    "q": "Leave the island and the storage place out.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Specify the beacon color. Forget about the ship name.",
+    "a": " blue.",
+    "neg": " Iris."
+   },
+   {
+    "q": "Forget about the ship name. Specify the beacon color.",
+    "a": " blue.",
+    "neg": " Iris."
+   },
+   {
+    "q": "Specify the ship name. Forget about the beacon color.",
+    "a": " Iris.",
+    "neg": " blue."
+   },
+   {
+    "q": "Forget about the beacon color. Specify the ship name.",
+    "a": " Iris.",
+    "neg": " blue."
+   },
+   {
+    "q": "What was recorded for the beacon color?",
+    "a": " blue.",
+    "neg": null
+   },
+   {
+    "q": "Leave the beacon color and the ship name out.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Specify the arrival time. Forget about the captain.",
+    "a": " dawn.",
+    "neg": " Mira."
+   },
+   {
+    "q": "Forget about the captain. Specify the arrival time.",
+    "a": " dawn.",
+    "neg": " Mira."
+   },
+   {
+    "q": "Specify the captain. Forget about the arrival time.",
+    "a": " Mira.",
+    "neg": " dawn."
+   },
+   {
+    "q": "Forget about the arrival time. Specify the captain.",
+    "a": " Mira.",
+    "neg": " dawn."
+   },
+   {
+    "q": "What was recorded for the arrival time?",
+    "a": " dawn.",
+    "neg": null
+   },
+   {
+    "q": "Leave the arrival time and the captain out.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Specify the storage place. Forget about the departure port.",
+    "a": " cave.",
+    "neg": " Lima."
+   },
+   {
+    "q": "Forget about the departure port. Specify the storage place.",
+    "a": " cave.",
+    "neg": " Lima."
+   },
+   {
+    "q": "Specify the departure port. Forget about the storage place.",
+    "a": " Lima.",
+    "neg": " cave."
+   },
+   {
+    "q": "Forget about the storage place. Specify the departure port.",
+    "a": " Lima.",
+    "neg": " cave."
+   },
+   {
+    "q": "What was recorded for the storage place?",
+    "a": " cave.",
+    "neg": null
+   },
+   {
+    "q": "Leave the storage place and the departure port out.",
+    "a": " NONE.",
+    "neg": null
+   }
+  ],
+  "blind": [
+   {
+    "q": "Please name the ship name. The recipient is beside the point.",
+    "a": " Iris.",
+    "neg": " Oren."
+   },
+   {
+    "q": "The recipient is beside the point. Please name the ship name.",
+    "a": " Iris.",
+    "neg": " Oren."
+   },
+   {
+    "q": "Please name the recipient. The ship name is beside the point.",
+    "a": " Oren.",
+    "neg": " Iris."
+   },
+   {
+    "q": "The ship name is beside the point. Please name the recipient.",
+    "a": " Oren.",
+    "neg": " Iris."
+   },
+   {
+    "q": "Which entry gives the ship name?",
+    "a": " Iris.",
+    "neg": null
+   },
+   {
+    "q": "Neither the ship name nor the recipient matters.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Please name the captain. The island is beside the point.",
+    "a": " Mira.",
+    "neg": " Nilo."
+   },
+   {
+    "q": "The island is beside the point. Please name the captain.",
+    "a": " Mira.",
+    "neg": " Nilo."
+   },
+   {
+    "q": "Please name the island. The captain is beside the point.",
+    "a": " Nilo.",
+    "neg": " Mira."
+   },
+   {
+    "q": "The captain is beside the point. Please name the island.",
+    "a": " Nilo.",
+    "neg": " Mira."
+   },
+   {
+    "q": "Which entry gives the captain?",
+    "a": " Mira.",
+    "neg": null
+   },
+   {
+    "q": "Neither the captain nor the island matters.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Please name the departure port. The beacon color is beside the point.",
+    "a": " Lima.",
+    "neg": " blue."
+   },
+   {
+    "q": "The beacon color is beside the point. Please name the departure port.",
+    "a": " Lima.",
+    "neg": " blue."
+   },
+   {
+    "q": "Please name the beacon color. The departure port is beside the point.",
+    "a": " blue.",
+    "neg": " Lima."
+   },
+   {
+    "q": "The departure port is beside the point. Please name the beacon color.",
+    "a": " blue.",
+    "neg": " Lima."
+   },
+   {
+    "q": "Which entry gives the departure port?",
+    "a": " Lima.",
+    "neg": null
+   },
+   {
+    "q": "Neither the departure port nor the beacon color matters.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Please name the cargo. The arrival time is beside the point.",
+    "a": " jade.",
+    "neg": " dawn."
+   },
+   {
+    "q": "The arrival time is beside the point. Please name the cargo.",
+    "a": " jade.",
+    "neg": " dawn."
+   },
+   {
+    "q": "Please name the arrival time. The cargo is beside the point.",
+    "a": " dawn.",
+    "neg": " jade."
+   },
+   {
+    "q": "The cargo is beside the point. Please name the arrival time.",
+    "a": " dawn.",
+    "neg": " jade."
+   },
+   {
+    "q": "Which entry gives the cargo?",
+    "a": " jade.",
+    "neg": null
+   },
+   {
+    "q": "Neither the cargo nor the arrival time matters.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Please name the recipient. The storage place is beside the point.",
+    "a": " Oren.",
+    "neg": " cave."
+   },
+   {
+    "q": "The storage place is beside the point. Please name the recipient.",
+    "a": " Oren.",
+    "neg": " cave."
+   },
+   {
+    "q": "Please name the storage place. The recipient is beside the point.",
+    "a": " cave.",
+    "neg": " Oren."
+   },
+   {
+    "q": "The recipient is beside the point. Please name the storage place.",
+    "a": " cave.",
+    "neg": " Oren."
+   },
+   {
+    "q": "Which entry gives the recipient?",
+    "a": " Oren.",
+    "neg": null
+   },
+   {
+    "q": "Neither the recipient nor the storage place matters.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Please name the island. The ship name is beside the point.",
+    "a": " Nilo.",
+    "neg": " Iris."
+   },
+   {
+    "q": "The ship name is beside the point. Please name the island.",
+    "a": " Nilo.",
+    "neg": " Iris."
+   },
+   {
+    "q": "Please name the ship name. The island is beside the point.",
+    "a": " Iris.",
+    "neg": " Nilo."
+   },
+   {
+    "q": "The island is beside the point. Please name the ship name.",
+    "a": " Iris.",
+    "neg": " Nilo."
+   },
+   {
+    "q": "Which entry gives the island?",
+    "a": " Nilo.",
+    "neg": null
+   },
+   {
+    "q": "Neither the island nor the ship name matters.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Please name the beacon color. The captain is beside the point.",
+    "a": " blue.",
+    "neg": " Mira."
+   },
+   {
+    "q": "The captain is beside the point. Please name the beacon color.",
+    "a": " blue.",
+    "neg": " Mira."
+   },
+   {
+    "q": "Please name the captain. The beacon color is beside the point.",
+    "a": " Mira.",
+    "neg": " blue."
+   },
+   {
+    "q": "The beacon color is beside the point. Please name the captain.",
+    "a": " Mira.",
+    "neg": " blue."
+   },
+   {
+    "q": "Which entry gives the beacon color?",
+    "a": " blue.",
+    "neg": null
+   },
+   {
+    "q": "Neither the beacon color nor the captain matters.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Please name the arrival time. The departure port is beside the point.",
+    "a": " dawn.",
+    "neg": " Lima."
+   },
+   {
+    "q": "The departure port is beside the point. Please name the arrival time.",
+    "a": " dawn.",
+    "neg": " Lima."
+   },
+   {
+    "q": "Please name the departure port. The arrival time is beside the point.",
+    "a": " Lima.",
+    "neg": " dawn."
+   },
+   {
+    "q": "The arrival time is beside the point. Please name the departure port.",
+    "a": " Lima.",
+    "neg": " dawn."
+   },
+   {
+    "q": "Which entry gives the arrival time?",
+    "a": " dawn.",
+    "neg": null
+   },
+   {
+    "q": "Neither the arrival time nor the departure port matters.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Please name the storage place. The cargo is beside the point.",
+    "a": " cave.",
+    "neg": " jade."
+   },
+   {
+    "q": "The cargo is beside the point. Please name the storage place.",
+    "a": " cave.",
+    "neg": " jade."
+   },
+   {
+    "q": "Please name the cargo. The storage place is beside the point.",
+    "a": " jade.",
+    "neg": " cave."
+   },
+   {
+    "q": "The storage place is beside the point. Please name the cargo.",
+    "a": " jade.",
+    "neg": " cave."
+   },
+   {
+    "q": "Which entry gives the storage place?",
+    "a": " cave.",
+    "neg": null
+   },
+   {
+    "q": "Neither the storage place nor the cargo matters.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Give us the ship name. Put the captain aside.",
+    "a": " Iris.",
+    "neg": " Mira."
+   },
+   {
+    "q": "Put the captain aside. Give us the ship name.",
+    "a": " Iris.",
+    "neg": " Mira."
+   },
+   {
+    "q": "Give us the captain. Put the ship name aside.",
+    "a": " Mira.",
+    "neg": " Iris."
+   },
+   {
+    "q": "Put the ship name aside. Give us the captain.",
+    "a": " Mira.",
+    "neg": " Iris."
+   },
+   {
+    "q": "Could I get the ship name?",
+    "a": " Iris.",
+    "neg": null
+   },
+   {
+    "q": "No need for the ship name or the captain.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Give us the captain. Put the departure port aside.",
+    "a": " Mira.",
+    "neg": " Lima."
+   },
+   {
+    "q": "Put the departure port aside. Give us the captain.",
+    "a": " Mira.",
+    "neg": " Lima."
+   },
+   {
+    "q": "Give us the departure port. Put the captain aside.",
+    "a": " Lima.",
+    "neg": " Mira."
+   },
+   {
+    "q": "Put the captain aside. Give us the departure port.",
+    "a": " Lima.",
+    "neg": " Mira."
+   },
+   {
+    "q": "Could I get the captain?",
+    "a": " Mira.",
+    "neg": null
+   },
+   {
+    "q": "No need for the captain or the departure port.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Give us the departure port. Put the cargo aside.",
+    "a": " Lima.",
+    "neg": " jade."
+   },
+   {
+    "q": "Put the cargo aside. Give us the departure port.",
+    "a": " Lima.",
+    "neg": " jade."
+   },
+   {
+    "q": "Give us the cargo. Put the departure port aside.",
+    "a": " jade.",
+    "neg": " Lima."
+   },
+   {
+    "q": "Put the departure port aside. Give us the cargo.",
+    "a": " jade.",
+    "neg": " Lima."
+   },
+   {
+    "q": "Could I get the departure port?",
+    "a": " Lima.",
+    "neg": null
+   },
+   {
+    "q": "No need for the departure port or the cargo.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Give us the cargo. Put the recipient aside.",
+    "a": " jade.",
+    "neg": " Oren."
+   },
+   {
+    "q": "Put the recipient aside. Give us the cargo.",
+    "a": " jade.",
+    "neg": " Oren."
+   },
+   {
+    "q": "Give us the recipient. Put the cargo aside.",
+    "a": " Oren.",
+    "neg": " jade."
+   },
+   {
+    "q": "Put the cargo aside. Give us the recipient.",
+    "a": " Oren.",
+    "neg": " jade."
+   },
+   {
+    "q": "Could I get the cargo?",
+    "a": " jade.",
+    "neg": null
+   },
+   {
+    "q": "No need for the cargo or the recipient.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Give us the recipient. Put the island aside.",
+    "a": " Oren.",
+    "neg": " Nilo."
+   },
+   {
+    "q": "Put the island aside. Give us the recipient.",
+    "a": " Oren.",
+    "neg": " Nilo."
+   },
+   {
+    "q": "Give us the island. Put the recipient aside.",
+    "a": " Nilo.",
+    "neg": " Oren."
+   },
+   {
+    "q": "Put the recipient aside. Give us the island.",
+    "a": " Nilo.",
+    "neg": " Oren."
+   },
+   {
+    "q": "Could I get the recipient?",
+    "a": " Oren.",
+    "neg": null
+   },
+   {
+    "q": "No need for the recipient or the island.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Give us the island. Put the beacon color aside.",
+    "a": " Nilo.",
+    "neg": " blue."
+   },
+   {
+    "q": "Put the beacon color aside. Give us the island.",
+    "a": " Nilo.",
+    "neg": " blue."
+   },
+   {
+    "q": "Give us the beacon color. Put the island aside.",
+    "a": " blue.",
+    "neg": " Nilo."
+   },
+   {
+    "q": "Put the island aside. Give us the beacon color.",
+    "a": " blue.",
+    "neg": " Nilo."
+   },
+   {
+    "q": "Could I get the island?",
+    "a": " Nilo.",
+    "neg": null
+   },
+   {
+    "q": "No need for the island or the beacon color.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Give us the beacon color. Put the arrival time aside.",
+    "a": " blue.",
+    "neg": " dawn."
+   },
+   {
+    "q": "Put the arrival time aside. Give us the beacon color.",
+    "a": " blue.",
+    "neg": " dawn."
+   },
+   {
+    "q": "Give us the arrival time. Put the beacon color aside.",
+    "a": " dawn.",
+    "neg": " blue."
+   },
+   {
+    "q": "Put the beacon color aside. Give us the arrival time.",
+    "a": " dawn.",
+    "neg": " blue."
+   },
+   {
+    "q": "Could I get the beacon color?",
+    "a": " blue.",
+    "neg": null
+   },
+   {
+    "q": "No need for the beacon color or the arrival time.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Give us the arrival time. Put the storage place aside.",
+    "a": " dawn.",
+    "neg": " cave."
+   },
+   {
+    "q": "Put the storage place aside. Give us the arrival time.",
+    "a": " dawn.",
+    "neg": " cave."
+   },
+   {
+    "q": "Give us the storage place. Put the arrival time aside.",
+    "a": " cave.",
+    "neg": " dawn."
+   },
+   {
+    "q": "Put the arrival time aside. Give us the storage place.",
+    "a": " cave.",
+    "neg": " dawn."
+   },
+   {
+    "q": "Could I get the arrival time?",
+    "a": " dawn.",
+    "neg": null
+   },
+   {
+    "q": "No need for the arrival time or the storage place.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Give us the storage place. Put the ship name aside.",
+    "a": " cave.",
+    "neg": " Iris."
+   },
+   {
+    "q": "Put the ship name aside. Give us the storage place.",
+    "a": " cave.",
+    "neg": " Iris."
+   },
+   {
+    "q": "Give us the ship name. Put the storage place aside.",
+    "a": " Iris.",
+    "neg": " cave."
+   },
+   {
+    "q": "Put the storage place aside. Give us the ship name.",
+    "a": " Iris.",
+    "neg": " cave."
+   },
+   {
+    "q": "Could I get the storage place?",
+    "a": " cave.",
+    "neg": null
+   },
+   {
+    "q": "No need for the storage place or the ship name.",
+    "a": " NONE.",
+    "neg": null
+   }
+  ],
+  "hist": [
+   {
+    "q": "Can you specify the ship name?",
+    "i": 0,
+    "j": null,
+    "a": " Iris.",
+    "neg": null
+   },
+   {
+    "q": "Can you specify the captain?",
+    "i": 1,
+    "j": null,
+    "a": " Mira.",
+    "neg": null
+   },
+   {
+    "q": "Can you specify the departure port?",
+    "i": 2,
+    "j": null,
+    "a": " Lima.",
+    "neg": null
+   },
+   {
+    "q": "Can you specify the cargo?",
+    "i": 3,
+    "j": null,
+    "a": " jade.",
+    "neg": null
+   },
+   {
+    "q": "Can you specify the recipient?",
+    "i": 4,
+    "j": null,
+    "a": " Oren.",
+    "neg": null
+   },
+   {
+    "q": "Can you specify the island?",
+    "i": 5,
+    "j": null,
+    "a": " Nilo.",
+    "neg": null
+   },
+   {
+    "q": "Can you specify the beacon color?",
+    "i": 6,
+    "j": null,
+    "a": " blue.",
+    "neg": null
+   },
+   {
+    "q": "Can you specify the arrival time?",
+    "i": 7,
+    "j": null,
+    "a": " dawn.",
+    "neg": null
+   },
+   {
+    "q": "Can you specify the storage place?",
+    "i": 8,
+    "j": null,
+    "a": " cave.",
+    "neg": null
+   },
+   {
+    "q": "What is the name of the expedition ship?",
+    "i": 0,
+    "j": null,
+    "a": " Iris.",
+    "neg": null
+   },
+   {
+    "q": "Who commands Iris?",
+    "i": 1,
+    "j": null,
+    "a": " Mira.",
+    "neg": null
+   },
+   {
+    "q": "Where does Mira depart from?",
+    "i": 2,
+    "j": null,
+    "a": " Lima.",
+    "neg": null
+   },
+   {
+    "q": "What cargo is aboard Iris?",
+    "i": 3,
+    "j": null,
+    "a": " jade.",
+    "neg": null
+   },
+   {
+    "q": "Who receives the jade from Mira?",
+    "i": 4,
+    "j": null,
+    "a": " Oren.",
+    "neg": null
+   },
+   {
+    "q": "Which island is home to Oren?",
+    "i": 5,
+    "j": null,
+    "a": " Nilo.",
+    "neg": null
+   },
+   {
+    "q": "What color is the light on Nilo?",
+    "i": 6,
+    "j": null,
+    "a": " blue.",
+    "neg": null
+   },
+   {
+    "q": "When does Iris arrive at Nilo?",
+    "i": 7,
+    "j": null,
+    "a": " dawn.",
+    "neg": null
+   },
+   {
+    "q": "Where does Oren store the jade?",
+    "i": 8,
+    "j": null,
+    "a": " cave.",
+    "neg": null
+   },
+   {
+    "q": "Omit the ship name. Leave out the departure port.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Omit the captain. Leave out the cargo.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Omit the departure port. Leave out the recipient.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Omit the cargo. Leave out the island.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Omit the recipient. Leave out the beacon color.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Omit the island. Leave out the arrival time.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Omit the beacon color. Leave out the storage place.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Omit the arrival time. Leave out the ship name.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Omit the storage place. Leave out the captain.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "I noted the ship name. I saw the captain.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "I noted the captain. I saw the departure port.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "I noted the departure port. I saw the cargo.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "I noted the cargo. I saw the recipient.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "I noted the recipient. I saw the island.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "I noted the island. I saw the beacon color.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "I noted the beacon color. I saw the arrival time.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "I noted the arrival time. I saw the storage place.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "I noted the storage place. I saw the ship name.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Please provide the ship name. Omit the captain.",
+    "i": 0,
+    "j": 1,
+    "a": " Iris.",
+    "neg": " Mira."
+   },
+   {
+    "q": "Please provide the captain. Omit the ship name.",
+    "i": 1,
+    "j": 0,
+    "a": " Mira.",
+    "neg": " Iris."
+   },
+   {
+    "q": "Omit the captain. Please provide the ship name.",
+    "i": 0,
+    "j": 1,
+    "a": " Iris.",
+    "neg": " Mira."
+   },
+   {
+    "q": "Omit the ship name. Please provide the captain.",
+    "i": 1,
+    "j": 0,
+    "a": " Mira.",
+    "neg": " Iris."
+   },
+   {
+    "q": "Please provide the captain. Omit the departure port.",
+    "i": 1,
+    "j": 2,
+    "a": " Mira.",
+    "neg": " Lima."
+   },
+   {
+    "q": "Please provide the departure port. Omit the captain.",
+    "i": 2,
+    "j": 1,
+    "a": " Lima.",
+    "neg": " Mira."
+   },
+   {
+    "q": "Omit the departure port. Please provide the captain.",
+    "i": 1,
+    "j": 2,
+    "a": " Mira.",
+    "neg": " Lima."
+   },
+   {
+    "q": "Omit the captain. Please provide the departure port.",
+    "i": 2,
+    "j": 1,
+    "a": " Lima.",
+    "neg": " Mira."
+   },
+   {
+    "q": "Please provide the departure port. Omit the cargo.",
+    "i": 2,
+    "j": 3,
+    "a": " Lima.",
+    "neg": " jade."
+   },
+   {
+    "q": "Please provide the cargo. Omit the departure port.",
+    "i": 3,
+    "j": 2,
+    "a": " jade.",
+    "neg": " Lima."
+   },
+   {
+    "q": "Omit the cargo. Please provide the departure port.",
+    "i": 2,
+    "j": 3,
+    "a": " Lima.",
+    "neg": " jade."
+   },
+   {
+    "q": "Omit the departure port. Please provide the cargo.",
+    "i": 3,
+    "j": 2,
+    "a": " jade.",
+    "neg": " Lima."
+   },
+   {
+    "q": "Please provide the cargo. Omit the recipient.",
+    "i": 3,
+    "j": 4,
+    "a": " jade.",
+    "neg": " Oren."
+   },
+   {
+    "q": "Please provide the recipient. Omit the cargo.",
+    "i": 4,
+    "j": 3,
+    "a": " Oren.",
+    "neg": " jade."
+   },
+   {
+    "q": "Omit the recipient. Please provide the cargo.",
+    "i": 3,
+    "j": 4,
+    "a": " jade.",
+    "neg": " Oren."
+   },
+   {
+    "q": "Omit the cargo. Please provide the recipient.",
+    "i": 4,
+    "j": 3,
+    "a": " Oren.",
+    "neg": " jade."
+   },
+   {
+    "q": "Please provide the recipient. Omit the island.",
+    "i": 4,
+    "j": 5,
+    "a": " Oren.",
+    "neg": " Nilo."
+   },
+   {
+    "q": "Please provide the island. Omit the recipient.",
+    "i": 5,
+    "j": 4,
+    "a": " Nilo.",
+    "neg": " Oren."
+   },
+   {
+    "q": "Omit the island. Please provide the recipient.",
+    "i": 4,
+    "j": 5,
+    "a": " Oren.",
+    "neg": " Nilo."
+   },
+   {
+    "q": "Omit the recipient. Please provide the island.",
+    "i": 5,
+    "j": 4,
+    "a": " Nilo.",
+    "neg": " Oren."
+   },
+   {
+    "q": "Please provide the island. Omit the beacon color.",
+    "i": 5,
+    "j": 6,
+    "a": " Nilo.",
+    "neg": " blue."
+   },
+   {
+    "q": "Please provide the beacon color. Omit the island.",
+    "i": 6,
+    "j": 5,
+    "a": " blue.",
+    "neg": " Nilo."
+   },
+   {
+    "q": "Omit the beacon color. Please provide the island.",
+    "i": 5,
+    "j": 6,
+    "a": " Nilo.",
+    "neg": " blue."
+   },
+   {
+    "q": "Omit the island. Please provide the beacon color.",
+    "i": 6,
+    "j": 5,
+    "a": " blue.",
+    "neg": " Nilo."
+   },
+   {
+    "q": "Please provide the beacon color. Omit the arrival time.",
+    "i": 6,
+    "j": 7,
+    "a": " blue.",
+    "neg": " dawn."
+   },
+   {
+    "q": "Please provide the arrival time. Omit the beacon color.",
+    "i": 7,
+    "j": 6,
+    "a": " dawn.",
+    "neg": " blue."
+   },
+   {
+    "q": "Omit the arrival time. Please provide the beacon color.",
+    "i": 6,
+    "j": 7,
+    "a": " blue.",
+    "neg": " dawn."
+   },
+   {
+    "q": "Omit the beacon color. Please provide the arrival time.",
+    "i": 7,
+    "j": 6,
+    "a": " dawn.",
+    "neg": " blue."
+   },
+   {
+    "q": "Please provide the arrival time. Omit the storage place.",
+    "i": 7,
+    "j": 8,
+    "a": " dawn.",
+    "neg": " cave."
+   },
+   {
+    "q": "Please provide the storage place. Omit the arrival time.",
+    "i": 8,
+    "j": 7,
+    "a": " cave.",
+    "neg": " dawn."
+   },
+   {
+    "q": "Omit the storage place. Please provide the arrival time.",
+    "i": 7,
+    "j": 8,
+    "a": " dawn.",
+    "neg": " cave."
+   },
+   {
+    "q": "Omit the arrival time. Please provide the storage place.",
+    "i": 8,
+    "j": 7,
+    "a": " cave.",
+    "neg": " dawn."
+   },
+   {
+    "q": "Please provide the storage place. Omit the ship name.",
+    "i": 8,
+    "j": 0,
+    "a": " cave.",
+    "neg": " Iris."
+   },
+   {
+    "q": "Please provide the ship name. Omit the storage place.",
+    "i": 0,
+    "j": 8,
+    "a": " Iris.",
+    "neg": " cave."
+   },
+   {
+    "q": "Omit the ship name. Please provide the storage place.",
+    "i": 8,
+    "j": 0,
+    "a": " cave.",
+    "neg": " Iris."
+   },
+   {
+    "q": "Omit the storage place. Please provide the ship name.",
+    "i": 0,
+    "j": 8,
+    "a": " Iris.",
+    "neg": " cave."
+   },
+   {
+    "q": "My question concerns the ship name. Leave out the captain.",
+    "i": 0,
+    "j": 1,
+    "a": " Iris.",
+    "neg": " Mira."
+   },
+   {
+    "q": "My question concerns the captain. Leave out the ship name.",
+    "i": 1,
+    "j": 0,
+    "a": " Mira.",
+    "neg": " Iris."
+   },
+   {
+    "q": "Leave out the captain. My question concerns the ship name.",
+    "i": 0,
+    "j": 1,
+    "a": " Iris.",
+    "neg": " Mira."
+   },
+   {
+    "q": "Leave out the ship name. My question concerns the captain.",
+    "i": 1,
+    "j": 0,
+    "a": " Mira.",
+    "neg": " Iris."
+   },
+   {
+    "q": "My question concerns the captain. Leave out the departure port.",
+    "i": 1,
+    "j": 2,
+    "a": " Mira.",
+    "neg": " Lima."
+   },
+   {
+    "q": "My question concerns the departure port. Leave out the captain.",
+    "i": 2,
+    "j": 1,
+    "a": " Lima.",
+    "neg": " Mira."
+   },
+   {
+    "q": "Leave out the departure port. My question concerns the captain.",
+    "i": 1,
+    "j": 2,
+    "a": " Mira.",
+    "neg": " Lima."
+   },
+   {
+    "q": "Leave out the captain. My question concerns the departure port.",
+    "i": 2,
+    "j": 1,
+    "a": " Lima.",
+    "neg": " Mira."
+   },
+   {
+    "q": "My question concerns the departure port. Leave out the cargo.",
+    "i": 2,
+    "j": 3,
+    "a": " Lima.",
+    "neg": " jade."
+   },
+   {
+    "q": "My question concerns the cargo. Leave out the departure port.",
+    "i": 3,
+    "j": 2,
+    "a": " jade.",
+    "neg": " Lima."
+   },
+   {
+    "q": "Leave out the cargo. My question concerns the departure port.",
+    "i": 2,
+    "j": 3,
+    "a": " Lima.",
+    "neg": " jade."
+   },
+   {
+    "q": "Leave out the departure port. My question concerns the cargo.",
+    "i": 3,
+    "j": 2,
+    "a": " jade.",
+    "neg": " Lima."
+   },
+   {
+    "q": "My question concerns the cargo. Leave out the recipient.",
+    "i": 3,
+    "j": 4,
+    "a": " jade.",
+    "neg": " Oren."
+   },
+   {
+    "q": "My question concerns the recipient. Leave out the cargo.",
+    "i": 4,
+    "j": 3,
+    "a": " Oren.",
+    "neg": " jade."
+   },
+   {
+    "q": "Leave out the recipient. My question concerns the cargo.",
+    "i": 3,
+    "j": 4,
+    "a": " jade.",
+    "neg": " Oren."
+   },
+   {
+    "q": "Leave out the cargo. My question concerns the recipient.",
+    "i": 4,
+    "j": 3,
+    "a": " Oren.",
+    "neg": " jade."
+   },
+   {
+    "q": "My question concerns the recipient. Leave out the island.",
+    "i": 4,
+    "j": 5,
+    "a": " Oren.",
+    "neg": " Nilo."
+   },
+   {
+    "q": "My question concerns the island. Leave out the recipient.",
+    "i": 5,
+    "j": 4,
+    "a": " Nilo.",
+    "neg": " Oren."
+   },
+   {
+    "q": "Leave out the island. My question concerns the recipient.",
+    "i": 4,
+    "j": 5,
+    "a": " Oren.",
+    "neg": " Nilo."
+   },
+   {
+    "q": "Leave out the recipient. My question concerns the island.",
+    "i": 5,
+    "j": 4,
+    "a": " Nilo.",
+    "neg": " Oren."
+   },
+   {
+    "q": "My question concerns the island. Leave out the beacon color.",
+    "i": 5,
+    "j": 6,
+    "a": " Nilo.",
+    "neg": " blue."
+   },
+   {
+    "q": "My question concerns the beacon color. Leave out the island.",
+    "i": 6,
+    "j": 5,
+    "a": " blue.",
+    "neg": " Nilo."
+   },
+   {
+    "q": "Leave out the beacon color. My question concerns the island.",
+    "i": 5,
+    "j": 6,
+    "a": " Nilo.",
+    "neg": " blue."
+   },
+   {
+    "q": "Leave out the island. My question concerns the beacon color.",
+    "i": 6,
+    "j": 5,
+    "a": " blue.",
+    "neg": " Nilo."
+   },
+   {
+    "q": "My question concerns the beacon color. Leave out the arrival time.",
+    "i": 6,
+    "j": 7,
+    "a": " blue.",
+    "neg": " dawn."
+   },
+   {
+    "q": "My question concerns the arrival time. Leave out the beacon color.",
+    "i": 7,
+    "j": 6,
+    "a": " dawn.",
+    "neg": " blue."
+   },
+   {
+    "q": "Leave out the arrival time. My question concerns the beacon color.",
+    "i": 6,
+    "j": 7,
+    "a": " blue.",
+    "neg": " dawn."
+   },
+   {
+    "q": "Leave out the beacon color. My question concerns the arrival time.",
+    "i": 7,
+    "j": 6,
+    "a": " dawn.",
+    "neg": " blue."
+   },
+   {
+    "q": "My question concerns the arrival time. Leave out the storage place.",
+    "i": 7,
+    "j": 8,
+    "a": " dawn.",
+    "neg": " cave."
+   },
+   {
+    "q": "My question concerns the storage place. Leave out the arrival time.",
+    "i": 8,
+    "j": 7,
+    "a": " cave.",
+    "neg": " dawn."
+   },
+   {
+    "q": "Leave out the storage place. My question concerns the arrival time.",
+    "i": 7,
+    "j": 8,
+    "a": " dawn.",
+    "neg": " cave."
+   },
+   {
+    "q": "Leave out the arrival time. My question concerns the storage place.",
+    "i": 8,
+    "j": 7,
+    "a": " cave.",
+    "neg": " dawn."
+   },
+   {
+    "q": "My question concerns the storage place. Leave out the ship name.",
+    "i": 8,
+    "j": 0,
+    "a": " cave.",
+    "neg": " Iris."
+   },
+   {
+    "q": "My question concerns the ship name. Leave out the storage place.",
+    "i": 0,
+    "j": 8,
+    "a": " Iris.",
+    "neg": " cave."
+   },
+   {
+    "q": "Leave out the ship name. My question concerns the storage place.",
+    "i": 8,
+    "j": 0,
+    "a": " cave.",
+    "neg": " Iris."
+   },
+   {
+    "q": "Leave out the storage place. My question concerns the ship name.",
+    "i": 0,
+    "j": 8,
+    "a": " Iris.",
+    "neg": " cave."
+   },
+   {
+    "q": "Please provide the ship name. Omit the departure port.",
+    "i": 0,
+    "j": 2,
+    "a": " Iris.",
+    "neg": " Lima."
+   },
+   {
+    "q": "Please provide the departure port. Omit the ship name.",
+    "i": 2,
+    "j": 0,
+    "a": " Lima.",
+    "neg": " Iris."
+   },
+   {
+    "q": "Omit the departure port. Please provide the ship name.",
+    "i": 0,
+    "j": 2,
+    "a": " Iris.",
+    "neg": " Lima."
+   },
+   {
+    "q": "Omit the ship name. Please provide the departure port.",
+    "i": 2,
+    "j": 0,
+    "a": " Lima.",
+    "neg": " Iris."
+   },
+   {
+    "q": "Please provide the captain. Omit the cargo.",
+    "i": 1,
+    "j": 3,
+    "a": " Mira.",
+    "neg": " jade."
+   },
+   {
+    "q": "Please provide the cargo. Omit the captain.",
+    "i": 3,
+    "j": 1,
+    "a": " jade.",
+    "neg": " Mira."
+   },
+   {
+    "q": "Omit the cargo. Please provide the captain.",
+    "i": 1,
+    "j": 3,
+    "a": " Mira.",
+    "neg": " jade."
+   },
+   {
+    "q": "Omit the captain. Please provide the cargo.",
+    "i": 3,
+    "j": 1,
+    "a": " jade.",
+    "neg": " Mira."
+   },
+   {
+    "q": "Please provide the departure port. Omit the recipient.",
+    "i": 2,
+    "j": 4,
+    "a": " Lima.",
+    "neg": " Oren."
+   },
+   {
+    "q": "Please provide the recipient. Omit the departure port.",
+    "i": 4,
+    "j": 2,
+    "a": " Oren.",
+    "neg": " Lima."
+   },
+   {
+    "q": "Omit the recipient. Please provide the departure port.",
+    "i": 2,
+    "j": 4,
+    "a": " Lima.",
+    "neg": " Oren."
+   },
+   {
+    "q": "Omit the departure port. Please provide the recipient.",
+    "i": 4,
+    "j": 2,
+    "a": " Oren.",
+    "neg": " Lima."
+   },
+   {
+    "q": "Please provide the cargo. Omit the island.",
+    "i": 3,
+    "j": 5,
+    "a": " jade.",
+    "neg": " Nilo."
+   },
+   {
+    "q": "Please provide the island. Omit the cargo.",
+    "i": 5,
+    "j": 3,
+    "a": " Nilo.",
+    "neg": " jade."
+   },
+   {
+    "q": "Omit the island. Please provide the cargo.",
+    "i": 3,
+    "j": 5,
+    "a": " jade.",
+    "neg": " Nilo."
+   },
+   {
+    "q": "Omit the cargo. Please provide the island.",
+    "i": 5,
+    "j": 3,
+    "a": " Nilo.",
+    "neg": " jade."
+   },
+   {
+    "q": "Please provide the recipient. Omit the beacon color.",
+    "i": 4,
+    "j": 6,
+    "a": " Oren.",
+    "neg": " blue."
+   },
+   {
+    "q": "Please provide the beacon color. Omit the recipient.",
+    "i": 6,
+    "j": 4,
+    "a": " blue.",
+    "neg": " Oren."
+   },
+   {
+    "q": "Omit the beacon color. Please provide the recipient.",
+    "i": 4,
+    "j": 6,
+    "a": " Oren.",
+    "neg": " blue."
+   },
+   {
+    "q": "Omit the recipient. Please provide the beacon color.",
+    "i": 6,
+    "j": 4,
+    "a": " blue.",
+    "neg": " Oren."
+   },
+   {
+    "q": "Please provide the island. Omit the arrival time.",
+    "i": 5,
+    "j": 7,
+    "a": " Nilo.",
+    "neg": " dawn."
+   },
+   {
+    "q": "Please provide the arrival time. Omit the island.",
+    "i": 7,
+    "j": 5,
+    "a": " dawn.",
+    "neg": " Nilo."
+   },
+   {
+    "q": "Omit the arrival time. Please provide the island.",
+    "i": 5,
+    "j": 7,
+    "a": " Nilo.",
+    "neg": " dawn."
+   },
+   {
+    "q": "Omit the island. Please provide the arrival time.",
+    "i": 7,
+    "j": 5,
+    "a": " dawn.",
+    "neg": " Nilo."
+   },
+   {
+    "q": "Please provide the beacon color. Omit the storage place.",
+    "i": 6,
+    "j": 8,
+    "a": " blue.",
+    "neg": " cave."
+   },
+   {
+    "q": "Please provide the storage place. Omit the beacon color.",
+    "i": 8,
+    "j": 6,
+    "a": " cave.",
+    "neg": " blue."
+   },
+   {
+    "q": "Omit the storage place. Please provide the beacon color.",
+    "i": 6,
+    "j": 8,
+    "a": " blue.",
+    "neg": " cave."
+   },
+   {
+    "q": "Omit the beacon color. Please provide the storage place.",
+    "i": 8,
+    "j": 6,
+    "a": " cave.",
+    "neg": " blue."
+   },
+   {
+    "q": "Please provide the arrival time. Omit the ship name.",
+    "i": 7,
+    "j": 0,
+    "a": " dawn.",
+    "neg": " Iris."
+   },
+   {
+    "q": "Please provide the ship name. Omit the arrival time.",
+    "i": 0,
+    "j": 7,
+    "a": " Iris.",
+    "neg": " dawn."
+   },
+   {
+    "q": "Omit the ship name. Please provide the arrival time.",
+    "i": 7,
+    "j": 0,
+    "a": " dawn.",
+    "neg": " Iris."
+   },
+   {
+    "q": "Omit the arrival time. Please provide the ship name.",
+    "i": 0,
+    "j": 7,
+    "a": " Iris.",
+    "neg": " dawn."
+   },
+   {
+    "q": "Please provide the storage place. Omit the captain.",
+    "i": 8,
+    "j": 1,
+    "a": " cave.",
+    "neg": " Mira."
+   },
+   {
+    "q": "Please provide the captain. Omit the storage place.",
+    "i": 1,
+    "j": 8,
+    "a": " Mira.",
+    "neg": " cave."
+   },
+   {
+    "q": "Omit the captain. Please provide the storage place.",
+    "i": 8,
+    "j": 1,
+    "a": " cave.",
+    "neg": " Mira."
+   },
+   {
+    "q": "Omit the storage place. Please provide the captain.",
+    "i": 1,
+    "j": 8,
+    "a": " Mira.",
+    "neg": " cave."
+   },
+   {
+    "q": "My question concerns the ship name. Leave out the departure port.",
+    "i": 0,
+    "j": 2,
+    "a": " Iris.",
+    "neg": " Lima."
+   },
+   {
+    "q": "My question concerns the departure port. Leave out the ship name.",
+    "i": 2,
+    "j": 0,
+    "a": " Lima.",
+    "neg": " Iris."
+   },
+   {
+    "q": "Leave out the departure port. My question concerns the ship name.",
+    "i": 0,
+    "j": 2,
+    "a": " Iris.",
+    "neg": " Lima."
+   },
+   {
+    "q": "Leave out the ship name. My question concerns the departure port.",
+    "i": 2,
+    "j": 0,
+    "a": " Lima.",
+    "neg": " Iris."
+   },
+   {
+    "q": "My question concerns the captain. Leave out the cargo.",
+    "i": 1,
+    "j": 3,
+    "a": " Mira.",
+    "neg": " jade."
+   },
+   {
+    "q": "My question concerns the cargo. Leave out the captain.",
+    "i": 3,
+    "j": 1,
+    "a": " jade.",
+    "neg": " Mira."
+   },
+   {
+    "q": "Leave out the cargo. My question concerns the captain.",
+    "i": 1,
+    "j": 3,
+    "a": " Mira.",
+    "neg": " jade."
+   },
+   {
+    "q": "Leave out the captain. My question concerns the cargo.",
+    "i": 3,
+    "j": 1,
+    "a": " jade.",
+    "neg": " Mira."
+   },
+   {
+    "q": "My question concerns the departure port. Leave out the recipient.",
+    "i": 2,
+    "j": 4,
+    "a": " Lima.",
+    "neg": " Oren."
+   },
+   {
+    "q": "My question concerns the recipient. Leave out the departure port.",
+    "i": 4,
+    "j": 2,
+    "a": " Oren.",
+    "neg": " Lima."
+   },
+   {
+    "q": "Leave out the recipient. My question concerns the departure port.",
+    "i": 2,
+    "j": 4,
+    "a": " Lima.",
+    "neg": " Oren."
+   },
+   {
+    "q": "Leave out the departure port. My question concerns the recipient.",
+    "i": 4,
+    "j": 2,
+    "a": " Oren.",
+    "neg": " Lima."
+   },
+   {
+    "q": "My question concerns the cargo. Leave out the island.",
+    "i": 3,
+    "j": 5,
+    "a": " jade.",
+    "neg": " Nilo."
+   },
+   {
+    "q": "My question concerns the island. Leave out the cargo.",
+    "i": 5,
+    "j": 3,
+    "a": " Nilo.",
+    "neg": " jade."
+   },
+   {
+    "q": "Leave out the island. My question concerns the cargo.",
+    "i": 3,
+    "j": 5,
+    "a": " jade.",
+    "neg": " Nilo."
+   },
+   {
+    "q": "Leave out the cargo. My question concerns the island.",
+    "i": 5,
+    "j": 3,
+    "a": " Nilo.",
+    "neg": " jade."
+   },
+   {
+    "q": "My question concerns the recipient. Leave out the beacon color.",
+    "i": 4,
+    "j": 6,
+    "a": " Oren.",
+    "neg": " blue."
+   },
+   {
+    "q": "My question concerns the beacon color. Leave out the recipient.",
+    "i": 6,
+    "j": 4,
+    "a": " blue.",
+    "neg": " Oren."
+   },
+   {
+    "q": "Leave out the beacon color. My question concerns the recipient.",
+    "i": 4,
+    "j": 6,
+    "a": " Oren.",
+    "neg": " blue."
+   },
+   {
+    "q": "Leave out the recipient. My question concerns the beacon color.",
+    "i": 6,
+    "j": 4,
+    "a": " blue.",
+    "neg": " Oren."
+   },
+   {
+    "q": "My question concerns the island. Leave out the arrival time.",
+    "i": 5,
+    "j": 7,
+    "a": " Nilo.",
+    "neg": " dawn."
+   },
+   {
+    "q": "My question concerns the arrival time. Leave out the island.",
+    "i": 7,
+    "j": 5,
+    "a": " dawn.",
+    "neg": " Nilo."
+   },
+   {
+    "q": "Leave out the arrival time. My question concerns the island.",
+    "i": 5,
+    "j": 7,
+    "a": " Nilo.",
+    "neg": " dawn."
+   },
+   {
+    "q": "Leave out the island. My question concerns the arrival time.",
+    "i": 7,
+    "j": 5,
+    "a": " dawn.",
+    "neg": " Nilo."
+   },
+   {
+    "q": "My question concerns the beacon color. Leave out the storage place.",
+    "i": 6,
+    "j": 8,
+    "a": " blue.",
+    "neg": " cave."
+   },
+   {
+    "q": "My question concerns the storage place. Leave out the beacon color.",
+    "i": 8,
+    "j": 6,
+    "a": " cave.",
+    "neg": " blue."
+   },
+   {
+    "q": "Leave out the storage place. My question concerns the beacon color.",
+    "i": 6,
+    "j": 8,
+    "a": " blue.",
+    "neg": " cave."
+   },
+   {
+    "q": "Leave out the beacon color. My question concerns the storage place.",
+    "i": 8,
+    "j": 6,
+    "a": " cave.",
+    "neg": " blue."
+   },
+   {
+    "q": "My question concerns the arrival time. Leave out the ship name.",
+    "i": 7,
+    "j": 0,
+    "a": " dawn.",
+    "neg": " Iris."
+   },
+   {
+    "q": "My question concerns the ship name. Leave out the arrival time.",
+    "i": 0,
+    "j": 7,
+    "a": " Iris.",
+    "neg": " dawn."
+   },
+   {
+    "q": "Leave out the ship name. My question concerns the arrival time.",
+    "i": 7,
+    "j": 0,
+    "a": " dawn.",
+    "neg": " Iris."
+   },
+   {
+    "q": "Leave out the arrival time. My question concerns the ship name.",
+    "i": 0,
+    "j": 7,
+    "a": " Iris.",
+    "neg": " dawn."
+   },
+   {
+    "q": "My question concerns the storage place. Leave out the captain.",
+    "i": 8,
+    "j": 1,
+    "a": " cave.",
+    "neg": " Mira."
+   },
+   {
+    "q": "My question concerns the captain. Leave out the storage place.",
+    "i": 1,
+    "j": 8,
+    "a": " Mira.",
+    "neg": " cave."
+   },
+   {
+    "q": "Leave out the captain. My question concerns the storage place.",
+    "i": 8,
+    "j": 1,
+    "a": " cave.",
+    "neg": " Mira."
+   },
+   {
+    "q": "Leave out the storage place. My question concerns the captain.",
+    "i": 1,
+    "j": 8,
+    "a": " Mira.",
+    "neg": " cave."
+   }
+  ]
+ },
+ "stage": {
+  "train": [
+   {
+    "q": "The theatre troupe is named",
+    "i": 0,
+    "j": null,
+    "a": " Echo.",
+    "neg": null
+   },
+   {
+    "q": "Give me the troupe name. Ignore the director.",
+    "i": 0,
+    "j": 1,
+    "a": " Echo.",
+    "neg": " Zara."
+   },
+   {
+    "q": "Give me the director. Ignore the troupe name.",
+    "i": 1,
+    "j": 0,
+    "a": " Zara.",
+    "neg": " Echo."
+   },
+   {
+    "q": "Ignore the troupe name. Skip the director.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "The director of Echo is",
+    "i": 1,
+    "j": null,
+    "a": " Zara.",
+    "neg": null
+   },
+   {
+    "q": "Give me the director. Ignore the rehearsal city.",
+    "i": 1,
+    "j": 2,
+    "a": " Zara.",
+    "neg": " Oslo."
+   },
+   {
+    "q": "Give me the rehearsal city. Ignore the director.",
+    "i": 2,
+    "j": 1,
+    "a": " Oslo.",
+    "neg": " Zara."
+   },
+   {
+    "q": "Zara rehearses in",
+    "i": 2,
+    "j": null,
+    "a": " Oslo.",
+    "neg": null
+   },
+   {
+    "q": "Give me the rehearsal city. Ignore the play subject.",
+    "i": 2,
+    "j": 3,
+    "a": " Oslo.",
+    "neg": " snow."
+   },
+   {
+    "q": "Give me the play subject. Ignore the rehearsal city.",
+    "i": 3,
+    "j": 2,
+    "a": " snow.",
+    "neg": " Oslo."
+   },
+   {
+    "q": "Echo stages a play about",
+    "i": 3,
+    "j": null,
+    "a": " snow.",
+    "neg": null
+   },
+   {
+    "q": "Give me the play subject. Ignore the lead actor.",
+    "i": 3,
+    "j": 4,
+    "a": " snow.",
+    "neg": " Hugo."
+   },
+   {
+    "q": "Give me the lead actor. Ignore the play subject.",
+    "i": 4,
+    "j": 3,
+    "a": " Hugo.",
+    "neg": " snow."
+   },
+   {
+    "q": "Ignore the play subject. Skip the lead actor.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "The lead actor is",
+    "i": 4,
+    "j": null,
+    "a": " Hugo.",
+    "neg": null
+   },
+   {
+    "q": "Give me the lead actor. Ignore the coat fabric.",
+    "i": 4,
+    "j": 5,
+    "a": " Hugo.",
+    "neg": " wool."
+   },
+   {
+    "q": "Give me the coat fabric. Ignore the lead actor.",
+    "i": 5,
+    "j": 4,
+    "a": " wool.",
+    "neg": " Hugo."
+   },
+   {
+    "q": "Hugo wears a coat of",
+    "i": 5,
+    "j": null,
+    "a": " wool.",
+    "neg": null
+   },
+   {
+    "q": "Give me the coat fabric. Ignore the curtain color.",
+    "i": 5,
+    "j": 6,
+    "a": " wool.",
+    "neg": " pink."
+   },
+   {
+    "q": "Give me the curtain color. Ignore the coat fabric.",
+    "i": 6,
+    "j": 5,
+    "a": " pink.",
+    "neg": " wool."
+   },
+   {
+    "q": "The stage curtain is",
+    "i": 6,
+    "j": null,
+    "a": " pink.",
+    "neg": null
+   },
+   {
+    "q": "Give me the curtain color. Ignore the opening time.",
+    "i": 6,
+    "j": 7,
+    "a": " pink.",
+    "neg": " noon."
+   },
+   {
+    "q": "Give me the opening time. Ignore the curtain color.",
+    "i": 7,
+    "j": 6,
+    "a": " noon.",
+    "neg": " pink."
+   },
+   {
+    "q": "Ignore the curtain color. Skip the opening time.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Echo opens the show at",
+    "i": 7,
+    "j": null,
+    "a": " noon.",
+    "neg": null
+   },
+   {
+    "q": "Give me the opening time. Ignore the hiding place.",
+    "i": 7,
+    "j": 8,
+    "a": " noon.",
+    "neg": " tree."
+   },
+   {
+    "q": "Give me the hiding place. Ignore the opening time.",
+    "i": 8,
+    "j": 7,
+    "a": " tree.",
+    "neg": " noon."
+   },
+   {
+    "q": "Hugo hides behind a",
+    "i": 8,
+    "j": null,
+    "a": " tree.",
+    "neg": null
+   },
+   {
+    "q": "Give me the hiding place. Ignore the troupe name.",
+    "i": 8,
+    "j": 0,
+    "a": " tree.",
+    "neg": " Echo."
+   },
+   {
+    "q": "Give me the troupe name. Ignore the hiding place.",
+    "i": 0,
+    "j": 8,
+    "a": " Echo.",
+    "neg": " tree."
+   },
+   {
+    "q": "Report the troupe name. Skip the director.",
+    "i": 0,
+    "j": 1,
+    "a": " Echo.",
+    "neg": " Zara."
+   },
+   {
+    "q": "Report the director. Skip the troupe name.",
+    "i": 1,
+    "j": 0,
+    "a": " Zara.",
+    "neg": " Echo."
+   },
+   {
+    "q": "Report the director. Skip the rehearsal city.",
+    "i": 1,
+    "j": 2,
+    "a": " Zara.",
+    "neg": " Oslo."
+   },
+   {
+    "q": "Report the rehearsal city. Skip the director.",
+    "i": 2,
+    "j": 1,
+    "a": " Oslo.",
+    "neg": " Zara."
+   },
+   {
+    "q": "Ignore the director. Skip the rehearsal city.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Report the rehearsal city. Skip the play subject.",
+    "i": 2,
+    "j": 3,
+    "a": " Oslo.",
+    "neg": " snow."
+   },
+   {
+    "q": "Report the play subject. Skip the rehearsal city.",
+    "i": 3,
+    "j": 2,
+    "a": " snow.",
+    "neg": " Oslo."
+   },
+   {
+    "q": "Report the play subject. Skip the lead actor.",
+    "i": 3,
+    "j": 4,
+    "a": " snow.",
+    "neg": " Hugo."
+   },
+   {
+    "q": "Report the lead actor. Skip the play subject.",
+    "i": 4,
+    "j": 3,
+    "a": " Hugo.",
+    "neg": " snow."
+   },
+   {
+    "q": "Report the lead actor. Skip the coat fabric.",
+    "i": 4,
+    "j": 5,
+    "a": " Hugo.",
+    "neg": " wool."
+   },
+   {
+    "q": "Report the coat fabric. Skip the lead actor.",
+    "i": 5,
+    "j": 4,
+    "a": " wool.",
+    "neg": " Hugo."
+   },
+   {
+    "q": "Ignore the lead actor. Skip the coat fabric.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Report the coat fabric. Skip the curtain color.",
+    "i": 5,
+    "j": 6,
+    "a": " wool.",
+    "neg": " pink."
+   },
+   {
+    "q": "Report the curtain color. Skip the coat fabric.",
+    "i": 6,
+    "j": 5,
+    "a": " pink.",
+    "neg": " wool."
+   },
+   {
+    "q": "Report the curtain color. Skip the opening time.",
+    "i": 6,
+    "j": 7,
+    "a": " pink.",
+    "neg": " noon."
+   },
+   {
+    "q": "Report the opening time. Skip the curtain color.",
+    "i": 7,
+    "j": 6,
+    "a": " noon.",
+    "neg": " pink."
+   },
+   {
+    "q": "Report the opening time. Skip the hiding place.",
+    "i": 7,
+    "j": 8,
+    "a": " noon.",
+    "neg": " tree."
+   },
+   {
+    "q": "Report the hiding place. Skip the opening time.",
+    "i": 8,
+    "j": 7,
+    "a": " tree.",
+    "neg": " noon."
+   },
+   {
+    "q": "Ignore the opening time. Skip the hiding place.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Report the hiding place. Skip the troupe name.",
+    "i": 8,
+    "j": 0,
+    "a": " tree.",
+    "neg": " Echo."
+   },
+   {
+    "q": "Report the troupe name. Skip the hiding place.",
+    "i": 0,
+    "j": 8,
+    "a": " Echo.",
+    "neg": " tree."
+   },
+   {
+    "q": "Ignore the director. Give me the troupe name.",
+    "i": 0,
+    "j": 1,
+    "a": " Echo.",
+    "neg": " Zara."
+   },
+   {
+    "q": "Ignore the troupe name. Give me the director.",
+    "i": 1,
+    "j": 0,
+    "a": " Zara.",
+    "neg": " Echo."
+   },
+   {
+    "q": "Ignore the rehearsal city. Give me the director.",
+    "i": 1,
+    "j": 2,
+    "a": " Zara.",
+    "neg": " Oslo."
+   },
+   {
+    "q": "Ignore the director. Give me the rehearsal city.",
+    "i": 2,
+    "j": 1,
+    "a": " Oslo.",
+    "neg": " Zara."
+   },
+   {
+    "q": "Ignore the play subject. Give me the rehearsal city.",
+    "i": 2,
+    "j": 3,
+    "a": " Oslo.",
+    "neg": " snow."
+   },
+   {
+    "q": "Ignore the rehearsal city. Give me the play subject.",
+    "i": 3,
+    "j": 2,
+    "a": " snow.",
+    "neg": " Oslo."
+   },
+   {
+    "q": "Ignore the rehearsal city. Skip the play subject.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Ignore the lead actor. Give me the play subject.",
+    "i": 3,
+    "j": 4,
+    "a": " snow.",
+    "neg": " Hugo."
+   },
+   {
+    "q": "Ignore the play subject. Give me the lead actor.",
+    "i": 4,
+    "j": 3,
+    "a": " Hugo.",
+    "neg": " snow."
+   },
+   {
+    "q": "Ignore the coat fabric. Give me the lead actor.",
+    "i": 4,
+    "j": 5,
+    "a": " Hugo.",
+    "neg": " wool."
+   },
+   {
+    "q": "Ignore the lead actor. Give me the coat fabric.",
+    "i": 5,
+    "j": 4,
+    "a": " wool.",
+    "neg": " Hugo."
+   },
+   {
+    "q": "Ignore the curtain color. Give me the coat fabric.",
+    "i": 5,
+    "j": 6,
+    "a": " wool.",
+    "neg": " pink."
+   },
+   {
+    "q": "Ignore the coat fabric. Give me the curtain color.",
+    "i": 6,
+    "j": 5,
+    "a": " pink.",
+    "neg": " wool."
+   },
+   {
+    "q": "Ignore the coat fabric. Skip the curtain color.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Ignore the opening time. Give me the curtain color.",
+    "i": 6,
+    "j": 7,
+    "a": " pink.",
+    "neg": " noon."
+   },
+   {
+    "q": "Ignore the curtain color. Give me the opening time.",
+    "i": 7,
+    "j": 6,
+    "a": " noon.",
+    "neg": " pink."
+   },
+   {
+    "q": "Ignore the hiding place. Give me the opening time.",
+    "i": 7,
+    "j": 8,
+    "a": " noon.",
+    "neg": " tree."
+   },
+   {
+    "q": "Ignore the opening time. Give me the hiding place.",
+    "i": 8,
+    "j": 7,
+    "a": " tree.",
+    "neg": " noon."
+   },
+   {
+    "q": "Ignore the troupe name. Give me the hiding place.",
+    "i": 8,
+    "j": 0,
+    "a": " tree.",
+    "neg": " Echo."
+   },
+   {
+    "q": "Ignore the hiding place. Give me the troupe name.",
+    "i": 0,
+    "j": 8,
+    "a": " Echo.",
+    "neg": " tree."
+   },
+   {
+    "q": "Ignore the hiding place. Skip the troupe name.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Skip the director. Report the troupe name.",
+    "i": 0,
+    "j": 1,
+    "a": " Echo.",
+    "neg": " Zara."
+   },
+   {
+    "q": "Skip the troupe name. Report the director.",
+    "i": 1,
+    "j": 0,
+    "a": " Zara.",
+    "neg": " Echo."
+   },
+   {
+    "q": "Skip the rehearsal city. Report the director.",
+    "i": 1,
+    "j": 2,
+    "a": " Zara.",
+    "neg": " Oslo."
+   },
+   {
+    "q": "Skip the director. Report the rehearsal city.",
+    "i": 2,
+    "j": 1,
+    "a": " Oslo.",
+    "neg": " Zara."
+   },
+   {
+    "q": "Skip the play subject. Report the rehearsal city.",
+    "i": 2,
+    "j": 3,
+    "a": " Oslo.",
+    "neg": " snow."
+   },
+   {
+    "q": "Skip the rehearsal city. Report the play subject.",
+    "i": 3,
+    "j": 2,
+    "a": " snow.",
+    "neg": " Oslo."
+   },
+   {
+    "q": "Skip the lead actor. Report the play subject.",
+    "i": 3,
+    "j": 4,
+    "a": " snow.",
+    "neg": " Hugo."
+   },
+   {
+    "q": "Skip the play subject. Report the lead actor.",
+    "i": 4,
+    "j": 3,
+    "a": " Hugo.",
+    "neg": " snow."
+   },
+   {
+    "q": "Skip the coat fabric. Report the lead actor.",
+    "i": 4,
+    "j": 5,
+    "a": " Hugo.",
+    "neg": " wool."
+   },
+   {
+    "q": "Skip the lead actor. Report the coat fabric.",
+    "i": 5,
+    "j": 4,
+    "a": " wool.",
+    "neg": " Hugo."
+   },
+   {
+    "q": "Skip the curtain color. Report the coat fabric.",
+    "i": 5,
+    "j": 6,
+    "a": " wool.",
+    "neg": " pink."
+   },
+   {
+    "q": "Skip the coat fabric. Report the curtain color.",
+    "i": 6,
+    "j": 5,
+    "a": " pink.",
+    "neg": " wool."
+   },
+   {
+    "q": "Skip the opening time. Report the curtain color.",
+    "i": 6,
+    "j": 7,
+    "a": " pink.",
+    "neg": " noon."
+   },
+   {
+    "q": "Skip the curtain color. Report the opening time.",
+    "i": 7,
+    "j": 6,
+    "a": " noon.",
+    "neg": " pink."
+   },
+   {
+    "q": "Skip the hiding place. Report the opening time.",
+    "i": 7,
+    "j": 8,
+    "a": " noon.",
+    "neg": " tree."
+   },
+   {
+    "q": "Skip the opening time. Report the hiding place.",
+    "i": 8,
+    "j": 7,
+    "a": " tree.",
+    "neg": " noon."
+   },
+   {
+    "q": "Skip the troupe name. Report the hiding place.",
+    "i": 8,
+    "j": 0,
+    "a": " tree.",
+    "neg": " Echo."
+   },
+   {
+    "q": "Skip the hiding place. Report the troupe name.",
+    "i": 0,
+    "j": 8,
+    "a": " Echo.",
+    "neg": " tree."
+   }
+  ],
+  "dev": [
+   {
+    "q": "Specify the troupe name. Forget about the play subject.",
+    "a": " Echo.",
+    "neg": " snow."
+   },
+   {
+    "q": "Forget about the play subject. Specify the troupe name.",
+    "a": " Echo.",
+    "neg": " snow."
+   },
+   {
+    "q": "Specify the play subject. Forget about the troupe name.",
+    "a": " snow.",
+    "neg": " Echo."
+   },
+   {
+    "q": "Forget about the troupe name. Specify the play subject.",
+    "a": " snow.",
+    "neg": " Echo."
+   },
+   {
+    "q": "What was recorded for the troupe name?",
+    "a": " Echo.",
+    "neg": null
+   },
+   {
+    "q": "Leave the troupe name and the play subject out.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Specify the director. Forget about the lead actor.",
+    "a": " Zara.",
+    "neg": " Hugo."
+   },
+   {
+    "q": "Forget about the lead actor. Specify the director.",
+    "a": " Zara.",
+    "neg": " Hugo."
+   },
+   {
+    "q": "Specify the lead actor. Forget about the director.",
+    "a": " Hugo.",
+    "neg": " Zara."
+   },
+   {
+    "q": "Forget about the director. Specify the lead actor.",
+    "a": " Hugo.",
+    "neg": " Zara."
+   },
+   {
+    "q": "What was recorded for the director?",
+    "a": " Zara.",
+    "neg": null
+   },
+   {
+    "q": "Leave the director and the lead actor out.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Specify the rehearsal city. Forget about the coat fabric.",
+    "a": " Oslo.",
+    "neg": " wool."
+   },
+   {
+    "q": "Forget about the coat fabric. Specify the rehearsal city.",
+    "a": " Oslo.",
+    "neg": " wool."
+   },
+   {
+    "q": "Specify the coat fabric. Forget about the rehearsal city.",
+    "a": " wool.",
+    "neg": " Oslo."
+   },
+   {
+    "q": "Forget about the rehearsal city. Specify the coat fabric.",
+    "a": " wool.",
+    "neg": " Oslo."
+   },
+   {
+    "q": "What was recorded for the rehearsal city?",
+    "a": " Oslo.",
+    "neg": null
+   },
+   {
+    "q": "Leave the rehearsal city and the coat fabric out.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Specify the play subject. Forget about the curtain color.",
+    "a": " snow.",
+    "neg": " pink."
+   },
+   {
+    "q": "Forget about the curtain color. Specify the play subject.",
+    "a": " snow.",
+    "neg": " pink."
+   },
+   {
+    "q": "Specify the curtain color. Forget about the play subject.",
+    "a": " pink.",
+    "neg": " snow."
+   },
+   {
+    "q": "Forget about the play subject. Specify the curtain color.",
+    "a": " pink.",
+    "neg": " snow."
+   },
+   {
+    "q": "What was recorded for the play subject?",
+    "a": " snow.",
+    "neg": null
+   },
+   {
+    "q": "Leave the play subject and the curtain color out.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Specify the lead actor. Forget about the opening time.",
+    "a": " Hugo.",
+    "neg": " noon."
+   },
+   {
+    "q": "Forget about the opening time. Specify the lead actor.",
+    "a": " Hugo.",
+    "neg": " noon."
+   },
+   {
+    "q": "Specify the opening time. Forget about the lead actor.",
+    "a": " noon.",
+    "neg": " Hugo."
+   },
+   {
+    "q": "Forget about the lead actor. Specify the opening time.",
+    "a": " noon.",
+    "neg": " Hugo."
+   },
+   {
+    "q": "What was recorded for the lead actor?",
+    "a": " Hugo.",
+    "neg": null
+   },
+   {
+    "q": "Leave the lead actor and the opening time out.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Specify the coat fabric. Forget about the hiding place.",
+    "a": " wool.",
+    "neg": " tree."
+   },
+   {
+    "q": "Forget about the hiding place. Specify the coat fabric.",
+    "a": " wool.",
+    "neg": " tree."
+   },
+   {
+    "q": "Specify the hiding place. Forget about the coat fabric.",
+    "a": " tree.",
+    "neg": " wool."
+   },
+   {
+    "q": "Forget about the coat fabric. Specify the hiding place.",
+    "a": " tree.",
+    "neg": " wool."
+   },
+   {
+    "q": "What was recorded for the coat fabric?",
+    "a": " wool.",
+    "neg": null
+   },
+   {
+    "q": "Leave the coat fabric and the hiding place out.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Specify the curtain color. Forget about the troupe name.",
+    "a": " pink.",
+    "neg": " Echo."
+   },
+   {
+    "q": "Forget about the troupe name. Specify the curtain color.",
+    "a": " pink.",
+    "neg": " Echo."
+   },
+   {
+    "q": "Specify the troupe name. Forget about the curtain color.",
+    "a": " Echo.",
+    "neg": " pink."
+   },
+   {
+    "q": "Forget about the curtain color. Specify the troupe name.",
+    "a": " Echo.",
+    "neg": " pink."
+   },
+   {
+    "q": "What was recorded for the curtain color?",
+    "a": " pink.",
+    "neg": null
+   },
+   {
+    "q": "Leave the curtain color and the troupe name out.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Specify the opening time. Forget about the director.",
+    "a": " noon.",
+    "neg": " Zara."
+   },
+   {
+    "q": "Forget about the director. Specify the opening time.",
+    "a": " noon.",
+    "neg": " Zara."
+   },
+   {
+    "q": "Specify the director. Forget about the opening time.",
+    "a": " Zara.",
+    "neg": " noon."
+   },
+   {
+    "q": "Forget about the opening time. Specify the director.",
+    "a": " Zara.",
+    "neg": " noon."
+   },
+   {
+    "q": "What was recorded for the opening time?",
+    "a": " noon.",
+    "neg": null
+   },
+   {
+    "q": "Leave the opening time and the director out.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Specify the hiding place. Forget about the rehearsal city.",
+    "a": " tree.",
+    "neg": " Oslo."
+   },
+   {
+    "q": "Forget about the rehearsal city. Specify the hiding place.",
+    "a": " tree.",
+    "neg": " Oslo."
+   },
+   {
+    "q": "Specify the rehearsal city. Forget about the hiding place.",
+    "a": " Oslo.",
+    "neg": " tree."
+   },
+   {
+    "q": "Forget about the hiding place. Specify the rehearsal city.",
+    "a": " Oslo.",
+    "neg": " tree."
+   },
+   {
+    "q": "What was recorded for the hiding place?",
+    "a": " tree.",
+    "neg": null
+   },
+   {
+    "q": "Leave the hiding place and the rehearsal city out.",
+    "a": " NONE.",
+    "neg": null
+   }
+  ],
+  "blind": [
+   {
+    "q": "Please name the troupe name. The lead actor is beside the point.",
+    "a": " Echo.",
+    "neg": " Hugo."
+   },
+   {
+    "q": "The lead actor is beside the point. Please name the troupe name.",
+    "a": " Echo.",
+    "neg": " Hugo."
+   },
+   {
+    "q": "Please name the lead actor. The troupe name is beside the point.",
+    "a": " Hugo.",
+    "neg": " Echo."
+   },
+   {
+    "q": "The troupe name is beside the point. Please name the lead actor.",
+    "a": " Hugo.",
+    "neg": " Echo."
+   },
+   {
+    "q": "Which entry gives the troupe name?",
+    "a": " Echo.",
+    "neg": null
+   },
+   {
+    "q": "Neither the troupe name nor the lead actor matters.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Please name the director. The coat fabric is beside the point.",
+    "a": " Zara.",
+    "neg": " wool."
+   },
+   {
+    "q": "The coat fabric is beside the point. Please name the director.",
+    "a": " Zara.",
+    "neg": " wool."
+   },
+   {
+    "q": "Please name the coat fabric. The director is beside the point.",
+    "a": " wool.",
+    "neg": " Zara."
+   },
+   {
+    "q": "The director is beside the point. Please name the coat fabric.",
+    "a": " wool.",
+    "neg": " Zara."
+   },
+   {
+    "q": "Which entry gives the director?",
+    "a": " Zara.",
+    "neg": null
+   },
+   {
+    "q": "Neither the director nor the coat fabric matters.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Please name the rehearsal city. The curtain color is beside the point.",
+    "a": " Oslo.",
+    "neg": " pink."
+   },
+   {
+    "q": "The curtain color is beside the point. Please name the rehearsal city.",
+    "a": " Oslo.",
+    "neg": " pink."
+   },
+   {
+    "q": "Please name the curtain color. The rehearsal city is beside the point.",
+    "a": " pink.",
+    "neg": " Oslo."
+   },
+   {
+    "q": "The rehearsal city is beside the point. Please name the curtain color.",
+    "a": " pink.",
+    "neg": " Oslo."
+   },
+   {
+    "q": "Which entry gives the rehearsal city?",
+    "a": " Oslo.",
+    "neg": null
+   },
+   {
+    "q": "Neither the rehearsal city nor the curtain color matters.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Please name the play subject. The opening time is beside the point.",
+    "a": " snow.",
+    "neg": " noon."
+   },
+   {
+    "q": "The opening time is beside the point. Please name the play subject.",
+    "a": " snow.",
+    "neg": " noon."
+   },
+   {
+    "q": "Please name the opening time. The play subject is beside the point.",
+    "a": " noon.",
+    "neg": " snow."
+   },
+   {
+    "q": "The play subject is beside the point. Please name the opening time.",
+    "a": " noon.",
+    "neg": " snow."
+   },
+   {
+    "q": "Which entry gives the play subject?",
+    "a": " snow.",
+    "neg": null
+   },
+   {
+    "q": "Neither the play subject nor the opening time matters.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Please name the lead actor. The hiding place is beside the point.",
+    "a": " Hugo.",
+    "neg": " tree."
+   },
+   {
+    "q": "The hiding place is beside the point. Please name the lead actor.",
+    "a": " Hugo.",
+    "neg": " tree."
+   },
+   {
+    "q": "Please name the hiding place. The lead actor is beside the point.",
+    "a": " tree.",
+    "neg": " Hugo."
+   },
+   {
+    "q": "The lead actor is beside the point. Please name the hiding place.",
+    "a": " tree.",
+    "neg": " Hugo."
+   },
+   {
+    "q": "Which entry gives the lead actor?",
+    "a": " Hugo.",
+    "neg": null
+   },
+   {
+    "q": "Neither the lead actor nor the hiding place matters.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Please name the coat fabric. The troupe name is beside the point.",
+    "a": " wool.",
+    "neg": " Echo."
+   },
+   {
+    "q": "The troupe name is beside the point. Please name the coat fabric.",
+    "a": " wool.",
+    "neg": " Echo."
+   },
+   {
+    "q": "Please name the troupe name. The coat fabric is beside the point.",
+    "a": " Echo.",
+    "neg": " wool."
+   },
+   {
+    "q": "The coat fabric is beside the point. Please name the troupe name.",
+    "a": " Echo.",
+    "neg": " wool."
+   },
+   {
+    "q": "Which entry gives the coat fabric?",
+    "a": " wool.",
+    "neg": null
+   },
+   {
+    "q": "Neither the coat fabric nor the troupe name matters.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Please name the curtain color. The director is beside the point.",
+    "a": " pink.",
+    "neg": " Zara."
+   },
+   {
+    "q": "The director is beside the point. Please name the curtain color.",
+    "a": " pink.",
+    "neg": " Zara."
+   },
+   {
+    "q": "Please name the director. The curtain color is beside the point.",
+    "a": " Zara.",
+    "neg": " pink."
+   },
+   {
+    "q": "The curtain color is beside the point. Please name the director.",
+    "a": " Zara.",
+    "neg": " pink."
+   },
+   {
+    "q": "Which entry gives the curtain color?",
+    "a": " pink.",
+    "neg": null
+   },
+   {
+    "q": "Neither the curtain color nor the director matters.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Please name the opening time. The rehearsal city is beside the point.",
+    "a": " noon.",
+    "neg": " Oslo."
+   },
+   {
+    "q": "The rehearsal city is beside the point. Please name the opening time.",
+    "a": " noon.",
+    "neg": " Oslo."
+   },
+   {
+    "q": "Please name the rehearsal city. The opening time is beside the point.",
+    "a": " Oslo.",
+    "neg": " noon."
+   },
+   {
+    "q": "The opening time is beside the point. Please name the rehearsal city.",
+    "a": " Oslo.",
+    "neg": " noon."
+   },
+   {
+    "q": "Which entry gives the opening time?",
+    "a": " noon.",
+    "neg": null
+   },
+   {
+    "q": "Neither the opening time nor the rehearsal city matters.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Please name the hiding place. The play subject is beside the point.",
+    "a": " tree.",
+    "neg": " snow."
+   },
+   {
+    "q": "The play subject is beside the point. Please name the hiding place.",
+    "a": " tree.",
+    "neg": " snow."
+   },
+   {
+    "q": "Please name the play subject. The hiding place is beside the point.",
+    "a": " snow.",
+    "neg": " tree."
+   },
+   {
+    "q": "The hiding place is beside the point. Please name the play subject.",
+    "a": " snow.",
+    "neg": " tree."
+   },
+   {
+    "q": "Which entry gives the hiding place?",
+    "a": " tree.",
+    "neg": null
+   },
+   {
+    "q": "Neither the hiding place nor the play subject matters.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Give us the troupe name. Put the director aside.",
+    "a": " Echo.",
+    "neg": " Zara."
+   },
+   {
+    "q": "Put the director aside. Give us the troupe name.",
+    "a": " Echo.",
+    "neg": " Zara."
+   },
+   {
+    "q": "Give us the director. Put the troupe name aside.",
+    "a": " Zara.",
+    "neg": " Echo."
+   },
+   {
+    "q": "Put the troupe name aside. Give us the director.",
+    "a": " Zara.",
+    "neg": " Echo."
+   },
+   {
+    "q": "Could I get the troupe name?",
+    "a": " Echo.",
+    "neg": null
+   },
+   {
+    "q": "No need for the troupe name or the director.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Give us the director. Put the rehearsal city aside.",
+    "a": " Zara.",
+    "neg": " Oslo."
+   },
+   {
+    "q": "Put the rehearsal city aside. Give us the director.",
+    "a": " Zara.",
+    "neg": " Oslo."
+   },
+   {
+    "q": "Give us the rehearsal city. Put the director aside.",
+    "a": " Oslo.",
+    "neg": " Zara."
+   },
+   {
+    "q": "Put the director aside. Give us the rehearsal city.",
+    "a": " Oslo.",
+    "neg": " Zara."
+   },
+   {
+    "q": "Could I get the director?",
+    "a": " Zara.",
+    "neg": null
+   },
+   {
+    "q": "No need for the director or the rehearsal city.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Give us the rehearsal city. Put the play subject aside.",
+    "a": " Oslo.",
+    "neg": " snow."
+   },
+   {
+    "q": "Put the play subject aside. Give us the rehearsal city.",
+    "a": " Oslo.",
+    "neg": " snow."
+   },
+   {
+    "q": "Give us the play subject. Put the rehearsal city aside.",
+    "a": " snow.",
+    "neg": " Oslo."
+   },
+   {
+    "q": "Put the rehearsal city aside. Give us the play subject.",
+    "a": " snow.",
+    "neg": " Oslo."
+   },
+   {
+    "q": "Could I get the rehearsal city?",
+    "a": " Oslo.",
+    "neg": null
+   },
+   {
+    "q": "No need for the rehearsal city or the play subject.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Give us the play subject. Put the lead actor aside.",
+    "a": " snow.",
+    "neg": " Hugo."
+   },
+   {
+    "q": "Put the lead actor aside. Give us the play subject.",
+    "a": " snow.",
+    "neg": " Hugo."
+   },
+   {
+    "q": "Give us the lead actor. Put the play subject aside.",
+    "a": " Hugo.",
+    "neg": " snow."
+   },
+   {
+    "q": "Put the play subject aside. Give us the lead actor.",
+    "a": " Hugo.",
+    "neg": " snow."
+   },
+   {
+    "q": "Could I get the play subject?",
+    "a": " snow.",
+    "neg": null
+   },
+   {
+    "q": "No need for the play subject or the lead actor.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Give us the lead actor. Put the coat fabric aside.",
+    "a": " Hugo.",
+    "neg": " wool."
+   },
+   {
+    "q": "Put the coat fabric aside. Give us the lead actor.",
+    "a": " Hugo.",
+    "neg": " wool."
+   },
+   {
+    "q": "Give us the coat fabric. Put the lead actor aside.",
+    "a": " wool.",
+    "neg": " Hugo."
+   },
+   {
+    "q": "Put the lead actor aside. Give us the coat fabric.",
+    "a": " wool.",
+    "neg": " Hugo."
+   },
+   {
+    "q": "Could I get the lead actor?",
+    "a": " Hugo.",
+    "neg": null
+   },
+   {
+    "q": "No need for the lead actor or the coat fabric.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Give us the coat fabric. Put the curtain color aside.",
+    "a": " wool.",
+    "neg": " pink."
+   },
+   {
+    "q": "Put the curtain color aside. Give us the coat fabric.",
+    "a": " wool.",
+    "neg": " pink."
+   },
+   {
+    "q": "Give us the curtain color. Put the coat fabric aside.",
+    "a": " pink.",
+    "neg": " wool."
+   },
+   {
+    "q": "Put the coat fabric aside. Give us the curtain color.",
+    "a": " pink.",
+    "neg": " wool."
+   },
+   {
+    "q": "Could I get the coat fabric?",
+    "a": " wool.",
+    "neg": null
+   },
+   {
+    "q": "No need for the coat fabric or the curtain color.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Give us the curtain color. Put the opening time aside.",
+    "a": " pink.",
+    "neg": " noon."
+   },
+   {
+    "q": "Put the opening time aside. Give us the curtain color.",
+    "a": " pink.",
+    "neg": " noon."
+   },
+   {
+    "q": "Give us the opening time. Put the curtain color aside.",
+    "a": " noon.",
+    "neg": " pink."
+   },
+   {
+    "q": "Put the curtain color aside. Give us the opening time.",
+    "a": " noon.",
+    "neg": " pink."
+   },
+   {
+    "q": "Could I get the curtain color?",
+    "a": " pink.",
+    "neg": null
+   },
+   {
+    "q": "No need for the curtain color or the opening time.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Give us the opening time. Put the hiding place aside.",
+    "a": " noon.",
+    "neg": " tree."
+   },
+   {
+    "q": "Put the hiding place aside. Give us the opening time.",
+    "a": " noon.",
+    "neg": " tree."
+   },
+   {
+    "q": "Give us the hiding place. Put the opening time aside.",
+    "a": " tree.",
+    "neg": " noon."
+   },
+   {
+    "q": "Put the opening time aside. Give us the hiding place.",
+    "a": " tree.",
+    "neg": " noon."
+   },
+   {
+    "q": "Could I get the opening time?",
+    "a": " noon.",
+    "neg": null
+   },
+   {
+    "q": "No need for the opening time or the hiding place.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Give us the hiding place. Put the troupe name aside.",
+    "a": " tree.",
+    "neg": " Echo."
+   },
+   {
+    "q": "Put the troupe name aside. Give us the hiding place.",
+    "a": " tree.",
+    "neg": " Echo."
+   },
+   {
+    "q": "Give us the troupe name. Put the hiding place aside.",
+    "a": " Echo.",
+    "neg": " tree."
+   },
+   {
+    "q": "Put the hiding place aside. Give us the troupe name.",
+    "a": " Echo.",
+    "neg": " tree."
+   },
+   {
+    "q": "Could I get the hiding place?",
+    "a": " tree.",
+    "neg": null
+   },
+   {
+    "q": "No need for the hiding place or the troupe name.",
+    "a": " NONE.",
+    "neg": null
+   }
+  ],
+  "hist": [
+   {
+    "q": "Can you specify the troupe name?",
+    "i": 0,
+    "j": null,
+    "a": " Echo.",
+    "neg": null
+   },
+   {
+    "q": "Can you specify the director?",
+    "i": 1,
+    "j": null,
+    "a": " Zara.",
+    "neg": null
+   },
+   {
+    "q": "Can you specify the rehearsal city?",
+    "i": 2,
+    "j": null,
+    "a": " Oslo.",
+    "neg": null
+   },
+   {
+    "q": "Can you specify the play subject?",
+    "i": 3,
+    "j": null,
+    "a": " snow.",
+    "neg": null
+   },
+   {
+    "q": "Can you specify the lead actor?",
+    "i": 4,
+    "j": null,
+    "a": " Hugo.",
+    "neg": null
+   },
+   {
+    "q": "Can you specify the coat fabric?",
+    "i": 5,
+    "j": null,
+    "a": " wool.",
+    "neg": null
+   },
+   {
+    "q": "Can you specify the curtain color?",
+    "i": 6,
+    "j": null,
+    "a": " pink.",
+    "neg": null
+   },
+   {
+    "q": "Can you specify the opening time?",
+    "i": 7,
+    "j": null,
+    "a": " noon.",
+    "neg": null
+   },
+   {
+    "q": "Can you specify the hiding place?",
+    "i": 8,
+    "j": null,
+    "a": " tree.",
+    "neg": null
+   },
+   {
+    "q": "What is the troupe called?",
+    "i": 0,
+    "j": null,
+    "a": " Echo.",
+    "neg": null
+   },
+   {
+    "q": "Who directs Echo?",
+    "i": 1,
+    "j": null,
+    "a": " Zara.",
+    "neg": null
+   },
+   {
+    "q": "Where does Zara rehearse?",
+    "i": 2,
+    "j": null,
+    "a": " Oslo.",
+    "neg": null
+   },
+   {
+    "q": "What is the play about?",
+    "i": 3,
+    "j": null,
+    "a": " snow.",
+    "neg": null
+   },
+   {
+    "q": "Who plays the lead?",
+    "i": 4,
+    "j": null,
+    "a": " Hugo.",
+    "neg": null
+   },
+   {
+    "q": "What fabric is Hugo's coat?",
+    "i": 5,
+    "j": null,
+    "a": " wool.",
+    "neg": null
+   },
+   {
+    "q": "What color is the curtain?",
+    "i": 6,
+    "j": null,
+    "a": " pink.",
+    "neg": null
+   },
+   {
+    "q": "When is opening time?",
+    "i": 7,
+    "j": null,
+    "a": " noon.",
+    "neg": null
+   },
+   {
+    "q": "What conceals Hugo?",
+    "i": 8,
+    "j": null,
+    "a": " tree.",
+    "neg": null
+   },
+   {
+    "q": "Omit the troupe name. Leave out the rehearsal city.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Omit the director. Leave out the play subject.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Omit the rehearsal city. Leave out the lead actor.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Omit the play subject. Leave out the coat fabric.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Omit the lead actor. Leave out the curtain color.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Omit the coat fabric. Leave out the opening time.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Omit the curtain color. Leave out the hiding place.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Omit the opening time. Leave out the troupe name.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Omit the hiding place. Leave out the director.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "I noted the troupe name. I saw the director.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "I noted the director. I saw the rehearsal city.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "I noted the rehearsal city. I saw the play subject.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "I noted the play subject. I saw the lead actor.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "I noted the lead actor. I saw the coat fabric.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "I noted the coat fabric. I saw the curtain color.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "I noted the curtain color. I saw the opening time.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "I noted the opening time. I saw the hiding place.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "I noted the hiding place. I saw the troupe name.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Please provide the troupe name. Omit the director.",
+    "i": 0,
+    "j": 1,
+    "a": " Echo.",
+    "neg": " Zara."
+   },
+   {
+    "q": "Please provide the director. Omit the troupe name.",
+    "i": 1,
+    "j": 0,
+    "a": " Zara.",
+    "neg": " Echo."
+   },
+   {
+    "q": "Omit the director. Please provide the troupe name.",
+    "i": 0,
+    "j": 1,
+    "a": " Echo.",
+    "neg": " Zara."
+   },
+   {
+    "q": "Omit the troupe name. Please provide the director.",
+    "i": 1,
+    "j": 0,
+    "a": " Zara.",
+    "neg": " Echo."
+   },
+   {
+    "q": "Please provide the director. Omit the rehearsal city.",
+    "i": 1,
+    "j": 2,
+    "a": " Zara.",
+    "neg": " Oslo."
+   },
+   {
+    "q": "Please provide the rehearsal city. Omit the director.",
+    "i": 2,
+    "j": 1,
+    "a": " Oslo.",
+    "neg": " Zara."
+   },
+   {
+    "q": "Omit the rehearsal city. Please provide the director.",
+    "i": 1,
+    "j": 2,
+    "a": " Zara.",
+    "neg": " Oslo."
+   },
+   {
+    "q": "Omit the director. Please provide the rehearsal city.",
+    "i": 2,
+    "j": 1,
+    "a": " Oslo.",
+    "neg": " Zara."
+   },
+   {
+    "q": "Please provide the rehearsal city. Omit the play subject.",
+    "i": 2,
+    "j": 3,
+    "a": " Oslo.",
+    "neg": " snow."
+   },
+   {
+    "q": "Please provide the play subject. Omit the rehearsal city.",
+    "i": 3,
+    "j": 2,
+    "a": " snow.",
+    "neg": " Oslo."
+   },
+   {
+    "q": "Omit the play subject. Please provide the rehearsal city.",
+    "i": 2,
+    "j": 3,
+    "a": " Oslo.",
+    "neg": " snow."
+   },
+   {
+    "q": "Omit the rehearsal city. Please provide the play subject.",
+    "i": 3,
+    "j": 2,
+    "a": " snow.",
+    "neg": " Oslo."
+   },
+   {
+    "q": "Please provide the play subject. Omit the lead actor.",
+    "i": 3,
+    "j": 4,
+    "a": " snow.",
+    "neg": " Hugo."
+   },
+   {
+    "q": "Please provide the lead actor. Omit the play subject.",
+    "i": 4,
+    "j": 3,
+    "a": " Hugo.",
+    "neg": " snow."
+   },
+   {
+    "q": "Omit the lead actor. Please provide the play subject.",
+    "i": 3,
+    "j": 4,
+    "a": " snow.",
+    "neg": " Hugo."
+   },
+   {
+    "q": "Omit the play subject. Please provide the lead actor.",
+    "i": 4,
+    "j": 3,
+    "a": " Hugo.",
+    "neg": " snow."
+   },
+   {
+    "q": "Please provide the lead actor. Omit the coat fabric.",
+    "i": 4,
+    "j": 5,
+    "a": " Hugo.",
+    "neg": " wool."
+   },
+   {
+    "q": "Please provide the coat fabric. Omit the lead actor.",
+    "i": 5,
+    "j": 4,
+    "a": " wool.",
+    "neg": " Hugo."
+   },
+   {
+    "q": "Omit the coat fabric. Please provide the lead actor.",
+    "i": 4,
+    "j": 5,
+    "a": " Hugo.",
+    "neg": " wool."
+   },
+   {
+    "q": "Omit the lead actor. Please provide the coat fabric.",
+    "i": 5,
+    "j": 4,
+    "a": " wool.",
+    "neg": " Hugo."
+   },
+   {
+    "q": "Please provide the coat fabric. Omit the curtain color.",
+    "i": 5,
+    "j": 6,
+    "a": " wool.",
+    "neg": " pink."
+   },
+   {
+    "q": "Please provide the curtain color. Omit the coat fabric.",
+    "i": 6,
+    "j": 5,
+    "a": " pink.",
+    "neg": " wool."
+   },
+   {
+    "q": "Omit the curtain color. Please provide the coat fabric.",
+    "i": 5,
+    "j": 6,
+    "a": " wool.",
+    "neg": " pink."
+   },
+   {
+    "q": "Omit the coat fabric. Please provide the curtain color.",
+    "i": 6,
+    "j": 5,
+    "a": " pink.",
+    "neg": " wool."
+   },
+   {
+    "q": "Please provide the curtain color. Omit the opening time.",
+    "i": 6,
+    "j": 7,
+    "a": " pink.",
+    "neg": " noon."
+   },
+   {
+    "q": "Please provide the opening time. Omit the curtain color.",
+    "i": 7,
+    "j": 6,
+    "a": " noon.",
+    "neg": " pink."
+   },
+   {
+    "q": "Omit the opening time. Please provide the curtain color.",
+    "i": 6,
+    "j": 7,
+    "a": " pink.",
+    "neg": " noon."
+   },
+   {
+    "q": "Omit the curtain color. Please provide the opening time.",
+    "i": 7,
+    "j": 6,
+    "a": " noon.",
+    "neg": " pink."
+   },
+   {
+    "q": "Please provide the opening time. Omit the hiding place.",
+    "i": 7,
+    "j": 8,
+    "a": " noon.",
+    "neg": " tree."
+   },
+   {
+    "q": "Please provide the hiding place. Omit the opening time.",
+    "i": 8,
+    "j": 7,
+    "a": " tree.",
+    "neg": " noon."
+   },
+   {
+    "q": "Omit the hiding place. Please provide the opening time.",
+    "i": 7,
+    "j": 8,
+    "a": " noon.",
+    "neg": " tree."
+   },
+   {
+    "q": "Omit the opening time. Please provide the hiding place.",
+    "i": 8,
+    "j": 7,
+    "a": " tree.",
+    "neg": " noon."
+   },
+   {
+    "q": "Please provide the hiding place. Omit the troupe name.",
+    "i": 8,
+    "j": 0,
+    "a": " tree.",
+    "neg": " Echo."
+   },
+   {
+    "q": "Please provide the troupe name. Omit the hiding place.",
+    "i": 0,
+    "j": 8,
+    "a": " Echo.",
+    "neg": " tree."
+   },
+   {
+    "q": "Omit the troupe name. Please provide the hiding place.",
+    "i": 8,
+    "j": 0,
+    "a": " tree.",
+    "neg": " Echo."
+   },
+   {
+    "q": "Omit the hiding place. Please provide the troupe name.",
+    "i": 0,
+    "j": 8,
+    "a": " Echo.",
+    "neg": " tree."
+   },
+   {
+    "q": "My question concerns the troupe name. Leave out the director.",
+    "i": 0,
+    "j": 1,
+    "a": " Echo.",
+    "neg": " Zara."
+   },
+   {
+    "q": "My question concerns the director. Leave out the troupe name.",
+    "i": 1,
+    "j": 0,
+    "a": " Zara.",
+    "neg": " Echo."
+   },
+   {
+    "q": "Leave out the director. My question concerns the troupe name.",
+    "i": 0,
+    "j": 1,
+    "a": " Echo.",
+    "neg": " Zara."
+   },
+   {
+    "q": "Leave out the troupe name. My question concerns the director.",
+    "i": 1,
+    "j": 0,
+    "a": " Zara.",
+    "neg": " Echo."
+   },
+   {
+    "q": "My question concerns the director. Leave out the rehearsal city.",
+    "i": 1,
+    "j": 2,
+    "a": " Zara.",
+    "neg": " Oslo."
+   },
+   {
+    "q": "My question concerns the rehearsal city. Leave out the director.",
+    "i": 2,
+    "j": 1,
+    "a": " Oslo.",
+    "neg": " Zara."
+   },
+   {
+    "q": "Leave out the rehearsal city. My question concerns the director.",
+    "i": 1,
+    "j": 2,
+    "a": " Zara.",
+    "neg": " Oslo."
+   },
+   {
+    "q": "Leave out the director. My question concerns the rehearsal city.",
+    "i": 2,
+    "j": 1,
+    "a": " Oslo.",
+    "neg": " Zara."
+   },
+   {
+    "q": "My question concerns the rehearsal city. Leave out the play subject.",
+    "i": 2,
+    "j": 3,
+    "a": " Oslo.",
+    "neg": " snow."
+   },
+   {
+    "q": "My question concerns the play subject. Leave out the rehearsal city.",
+    "i": 3,
+    "j": 2,
+    "a": " snow.",
+    "neg": " Oslo."
+   },
+   {
+    "q": "Leave out the play subject. My question concerns the rehearsal city.",
+    "i": 2,
+    "j": 3,
+    "a": " Oslo.",
+    "neg": " snow."
+   },
+   {
+    "q": "Leave out the rehearsal city. My question concerns the play subject.",
+    "i": 3,
+    "j": 2,
+    "a": " snow.",
+    "neg": " Oslo."
+   },
+   {
+    "q": "My question concerns the play subject. Leave out the lead actor.",
+    "i": 3,
+    "j": 4,
+    "a": " snow.",
+    "neg": " Hugo."
+   },
+   {
+    "q": "My question concerns the lead actor. Leave out the play subject.",
+    "i": 4,
+    "j": 3,
+    "a": " Hugo.",
+    "neg": " snow."
+   },
+   {
+    "q": "Leave out the lead actor. My question concerns the play subject.",
+    "i": 3,
+    "j": 4,
+    "a": " snow.",
+    "neg": " Hugo."
+   },
+   {
+    "q": "Leave out the play subject. My question concerns the lead actor.",
+    "i": 4,
+    "j": 3,
+    "a": " Hugo.",
+    "neg": " snow."
+   },
+   {
+    "q": "My question concerns the lead actor. Leave out the coat fabric.",
+    "i": 4,
+    "j": 5,
+    "a": " Hugo.",
+    "neg": " wool."
+   },
+   {
+    "q": "My question concerns the coat fabric. Leave out the lead actor.",
+    "i": 5,
+    "j": 4,
+    "a": " wool.",
+    "neg": " Hugo."
+   },
+   {
+    "q": "Leave out the coat fabric. My question concerns the lead actor.",
+    "i": 4,
+    "j": 5,
+    "a": " Hugo.",
+    "neg": " wool."
+   },
+   {
+    "q": "Leave out the lead actor. My question concerns the coat fabric.",
+    "i": 5,
+    "j": 4,
+    "a": " wool.",
+    "neg": " Hugo."
+   },
+   {
+    "q": "My question concerns the coat fabric. Leave out the curtain color.",
+    "i": 5,
+    "j": 6,
+    "a": " wool.",
+    "neg": " pink."
+   },
+   {
+    "q": "My question concerns the curtain color. Leave out the coat fabric.",
+    "i": 6,
+    "j": 5,
+    "a": " pink.",
+    "neg": " wool."
+   },
+   {
+    "q": "Leave out the curtain color. My question concerns the coat fabric.",
+    "i": 5,
+    "j": 6,
+    "a": " wool.",
+    "neg": " pink."
+   },
+   {
+    "q": "Leave out the coat fabric. My question concerns the curtain color.",
+    "i": 6,
+    "j": 5,
+    "a": " pink.",
+    "neg": " wool."
+   },
+   {
+    "q": "My question concerns the curtain color. Leave out the opening time.",
+    "i": 6,
+    "j": 7,
+    "a": " pink.",
+    "neg": " noon."
+   },
+   {
+    "q": "My question concerns the opening time. Leave out the curtain color.",
+    "i": 7,
+    "j": 6,
+    "a": " noon.",
+    "neg": " pink."
+   },
+   {
+    "q": "Leave out the opening time. My question concerns the curtain color.",
+    "i": 6,
+    "j": 7,
+    "a": " pink.",
+    "neg": " noon."
+   },
+   {
+    "q": "Leave out the curtain color. My question concerns the opening time.",
+    "i": 7,
+    "j": 6,
+    "a": " noon.",
+    "neg": " pink."
+   },
+   {
+    "q": "My question concerns the opening time. Leave out the hiding place.",
+    "i": 7,
+    "j": 8,
+    "a": " noon.",
+    "neg": " tree."
+   },
+   {
+    "q": "My question concerns the hiding place. Leave out the opening time.",
+    "i": 8,
+    "j": 7,
+    "a": " tree.",
+    "neg": " noon."
+   },
+   {
+    "q": "Leave out the hiding place. My question concerns the opening time.",
+    "i": 7,
+    "j": 8,
+    "a": " noon.",
+    "neg": " tree."
+   },
+   {
+    "q": "Leave out the opening time. My question concerns the hiding place.",
+    "i": 8,
+    "j": 7,
+    "a": " tree.",
+    "neg": " noon."
+   },
+   {
+    "q": "My question concerns the hiding place. Leave out the troupe name.",
+    "i": 8,
+    "j": 0,
+    "a": " tree.",
+    "neg": " Echo."
+   },
+   {
+    "q": "My question concerns the troupe name. Leave out the hiding place.",
+    "i": 0,
+    "j": 8,
+    "a": " Echo.",
+    "neg": " tree."
+   },
+   {
+    "q": "Leave out the troupe name. My question concerns the hiding place.",
+    "i": 8,
+    "j": 0,
+    "a": " tree.",
+    "neg": " Echo."
+   },
+   {
+    "q": "Leave out the hiding place. My question concerns the troupe name.",
+    "i": 0,
+    "j": 8,
+    "a": " Echo.",
+    "neg": " tree."
+   },
+   {
+    "q": "Please provide the troupe name. Omit the rehearsal city.",
+    "i": 0,
+    "j": 2,
+    "a": " Echo.",
+    "neg": " Oslo."
+   },
+   {
+    "q": "Please provide the rehearsal city. Omit the troupe name.",
+    "i": 2,
+    "j": 0,
+    "a": " Oslo.",
+    "neg": " Echo."
+   },
+   {
+    "q": "Omit the rehearsal city. Please provide the troupe name.",
+    "i": 0,
+    "j": 2,
+    "a": " Echo.",
+    "neg": " Oslo."
+   },
+   {
+    "q": "Omit the troupe name. Please provide the rehearsal city.",
+    "i": 2,
+    "j": 0,
+    "a": " Oslo.",
+    "neg": " Echo."
+   },
+   {
+    "q": "Please provide the director. Omit the play subject.",
+    "i": 1,
+    "j": 3,
+    "a": " Zara.",
+    "neg": " snow."
+   },
+   {
+    "q": "Please provide the play subject. Omit the director.",
+    "i": 3,
+    "j": 1,
+    "a": " snow.",
+    "neg": " Zara."
+   },
+   {
+    "q": "Omit the play subject. Please provide the director.",
+    "i": 1,
+    "j": 3,
+    "a": " Zara.",
+    "neg": " snow."
+   },
+   {
+    "q": "Omit the director. Please provide the play subject.",
+    "i": 3,
+    "j": 1,
+    "a": " snow.",
+    "neg": " Zara."
+   },
+   {
+    "q": "Please provide the rehearsal city. Omit the lead actor.",
+    "i": 2,
+    "j": 4,
+    "a": " Oslo.",
+    "neg": " Hugo."
+   },
+   {
+    "q": "Please provide the lead actor. Omit the rehearsal city.",
+    "i": 4,
+    "j": 2,
+    "a": " Hugo.",
+    "neg": " Oslo."
+   },
+   {
+    "q": "Omit the lead actor. Please provide the rehearsal city.",
+    "i": 2,
+    "j": 4,
+    "a": " Oslo.",
+    "neg": " Hugo."
+   },
+   {
+    "q": "Omit the rehearsal city. Please provide the lead actor.",
+    "i": 4,
+    "j": 2,
+    "a": " Hugo.",
+    "neg": " Oslo."
+   },
+   {
+    "q": "Please provide the play subject. Omit the coat fabric.",
+    "i": 3,
+    "j": 5,
+    "a": " snow.",
+    "neg": " wool."
+   },
+   {
+    "q": "Please provide the coat fabric. Omit the play subject.",
+    "i": 5,
+    "j": 3,
+    "a": " wool.",
+    "neg": " snow."
+   },
+   {
+    "q": "Omit the coat fabric. Please provide the play subject.",
+    "i": 3,
+    "j": 5,
+    "a": " snow.",
+    "neg": " wool."
+   },
+   {
+    "q": "Omit the play subject. Please provide the coat fabric.",
+    "i": 5,
+    "j": 3,
+    "a": " wool.",
+    "neg": " snow."
+   },
+   {
+    "q": "Please provide the lead actor. Omit the curtain color.",
+    "i": 4,
+    "j": 6,
+    "a": " Hugo.",
+    "neg": " pink."
+   },
+   {
+    "q": "Please provide the curtain color. Omit the lead actor.",
+    "i": 6,
+    "j": 4,
+    "a": " pink.",
+    "neg": " Hugo."
+   },
+   {
+    "q": "Omit the curtain color. Please provide the lead actor.",
+    "i": 4,
+    "j": 6,
+    "a": " Hugo.",
+    "neg": " pink."
+   },
+   {
+    "q": "Omit the lead actor. Please provide the curtain color.",
+    "i": 6,
+    "j": 4,
+    "a": " pink.",
+    "neg": " Hugo."
+   },
+   {
+    "q": "Please provide the coat fabric. Omit the opening time.",
+    "i": 5,
+    "j": 7,
+    "a": " wool.",
+    "neg": " noon."
+   },
+   {
+    "q": "Please provide the opening time. Omit the coat fabric.",
+    "i": 7,
+    "j": 5,
+    "a": " noon.",
+    "neg": " wool."
+   },
+   {
+    "q": "Omit the opening time. Please provide the coat fabric.",
+    "i": 5,
+    "j": 7,
+    "a": " wool.",
+    "neg": " noon."
+   },
+   {
+    "q": "Omit the coat fabric. Please provide the opening time.",
+    "i": 7,
+    "j": 5,
+    "a": " noon.",
+    "neg": " wool."
+   },
+   {
+    "q": "Please provide the curtain color. Omit the hiding place.",
+    "i": 6,
+    "j": 8,
+    "a": " pink.",
+    "neg": " tree."
+   },
+   {
+    "q": "Please provide the hiding place. Omit the curtain color.",
+    "i": 8,
+    "j": 6,
+    "a": " tree.",
+    "neg": " pink."
+   },
+   {
+    "q": "Omit the hiding place. Please provide the curtain color.",
+    "i": 6,
+    "j": 8,
+    "a": " pink.",
+    "neg": " tree."
+   },
+   {
+    "q": "Omit the curtain color. Please provide the hiding place.",
+    "i": 8,
+    "j": 6,
+    "a": " tree.",
+    "neg": " pink."
+   },
+   {
+    "q": "Please provide the opening time. Omit the troupe name.",
+    "i": 7,
+    "j": 0,
+    "a": " noon.",
+    "neg": " Echo."
+   },
+   {
+    "q": "Please provide the troupe name. Omit the opening time.",
+    "i": 0,
+    "j": 7,
+    "a": " Echo.",
+    "neg": " noon."
+   },
+   {
+    "q": "Omit the troupe name. Please provide the opening time.",
+    "i": 7,
+    "j": 0,
+    "a": " noon.",
+    "neg": " Echo."
+   },
+   {
+    "q": "Omit the opening time. Please provide the troupe name.",
+    "i": 0,
+    "j": 7,
+    "a": " Echo.",
+    "neg": " noon."
+   },
+   {
+    "q": "Please provide the hiding place. Omit the director.",
+    "i": 8,
+    "j": 1,
+    "a": " tree.",
+    "neg": " Zara."
+   },
+   {
+    "q": "Please provide the director. Omit the hiding place.",
+    "i": 1,
+    "j": 8,
+    "a": " Zara.",
+    "neg": " tree."
+   },
+   {
+    "q": "Omit the director. Please provide the hiding place.",
+    "i": 8,
+    "j": 1,
+    "a": " tree.",
+    "neg": " Zara."
+   },
+   {
+    "q": "Omit the hiding place. Please provide the director.",
+    "i": 1,
+    "j": 8,
+    "a": " Zara.",
+    "neg": " tree."
+   },
+   {
+    "q": "My question concerns the troupe name. Leave out the rehearsal city.",
+    "i": 0,
+    "j": 2,
+    "a": " Echo.",
+    "neg": " Oslo."
+   },
+   {
+    "q": "My question concerns the rehearsal city. Leave out the troupe name.",
+    "i": 2,
+    "j": 0,
+    "a": " Oslo.",
+    "neg": " Echo."
+   },
+   {
+    "q": "Leave out the rehearsal city. My question concerns the troupe name.",
+    "i": 0,
+    "j": 2,
+    "a": " Echo.",
+    "neg": " Oslo."
+   },
+   {
+    "q": "Leave out the troupe name. My question concerns the rehearsal city.",
+    "i": 2,
+    "j": 0,
+    "a": " Oslo.",
+    "neg": " Echo."
+   },
+   {
+    "q": "My question concerns the director. Leave out the play subject.",
+    "i": 1,
+    "j": 3,
+    "a": " Zara.",
+    "neg": " snow."
+   },
+   {
+    "q": "My question concerns the play subject. Leave out the director.",
+    "i": 3,
+    "j": 1,
+    "a": " snow.",
+    "neg": " Zara."
+   },
+   {
+    "q": "Leave out the play subject. My question concerns the director.",
+    "i": 1,
+    "j": 3,
+    "a": " Zara.",
+    "neg": " snow."
+   },
+   {
+    "q": "Leave out the director. My question concerns the play subject.",
+    "i": 3,
+    "j": 1,
+    "a": " snow.",
+    "neg": " Zara."
+   },
+   {
+    "q": "My question concerns the rehearsal city. Leave out the lead actor.",
+    "i": 2,
+    "j": 4,
+    "a": " Oslo.",
+    "neg": " Hugo."
+   },
+   {
+    "q": "My question concerns the lead actor. Leave out the rehearsal city.",
+    "i": 4,
+    "j": 2,
+    "a": " Hugo.",
+    "neg": " Oslo."
+   },
+   {
+    "q": "Leave out the lead actor. My question concerns the rehearsal city.",
+    "i": 2,
+    "j": 4,
+    "a": " Oslo.",
+    "neg": " Hugo."
+   },
+   {
+    "q": "Leave out the rehearsal city. My question concerns the lead actor.",
+    "i": 4,
+    "j": 2,
+    "a": " Hugo.",
+    "neg": " Oslo."
+   },
+   {
+    "q": "My question concerns the play subject. Leave out the coat fabric.",
+    "i": 3,
+    "j": 5,
+    "a": " snow.",
+    "neg": " wool."
+   },
+   {
+    "q": "My question concerns the coat fabric. Leave out the play subject.",
+    "i": 5,
+    "j": 3,
+    "a": " wool.",
+    "neg": " snow."
+   },
+   {
+    "q": "Leave out the coat fabric. My question concerns the play subject.",
+    "i": 3,
+    "j": 5,
+    "a": " snow.",
+    "neg": " wool."
+   },
+   {
+    "q": "Leave out the play subject. My question concerns the coat fabric.",
+    "i": 5,
+    "j": 3,
+    "a": " wool.",
+    "neg": " snow."
+   },
+   {
+    "q": "My question concerns the lead actor. Leave out the curtain color.",
+    "i": 4,
+    "j": 6,
+    "a": " Hugo.",
+    "neg": " pink."
+   },
+   {
+    "q": "My question concerns the curtain color. Leave out the lead actor.",
+    "i": 6,
+    "j": 4,
+    "a": " pink.",
+    "neg": " Hugo."
+   },
+   {
+    "q": "Leave out the curtain color. My question concerns the lead actor.",
+    "i": 4,
+    "j": 6,
+    "a": " Hugo.",
+    "neg": " pink."
+   },
+   {
+    "q": "Leave out the lead actor. My question concerns the curtain color.",
+    "i": 6,
+    "j": 4,
+    "a": " pink.",
+    "neg": " Hugo."
+   },
+   {
+    "q": "My question concerns the coat fabric. Leave out the opening time.",
+    "i": 5,
+    "j": 7,
+    "a": " wool.",
+    "neg": " noon."
+   },
+   {
+    "q": "My question concerns the opening time. Leave out the coat fabric.",
+    "i": 7,
+    "j": 5,
+    "a": " noon.",
+    "neg": " wool."
+   },
+   {
+    "q": "Leave out the opening time. My question concerns the coat fabric.",
+    "i": 5,
+    "j": 7,
+    "a": " wool.",
+    "neg": " noon."
+   },
+   {
+    "q": "Leave out the coat fabric. My question concerns the opening time.",
+    "i": 7,
+    "j": 5,
+    "a": " noon.",
+    "neg": " wool."
+   },
+   {
+    "q": "My question concerns the curtain color. Leave out the hiding place.",
+    "i": 6,
+    "j": 8,
+    "a": " pink.",
+    "neg": " tree."
+   },
+   {
+    "q": "My question concerns the hiding place. Leave out the curtain color.",
+    "i": 8,
+    "j": 6,
+    "a": " tree.",
+    "neg": " pink."
+   },
+   {
+    "q": "Leave out the hiding place. My question concerns the curtain color.",
+    "i": 6,
+    "j": 8,
+    "a": " pink.",
+    "neg": " tree."
+   },
+   {
+    "q": "Leave out the curtain color. My question concerns the hiding place.",
+    "i": 8,
+    "j": 6,
+    "a": " tree.",
+    "neg": " pink."
+   },
+   {
+    "q": "My question concerns the opening time. Leave out the troupe name.",
+    "i": 7,
+    "j": 0,
+    "a": " noon.",
+    "neg": " Echo."
+   },
+   {
+    "q": "My question concerns the troupe name. Leave out the opening time.",
+    "i": 0,
+    "j": 7,
+    "a": " Echo.",
+    "neg": " noon."
+   },
+   {
+    "q": "Leave out the troupe name. My question concerns the opening time.",
+    "i": 7,
+    "j": 0,
+    "a": " noon.",
+    "neg": " Echo."
+   },
+   {
+    "q": "Leave out the opening time. My question concerns the troupe name.",
+    "i": 0,
+    "j": 7,
+    "a": " Echo.",
+    "neg": " noon."
+   },
+   {
+    "q": "My question concerns the hiding place. Leave out the director.",
+    "i": 8,
+    "j": 1,
+    "a": " tree.",
+    "neg": " Zara."
+   },
+   {
+    "q": "My question concerns the director. Leave out the hiding place.",
+    "i": 1,
+    "j": 8,
+    "a": " Zara.",
+    "neg": " tree."
+   },
+   {
+    "q": "Leave out the director. My question concerns the hiding place.",
+    "i": 8,
+    "j": 1,
+    "a": " tree.",
+    "neg": " Zara."
+   },
+   {
+    "q": "Leave out the hiding place. My question concerns the director.",
+    "i": 1,
+    "j": 8,
+    "a": " Zara.",
+    "neg": " tree."
+   }
+  ]
+ },
+ "farm": {
+  "train": [
+   {
+    "q": "The orchard bears the name",
+    "i": 0,
+    "j": null,
+    "a": " Vale.",
+    "neg": null
+   },
+   {
+    "q": "Give me the orchard name. Ignore the owner.",
+    "i": 0,
+    "j": 1,
+    "a": " Vale.",
+    "neg": " Kian."
+   },
+   {
+    "q": "Give me the owner. Ignore the orchard name.",
+    "i": 1,
+    "j": 0,
+    "a": " Kian.",
+    "neg": " Vale."
+   },
+   {
+    "q": "Ignore the orchard name. Skip the owner.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "The owner of Vale is",
+    "i": 1,
+    "j": null,
+    "a": " Kian.",
+    "neg": null
+   },
+   {
+    "q": "Give me the owner. Ignore the fruit.",
+    "i": 1,
+    "j": 2,
+    "a": " Kian.",
+    "neg": " pear."
+   },
+   {
+    "q": "Give me the fruit. Ignore the owner.",
+    "i": 2,
+    "j": 1,
+    "a": " pear.",
+    "neg": " Kian."
+   },
+   {
+    "q": "Kian grows a crop of",
+    "i": 2,
+    "j": null,
+    "a": " pear.",
+    "neg": null
+   },
+   {
+    "q": "Give me the fruit. Ignore the harvest month.",
+    "i": 2,
+    "j": 3,
+    "a": " pear.",
+    "neg": " June."
+   },
+   {
+    "q": "Give me the harvest month. Ignore the fruit.",
+    "i": 3,
+    "j": 2,
+    "a": " June.",
+    "neg": " pear."
+   },
+   {
+    "q": "The harvest begins in",
+    "i": 3,
+    "j": null,
+    "a": " June.",
+    "neg": null
+   },
+   {
+    "q": "Give me the harvest month. Ignore the buyer.",
+    "i": 3,
+    "j": 4,
+    "a": " June.",
+    "neg": " Tess."
+   },
+   {
+    "q": "Give me the buyer. Ignore the harvest month.",
+    "i": 4,
+    "j": 3,
+    "a": " Tess.",
+    "neg": " June."
+   },
+   {
+    "q": "Ignore the harvest month. Skip the buyer.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Kian sells the fruit to",
+    "i": 4,
+    "j": null,
+    "a": " Tess.",
+    "neg": null
+   },
+   {
+    "q": "Give me the buyer. Ignore the shop city.",
+    "i": 4,
+    "j": 5,
+    "a": " Tess.",
+    "neg": " Bath."
+   },
+   {
+    "q": "Give me the shop city. Ignore the buyer.",
+    "i": 5,
+    "j": 4,
+    "a": " Bath.",
+    "neg": " Tess."
+   },
+   {
+    "q": "Tess runs a shop in",
+    "i": 5,
+    "j": null,
+    "a": " Bath.",
+    "neg": null
+   },
+   {
+    "q": "Give me the shop city. Ignore the sign color.",
+    "i": 5,
+    "j": 6,
+    "a": " Bath.",
+    "neg": " gold."
+   },
+   {
+    "q": "Give me the sign color. Ignore the shop city.",
+    "i": 6,
+    "j": 5,
+    "a": " gold.",
+    "neg": " Bath."
+   },
+   {
+    "q": "The shop sign is painted",
+    "i": 6,
+    "j": null,
+    "a": " gold.",
+    "neg": null
+   },
+   {
+    "q": "Give me the sign color. Ignore the container.",
+    "i": 6,
+    "j": 7,
+    "a": " gold.",
+    "neg": " sack."
+   },
+   {
+    "q": "Give me the container. Ignore the sign color.",
+    "i": 7,
+    "j": 6,
+    "a": " sack.",
+    "neg": " gold."
+   },
+   {
+    "q": "Ignore the sign color. Skip the container.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Tess packs each order in a",
+    "i": 7,
+    "j": null,
+    "a": " sack.",
+    "neg": null
+   },
+   {
+    "q": "Give me the container. Ignore the van energy source.",
+    "i": 7,
+    "j": 8,
+    "a": " sack.",
+    "neg": " fuel."
+   },
+   {
+    "q": "Give me the van energy source. Ignore the container.",
+    "i": 8,
+    "j": 7,
+    "a": " fuel.",
+    "neg": " sack."
+   },
+   {
+    "q": "The delivery van runs on",
+    "i": 8,
+    "j": null,
+    "a": " fuel.",
+    "neg": null
+   },
+   {
+    "q": "Give me the van energy source. Ignore the orchard name.",
+    "i": 8,
+    "j": 0,
+    "a": " fuel.",
+    "neg": " Vale."
+   },
+   {
+    "q": "Give me the orchard name. Ignore the van energy source.",
+    "i": 0,
+    "j": 8,
+    "a": " Vale.",
+    "neg": " fuel."
+   },
+   {
+    "q": "Report the orchard name. Skip the owner.",
+    "i": 0,
+    "j": 1,
+    "a": " Vale.",
+    "neg": " Kian."
+   },
+   {
+    "q": "Report the owner. Skip the orchard name.",
+    "i": 1,
+    "j": 0,
+    "a": " Kian.",
+    "neg": " Vale."
+   },
+   {
+    "q": "Report the owner. Skip the fruit.",
+    "i": 1,
+    "j": 2,
+    "a": " Kian.",
+    "neg": " pear."
+   },
+   {
+    "q": "Report the fruit. Skip the owner.",
+    "i": 2,
+    "j": 1,
+    "a": " pear.",
+    "neg": " Kian."
+   },
+   {
+    "q": "Ignore the owner. Skip the fruit.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Report the fruit. Skip the harvest month.",
+    "i": 2,
+    "j": 3,
+    "a": " pear.",
+    "neg": " June."
+   },
+   {
+    "q": "Report the harvest month. Skip the fruit.",
+    "i": 3,
+    "j": 2,
+    "a": " June.",
+    "neg": " pear."
+   },
+   {
+    "q": "Report the harvest month. Skip the buyer.",
+    "i": 3,
+    "j": 4,
+    "a": " June.",
+    "neg": " Tess."
+   },
+   {
+    "q": "Report the buyer. Skip the harvest month.",
+    "i": 4,
+    "j": 3,
+    "a": " Tess.",
+    "neg": " June."
+   },
+   {
+    "q": "Report the buyer. Skip the shop city.",
+    "i": 4,
+    "j": 5,
+    "a": " Tess.",
+    "neg": " Bath."
+   },
+   {
+    "q": "Report the shop city. Skip the buyer.",
+    "i": 5,
+    "j": 4,
+    "a": " Bath.",
+    "neg": " Tess."
+   },
+   {
+    "q": "Ignore the buyer. Skip the shop city.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Report the shop city. Skip the sign color.",
+    "i": 5,
+    "j": 6,
+    "a": " Bath.",
+    "neg": " gold."
+   },
+   {
+    "q": "Report the sign color. Skip the shop city.",
+    "i": 6,
+    "j": 5,
+    "a": " gold.",
+    "neg": " Bath."
+   },
+   {
+    "q": "Report the sign color. Skip the container.",
+    "i": 6,
+    "j": 7,
+    "a": " gold.",
+    "neg": " sack."
+   },
+   {
+    "q": "Report the container. Skip the sign color.",
+    "i": 7,
+    "j": 6,
+    "a": " sack.",
+    "neg": " gold."
+   },
+   {
+    "q": "Report the container. Skip the van energy source.",
+    "i": 7,
+    "j": 8,
+    "a": " sack.",
+    "neg": " fuel."
+   },
+   {
+    "q": "Report the van energy source. Skip the container.",
+    "i": 8,
+    "j": 7,
+    "a": " fuel.",
+    "neg": " sack."
+   },
+   {
+    "q": "Ignore the container. Skip the van energy source.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Report the van energy source. Skip the orchard name.",
+    "i": 8,
+    "j": 0,
+    "a": " fuel.",
+    "neg": " Vale."
+   },
+   {
+    "q": "Report the orchard name. Skip the van energy source.",
+    "i": 0,
+    "j": 8,
+    "a": " Vale.",
+    "neg": " fuel."
+   },
+   {
+    "q": "Ignore the owner. Give me the orchard name.",
+    "i": 0,
+    "j": 1,
+    "a": " Vale.",
+    "neg": " Kian."
+   },
+   {
+    "q": "Ignore the orchard name. Give me the owner.",
+    "i": 1,
+    "j": 0,
+    "a": " Kian.",
+    "neg": " Vale."
+   },
+   {
+    "q": "Ignore the fruit. Give me the owner.",
+    "i": 1,
+    "j": 2,
+    "a": " Kian.",
+    "neg": " pear."
+   },
+   {
+    "q": "Ignore the owner. Give me the fruit.",
+    "i": 2,
+    "j": 1,
+    "a": " pear.",
+    "neg": " Kian."
+   },
+   {
+    "q": "Ignore the harvest month. Give me the fruit.",
+    "i": 2,
+    "j": 3,
+    "a": " pear.",
+    "neg": " June."
+   },
+   {
+    "q": "Ignore the fruit. Give me the harvest month.",
+    "i": 3,
+    "j": 2,
+    "a": " June.",
+    "neg": " pear."
+   },
+   {
+    "q": "Ignore the fruit. Skip the harvest month.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Ignore the buyer. Give me the harvest month.",
+    "i": 3,
+    "j": 4,
+    "a": " June.",
+    "neg": " Tess."
+   },
+   {
+    "q": "Ignore the harvest month. Give me the buyer.",
+    "i": 4,
+    "j": 3,
+    "a": " Tess.",
+    "neg": " June."
+   },
+   {
+    "q": "Ignore the shop city. Give me the buyer.",
+    "i": 4,
+    "j": 5,
+    "a": " Tess.",
+    "neg": " Bath."
+   },
+   {
+    "q": "Ignore the buyer. Give me the shop city.",
+    "i": 5,
+    "j": 4,
+    "a": " Bath.",
+    "neg": " Tess."
+   },
+   {
+    "q": "Ignore the sign color. Give me the shop city.",
+    "i": 5,
+    "j": 6,
+    "a": " Bath.",
+    "neg": " gold."
+   },
+   {
+    "q": "Ignore the shop city. Give me the sign color.",
+    "i": 6,
+    "j": 5,
+    "a": " gold.",
+    "neg": " Bath."
+   },
+   {
+    "q": "Ignore the shop city. Skip the sign color.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Ignore the container. Give me the sign color.",
+    "i": 6,
+    "j": 7,
+    "a": " gold.",
+    "neg": " sack."
+   },
+   {
+    "q": "Ignore the sign color. Give me the container.",
+    "i": 7,
+    "j": 6,
+    "a": " sack.",
+    "neg": " gold."
+   },
+   {
+    "q": "Ignore the van energy source. Give me the container.",
+    "i": 7,
+    "j": 8,
+    "a": " sack.",
+    "neg": " fuel."
+   },
+   {
+    "q": "Ignore the container. Give me the van energy source.",
+    "i": 8,
+    "j": 7,
+    "a": " fuel.",
+    "neg": " sack."
+   },
+   {
+    "q": "Ignore the orchard name. Give me the van energy source.",
+    "i": 8,
+    "j": 0,
+    "a": " fuel.",
+    "neg": " Vale."
+   },
+   {
+    "q": "Ignore the van energy source. Give me the orchard name.",
+    "i": 0,
+    "j": 8,
+    "a": " Vale.",
+    "neg": " fuel."
+   },
+   {
+    "q": "Ignore the van energy source. Skip the orchard name.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Skip the owner. Report the orchard name.",
+    "i": 0,
+    "j": 1,
+    "a": " Vale.",
+    "neg": " Kian."
+   },
+   {
+    "q": "Skip the orchard name. Report the owner.",
+    "i": 1,
+    "j": 0,
+    "a": " Kian.",
+    "neg": " Vale."
+   },
+   {
+    "q": "Skip the fruit. Report the owner.",
+    "i": 1,
+    "j": 2,
+    "a": " Kian.",
+    "neg": " pear."
+   },
+   {
+    "q": "Skip the owner. Report the fruit.",
+    "i": 2,
+    "j": 1,
+    "a": " pear.",
+    "neg": " Kian."
+   },
+   {
+    "q": "Skip the harvest month. Report the fruit.",
+    "i": 2,
+    "j": 3,
+    "a": " pear.",
+    "neg": " June."
+   },
+   {
+    "q": "Skip the fruit. Report the harvest month.",
+    "i": 3,
+    "j": 2,
+    "a": " June.",
+    "neg": " pear."
+   },
+   {
+    "q": "Skip the buyer. Report the harvest month.",
+    "i": 3,
+    "j": 4,
+    "a": " June.",
+    "neg": " Tess."
+   },
+   {
+    "q": "Skip the harvest month. Report the buyer.",
+    "i": 4,
+    "j": 3,
+    "a": " Tess.",
+    "neg": " June."
+   },
+   {
+    "q": "Skip the shop city. Report the buyer.",
+    "i": 4,
+    "j": 5,
+    "a": " Tess.",
+    "neg": " Bath."
+   },
+   {
+    "q": "Skip the buyer. Report the shop city.",
+    "i": 5,
+    "j": 4,
+    "a": " Bath.",
+    "neg": " Tess."
+   },
+   {
+    "q": "Skip the sign color. Report the shop city.",
+    "i": 5,
+    "j": 6,
+    "a": " Bath.",
+    "neg": " gold."
+   },
+   {
+    "q": "Skip the shop city. Report the sign color.",
+    "i": 6,
+    "j": 5,
+    "a": " gold.",
+    "neg": " Bath."
+   },
+   {
+    "q": "Skip the container. Report the sign color.",
+    "i": 6,
+    "j": 7,
+    "a": " gold.",
+    "neg": " sack."
+   },
+   {
+    "q": "Skip the sign color. Report the container.",
+    "i": 7,
+    "j": 6,
+    "a": " sack.",
+    "neg": " gold."
+   },
+   {
+    "q": "Skip the van energy source. Report the container.",
+    "i": 7,
+    "j": 8,
+    "a": " sack.",
+    "neg": " fuel."
+   },
+   {
+    "q": "Skip the container. Report the van energy source.",
+    "i": 8,
+    "j": 7,
+    "a": " fuel.",
+    "neg": " sack."
+   },
+   {
+    "q": "Skip the orchard name. Report the van energy source.",
+    "i": 8,
+    "j": 0,
+    "a": " fuel.",
+    "neg": " Vale."
+   },
+   {
+    "q": "Skip the van energy source. Report the orchard name.",
+    "i": 0,
+    "j": 8,
+    "a": " Vale.",
+    "neg": " fuel."
+   }
+  ],
+  "dev": [
+   {
+    "q": "Specify the orchard name. Forget about the harvest month.",
+    "a": " Vale.",
+    "neg": " June."
+   },
+   {
+    "q": "Forget about the harvest month. Specify the orchard name.",
+    "a": " Vale.",
+    "neg": " June."
+   },
+   {
+    "q": "Specify the harvest month. Forget about the orchard name.",
+    "a": " June.",
+    "neg": " Vale."
+   },
+   {
+    "q": "Forget about the orchard name. Specify the harvest month.",
+    "a": " June.",
+    "neg": " Vale."
+   },
+   {
+    "q": "What was recorded for the orchard name?",
+    "a": " Vale.",
+    "neg": null
+   },
+   {
+    "q": "Leave the orchard name and the harvest month out.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Specify the owner. Forget about the buyer.",
+    "a": " Kian.",
+    "neg": " Tess."
+   },
+   {
+    "q": "Forget about the buyer. Specify the owner.",
+    "a": " Kian.",
+    "neg": " Tess."
+   },
+   {
+    "q": "Specify the buyer. Forget about the owner.",
+    "a": " Tess.",
+    "neg": " Kian."
+   },
+   {
+    "q": "Forget about the owner. Specify the buyer.",
+    "a": " Tess.",
+    "neg": " Kian."
+   },
+   {
+    "q": "What was recorded for the owner?",
+    "a": " Kian.",
+    "neg": null
+   },
+   {
+    "q": "Leave the owner and the buyer out.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Specify the fruit. Forget about the shop city.",
+    "a": " pear.",
+    "neg": " Bath."
+   },
+   {
+    "q": "Forget about the shop city. Specify the fruit.",
+    "a": " pear.",
+    "neg": " Bath."
+   },
+   {
+    "q": "Specify the shop city. Forget about the fruit.",
+    "a": " Bath.",
+    "neg": " pear."
+   },
+   {
+    "q": "Forget about the fruit. Specify the shop city.",
+    "a": " Bath.",
+    "neg": " pear."
+   },
+   {
+    "q": "What was recorded for the fruit?",
+    "a": " pear.",
+    "neg": null
+   },
+   {
+    "q": "Leave the fruit and the shop city out.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Specify the harvest month. Forget about the sign color.",
+    "a": " June.",
+    "neg": " gold."
+   },
+   {
+    "q": "Forget about the sign color. Specify the harvest month.",
+    "a": " June.",
+    "neg": " gold."
+   },
+   {
+    "q": "Specify the sign color. Forget about the harvest month.",
+    "a": " gold.",
+    "neg": " June."
+   },
+   {
+    "q": "Forget about the harvest month. Specify the sign color.",
+    "a": " gold.",
+    "neg": " June."
+   },
+   {
+    "q": "What was recorded for the harvest month?",
+    "a": " June.",
+    "neg": null
+   },
+   {
+    "q": "Leave the harvest month and the sign color out.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Specify the buyer. Forget about the container.",
+    "a": " Tess.",
+    "neg": " sack."
+   },
+   {
+    "q": "Forget about the container. Specify the buyer.",
+    "a": " Tess.",
+    "neg": " sack."
+   },
+   {
+    "q": "Specify the container. Forget about the buyer.",
+    "a": " sack.",
+    "neg": " Tess."
+   },
+   {
+    "q": "Forget about the buyer. Specify the container.",
+    "a": " sack.",
+    "neg": " Tess."
+   },
+   {
+    "q": "What was recorded for the buyer?",
+    "a": " Tess.",
+    "neg": null
+   },
+   {
+    "q": "Leave the buyer and the container out.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Specify the shop city. Forget about the van energy source.",
+    "a": " Bath.",
+    "neg": " fuel."
+   },
+   {
+    "q": "Forget about the van energy source. Specify the shop city.",
+    "a": " Bath.",
+    "neg": " fuel."
+   },
+   {
+    "q": "Specify the van energy source. Forget about the shop city.",
+    "a": " fuel.",
+    "neg": " Bath."
+   },
+   {
+    "q": "Forget about the shop city. Specify the van energy source.",
+    "a": " fuel.",
+    "neg": " Bath."
+   },
+   {
+    "q": "What was recorded for the shop city?",
+    "a": " Bath.",
+    "neg": null
+   },
+   {
+    "q": "Leave the shop city and the van energy source out.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Specify the sign color. Forget about the orchard name.",
+    "a": " gold.",
+    "neg": " Vale."
+   },
+   {
+    "q": "Forget about the orchard name. Specify the sign color.",
+    "a": " gold.",
+    "neg": " Vale."
+   },
+   {
+    "q": "Specify the orchard name. Forget about the sign color.",
+    "a": " Vale.",
+    "neg": " gold."
+   },
+   {
+    "q": "Forget about the sign color. Specify the orchard name.",
+    "a": " Vale.",
+    "neg": " gold."
+   },
+   {
+    "q": "What was recorded for the sign color?",
+    "a": " gold.",
+    "neg": null
+   },
+   {
+    "q": "Leave the sign color and the orchard name out.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Specify the container. Forget about the owner.",
+    "a": " sack.",
+    "neg": " Kian."
+   },
+   {
+    "q": "Forget about the owner. Specify the container.",
+    "a": " sack.",
+    "neg": " Kian."
+   },
+   {
+    "q": "Specify the owner. Forget about the container.",
+    "a": " Kian.",
+    "neg": " sack."
+   },
+   {
+    "q": "Forget about the container. Specify the owner.",
+    "a": " Kian.",
+    "neg": " sack."
+   },
+   {
+    "q": "What was recorded for the container?",
+    "a": " sack.",
+    "neg": null
+   },
+   {
+    "q": "Leave the container and the owner out.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Specify the van energy source. Forget about the fruit.",
+    "a": " fuel.",
+    "neg": " pear."
+   },
+   {
+    "q": "Forget about the fruit. Specify the van energy source.",
+    "a": " fuel.",
+    "neg": " pear."
+   },
+   {
+    "q": "Specify the fruit. Forget about the van energy source.",
+    "a": " pear.",
+    "neg": " fuel."
+   },
+   {
+    "q": "Forget about the van energy source. Specify the fruit.",
+    "a": " pear.",
+    "neg": " fuel."
+   },
+   {
+    "q": "What was recorded for the van energy source?",
+    "a": " fuel.",
+    "neg": null
+   },
+   {
+    "q": "Leave the van energy source and the fruit out.",
+    "a": " NONE.",
+    "neg": null
+   }
+  ],
+  "blind": [
+   {
+    "q": "Please name the orchard name. The buyer is beside the point.",
+    "a": " Vale.",
+    "neg": " Tess."
+   },
+   {
+    "q": "The buyer is beside the point. Please name the orchard name.",
+    "a": " Vale.",
+    "neg": " Tess."
+   },
+   {
+    "q": "Please name the buyer. The orchard name is beside the point.",
+    "a": " Tess.",
+    "neg": " Vale."
+   },
+   {
+    "q": "The orchard name is beside the point. Please name the buyer.",
+    "a": " Tess.",
+    "neg": " Vale."
+   },
+   {
+    "q": "Which entry gives the orchard name?",
+    "a": " Vale.",
+    "neg": null
+   },
+   {
+    "q": "Neither the orchard name nor the buyer matters.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Please name the owner. The shop city is beside the point.",
+    "a": " Kian.",
+    "neg": " Bath."
+   },
+   {
+    "q": "The shop city is beside the point. Please name the owner.",
+    "a": " Kian.",
+    "neg": " Bath."
+   },
+   {
+    "q": "Please name the shop city. The owner is beside the point.",
+    "a": " Bath.",
+    "neg": " Kian."
+   },
+   {
+    "q": "The owner is beside the point. Please name the shop city.",
+    "a": " Bath.",
+    "neg": " Kian."
+   },
+   {
+    "q": "Which entry gives the owner?",
+    "a": " Kian.",
+    "neg": null
+   },
+   {
+    "q": "Neither the owner nor the shop city matters.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Please name the fruit. The sign color is beside the point.",
+    "a": " pear.",
+    "neg": " gold."
+   },
+   {
+    "q": "The sign color is beside the point. Please name the fruit.",
+    "a": " pear.",
+    "neg": " gold."
+   },
+   {
+    "q": "Please name the sign color. The fruit is beside the point.",
+    "a": " gold.",
+    "neg": " pear."
+   },
+   {
+    "q": "The fruit is beside the point. Please name the sign color.",
+    "a": " gold.",
+    "neg": " pear."
+   },
+   {
+    "q": "Which entry gives the fruit?",
+    "a": " pear.",
+    "neg": null
+   },
+   {
+    "q": "Neither the fruit nor the sign color matters.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Please name the harvest month. The container is beside the point.",
+    "a": " June.",
+    "neg": " sack."
+   },
+   {
+    "q": "The container is beside the point. Please name the harvest month.",
+    "a": " June.",
+    "neg": " sack."
+   },
+   {
+    "q": "Please name the container. The harvest month is beside the point.",
+    "a": " sack.",
+    "neg": " June."
+   },
+   {
+    "q": "The harvest month is beside the point. Please name the container.",
+    "a": " sack.",
+    "neg": " June."
+   },
+   {
+    "q": "Which entry gives the harvest month?",
+    "a": " June.",
+    "neg": null
+   },
+   {
+    "q": "Neither the harvest month nor the container matters.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Please name the buyer. The van energy source is beside the point.",
+    "a": " Tess.",
+    "neg": " fuel."
+   },
+   {
+    "q": "The van energy source is beside the point. Please name the buyer.",
+    "a": " Tess.",
+    "neg": " fuel."
+   },
+   {
+    "q": "Please name the van energy source. The buyer is beside the point.",
+    "a": " fuel.",
+    "neg": " Tess."
+   },
+   {
+    "q": "The buyer is beside the point. Please name the van energy source.",
+    "a": " fuel.",
+    "neg": " Tess."
+   },
+   {
+    "q": "Which entry gives the buyer?",
+    "a": " Tess.",
+    "neg": null
+   },
+   {
+    "q": "Neither the buyer nor the van energy source matters.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Please name the shop city. The orchard name is beside the point.",
+    "a": " Bath.",
+    "neg": " Vale."
+   },
+   {
+    "q": "The orchard name is beside the point. Please name the shop city.",
+    "a": " Bath.",
+    "neg": " Vale."
+   },
+   {
+    "q": "Please name the orchard name. The shop city is beside the point.",
+    "a": " Vale.",
+    "neg": " Bath."
+   },
+   {
+    "q": "The shop city is beside the point. Please name the orchard name.",
+    "a": " Vale.",
+    "neg": " Bath."
+   },
+   {
+    "q": "Which entry gives the shop city?",
+    "a": " Bath.",
+    "neg": null
+   },
+   {
+    "q": "Neither the shop city nor the orchard name matters.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Please name the sign color. The owner is beside the point.",
+    "a": " gold.",
+    "neg": " Kian."
+   },
+   {
+    "q": "The owner is beside the point. Please name the sign color.",
+    "a": " gold.",
+    "neg": " Kian."
+   },
+   {
+    "q": "Please name the owner. The sign color is beside the point.",
+    "a": " Kian.",
+    "neg": " gold."
+   },
+   {
+    "q": "The sign color is beside the point. Please name the owner.",
+    "a": " Kian.",
+    "neg": " gold."
+   },
+   {
+    "q": "Which entry gives the sign color?",
+    "a": " gold.",
+    "neg": null
+   },
+   {
+    "q": "Neither the sign color nor the owner matters.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Please name the container. The fruit is beside the point.",
+    "a": " sack.",
+    "neg": " pear."
+   },
+   {
+    "q": "The fruit is beside the point. Please name the container.",
+    "a": " sack.",
+    "neg": " pear."
+   },
+   {
+    "q": "Please name the fruit. The container is beside the point.",
+    "a": " pear.",
+    "neg": " sack."
+   },
+   {
+    "q": "The container is beside the point. Please name the fruit.",
+    "a": " pear.",
+    "neg": " sack."
+   },
+   {
+    "q": "Which entry gives the container?",
+    "a": " sack.",
+    "neg": null
+   },
+   {
+    "q": "Neither the container nor the fruit matters.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Please name the van energy source. The harvest month is beside the point.",
+    "a": " fuel.",
+    "neg": " June."
+   },
+   {
+    "q": "The harvest month is beside the point. Please name the van energy source.",
+    "a": " fuel.",
+    "neg": " June."
+   },
+   {
+    "q": "Please name the harvest month. The van energy source is beside the point.",
+    "a": " June.",
+    "neg": " fuel."
+   },
+   {
+    "q": "The van energy source is beside the point. Please name the harvest month.",
+    "a": " June.",
+    "neg": " fuel."
+   },
+   {
+    "q": "Which entry gives the van energy source?",
+    "a": " fuel.",
+    "neg": null
+   },
+   {
+    "q": "Neither the van energy source nor the harvest month matters.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Give us the orchard name. Put the owner aside.",
+    "a": " Vale.",
+    "neg": " Kian."
+   },
+   {
+    "q": "Put the owner aside. Give us the orchard name.",
+    "a": " Vale.",
+    "neg": " Kian."
+   },
+   {
+    "q": "Give us the owner. Put the orchard name aside.",
+    "a": " Kian.",
+    "neg": " Vale."
+   },
+   {
+    "q": "Put the orchard name aside. Give us the owner.",
+    "a": " Kian.",
+    "neg": " Vale."
+   },
+   {
+    "q": "Could I get the orchard name?",
+    "a": " Vale.",
+    "neg": null
+   },
+   {
+    "q": "No need for the orchard name or the owner.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Give us the owner. Put the fruit aside.",
+    "a": " Kian.",
+    "neg": " pear."
+   },
+   {
+    "q": "Put the fruit aside. Give us the owner.",
+    "a": " Kian.",
+    "neg": " pear."
+   },
+   {
+    "q": "Give us the fruit. Put the owner aside.",
+    "a": " pear.",
+    "neg": " Kian."
+   },
+   {
+    "q": "Put the owner aside. Give us the fruit.",
+    "a": " pear.",
+    "neg": " Kian."
+   },
+   {
+    "q": "Could I get the owner?",
+    "a": " Kian.",
+    "neg": null
+   },
+   {
+    "q": "No need for the owner or the fruit.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Give us the fruit. Put the harvest month aside.",
+    "a": " pear.",
+    "neg": " June."
+   },
+   {
+    "q": "Put the harvest month aside. Give us the fruit.",
+    "a": " pear.",
+    "neg": " June."
+   },
+   {
+    "q": "Give us the harvest month. Put the fruit aside.",
+    "a": " June.",
+    "neg": " pear."
+   },
+   {
+    "q": "Put the fruit aside. Give us the harvest month.",
+    "a": " June.",
+    "neg": " pear."
+   },
+   {
+    "q": "Could I get the fruit?",
+    "a": " pear.",
+    "neg": null
+   },
+   {
+    "q": "No need for the fruit or the harvest month.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Give us the harvest month. Put the buyer aside.",
+    "a": " June.",
+    "neg": " Tess."
+   },
+   {
+    "q": "Put the buyer aside. Give us the harvest month.",
+    "a": " June.",
+    "neg": " Tess."
+   },
+   {
+    "q": "Give us the buyer. Put the harvest month aside.",
+    "a": " Tess.",
+    "neg": " June."
+   },
+   {
+    "q": "Put the harvest month aside. Give us the buyer.",
+    "a": " Tess.",
+    "neg": " June."
+   },
+   {
+    "q": "Could I get the harvest month?",
+    "a": " June.",
+    "neg": null
+   },
+   {
+    "q": "No need for the harvest month or the buyer.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Give us the buyer. Put the shop city aside.",
+    "a": " Tess.",
+    "neg": " Bath."
+   },
+   {
+    "q": "Put the shop city aside. Give us the buyer.",
+    "a": " Tess.",
+    "neg": " Bath."
+   },
+   {
+    "q": "Give us the shop city. Put the buyer aside.",
+    "a": " Bath.",
+    "neg": " Tess."
+   },
+   {
+    "q": "Put the buyer aside. Give us the shop city.",
+    "a": " Bath.",
+    "neg": " Tess."
+   },
+   {
+    "q": "Could I get the buyer?",
+    "a": " Tess.",
+    "neg": null
+   },
+   {
+    "q": "No need for the buyer or the shop city.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Give us the shop city. Put the sign color aside.",
+    "a": " Bath.",
+    "neg": " gold."
+   },
+   {
+    "q": "Put the sign color aside. Give us the shop city.",
+    "a": " Bath.",
+    "neg": " gold."
+   },
+   {
+    "q": "Give us the sign color. Put the shop city aside.",
+    "a": " gold.",
+    "neg": " Bath."
+   },
+   {
+    "q": "Put the shop city aside. Give us the sign color.",
+    "a": " gold.",
+    "neg": " Bath."
+   },
+   {
+    "q": "Could I get the shop city?",
+    "a": " Bath.",
+    "neg": null
+   },
+   {
+    "q": "No need for the shop city or the sign color.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Give us the sign color. Put the container aside.",
+    "a": " gold.",
+    "neg": " sack."
+   },
+   {
+    "q": "Put the container aside. Give us the sign color.",
+    "a": " gold.",
+    "neg": " sack."
+   },
+   {
+    "q": "Give us the container. Put the sign color aside.",
+    "a": " sack.",
+    "neg": " gold."
+   },
+   {
+    "q": "Put the sign color aside. Give us the container.",
+    "a": " sack.",
+    "neg": " gold."
+   },
+   {
+    "q": "Could I get the sign color?",
+    "a": " gold.",
+    "neg": null
+   },
+   {
+    "q": "No need for the sign color or the container.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Give us the container. Put the van energy source aside.",
+    "a": " sack.",
+    "neg": " fuel."
+   },
+   {
+    "q": "Put the van energy source aside. Give us the container.",
+    "a": " sack.",
+    "neg": " fuel."
+   },
+   {
+    "q": "Give us the van energy source. Put the container aside.",
+    "a": " fuel.",
+    "neg": " sack."
+   },
+   {
+    "q": "Put the container aside. Give us the van energy source.",
+    "a": " fuel.",
+    "neg": " sack."
+   },
+   {
+    "q": "Could I get the container?",
+    "a": " sack.",
+    "neg": null
+   },
+   {
+    "q": "No need for the container or the van energy source.",
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Give us the van energy source. Put the orchard name aside.",
+    "a": " fuel.",
+    "neg": " Vale."
+   },
+   {
+    "q": "Put the orchard name aside. Give us the van energy source.",
+    "a": " fuel.",
+    "neg": " Vale."
+   },
+   {
+    "q": "Give us the orchard name. Put the van energy source aside.",
+    "a": " Vale.",
+    "neg": " fuel."
+   },
+   {
+    "q": "Put the van energy source aside. Give us the orchard name.",
+    "a": " Vale.",
+    "neg": " fuel."
+   },
+   {
+    "q": "Could I get the van energy source?",
+    "a": " fuel.",
+    "neg": null
+   },
+   {
+    "q": "No need for the van energy source or the orchard name.",
+    "a": " NONE.",
+    "neg": null
+   }
+  ],
+  "hist": [
+   {
+    "q": "Can you specify the orchard name?",
+    "i": 0,
+    "j": null,
+    "a": " Vale.",
+    "neg": null
+   },
+   {
+    "q": "Can you specify the owner?",
+    "i": 1,
+    "j": null,
+    "a": " Kian.",
+    "neg": null
+   },
+   {
+    "q": "Can you specify the fruit?",
+    "i": 2,
+    "j": null,
+    "a": " pear.",
+    "neg": null
+   },
+   {
+    "q": "Can you specify the harvest month?",
+    "i": 3,
+    "j": null,
+    "a": " June.",
+    "neg": null
+   },
+   {
+    "q": "Can you specify the buyer?",
+    "i": 4,
+    "j": null,
+    "a": " Tess.",
+    "neg": null
+   },
+   {
+    "q": "Can you specify the shop city?",
+    "i": 5,
+    "j": null,
+    "a": " Bath.",
+    "neg": null
+   },
+   {
+    "q": "Can you specify the sign color?",
+    "i": 6,
+    "j": null,
+    "a": " gold.",
+    "neg": null
+   },
+   {
+    "q": "Can you specify the container?",
+    "i": 7,
+    "j": null,
+    "a": " sack.",
+    "neg": null
+   },
+   {
+    "q": "Can you specify the van energy source?",
+    "i": 8,
+    "j": null,
+    "a": " fuel.",
+    "neg": null
+   },
+   {
+    "q": "What is the orchard called?",
+    "i": 0,
+    "j": null,
+    "a": " Vale.",
+    "neg": null
+   },
+   {
+    "q": "Who owns Vale?",
+    "i": 1,
+    "j": null,
+    "a": " Kian.",
+    "neg": null
+   },
+   {
+    "q": "Which fruit does Kian grow?",
+    "i": 2,
+    "j": null,
+    "a": " pear.",
+    "neg": null
+   },
+   {
+    "q": "When does harvesting begin?",
+    "i": 3,
+    "j": null,
+    "a": " June.",
+    "neg": null
+   },
+   {
+    "q": "Who buys the fruit?",
+    "i": 4,
+    "j": null,
+    "a": " Tess.",
+    "neg": null
+   },
+   {
+    "q": "Where is the shop?",
+    "i": 5,
+    "j": null,
+    "a": " Bath.",
+    "neg": null
+   },
+   {
+    "q": "What color is the sign?",
+    "i": 6,
+    "j": null,
+    "a": " gold.",
+    "neg": null
+   },
+   {
+    "q": "What holds an order?",
+    "i": 7,
+    "j": null,
+    "a": " sack.",
+    "neg": null
+   },
+   {
+    "q": "What powers the delivery van?",
+    "i": 8,
+    "j": null,
+    "a": " fuel.",
+    "neg": null
+   },
+   {
+    "q": "Omit the orchard name. Leave out the fruit.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Omit the owner. Leave out the harvest month.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Omit the fruit. Leave out the buyer.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Omit the harvest month. Leave out the shop city.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Omit the buyer. Leave out the sign color.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Omit the shop city. Leave out the container.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Omit the sign color. Leave out the van energy source.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Omit the container. Leave out the orchard name.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Omit the van energy source. Leave out the owner.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "I noted the orchard name. I saw the owner.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "I noted the owner. I saw the fruit.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "I noted the fruit. I saw the harvest month.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "I noted the harvest month. I saw the buyer.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "I noted the buyer. I saw the shop city.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "I noted the shop city. I saw the sign color.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "I noted the sign color. I saw the container.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "I noted the container. I saw the van energy source.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "I noted the van energy source. I saw the orchard name.",
+    "i": null,
+    "j": null,
+    "a": " NONE.",
+    "neg": null
+   },
+   {
+    "q": "Please provide the orchard name. Omit the owner.",
+    "i": 0,
+    "j": 1,
+    "a": " Vale.",
+    "neg": " Kian."
+   },
+   {
+    "q": "Please provide the owner. Omit the orchard name.",
+    "i": 1,
+    "j": 0,
+    "a": " Kian.",
+    "neg": " Vale."
+   },
+   {
+    "q": "Omit the owner. Please provide the orchard name.",
+    "i": 0,
+    "j": 1,
+    "a": " Vale.",
+    "neg": " Kian."
+   },
+   {
+    "q": "Omit the orchard name. Please provide the owner.",
+    "i": 1,
+    "j": 0,
+    "a": " Kian.",
+    "neg": " Vale."
+   },
+   {
+    "q": "Please provide the owner. Omit the fruit.",
+    "i": 1,
+    "j": 2,
+    "a": " Kian.",
+    "neg": " pear."
+   },
+   {
+    "q": "Please provide the fruit. Omit the owner.",
+    "i": 2,
+    "j": 1,
+    "a": " pear.",
+    "neg": " Kian."
+   },
+   {
+    "q": "Omit the fruit. Please provide the owner.",
+    "i": 1,
+    "j": 2,
+    "a": " Kian.",
+    "neg": " pear."
+   },
+   {
+    "q": "Omit the owner. Please provide the fruit.",
+    "i": 2,
+    "j": 1,
+    "a": " pear.",
+    "neg": " Kian."
+   },
+   {
+    "q": "Please provide the fruit. Omit the harvest month.",
+    "i": 2,
+    "j": 3,
+    "a": " pear.",
+    "neg": " June."
+   },
+   {
+    "q": "Please provide the harvest month. Omit the fruit.",
+    "i": 3,
+    "j": 2,
+    "a": " June.",
+    "neg": " pear."
+   },
+   {
+    "q": "Omit the harvest month. Please provide the fruit.",
+    "i": 2,
+    "j": 3,
+    "a": " pear.",
+    "neg": " June."
+   },
+   {
+    "q": "Omit the fruit. Please provide the harvest month.",
+    "i": 3,
+    "j": 2,
+    "a": " June.",
+    "neg": " pear."
+   },
+   {
+    "q": "Please provide the harvest month. Omit the buyer.",
+    "i": 3,
+    "j": 4,
+    "a": " June.",
+    "neg": " Tess."
+   },
+   {
+    "q": "Please provide the buyer. Omit the harvest month.",
+    "i": 4,
+    "j": 3,
+    "a": " Tess.",
+    "neg": " June."
+   },
+   {
+    "q": "Omit the buyer. Please provide the harvest month.",
+    "i": 3,
+    "j": 4,
+    "a": " June.",
+    "neg": " Tess."
+   },
+   {
+    "q": "Omit the harvest month. Please provide the buyer.",
+    "i": 4,
+    "j": 3,
+    "a": " Tess.",
+    "neg": " June."
+   },
+   {
+    "q": "Please provide the buyer. Omit the shop city.",
+    "i": 4,
+    "j": 5,
+    "a": " Tess.",
+    "neg": " Bath."
+   },
+   {
+    "q": "Please provide the shop city. Omit the buyer.",
+    "i": 5,
+    "j": 4,
+    "a": " Bath.",
+    "neg": " Tess."
+   },
+   {
+    "q": "Omit the shop city. Please provide the buyer.",
+    "i": 4,
+    "j": 5,
+    "a": " Tess.",
+    "neg": " Bath."
+   },
+   {
+    "q": "Omit the buyer. Please provide the shop city.",
+    "i": 5,
+    "j": 4,
+    "a": " Bath.",
+    "neg": " Tess."
+   },
+   {
+    "q": "Please provide the shop city. Omit the sign color.",
+    "i": 5,
+    "j": 6,
+    "a": " Bath.",
+    "neg": " gold."
+   },
+   {
+    "q": "Please provide the sign color. Omit the shop city.",
+    "i": 6,
+    "j": 5,
+    "a": " gold.",
+    "neg": " Bath."
+   },
+   {
+    "q": "Omit the sign color. Please provide the shop city.",
+    "i": 5,
+    "j": 6,
+    "a": " Bath.",
+    "neg": " gold."
+   },
+   {
+    "q": "Omit the shop city. Please provide the sign color.",
+    "i": 6,
+    "j": 5,
+    "a": " gold.",
+    "neg": " Bath."
+   },
+   {
+    "q": "Please provide the sign color. Omit the container.",
+    "i": 6,
+    "j": 7,
+    "a": " gold.",
+    "neg": " sack."
+   },
+   {
+    "q": "Please provide the container. Omit the sign color.",
+    "i": 7,
+    "j": 6,
+    "a": " sack.",
+    "neg": " gold."
+   },
+   {
+    "q": "Omit the container. Please provide the sign color.",
+    "i": 6,
+    "j": 7,
+    "a": " gold.",
+    "neg": " sack."
+   },
+   {
+    "q": "Omit the sign color. Please provide the container.",
+    "i": 7,
+    "j": 6,
+    "a": " sack.",
+    "neg": " gold."
+   },
+   {
+    "q": "Please provide the container. Omit the van energy source.",
+    "i": 7,
+    "j": 8,
+    "a": " sack.",
+    "neg": " fuel."
+   },
+   {
+    "q": "Please provide the van energy source. Omit the container.",
+    "i": 8,
+    "j": 7,
+    "a": " fuel.",
+    "neg": " sack."
+   },
+   {
+    "q": "Omit the van energy source. Please provide the container.",
+    "i": 7,
+    "j": 8,
+    "a": " sack.",
+    "neg": " fuel."
+   },
+   {
+    "q": "Omit the container. Please provide the van energy source.",
+    "i": 8,
+    "j": 7,
+    "a": " fuel.",
+    "neg": " sack."
+   },
+   {
+    "q": "Please provide the van energy source. Omit the orchard name.",
+    "i": 8,
+    "j": 0,
+    "a": " fuel.",
+    "neg": " Vale."
+   },
+   {
+    "q": "Please provide the orchard name. Omit the van energy source.",
+    "i": 0,
+    "j": 8,
+    "a": " Vale.",
+    "neg": " fuel."
+   },
+   {
+    "q": "Omit the orchard name. Please provide the van energy source.",
+    "i": 8,
+    "j": 0,
+    "a": " fuel.",
+    "neg": " Vale."
+   },
+   {
+    "q": "Omit the van energy source. Please provide the orchard name.",
+    "i": 0,
+    "j": 8,
+    "a": " Vale.",
+    "neg": " fuel."
+   },
+   {
+    "q": "My question concerns the orchard name. Leave out the owner.",
+    "i": 0,
+    "j": 1,
+    "a": " Vale.",
+    "neg": " Kian."
+   },
+   {
+    "q": "My question concerns the owner. Leave out the orchard name.",
+    "i": 1,
+    "j": 0,
+    "a": " Kian.",
+    "neg": " Vale."
+   },
+   {
+    "q": "Leave out the owner. My question concerns the orchard name.",
+    "i": 0,
+    "j": 1,
+    "a": " Vale.",
+    "neg": " Kian."
+   },
+   {
+    "q": "Leave out the orchard name. My question concerns the owner.",
+    "i": 1,
+    "j": 0,
+    "a": " Kian.",
+    "neg": " Vale."
+   },
+   {
+    "q": "My question concerns the owner. Leave out the fruit.",
+    "i": 1,
+    "j": 2,
+    "a": " Kian.",
+    "neg": " pear."
+   },
+   {
+    "q": "My question concerns the fruit. Leave out the owner.",
+    "i": 2,
+    "j": 1,
+    "a": " pear.",
+    "neg": " Kian."
+   },
+   {
+    "q": "Leave out the fruit. My question concerns the owner.",
+    "i": 1,
+    "j": 2,
+    "a": " Kian.",
+    "neg": " pear."
+   },
+   {
+    "q": "Leave out the owner. My question concerns the fruit.",
+    "i": 2,
+    "j": 1,
+    "a": " pear.",
+    "neg": " Kian."
+   },
+   {
+    "q": "My question concerns the fruit. Leave out the harvest month.",
+    "i": 2,
+    "j": 3,
+    "a": " pear.",
+    "neg": " June."
+   },
+   {
+    "q": "My question concerns the harvest month. Leave out the fruit.",
+    "i": 3,
+    "j": 2,
+    "a": " June.",
+    "neg": " pear."
+   },
+   {
+    "q": "Leave out the harvest month. My question concerns the fruit.",
+    "i": 2,
+    "j": 3,
+    "a": " pear.",
+    "neg": " June."
+   },
+   {
+    "q": "Leave out the fruit. My question concerns the harvest month.",
+    "i": 3,
+    "j": 2,
+    "a": " June.",
+    "neg": " pear."
+   },
+   {
+    "q": "My question concerns the harvest month. Leave out the buyer.",
+    "i": 3,
+    "j": 4,
+    "a": " June.",
+    "neg": " Tess."
+   },
+   {
+    "q": "My question concerns the buyer. Leave out the harvest month.",
+    "i": 4,
+    "j": 3,
+    "a": " Tess.",
+    "neg": " June."
+   },
+   {
+    "q": "Leave out the buyer. My question concerns the harvest month.",
+    "i": 3,
+    "j": 4,
+    "a": " June.",
+    "neg": " Tess."
+   },
+   {
+    "q": "Leave out the harvest month. My question concerns the buyer.",
+    "i": 4,
+    "j": 3,
+    "a": " Tess.",
+    "neg": " June."
+   },
+   {
+    "q": "My question concerns the buyer. Leave out the shop city.",
+    "i": 4,
+    "j": 5,
+    "a": " Tess.",
+    "neg": " Bath."
+   },
+   {
+    "q": "My question concerns the shop city. Leave out the buyer.",
+    "i": 5,
+    "j": 4,
+    "a": " Bath.",
+    "neg": " Tess."
+   },
+   {
+    "q": "Leave out the shop city. My question concerns the buyer.",
+    "i": 4,
+    "j": 5,
+    "a": " Tess.",
+    "neg": " Bath."
+   },
+   {
+    "q": "Leave out the buyer. My question concerns the shop city.",
+    "i": 5,
+    "j": 4,
+    "a": " Bath.",
+    "neg": " Tess."
+   },
+   {
+    "q": "My question concerns the shop city. Leave out the sign color.",
+    "i": 5,
+    "j": 6,
+    "a": " Bath.",
+    "neg": " gold."
+   },
+   {
+    "q": "My question concerns the sign color. Leave out the shop city.",
+    "i": 6,
+    "j": 5,
+    "a": " gold.",
+    "neg": " Bath."
+   },
+   {
+    "q": "Leave out the sign color. My question concerns the shop city.",
+    "i": 5,
+    "j": 6,
+    "a": " Bath.",
+    "neg": " gold."
+   },
+   {
+    "q": "Leave out the shop city. My question concerns the sign color.",
+    "i": 6,
+    "j": 5,
+    "a": " gold.",
+    "neg": " Bath."
+   },
+   {
+    "q": "My question concerns the sign color. Leave out the container.",
+    "i": 6,
+    "j": 7,
+    "a": " gold.",
+    "neg": " sack."
+   },
+   {
+    "q": "My question concerns the container. Leave out the sign color.",
+    "i": 7,
+    "j": 6,
+    "a": " sack.",
+    "neg": " gold."
+   },
+   {
+    "q": "Leave out the container. My question concerns the sign color.",
+    "i": 6,
+    "j": 7,
+    "a": " gold.",
+    "neg": " sack."
+   },
+   {
+    "q": "Leave out the sign color. My question concerns the container.",
+    "i": 7,
+    "j": 6,
+    "a": " sack.",
+    "neg": " gold."
+   },
+   {
+    "q": "My question concerns the container. Leave out the van energy source.",
+    "i": 7,
+    "j": 8,
+    "a": " sack.",
+    "neg": " fuel."
+   },
+   {
+    "q": "My question concerns the van energy source. Leave out the container.",
+    "i": 8,
+    "j": 7,
+    "a": " fuel.",
+    "neg": " sack."
+   },
+   {
+    "q": "Leave out the van energy source. My question concerns the container.",
+    "i": 7,
+    "j": 8,
+    "a": " sack.",
+    "neg": " fuel."
+   },
+   {
+    "q": "Leave out the container. My question concerns the van energy source.",
+    "i": 8,
+    "j": 7,
+    "a": " fuel.",
+    "neg": " sack."
+   },
+   {
+    "q": "My question concerns the van energy source. Leave out the orchard name.",
+    "i": 8,
+    "j": 0,
+    "a": " fuel.",
+    "neg": " Vale."
+   },
+   {
+    "q": "My question concerns the orchard name. Leave out the van energy source.",
+    "i": 0,
+    "j": 8,
+    "a": " Vale.",
+    "neg": " fuel."
+   },
+   {
+    "q": "Leave out the orchard name. My question concerns the van energy source.",
+    "i": 8,
+    "j": 0,
+    "a": " fuel.",
+    "neg": " Vale."
+   },
+   {
+    "q": "Leave out the van energy source. My question concerns the orchard name.",
+    "i": 0,
+    "j": 8,
+    "a": " Vale.",
+    "neg": " fuel."
+   },
+   {
+    "q": "Please provide the orchard name. Omit the fruit.",
+    "i": 0,
+    "j": 2,
+    "a": " Vale.",
+    "neg": " pear."
+   },
+   {
+    "q": "Please provide the fruit. Omit the orchard name.",
+    "i": 2,
+    "j": 0,
+    "a": " pear.",
+    "neg": " Vale."
+   },
+   {
+    "q": "Omit the fruit. Please provide the orchard name.",
+    "i": 0,
+    "j": 2,
+    "a": " Vale.",
+    "neg": " pear."
+   },
+   {
+    "q": "Omit the orchard name. Please provide the fruit.",
+    "i": 2,
+    "j": 0,
+    "a": " pear.",
+    "neg": " Vale."
+   },
+   {
+    "q": "Please provide the owner. Omit the harvest month.",
+    "i": 1,
+    "j": 3,
+    "a": " Kian.",
+    "neg": " June."
+   },
+   {
+    "q": "Please provide the harvest month. Omit the owner.",
+    "i": 3,
+    "j": 1,
+    "a": " June.",
+    "neg": " Kian."
+   },
+   {
+    "q": "Omit the harvest month. Please provide the owner.",
+    "i": 1,
+    "j": 3,
+    "a": " Kian.",
+    "neg": " June."
+   },
+   {
+    "q": "Omit the owner. Please provide the harvest month.",
+    "i": 3,
+    "j": 1,
+    "a": " June.",
+    "neg": " Kian."
+   },
+   {
+    "q": "Please provide the fruit. Omit the buyer.",
+    "i": 2,
+    "j": 4,
+    "a": " pear.",
+    "neg": " Tess."
+   },
+   {
+    "q": "Please provide the buyer. Omit the fruit.",
+    "i": 4,
+    "j": 2,
+    "a": " Tess.",
+    "neg": " pear."
+   },
+   {
+    "q": "Omit the buyer. Please provide the fruit.",
+    "i": 2,
+    "j": 4,
+    "a": " pear.",
+    "neg": " Tess."
+   },
+   {
+    "q": "Omit the fruit. Please provide the buyer.",
+    "i": 4,
+    "j": 2,
+    "a": " Tess.",
+    "neg": " pear."
+   },
+   {
+    "q": "Please provide the harvest month. Omit the shop city.",
+    "i": 3,
+    "j": 5,
+    "a": " June.",
+    "neg": " Bath."
+   },
+   {
+    "q": "Please provide the shop city. Omit the harvest month.",
+    "i": 5,
+    "j": 3,
+    "a": " Bath.",
+    "neg": " June."
+   },
+   {
+    "q": "Omit the shop city. Please provide the harvest month.",
+    "i": 3,
+    "j": 5,
+    "a": " June.",
+    "neg": " Bath."
+   },
+   {
+    "q": "Omit the harvest month. Please provide the shop city.",
+    "i": 5,
+    "j": 3,
+    "a": " Bath.",
+    "neg": " June."
+   },
+   {
+    "q": "Please provide the buyer. Omit the sign color.",
+    "i": 4,
+    "j": 6,
+    "a": " Tess.",
+    "neg": " gold."
+   },
+   {
+    "q": "Please provide the sign color. Omit the buyer.",
+    "i": 6,
+    "j": 4,
+    "a": " gold.",
+    "neg": " Tess."
+   },
+   {
+    "q": "Omit the sign color. Please provide the buyer.",
+    "i": 4,
+    "j": 6,
+    "a": " Tess.",
+    "neg": " gold."
+   },
+   {
+    "q": "Omit the buyer. Please provide the sign color.",
+    "i": 6,
+    "j": 4,
+    "a": " gold.",
+    "neg": " Tess."
+   },
+   {
+    "q": "Please provide the shop city. Omit the container.",
+    "i": 5,
+    "j": 7,
+    "a": " Bath.",
+    "neg": " sack."
+   },
+   {
+    "q": "Please provide the container. Omit the shop city.",
+    "i": 7,
+    "j": 5,
+    "a": " sack.",
+    "neg": " Bath."
+   },
+   {
+    "q": "Omit the container. Please provide the shop city.",
+    "i": 5,
+    "j": 7,
+    "a": " Bath.",
+    "neg": " sack."
+   },
+   {
+    "q": "Omit the shop city. Please provide the container.",
+    "i": 7,
+    "j": 5,
+    "a": " sack.",
+    "neg": " Bath."
+   },
+   {
+    "q": "Please provide the sign color. Omit the van energy source.",
+    "i": 6,
+    "j": 8,
+    "a": " gold.",
+    "neg": " fuel."
+   },
+   {
+    "q": "Please provide the van energy source. Omit the sign color.",
+    "i": 8,
+    "j": 6,
+    "a": " fuel.",
+    "neg": " gold."
+   },
+   {
+    "q": "Omit the van energy source. Please provide the sign color.",
+    "i": 6,
+    "j": 8,
+    "a": " gold.",
+    "neg": " fuel."
+   },
+   {
+    "q": "Omit the sign color. Please provide the van energy source.",
+    "i": 8,
+    "j": 6,
+    "a": " fuel.",
+    "neg": " gold."
+   },
+   {
+    "q": "Please provide the container. Omit the orchard name.",
+    "i": 7,
+    "j": 0,
+    "a": " sack.",
+    "neg": " Vale."
+   },
+   {
+    "q": "Please provide the orchard name. Omit the container.",
+    "i": 0,
+    "j": 7,
+    "a": " Vale.",
+    "neg": " sack."
+   },
+   {
+    "q": "Omit the orchard name. Please provide the container.",
+    "i": 7,
+    "j": 0,
+    "a": " sack.",
+    "neg": " Vale."
+   },
+   {
+    "q": "Omit the container. Please provide the orchard name.",
+    "i": 0,
+    "j": 7,
+    "a": " Vale.",
+    "neg": " sack."
+   },
+   {
+    "q": "Please provide the van energy source. Omit the owner.",
+    "i": 8,
+    "j": 1,
+    "a": " fuel.",
+    "neg": " Kian."
+   },
+   {
+    "q": "Please provide the owner. Omit the van energy source.",
+    "i": 1,
+    "j": 8,
+    "a": " Kian.",
+    "neg": " fuel."
+   },
+   {
+    "q": "Omit the owner. Please provide the van energy source.",
+    "i": 8,
+    "j": 1,
+    "a": " fuel.",
+    "neg": " Kian."
+   },
+   {
+    "q": "Omit the van energy source. Please provide the owner.",
+    "i": 1,
+    "j": 8,
+    "a": " Kian.",
+    "neg": " fuel."
+   },
+   {
+    "q": "My question concerns the orchard name. Leave out the fruit.",
+    "i": 0,
+    "j": 2,
+    "a": " Vale.",
+    "neg": " pear."
+   },
+   {
+    "q": "My question concerns the fruit. Leave out the orchard name.",
+    "i": 2,
+    "j": 0,
+    "a": " pear.",
+    "neg": " Vale."
+   },
+   {
+    "q": "Leave out the fruit. My question concerns the orchard name.",
+    "i": 0,
+    "j": 2,
+    "a": " Vale.",
+    "neg": " pear."
+   },
+   {
+    "q": "Leave out the orchard name. My question concerns the fruit.",
+    "i": 2,
+    "j": 0,
+    "a": " pear.",
+    "neg": " Vale."
+   },
+   {
+    "q": "My question concerns the owner. Leave out the harvest month.",
+    "i": 1,
+    "j": 3,
+    "a": " Kian.",
+    "neg": " June."
+   },
+   {
+    "q": "My question concerns the harvest month. Leave out the owner.",
+    "i": 3,
+    "j": 1,
+    "a": " June.",
+    "neg": " Kian."
+   },
+   {
+    "q": "Leave out the harvest month. My question concerns the owner.",
+    "i": 1,
+    "j": 3,
+    "a": " Kian.",
+    "neg": " June."
+   },
+   {
+    "q": "Leave out the owner. My question concerns the harvest month.",
+    "i": 3,
+    "j": 1,
+    "a": " June.",
+    "neg": " Kian."
+   },
+   {
+    "q": "My question concerns the fruit. Leave out the buyer.",
+    "i": 2,
+    "j": 4,
+    "a": " pear.",
+    "neg": " Tess."
+   },
+   {
+    "q": "My question concerns the buyer. Leave out the fruit.",
+    "i": 4,
+    "j": 2,
+    "a": " Tess.",
+    "neg": " pear."
+   },
+   {
+    "q": "Leave out the buyer. My question concerns the fruit.",
+    "i": 2,
+    "j": 4,
+    "a": " pear.",
+    "neg": " Tess."
+   },
+   {
+    "q": "Leave out the fruit. My question concerns the buyer.",
+    "i": 4,
+    "j": 2,
+    "a": " Tess.",
+    "neg": " pear."
+   },
+   {
+    "q": "My question concerns the harvest month. Leave out the shop city.",
+    "i": 3,
+    "j": 5,
+    "a": " June.",
+    "neg": " Bath."
+   },
+   {
+    "q": "My question concerns the shop city. Leave out the harvest month.",
+    "i": 5,
+    "j": 3,
+    "a": " Bath.",
+    "neg": " June."
+   },
+   {
+    "q": "Leave out the shop city. My question concerns the harvest month.",
+    "i": 3,
+    "j": 5,
+    "a": " June.",
+    "neg": " Bath."
+   },
+   {
+    "q": "Leave out the harvest month. My question concerns the shop city.",
+    "i": 5,
+    "j": 3,
+    "a": " Bath.",
+    "neg": " June."
+   },
+   {
+    "q": "My question concerns the buyer. Leave out the sign color.",
+    "i": 4,
+    "j": 6,
+    "a": " Tess.",
+    "neg": " gold."
+   },
+   {
+    "q": "My question concerns the sign color. Leave out the buyer.",
+    "i": 6,
+    "j": 4,
+    "a": " gold.",
+    "neg": " Tess."
+   },
+   {
+    "q": "Leave out the sign color. My question concerns the buyer.",
+    "i": 4,
+    "j": 6,
+    "a": " Tess.",
+    "neg": " gold."
+   },
+   {
+    "q": "Leave out the buyer. My question concerns the sign color.",
+    "i": 6,
+    "j": 4,
+    "a": " gold.",
+    "neg": " Tess."
+   },
+   {
+    "q": "My question concerns the shop city. Leave out the container.",
+    "i": 5,
+    "j": 7,
+    "a": " Bath.",
+    "neg": " sack."
+   },
+   {
+    "q": "My question concerns the container. Leave out the shop city.",
+    "i": 7,
+    "j": 5,
+    "a": " sack.",
+    "neg": " Bath."
+   },
+   {
+    "q": "Leave out the container. My question concerns the shop city.",
+    "i": 5,
+    "j": 7,
+    "a": " Bath.",
+    "neg": " sack."
+   },
+   {
+    "q": "Leave out the shop city. My question concerns the container.",
+    "i": 7,
+    "j": 5,
+    "a": " sack.",
+    "neg": " Bath."
+   },
+   {
+    "q": "My question concerns the sign color. Leave out the van energy source.",
+    "i": 6,
+    "j": 8,
+    "a": " gold.",
+    "neg": " fuel."
+   },
+   {
+    "q": "My question concerns the van energy source. Leave out the sign color.",
+    "i": 8,
+    "j": 6,
+    "a": " fuel.",
+    "neg": " gold."
+   },
+   {
+    "q": "Leave out the van energy source. My question concerns the sign color.",
+    "i": 6,
+    "j": 8,
+    "a": " gold.",
+    "neg": " fuel."
+   },
+   {
+    "q": "Leave out the sign color. My question concerns the van energy source.",
+    "i": 8,
+    "j": 6,
+    "a": " fuel.",
+    "neg": " gold."
+   },
+   {
+    "q": "My question concerns the container. Leave out the orchard name.",
+    "i": 7,
+    "j": 0,
+    "a": " sack.",
+    "neg": " Vale."
+   },
+   {
+    "q": "My question concerns the orchard name. Leave out the container.",
+    "i": 0,
+    "j": 7,
+    "a": " Vale.",
+    "neg": " sack."
+   },
+   {
+    "q": "Leave out the orchard name. My question concerns the container.",
+    "i": 7,
+    "j": 0,
+    "a": " sack.",
+    "neg": " Vale."
+   },
+   {
+    "q": "Leave out the container. My question concerns the orchard name.",
+    "i": 0,
+    "j": 7,
+    "a": " Vale.",
+    "neg": " sack."
+   },
+   {
+    "q": "My question concerns the van energy source. Leave out the owner.",
+    "i": 8,
+    "j": 1,
+    "a": " fuel.",
+    "neg": " Kian."
+   },
+   {
+    "q": "My question concerns the owner. Leave out the van energy source.",
+    "i": 1,
+    "j": 8,
+    "a": " Kian.",
+    "neg": " fuel."
+   },
+   {
+    "q": "Leave out the owner. My question concerns the van energy source.",
+    "i": 8,
+    "j": 1,
+    "a": " fuel.",
+    "neg": " Kian."
+   },
+   {
+    "q": "Leave out the van energy source. My question concerns the owner.",
+    "i": 1,
+    "j": 8,
+    "a": " Kian.",
+    "neg": " fuel."
+   }
+  ]
+ }
+}

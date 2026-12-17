@@ -1,0 +1,112 @@
+{"mode": "fixed", "spent": 10, "steps": 2050, "correct": [0, 1, 2, 3]}
+{"mode": "fixed", "spent": 20, "steps": 2060, "correct": [1, 2, 7]}
+{"mode": "fixed", "spent": 30, "steps": 2070, "correct": [2]}
+{"mode": "fixed", "spent": 40, "steps": 2080, "correct": [2, 3, 7]}
+{"mode": "fixed", "spent": 50, "steps": 2090, "correct": [0, 2, 3, 7]}
+{"mode": "fixed", "spent": 60, "steps": 2100, "correct": [0, 1, 2, 3, 5, 8]}
+{"mode": "fixed", "spent": 70, "steps": 2110, "correct": [0, 1, 3, 5]}
+{"mode": "fixed", "spent": 80, "steps": 2120, "correct": [0, 1, 2, 3, 4, 7]}
+{"mode": "fixed", "spent": 90, "steps": 2130, "correct": [0, 2, 3, 5, 7]}
+{"mode": "fixed", "spent": 100, "steps": 2140, "correct": [1, 2, 3, 5, 7]}
+{"mode": "fixed", "end": 0, "raw": [[1, 2, 3, 5, 7], [" Iris ", " Mira.", " Lima.", " jade.", " the a", " Nilo.", " this ", " dawn.", " caves", " ond o"]]}
+{"mode": "fixed", "spent": 110, "steps": 2150, "correct": [2, 3, 7]}
+{"mode": "fixed", "spent": 120, "steps": 2160, "correct": [2, 6, 7]}
+{"mode": "fixed", "spent": 130, "steps": 2170, "correct": [0, 1, 2, 7, 8]}
+{"mode": "fixed", "spent": 140, "steps": 2180, "correct": [0, 2, 3, 4, 5, 6, 7, 8]}
+{"mode": "fixed", "spent": 150, "steps": 2190, "correct": [1, 2, 3, 4, 5]}
+{"mode": "fixed", "spent": 160, "steps": 2200, "correct": [0, 2, 3, 5, 6, 8]}
+{"mode": "fixed", "spent": 170, "steps": 2210, "correct": [0, 3, 4, 6]}
+{"mode": "fixed", "spent": 180, "steps": 2220, "correct": [0, 2, 3, 4, 6, 7, 9]}
+{"mode": "fixed", "spent": 190, "steps": 2230, "correct": [1, 3, 4, 6]}
+{"mode": "fixed", "spent": 200, "steps": 2240, "correct": [0, 1, 3, 4, 6, 7, 9]}
+{"mode": "fixed", "end": 1, "raw": [[0, 1, 3, 4, 6, 7, 9], [" Iris.", " Mira.", " Lilo.", " jade.", " Oren.", " Nilo ", " blue.", " dawn.", " cfro ", " Luna."]]}
+{"mode": "fixed", "spent": 210, "steps": 2250, "correct": [1, 3, 4, 6, 8]}
+{"mode": "fixed", "spent": 220, "steps": 2260, "correct": [1, 3, 6]}
+{"mode": "fixed", "spent": 230, "steps": 2270, "correct": [2, 3, 5, 6, 9]}
+{"mode": "fixed", "spent": 240, "steps": 2280, "correct": [0, 2, 3, 4, 6, 7, 9]}
+{"mode": "fixed", "spent": 250, "steps": 2290, "correct": [0, 1, 2, 3, 4, 5, 6, 7, 9]}
+{"mode": "fixed", "spent": 260, "steps": 2300, "correct": [0, 1, 2, 3, 5, 6, 7, 9]}
+{"mode": "fixed", "spent": 270, "steps": 2310, "correct": [0, 1, 2, 3, 4, 5, 6, 7]}
+{"mode": "fixed", "spent": 280, "steps": 2320, "correct": [0, 1, 2, 5, 6, 7, 8]}
+{"mode": "fixed", "spent": 290, "steps": 2330, "correct": [0, 1, 2, 5, 7, 9]}
+{"mode": "fixed", "spent": 300, "steps": 2340, "correct": [0, 1, 2, 5, 7, 9]}
+{"mode": "fixed", "end": 2, "raw": [[0, 1, 2, 5, 7, 9], [" Iris.", " Mira.", " Lima.", " jade ", " to Or", " Nilo.", " ows N", " dawn.", " rd to", " Luna."]]}
+{"mode": "fixed", "spent": 310, "steps": 2350, "correct": [0, 2, 3, 4, 9]}
+{"mode": "fixed", "spent": 320, "steps": 2360, "correct": [0, 1, 2, 3, 7]}
+{"mode": "fixed", "spent": 330, "steps": 2370, "correct": [0, 2, 3, 5, 6, 7, 9]}
+{"mode": "fixed", "spent": 340, "steps": 2380, "correct": [0, 2, 4, 6, 7, 9]}
+{"mode": "fixed", "spent": 350, "steps": 2390, "correct": [2, 6, 8, 9]}
+{"mode": "fixed", "spent": 360, "steps": 2400, "correct": [1, 2, 6, 7, 9]}
+{"mode": "fixed", "spent": 370, "steps": 2410, "correct": [0, 3, 4, 5, 7, 8, 9]}
+{"mode": "fixed", "spent": 380, "steps": 2420, "correct": [0, 4, 5, 6, 8]}
+{"mode": "fixed", "spent": 390, "steps": 2430, "correct": [1, 4, 5, 7, 8]}
+{"mode": "fixed", "spent": 400, "steps": 2440, "correct": [1, 2, 4, 5, 8, 9]}
+{"mode": "fixed", "end": 3, "raw": [[1, 2, 4, 5, 8, 9], [" n n n", " Mira.", " Lima.", " a. Lu", " Oren.", " Nilo.", " blues", "awnm c", " cave.", " Luna."]]}
+{"mode": "fixed", "spent": 410, "steps": 2450, "correct": [0, 2, 4, 5, 6, 9]}
+{"mode": "fixed", "spent": 420, "steps": 2460, "correct": [0, 1, 4, 6]}
+{"mode": "fixed", "spent": 430, "steps": 2470, "correct": [0, 4, 5, 7]}
+{"mode": "fixed", "spent": 440, "steps": 2480, "correct": [1, 2, 3, 4, 5, 7]}
+{"mode": "fixed", "spent": 450, "steps": 2490, "correct": [1, 2, 3, 4, 7]}
+{"mode": "fixed", "spent": 460, "steps": 2500, "correct": [2, 3]}
+{"mode": "fixed", "spent": 470, "steps": 2510, "correct": [1, 2, 3, 5, 7]}
+{"mode": "fixed", "spent": 480, "steps": 2520, "correct": [0, 1, 2, 3, 5, 7, 8, 9]}
+{"mode": "fixed", "spent": 490, "steps": 2530, "correct": [0, 1, 3, 5, 6, 8]}
+{"mode": "fixed", "spent": 500, "steps": 2540, "correct": [0, 1, 4, 8]}
+{"mode": "fixed", "end": 4, "raw": [[0, 1, 4, 8], [" Iris.", " Mira.", "es fro", "romes ", " Oren.", " Lilo.", " blued", " Orsta", " cave.", " Lilo "]]}
+{"result": "fixed", "accepted_at": 0, "identical_initial": true, "exact": [[0, 1, 2, 3, 4, 5, 6, 7, 8], [" Iris.", " Mira.", " Lima.", " jade.", " Oren.", " Nilo.", " blue.", " dawn.", " cave.", "on on "]], "near": [[0, 1, 2, 3, 4, 5, 7], [" Iris.", " Mira.", " Lima.", " jade.", " Oren.", " Nilo.", " Nilo ", " dawn.", " caves", "on on "]], "questions": [[], [" is Ir", "Nilo d", "rof Ir", "riue. ", "lo the", "n.ren ", "z expe", "\u0011eda..", "n sto ", " of Ir"]]}
+{"mode": "rollback", "spent": 10, "steps": 2050, "correct": [0, 1, 2, 3]}
+{"mode": "rollback", "spent": 20, "steps": 2060, "correct": [1, 2, 7]}
+{"mode": "rollback", "spent": 30, "steps": 2070, "correct": [2]}
+{"mode": "rollback", "spent": 40, "steps": 2080, "correct": [2, 3, 7]}
+{"mode": "rollback", "spent": 50, "steps": 2090, "correct": [0, 2, 3, 7]}
+{"mode": "rollback", "spent": 60, "steps": 2100, "correct": [0, 1, 2, 3, 5, 8]}
+{"mode": "rollback", "spent": 70, "steps": 2110, "correct": [0, 1, 3, 5]}
+{"mode": "rollback", "spent": 80, "steps": 2120, "correct": [0, 1, 2, 3, 4, 7]}
+{"mode": "rollback", "spent": 90, "steps": 2130, "correct": [0, 2, 3, 5, 7]}
+{"mode": "rollback", "spent": 100, "steps": 2140, "correct": [1, 2, 3, 5, 7]}
+{"mode": "rollback", "end": 0, "raw": [[1, 2, 3, 5, 7], [" Iris ", " Mira.", " Lima.", " jade.", " the a", " Nilo.", " this ", " dawn.", " caves", " ond o"]]}
+{"mode": "rollback", "spent": 110, "steps": 2050, "correct": [0, 2, 3, 4, 6]}
+{"mode": "rollback", "spent": 120, "steps": 2060, "correct": [2]}
+{"mode": "rollback", "spent": 130, "steps": 2070, "correct": [2]}
+{"mode": "rollback", "spent": 140, "steps": 2080, "correct": [1, 2, 3, 5]}
+{"mode": "rollback", "spent": 150, "steps": 2090, "correct": [1, 2, 4]}
+{"mode": "rollback", "spent": 160, "steps": 2100, "correct": [0, 1, 2, 4, 7]}
+{"mode": "rollback", "spent": 170, "steps": 2110, "correct": [0, 1, 2, 3, 5, 7]}
+{"mode": "rollback", "spent": 180, "steps": 2120, "correct": [0, 1, 2, 3, 4, 5, 7]}
+{"mode": "rollback", "spent": 190, "steps": 2130, "correct": [2, 3, 5]}
+{"mode": "rollback", "spent": 200, "steps": 2140, "correct": [3, 5, 6]}
+{"mode": "rollback", "end": 1, "raw": [[3, 5, 6], [" Iris ", " cargu", " Limad", " jade.", " bluer", " Nilo.", " blue.", " blue.", " cave ", " o of "]]}
+{"mode": "rollback", "spent": 210, "steps": 2050, "correct": [0, 1, 2, 3, 5, 6]}
+{"mode": "rollback", "spent": 220, "steps": 2060, "correct": [1, 2, 3, 5]}
+{"mode": "rollback", "spent": 230, "steps": 2070, "correct": [2]}
+{"mode": "rollback", "spent": 240, "steps": 2080, "correct": [2, 5, 7]}
+{"mode": "rollback", "spent": 250, "steps": 2090, "correct": [2, 5, 7]}
+{"mode": "rollback", "spent": 260, "steps": 2100, "correct": [1, 2, 3, 7]}
+{"mode": "rollback", "spent": 270, "steps": 2110, "correct": [0, 2, 3, 4, 7]}
+{"mode": "rollback", "spent": 280, "steps": 2120, "correct": [2, 3]}
+{"mode": "rollback", "spent": 290, "steps": 2130, "correct": [0, 2, 7, 8]}
+{"mode": "rollback", "spent": 300, "steps": 2140, "correct": [5]}
+{"mode": "rollback", "end": 2, "raw": [[5], [" Iris ", " Mirat", "es Iri", " jade ", " thip ", " Nilo.", " thilo", " dat d", " o to ", " o of "]]}
+{"mode": "rollback", "spent": 310, "steps": 2050, "correct": [2, 5]}
+{"mode": "rollback", "spent": 320, "steps": 2060, "correct": [1, 2, 3, 7]}
+{"mode": "rollback", "spent": 330, "steps": 2070, "correct": [1, 2, 3, 5]}
+{"mode": "rollback", "spent": 340, "steps": 2080, "correct": [2, 5, 7]}
+{"mode": "rollback", "spent": 350, "steps": 2090, "correct": [3, 4, 7]}
+{"mode": "rollback", "spent": 360, "steps": 2100, "correct": [0, 1, 4]}
+{"mode": "rollback", "spent": 370, "steps": 2110, "correct": [0, 2, 3, 5, 7]}
+{"mode": "rollback", "spent": 380, "steps": 2120, "correct": [0, 2, 4, 5, 7]}
+{"mode": "rollback", "spent": 390, "steps": 2130, "correct": [0, 2, 3, 5, 7]}
+{"mode": "rollback", "spent": 400, "steps": 2140, "correct": [1, 2, 7]}
+{"mode": "rollback", "end": 3, "raw": [[1, 2, 7], [" Iris ", " Mira.", " Lima.", " jade ", " aingn", " jade ", " at da", " dawn.", " cave ", " bluer"]]}
+{"mode": "rollback", "spent": 410, "steps": 2050, "correct": [0, 2, 3]}
+{"mode": "rollback", "spent": 420, "steps": 2060, "correct": [1, 2, 4, 7]}
+{"mode": "rollback", "spent": 430, "steps": 2070, "correct": [2, 5]}
+{"mode": "rollback", "spent": 440, "steps": 2080, "correct": [2, 5, 7]}
+{"mode": "rollback", "spent": 450, "steps": 2090, "correct": [1, 2, 3, 7]}
+{"mode": "rollback", "spent": 460, "steps": 2100, "correct": [0, 2, 3, 7]}
+{"mode": "rollback", "spent": 470, "steps": 2110, "correct": [2, 3, 5]}
+{"mode": "rollback", "spent": 480, "steps": 2120, "correct": [0, 2, 3, 5]}
+{"mode": "rollback", "spent": 490, "steps": 2130, "correct": [0, 1, 2, 5, 7]}
+{"mode": "rollback", "spent": 500, "steps": 2140, "correct": [2, 4, 5]}
+{"mode": "rollback", "end": 4, "raw": [[2, 4, 5], [" Iris ", " ias j", " Lima.", " jade ", " Oren.", " Nilo.", " Nilo.", " gs gu", " cave ", " ond o"]]}
+{"result": "rollback", "accepted_at": 0, "identical_initial": true, "exact": [[0, 1, 2, 3, 4, 5, 6, 7, 8], [" Iris.", " Mira.", " Lima.", " jade.", " Oren.", " Nilo.", " blue.", " dawn.", " cave.", "on on "]], "near": [[0, 1, 2, 3, 4, 5, 7], [" Iris.", " Mira.", " Lima.", " jade.", " Oren.", " Nilo.", " Nilo ", " dawn.", " caves", "on on "]], "questions": [[], [" is Ir", "Nilo d", "rof Ir", "riue. ", "lo the", "n.ren ", "z expe", "\u0011eda..", "n sto ", " of Ir"]]}

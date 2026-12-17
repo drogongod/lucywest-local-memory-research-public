@@ -1,0 +1,1064 @@
+{
+ "old": [
+  {
+   "y": " Vale.",
+   "routes": 0
+  },
+  {
+   "y": " Vale ",
+   "routes": 0
+  },
+  {
+   "y": " pear.",
+   "routes": 0
+  },
+  {
+   "y": " June.",
+   "routes": 0
+  },
+  {
+   "y": " Tess.",
+   "routes": 0
+  },
+  {
+   "y": " Bath.",
+   "routes": 0
+  },
+  {
+   "y": " gold.",
+   "routes": 0
+  },
+  {
+   "y": " sack.",
+   "routes": 0
+  },
+  {
+   "y": " fuel.",
+   "routes": 0
+  }
+ ],
+ "ask": [
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " fuel.",
+   "routes": 0
+  },
+  {
+   "y": " pear.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " Tess.",
+   "routes": 0
+  },
+  {
+   "y": " gold.",
+   "routes": 0
+  },
+  {
+   "y": " goNd.",
+   "routes": 0
+  },
+  {
+   "y": " sack.",
+   "routes": 0
+  },
+  {
+   "y": " fuel.",
+   "routes": 0
+  }
+ ],
+ "free": [
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": "s.el t",
+   "routes": 0
+  },
+  {
+   "y": ".igord",
+   "routes": 0
+  },
+  {
+   "y": "s Vale",
+   "routes": 0
+  },
+  {
+   "y": " pear.",
+   "routes": 0
+  },
+  {
+   "y": " fuel.",
+   "routes": 0
+  },
+  {
+   "y": "s s th",
+   "routes": 0
+  },
+  {
+   "y": " fuel.",
+   "routes": 0
+  },
+  {
+   "y": " sOck.",
+   "routes": 0
+  }
+ ],
+ "null": [
+  {
+   "y": " pear.",
+   "routes": 0
+  },
+  {
+   "y": " NuNE.",
+   "routes": 0
+  },
+  {
+   "y": " pear.",
+   "routes": 0
+  },
+  {
+   "y": " BOth.",
+   "routes": 0
+  },
+  {
+   "y": " gotd.",
+   "routes": 0
+  },
+  {
+   "y": " sack.",
+   "routes": 0
+  },
+  {
+   "y": " gold.",
+   "routes": 0
+  },
+  {
+   "y": " sath.",
+   "routes": 0
+  },
+  {
+   "y": " Kian.",
+   "routes": 0
+  },
+  {
+   "y": " Kian.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " NeNE.",
+   "routes": 1
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " gold.",
+   "routes": 1
+  },
+  {
+   "y": " sONE.",
+   "routes": 0
+  },
+  {
+   "y": " fuel.",
+   "routes": 1
+  },
+  {
+   "y": " Vale.",
+   "routes": 0
+  }
+ ],
+ "same0": [
+  {
+   "y": " Kian.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " fian.",
+   "routes": 0
+  },
+  {
+   "y": " Kian.",
+   "routes": 1
+  },
+  {
+   "y": " NOaE.",
+   "routes": 0
+  },
+  {
+   "y": " pian.",
+   "routes": 0
+  },
+  {
+   "y": " pian.",
+   "routes": 0
+  },
+  {
+   "y": " piar.",
+   "routes": 0
+  },
+  {
+   "y": " pONE.",
+   "routes": 0
+  },
+  {
+   "y": " pear.",
+   "routes": 0
+  },
+  {
+   "y": " pear.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " Tuss.",
+   "routes": 0
+  },
+  {
+   "y": " Tuss.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " Ness.",
+   "routes": 1
+  },
+  {
+   "y": " poan.",
+   "routes": 0
+  },
+  {
+   "y": " Tets.",
+   "routes": 0
+  },
+  {
+   "y": " goNd.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " gold.",
+   "routes": 0
+  },
+  {
+   "y": " gotd.",
+   "routes": 0
+  },
+  {
+   "y": " sONE.",
+   "routes": 0
+  },
+  {
+   "y": " socd.",
+   "routes": 0
+  },
+  {
+   "y": " goNd.",
+   "routes": 0
+  },
+  {
+   "y": " gold.",
+   "routes": 1
+  },
+  {
+   "y": " soNd.",
+   "routes": 0
+  },
+  {
+   "y": " sack.",
+   "routes": 0
+  },
+  {
+   "y": " sONE.",
+   "routes": 0
+  },
+  {
+   "y": " sOek.",
+   "routes": 0
+  },
+  {
+   "y": " face.",
+   "routes": 0
+  },
+  {
+   "y": " fuel.",
+   "routes": 1
+  },
+  {
+   "y": " Vale.",
+   "routes": 0
+  },
+  {
+   "y": " fuee.",
+   "routes": 0
+  }
+ ],
+ "same1": [
+  {
+   "y": " Kian.",
+   "routes": 0
+  },
+  {
+   "y": " NOan.",
+   "routes": 0
+  },
+  {
+   "y": " Kian.",
+   "routes": 1
+  },
+  {
+   "y": " Kian.",
+   "routes": 0
+  },
+  {
+   "y": " pear.",
+   "routes": 0
+  },
+  {
+   "y": " pian.",
+   "routes": 0
+  },
+  {
+   "y": " pian.",
+   "routes": 1
+  },
+  {
+   "y": " pian.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " pear.",
+   "routes": 0
+  },
+  {
+   "y": " pear.",
+   "routes": 0
+  },
+  {
+   "y": " pear.",
+   "routes": 1
+  },
+  {
+   "y": " Bess.",
+   "routes": 1
+  },
+  {
+   "y": " TOss.",
+   "routes": 0
+  },
+  {
+   "y": " Tess.",
+   "routes": 1
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " Tess.",
+   "routes": 1
+  },
+  {
+   "y": " pian.",
+   "routes": 0
+  },
+  {
+   "y": " NOtE.",
+   "routes": 0
+  },
+  {
+   "y": " gold.",
+   "routes": 0
+  },
+  {
+   "y": " NOtE.",
+   "routes": 0
+  },
+  {
+   "y": " gold.",
+   "routes": 0
+  },
+  {
+   "y": " goNd.",
+   "routes": 0
+  },
+  {
+   "y": " sOcE.",
+   "routes": 0
+  },
+  {
+   "y": " gold.",
+   "routes": 1
+  },
+  {
+   "y": " goNd.",
+   "routes": 0
+  },
+  {
+   "y": " gocd.",
+   "routes": 0
+  },
+  {
+   "y": " fuel.",
+   "routes": 1
+  },
+  {
+   "y": " sOck.",
+   "routes": 0
+  },
+  {
+   "y": " fuel.",
+   "routes": 1
+  },
+  {
+   "y": " sONE.",
+   "routes": 0
+  },
+  {
+   "y": " Buel.",
+   "routes": 0
+  },
+  {
+   "y": " fuel.",
+   "routes": 1
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " face.",
+   "routes": 0
+  }
+ ],
+ "new0": [
+  {
+   "y": " pear.",
+   "routes": 0
+  },
+  {
+   "y": " pear.",
+   "routes": 0
+  },
+  {
+   "y": " pear.",
+   "routes": 0
+  },
+  {
+   "y": " pear.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " Kian.",
+   "routes": 0
+  },
+  {
+   "y": " Kian.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " pear.",
+   "routes": 0
+  },
+  {
+   "y": " pess.",
+   "routes": 0
+  },
+  {
+   "y": " peas.",
+   "routes": 0
+  },
+  {
+   "y": " pear.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " NOne.",
+   "routes": 0
+  },
+  {
+   "y": " NuNd.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " goNd.",
+   "routes": 0
+  },
+  {
+   "y": " gold.",
+   "routes": 0
+  },
+  {
+   "y": " gold.",
+   "routes": 0
+  },
+  {
+   "y": " goNd.",
+   "routes": 0
+  },
+  {
+   "y": " saNk.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " sack.",
+   "routes": 0
+  },
+  {
+   "y": " Nold.",
+   "routes": 0
+  },
+  {
+   "y": " NONd.",
+   "routes": 0
+  },
+  {
+   "y": " gold.",
+   "routes": 0
+  },
+  {
+   "y": " gold.",
+   "routes": 0
+  },
+  {
+   "y": " BOcd.",
+   "routes": 0
+  },
+  {
+   "y": " saNk.",
+   "routes": 0
+  },
+  {
+   "y": " sONE.",
+   "routes": 0
+  },
+  {
+   "y": " sack.",
+   "routes": 0
+  },
+  {
+   "y": " Kian.",
+   "routes": 0
+  },
+  {
+   "y": " NOaE.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " Kian.",
+   "routes": 0
+  }
+ ],
+ "new1": [
+  {
+   "y": " pear.",
+   "routes": 0
+  },
+  {
+   "y": " pOlr.",
+   "routes": 0
+  },
+  {
+   "y": " pear.",
+   "routes": 0
+  },
+  {
+   "y": " pear.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " Kian.",
+   "routes": 0
+  },
+  {
+   "y": " Kian.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " pear.",
+   "routes": 0
+  },
+  {
+   "y": " pear.",
+   "routes": 0
+  },
+  {
+   "y": " peas.",
+   "routes": 0
+  },
+  {
+   "y": " pear.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " NONd.",
+   "routes": 0
+  },
+  {
+   "y": " Nune.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " gold.",
+   "routes": 0
+  },
+  {
+   "y": " gold.",
+   "routes": 0
+  },
+  {
+   "y": " gold.",
+   "routes": 0
+  },
+  {
+   "y": " goNd.",
+   "routes": 0
+  },
+  {
+   "y": " sack.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " sack.",
+   "routes": 0
+  },
+  {
+   "y": " gold.",
+   "routes": 0
+  },
+  {
+   "y": " gold.",
+   "routes": 0
+  },
+  {
+   "y": " gocd.",
+   "routes": 0
+  },
+  {
+   "y": " gold.",
+   "routes": 0
+  },
+  {
+   "y": " gONE.",
+   "routes": 0
+  },
+  {
+   "y": " sONE.",
+   "routes": 0
+  },
+  {
+   "y": " sONE.",
+   "routes": 0
+  },
+  {
+   "y": " saNk.",
+   "routes": 0
+  },
+  {
+   "y": " Kian.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " NOan.",
+   "routes": 0
+  },
+  {
+   "y": " Kian.",
+   "routes": 0
+  }
+ ],
+ "practice": [
+  {
+   "y": " Vale.",
+   "routes": 1
+  },
+  {
+   "y": " fuel.",
+   "routes": 1
+  },
+  {
+   "y": " Vian.",
+   "routes": 1
+  },
+  {
+   "y": " pear.",
+   "routes": 1
+  },
+  {
+   "y": " pear.",
+   "routes": 1
+  },
+  {
+   "y": " pune.",
+   "routes": 1
+  },
+  {
+   "y": " June.",
+   "routes": 0
+  },
+  {
+   "y": " Tess.",
+   "routes": 0
+  },
+  {
+   "y": " Tess.",
+   "routes": 0
+  },
+  {
+   "y": " Bath.",
+   "routes": 0
+  },
+  {
+   "y": " Bath.",
+   "routes": 0
+  },
+  {
+   "y": " gold.",
+   "routes": 0
+  },
+  {
+   "y": " gock.",
+   "routes": 1
+  },
+  {
+   "y": " sack.",
+   "routes": 0
+  },
+  {
+   "y": " sack.",
+   "routes": 0
+  },
+  {
+   "y": " fuel.",
+   "routes": 0
+  },
+  {
+   "y": " fuel.",
+   "routes": 0
+  },
+  {
+   "y": " Vale.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " Nian.",
+   "routes": 1
+  },
+  {
+   "y": " Nian.",
+   "routes": 1
+  },
+  {
+   "y": " pear.",
+   "routes": 1
+  },
+  {
+   "y": " pear.",
+   "routes": 1
+  },
+  {
+   "y": " Nenr.",
+   "routes": 1
+  },
+  {
+   "y": " NONE.",
+   "routes": 1
+  },
+  {
+   "y": " Tess.",
+   "routes": 1
+  },
+  {
+   "y": " Tess.",
+   "routes": 1
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " gath.",
+   "routes": 1
+  },
+  {
+   "y": " gold.",
+   "routes": 1
+  },
+  {
+   "y": " gold.",
+   "routes": 0
+  },
+  {
+   "y": " saNk.",
+   "routes": 1
+  },
+  {
+   "y": " sack.",
+   "routes": 1
+  },
+  {
+   "y": " fuel.",
+   "routes": 1
+  },
+  {
+   "y": " fuel.",
+   "routes": 1
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 1
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " Kian.",
+   "routes": 1
+  },
+  {
+   "y": " NOaE.",
+   "routes": 1
+  },
+  {
+   "y": " pONr.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 1
+  },
+  {
+   "y": " June.",
+   "routes": 1
+  },
+  {
+   "y": " Ness.",
+   "routes": 1
+  },
+  {
+   "y": " NesE.",
+   "routes": 1
+  },
+  {
+   "y": " BONE.",
+   "routes": 1
+  },
+  {
+   "y": " BONE.",
+   "routes": 1
+  },
+  {
+   "y": " goNd.",
+   "routes": 0
+  },
+  {
+   "y": " NoNd.",
+   "routes": 1
+  },
+  {
+   "y": " sack.",
+   "routes": 1
+  },
+  {
+   "y": " sack.",
+   "routes": 1
+  },
+  {
+   "y": " fOeE.",
+   "routes": 1
+  },
+  {
+   "y": " fuel.",
+   "routes": 1
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " VOae.",
+   "routes": 1
+  },
+  {
+   "y": " KONE.",
+   "routes": 0
+  },
+  {
+   "y": " Kian.",
+   "routes": 0
+  },
+  {
+   "y": " pear.",
+   "routes": 0
+  },
+  {
+   "y": " pear.",
+   "routes": 0
+  },
+  {
+   "y": " June.",
+   "routes": 1
+  },
+  {
+   "y": " June.",
+   "routes": 0
+  },
+  {
+   "y": " Besr.",
+   "routes": 1
+  },
+  {
+   "y": " Tess.",
+   "routes": 1
+  },
+  {
+   "y": " Bath.",
+   "routes": 0
+  },
+  {
+   "y": " Bath.",
+   "routes": 0
+  },
+  {
+   "y": " gold.",
+   "routes": 1
+  },
+  {
+   "y": " gold.",
+   "routes": 1
+  },
+  {
+   "y": " sack.",
+   "routes": 0
+  },
+  {
+   "y": " sack.",
+   "routes": 0
+  },
+  {
+   "y": " fuel.",
+   "routes": 1
+  },
+  {
+   "y": " fuel.",
+   "routes": 1
+  },
+  {
+   "y": " Vule.",
+   "routes": 1
+  }
+ ]
+}

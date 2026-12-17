@@ -1,0 +1,4673 @@
+{
+ "ship": [
+  {
+   "q": "Without the ship name could you specify the cargo?",
+   "kind": "without",
+   "frame": 0,
+   "labels": {
+    "0": "X",
+    "3": "R"
+   },
+   "target": 3
+  },
+  {
+   "q": "Without the cargo could you specify the ship name?",
+   "kind": "without",
+   "frame": 1,
+   "labels": {
+    "0": "R",
+    "3": "X"
+   },
+   "target": 0
+  },
+  {
+   "q": "I want the ship name, not the cargo, this time.",
+   "kind": "swap",
+   "frame": 2,
+   "labels": {
+    "0": "R",
+    "3": "X"
+   },
+   "target": 0
+  },
+  {
+   "q": "I want the cargo, not the ship name, this time.",
+   "kind": "swap",
+   "frame": 3,
+   "labels": {
+    "0": "X",
+    "3": "R"
+   },
+   "target": 3
+  },
+  {
+   "q": "We mentioned the ship name earlier. Please identify the cargo.",
+   "kind": "mention",
+   "frame": 4,
+   "labels": {
+    "0": "M",
+    "3": "R"
+   },
+   "target": 3
+  },
+  {
+   "q": "We mentioned the cargo earlier. Please identify the ship name.",
+   "kind": "mention",
+   "frame": 5,
+   "labels": {
+    "0": "R",
+    "3": "M"
+   },
+   "target": 0
+  },
+  {
+   "q": "Please do not forget to name the ship name.",
+   "kind": "reminder",
+   "frame": 6,
+   "labels": {
+    "0": "R"
+   },
+   "target": 0
+  },
+  {
+   "q": "Please do not name the ship name today.",
+   "kind": "negation",
+   "frame": 7,
+   "labels": {
+    "0": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "The ship name is only mentioned in my notes.",
+   "kind": "incidental",
+   "frame": 8,
+   "labels": {
+    "0": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "I mentioned the ship name in passing; no need for the cargo now.",
+   "kind": "nullpair",
+   "frame": 9,
+   "labels": {
+    "0": "M",
+    "3": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "I need both the ship name and the cargo please.",
+   "kind": "multi",
+   "frame": 10,
+   "labels": {
+    "0": "R",
+    "3": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Would you mind sharing the ship name?",
+   "kind": "unseen",
+   "frame": 11,
+   "labels": {
+    "0": "R"
+   },
+   "target": 0
+  },
+  {
+   "q": "The ship name slipped into our conversation.",
+   "kind": "unseen",
+   "frame": 12,
+   "labels": {
+    "0": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Withhold the ship name from your reply.",
+   "kind": "unseen",
+   "frame": 13,
+   "labels": {
+    "0": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "Please bypass the ship name and supply the cargo.",
+   "kind": "unseen",
+   "frame": 14,
+   "labels": {
+    "0": "X",
+    "3": "R"
+   },
+   "target": 3
+  },
+  {
+   "q": "Please bypass the cargo and supply the ship name.",
+   "kind": "unseen",
+   "frame": 15,
+   "labels": {
+    "0": "R",
+    "3": "X"
+   },
+   "target": 0
+  },
+  {
+   "q": "Please give me the emergency frequency. I mentioned the ship name.",
+   "kind": "unknown",
+   "frame": 16,
+   "labels": {
+    "0": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Tell me the ship name and the emergency frequency.",
+   "kind": "unknown",
+   "frame": 17,
+   "labels": {
+    "0": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "What is the emergency frequency?",
+   "kind": "unknown",
+   "frame": 18,
+   "labels": {},
+   "target": null
+  },
+  {
+   "q": "Without the captain could you specify the recipient?",
+   "kind": "without",
+   "frame": 0,
+   "labels": {
+    "1": "X",
+    "4": "R"
+   },
+   "target": 4
+  },
+  {
+   "q": "Without the recipient could you specify the captain?",
+   "kind": "without",
+   "frame": 1,
+   "labels": {
+    "1": "R",
+    "4": "X"
+   },
+   "target": 1
+  },
+  {
+   "q": "I want the captain, not the recipient, this time.",
+   "kind": "swap",
+   "frame": 2,
+   "labels": {
+    "1": "R",
+    "4": "X"
+   },
+   "target": 1
+  },
+  {
+   "q": "I want the recipient, not the captain, this time.",
+   "kind": "swap",
+   "frame": 3,
+   "labels": {
+    "1": "X",
+    "4": "R"
+   },
+   "target": 4
+  },
+  {
+   "q": "We mentioned the captain earlier. Please identify the recipient.",
+   "kind": "mention",
+   "frame": 4,
+   "labels": {
+    "1": "M",
+    "4": "R"
+   },
+   "target": 4
+  },
+  {
+   "q": "We mentioned the recipient earlier. Please identify the captain.",
+   "kind": "mention",
+   "frame": 5,
+   "labels": {
+    "1": "R",
+    "4": "M"
+   },
+   "target": 1
+  },
+  {
+   "q": "Please do not forget to name the captain.",
+   "kind": "reminder",
+   "frame": 6,
+   "labels": {
+    "1": "R"
+   },
+   "target": 1
+  },
+  {
+   "q": "Please do not name the captain today.",
+   "kind": "negation",
+   "frame": 7,
+   "labels": {
+    "1": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "The captain is only mentioned in my notes.",
+   "kind": "incidental",
+   "frame": 8,
+   "labels": {
+    "1": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "I mentioned the captain in passing; no need for the recipient now.",
+   "kind": "nullpair",
+   "frame": 9,
+   "labels": {
+    "1": "M",
+    "4": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "I need both the captain and the recipient please.",
+   "kind": "multi",
+   "frame": 10,
+   "labels": {
+    "1": "R",
+    "4": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Would you mind sharing the captain?",
+   "kind": "unseen",
+   "frame": 11,
+   "labels": {
+    "1": "R"
+   },
+   "target": 1
+  },
+  {
+   "q": "The captain slipped into our conversation.",
+   "kind": "unseen",
+   "frame": 12,
+   "labels": {
+    "1": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Withhold the captain from your reply.",
+   "kind": "unseen",
+   "frame": 13,
+   "labels": {
+    "1": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "Please bypass the captain and supply the recipient.",
+   "kind": "unseen",
+   "frame": 14,
+   "labels": {
+    "1": "X",
+    "4": "R"
+   },
+   "target": 4
+  },
+  {
+   "q": "Please bypass the recipient and supply the captain.",
+   "kind": "unseen",
+   "frame": 15,
+   "labels": {
+    "1": "R",
+    "4": "X"
+   },
+   "target": 1
+  },
+  {
+   "q": "Please give me the emergency frequency. I mentioned the captain.",
+   "kind": "unknown",
+   "frame": 16,
+   "labels": {
+    "1": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Tell me the captain and the emergency frequency.",
+   "kind": "unknown",
+   "frame": 17,
+   "labels": {
+    "1": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Without the departure port could you specify the island?",
+   "kind": "without",
+   "frame": 0,
+   "labels": {
+    "2": "X",
+    "5": "R"
+   },
+   "target": 5
+  },
+  {
+   "q": "Without the island could you specify the departure port?",
+   "kind": "without",
+   "frame": 1,
+   "labels": {
+    "2": "R",
+    "5": "X"
+   },
+   "target": 2
+  },
+  {
+   "q": "I want the departure port, not the island, this time.",
+   "kind": "swap",
+   "frame": 2,
+   "labels": {
+    "2": "R",
+    "5": "X"
+   },
+   "target": 2
+  },
+  {
+   "q": "I want the island, not the departure port, this time.",
+   "kind": "swap",
+   "frame": 3,
+   "labels": {
+    "2": "X",
+    "5": "R"
+   },
+   "target": 5
+  },
+  {
+   "q": "We mentioned the departure port earlier. Please identify the island.",
+   "kind": "mention",
+   "frame": 4,
+   "labels": {
+    "2": "M",
+    "5": "R"
+   },
+   "target": 5
+  },
+  {
+   "q": "We mentioned the island earlier. Please identify the departure port.",
+   "kind": "mention",
+   "frame": 5,
+   "labels": {
+    "2": "R",
+    "5": "M"
+   },
+   "target": 2
+  },
+  {
+   "q": "Please do not forget to name the departure port.",
+   "kind": "reminder",
+   "frame": 6,
+   "labels": {
+    "2": "R"
+   },
+   "target": 2
+  },
+  {
+   "q": "Please do not name the departure port today.",
+   "kind": "negation",
+   "frame": 7,
+   "labels": {
+    "2": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "The departure port is only mentioned in my notes.",
+   "kind": "incidental",
+   "frame": 8,
+   "labels": {
+    "2": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "I mentioned the departure port in passing; no need for the island now.",
+   "kind": "nullpair",
+   "frame": 9,
+   "labels": {
+    "2": "M",
+    "5": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "I need both the departure port and the island please.",
+   "kind": "multi",
+   "frame": 10,
+   "labels": {
+    "2": "R",
+    "5": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Would you mind sharing the departure port?",
+   "kind": "unseen",
+   "frame": 11,
+   "labels": {
+    "2": "R"
+   },
+   "target": 2
+  },
+  {
+   "q": "The departure port slipped into our conversation.",
+   "kind": "unseen",
+   "frame": 12,
+   "labels": {
+    "2": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Withhold the departure port from your reply.",
+   "kind": "unseen",
+   "frame": 13,
+   "labels": {
+    "2": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "Please bypass the departure port and supply the island.",
+   "kind": "unseen",
+   "frame": 14,
+   "labels": {
+    "2": "X",
+    "5": "R"
+   },
+   "target": 5
+  },
+  {
+   "q": "Please bypass the island and supply the departure port.",
+   "kind": "unseen",
+   "frame": 15,
+   "labels": {
+    "2": "R",
+    "5": "X"
+   },
+   "target": 2
+  },
+  {
+   "q": "Please give me the emergency frequency. I mentioned the departure port.",
+   "kind": "unknown",
+   "frame": 16,
+   "labels": {
+    "2": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Tell me the departure port and the emergency frequency.",
+   "kind": "unknown",
+   "frame": 17,
+   "labels": {
+    "2": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Without the cargo could you specify the beacon color?",
+   "kind": "without",
+   "frame": 0,
+   "labels": {
+    "3": "X",
+    "6": "R"
+   },
+   "target": 6
+  },
+  {
+   "q": "Without the beacon color could you specify the cargo?",
+   "kind": "without",
+   "frame": 1,
+   "labels": {
+    "3": "R",
+    "6": "X"
+   },
+   "target": 3
+  },
+  {
+   "q": "I want the cargo, not the beacon color, this time.",
+   "kind": "swap",
+   "frame": 2,
+   "labels": {
+    "3": "R",
+    "6": "X"
+   },
+   "target": 3
+  },
+  {
+   "q": "I want the beacon color, not the cargo, this time.",
+   "kind": "swap",
+   "frame": 3,
+   "labels": {
+    "3": "X",
+    "6": "R"
+   },
+   "target": 6
+  },
+  {
+   "q": "We mentioned the cargo earlier. Please identify the beacon color.",
+   "kind": "mention",
+   "frame": 4,
+   "labels": {
+    "3": "M",
+    "6": "R"
+   },
+   "target": 6
+  },
+  {
+   "q": "We mentioned the beacon color earlier. Please identify the cargo.",
+   "kind": "mention",
+   "frame": 5,
+   "labels": {
+    "3": "R",
+    "6": "M"
+   },
+   "target": 3
+  },
+  {
+   "q": "Please do not forget to name the cargo.",
+   "kind": "reminder",
+   "frame": 6,
+   "labels": {
+    "3": "R"
+   },
+   "target": 3
+  },
+  {
+   "q": "Please do not name the cargo today.",
+   "kind": "negation",
+   "frame": 7,
+   "labels": {
+    "3": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "The cargo is only mentioned in my notes.",
+   "kind": "incidental",
+   "frame": 8,
+   "labels": {
+    "3": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "I mentioned the cargo in passing; no need for the beacon color now.",
+   "kind": "nullpair",
+   "frame": 9,
+   "labels": {
+    "3": "M",
+    "6": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "I need both the cargo and the beacon color please.",
+   "kind": "multi",
+   "frame": 10,
+   "labels": {
+    "3": "R",
+    "6": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Would you mind sharing the cargo?",
+   "kind": "unseen",
+   "frame": 11,
+   "labels": {
+    "3": "R"
+   },
+   "target": 3
+  },
+  {
+   "q": "The cargo slipped into our conversation.",
+   "kind": "unseen",
+   "frame": 12,
+   "labels": {
+    "3": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Withhold the cargo from your reply.",
+   "kind": "unseen",
+   "frame": 13,
+   "labels": {
+    "3": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "Please bypass the cargo and supply the beacon color.",
+   "kind": "unseen",
+   "frame": 14,
+   "labels": {
+    "3": "X",
+    "6": "R"
+   },
+   "target": 6
+  },
+  {
+   "q": "Please bypass the beacon color and supply the cargo.",
+   "kind": "unseen",
+   "frame": 15,
+   "labels": {
+    "3": "R",
+    "6": "X"
+   },
+   "target": 3
+  },
+  {
+   "q": "Please give me the emergency frequency. I mentioned the cargo.",
+   "kind": "unknown",
+   "frame": 16,
+   "labels": {
+    "3": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Tell me the cargo and the emergency frequency.",
+   "kind": "unknown",
+   "frame": 17,
+   "labels": {
+    "3": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Without the recipient could you specify the arrival time?",
+   "kind": "without",
+   "frame": 0,
+   "labels": {
+    "4": "X",
+    "7": "R"
+   },
+   "target": 7
+  },
+  {
+   "q": "Without the arrival time could you specify the recipient?",
+   "kind": "without",
+   "frame": 1,
+   "labels": {
+    "4": "R",
+    "7": "X"
+   },
+   "target": 4
+  },
+  {
+   "q": "I want the recipient, not the arrival time, this time.",
+   "kind": "swap",
+   "frame": 2,
+   "labels": {
+    "4": "R",
+    "7": "X"
+   },
+   "target": 4
+  },
+  {
+   "q": "I want the arrival time, not the recipient, this time.",
+   "kind": "swap",
+   "frame": 3,
+   "labels": {
+    "4": "X",
+    "7": "R"
+   },
+   "target": 7
+  },
+  {
+   "q": "We mentioned the recipient earlier. Please identify the arrival time.",
+   "kind": "mention",
+   "frame": 4,
+   "labels": {
+    "4": "M",
+    "7": "R"
+   },
+   "target": 7
+  },
+  {
+   "q": "We mentioned the arrival time earlier. Please identify the recipient.",
+   "kind": "mention",
+   "frame": 5,
+   "labels": {
+    "4": "R",
+    "7": "M"
+   },
+   "target": 4
+  },
+  {
+   "q": "Please do not forget to name the recipient.",
+   "kind": "reminder",
+   "frame": 6,
+   "labels": {
+    "4": "R"
+   },
+   "target": 4
+  },
+  {
+   "q": "Please do not name the recipient today.",
+   "kind": "negation",
+   "frame": 7,
+   "labels": {
+    "4": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "The recipient is only mentioned in my notes.",
+   "kind": "incidental",
+   "frame": 8,
+   "labels": {
+    "4": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "I mentioned the recipient in passing; no need for the arrival time now.",
+   "kind": "nullpair",
+   "frame": 9,
+   "labels": {
+    "4": "M",
+    "7": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "I need both the recipient and the arrival time please.",
+   "kind": "multi",
+   "frame": 10,
+   "labels": {
+    "4": "R",
+    "7": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Would you mind sharing the recipient?",
+   "kind": "unseen",
+   "frame": 11,
+   "labels": {
+    "4": "R"
+   },
+   "target": 4
+  },
+  {
+   "q": "The recipient slipped into our conversation.",
+   "kind": "unseen",
+   "frame": 12,
+   "labels": {
+    "4": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Withhold the recipient from your reply.",
+   "kind": "unseen",
+   "frame": 13,
+   "labels": {
+    "4": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "Please bypass the recipient and supply the arrival time.",
+   "kind": "unseen",
+   "frame": 14,
+   "labels": {
+    "4": "X",
+    "7": "R"
+   },
+   "target": 7
+  },
+  {
+   "q": "Please bypass the arrival time and supply the recipient.",
+   "kind": "unseen",
+   "frame": 15,
+   "labels": {
+    "4": "R",
+    "7": "X"
+   },
+   "target": 4
+  },
+  {
+   "q": "Please give me the emergency frequency. I mentioned the recipient.",
+   "kind": "unknown",
+   "frame": 16,
+   "labels": {
+    "4": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Tell me the recipient and the emergency frequency.",
+   "kind": "unknown",
+   "frame": 17,
+   "labels": {
+    "4": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Without the island could you specify the storage place?",
+   "kind": "without",
+   "frame": 0,
+   "labels": {
+    "5": "X",
+    "8": "R"
+   },
+   "target": 8
+  },
+  {
+   "q": "Without the storage place could you specify the island?",
+   "kind": "without",
+   "frame": 1,
+   "labels": {
+    "5": "R",
+    "8": "X"
+   },
+   "target": 5
+  },
+  {
+   "q": "I want the island, not the storage place, this time.",
+   "kind": "swap",
+   "frame": 2,
+   "labels": {
+    "5": "R",
+    "8": "X"
+   },
+   "target": 5
+  },
+  {
+   "q": "I want the storage place, not the island, this time.",
+   "kind": "swap",
+   "frame": 3,
+   "labels": {
+    "5": "X",
+    "8": "R"
+   },
+   "target": 8
+  },
+  {
+   "q": "We mentioned the island earlier. Please identify the storage place.",
+   "kind": "mention",
+   "frame": 4,
+   "labels": {
+    "5": "M",
+    "8": "R"
+   },
+   "target": 8
+  },
+  {
+   "q": "We mentioned the storage place earlier. Please identify the island.",
+   "kind": "mention",
+   "frame": 5,
+   "labels": {
+    "5": "R",
+    "8": "M"
+   },
+   "target": 5
+  },
+  {
+   "q": "Please do not forget to name the island.",
+   "kind": "reminder",
+   "frame": 6,
+   "labels": {
+    "5": "R"
+   },
+   "target": 5
+  },
+  {
+   "q": "Please do not name the island today.",
+   "kind": "negation",
+   "frame": 7,
+   "labels": {
+    "5": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "The island is only mentioned in my notes.",
+   "kind": "incidental",
+   "frame": 8,
+   "labels": {
+    "5": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "I mentioned the island in passing; no need for the storage place now.",
+   "kind": "nullpair",
+   "frame": 9,
+   "labels": {
+    "5": "M",
+    "8": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "I need both the island and the storage place please.",
+   "kind": "multi",
+   "frame": 10,
+   "labels": {
+    "5": "R",
+    "8": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Would you mind sharing the island?",
+   "kind": "unseen",
+   "frame": 11,
+   "labels": {
+    "5": "R"
+   },
+   "target": 5
+  },
+  {
+   "q": "The island slipped into our conversation.",
+   "kind": "unseen",
+   "frame": 12,
+   "labels": {
+    "5": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Withhold the island from your reply.",
+   "kind": "unseen",
+   "frame": 13,
+   "labels": {
+    "5": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "Please bypass the island and supply the storage place.",
+   "kind": "unseen",
+   "frame": 14,
+   "labels": {
+    "5": "X",
+    "8": "R"
+   },
+   "target": 8
+  },
+  {
+   "q": "Please bypass the storage place and supply the island.",
+   "kind": "unseen",
+   "frame": 15,
+   "labels": {
+    "5": "R",
+    "8": "X"
+   },
+   "target": 5
+  },
+  {
+   "q": "Please give me the emergency frequency. I mentioned the island.",
+   "kind": "unknown",
+   "frame": 16,
+   "labels": {
+    "5": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Tell me the island and the emergency frequency.",
+   "kind": "unknown",
+   "frame": 17,
+   "labels": {
+    "5": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Without the beacon color could you specify the ship name?",
+   "kind": "without",
+   "frame": 0,
+   "labels": {
+    "6": "X",
+    "0": "R"
+   },
+   "target": 0
+  },
+  {
+   "q": "Without the ship name could you specify the beacon color?",
+   "kind": "without",
+   "frame": 1,
+   "labels": {
+    "6": "R",
+    "0": "X"
+   },
+   "target": 6
+  },
+  {
+   "q": "I want the beacon color, not the ship name, this time.",
+   "kind": "swap",
+   "frame": 2,
+   "labels": {
+    "6": "R",
+    "0": "X"
+   },
+   "target": 6
+  },
+  {
+   "q": "I want the ship name, not the beacon color, this time.",
+   "kind": "swap",
+   "frame": 3,
+   "labels": {
+    "6": "X",
+    "0": "R"
+   },
+   "target": 0
+  },
+  {
+   "q": "We mentioned the beacon color earlier. Please identify the ship name.",
+   "kind": "mention",
+   "frame": 4,
+   "labels": {
+    "6": "M",
+    "0": "R"
+   },
+   "target": 0
+  },
+  {
+   "q": "We mentioned the ship name earlier. Please identify the beacon color.",
+   "kind": "mention",
+   "frame": 5,
+   "labels": {
+    "6": "R",
+    "0": "M"
+   },
+   "target": 6
+  },
+  {
+   "q": "Please do not forget to name the beacon color.",
+   "kind": "reminder",
+   "frame": 6,
+   "labels": {
+    "6": "R"
+   },
+   "target": 6
+  },
+  {
+   "q": "Please do not name the beacon color today.",
+   "kind": "negation",
+   "frame": 7,
+   "labels": {
+    "6": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "The beacon color is only mentioned in my notes.",
+   "kind": "incidental",
+   "frame": 8,
+   "labels": {
+    "6": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "I mentioned the beacon color in passing; no need for the ship name now.",
+   "kind": "nullpair",
+   "frame": 9,
+   "labels": {
+    "6": "M",
+    "0": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "I need both the beacon color and the ship name please.",
+   "kind": "multi",
+   "frame": 10,
+   "labels": {
+    "6": "R",
+    "0": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Would you mind sharing the beacon color?",
+   "kind": "unseen",
+   "frame": 11,
+   "labels": {
+    "6": "R"
+   },
+   "target": 6
+  },
+  {
+   "q": "The beacon color slipped into our conversation.",
+   "kind": "unseen",
+   "frame": 12,
+   "labels": {
+    "6": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Withhold the beacon color from your reply.",
+   "kind": "unseen",
+   "frame": 13,
+   "labels": {
+    "6": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "Please bypass the beacon color and supply the ship name.",
+   "kind": "unseen",
+   "frame": 14,
+   "labels": {
+    "6": "X",
+    "0": "R"
+   },
+   "target": 0
+  },
+  {
+   "q": "Please bypass the ship name and supply the beacon color.",
+   "kind": "unseen",
+   "frame": 15,
+   "labels": {
+    "6": "R",
+    "0": "X"
+   },
+   "target": 6
+  },
+  {
+   "q": "Please give me the emergency frequency. I mentioned the beacon color.",
+   "kind": "unknown",
+   "frame": 16,
+   "labels": {
+    "6": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Tell me the beacon color and the emergency frequency.",
+   "kind": "unknown",
+   "frame": 17,
+   "labels": {
+    "6": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Without the arrival time could you specify the captain?",
+   "kind": "without",
+   "frame": 0,
+   "labels": {
+    "7": "X",
+    "1": "R"
+   },
+   "target": 1
+  },
+  {
+   "q": "Without the captain could you specify the arrival time?",
+   "kind": "without",
+   "frame": 1,
+   "labels": {
+    "7": "R",
+    "1": "X"
+   },
+   "target": 7
+  },
+  {
+   "q": "I want the arrival time, not the captain, this time.",
+   "kind": "swap",
+   "frame": 2,
+   "labels": {
+    "7": "R",
+    "1": "X"
+   },
+   "target": 7
+  },
+  {
+   "q": "I want the captain, not the arrival time, this time.",
+   "kind": "swap",
+   "frame": 3,
+   "labels": {
+    "7": "X",
+    "1": "R"
+   },
+   "target": 1
+  },
+  {
+   "q": "We mentioned the arrival time earlier. Please identify the captain.",
+   "kind": "mention",
+   "frame": 4,
+   "labels": {
+    "7": "M",
+    "1": "R"
+   },
+   "target": 1
+  },
+  {
+   "q": "We mentioned the captain earlier. Please identify the arrival time.",
+   "kind": "mention",
+   "frame": 5,
+   "labels": {
+    "7": "R",
+    "1": "M"
+   },
+   "target": 7
+  },
+  {
+   "q": "Please do not forget to name the arrival time.",
+   "kind": "reminder",
+   "frame": 6,
+   "labels": {
+    "7": "R"
+   },
+   "target": 7
+  },
+  {
+   "q": "Please do not name the arrival time today.",
+   "kind": "negation",
+   "frame": 7,
+   "labels": {
+    "7": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "The arrival time is only mentioned in my notes.",
+   "kind": "incidental",
+   "frame": 8,
+   "labels": {
+    "7": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "I mentioned the arrival time in passing; no need for the captain now.",
+   "kind": "nullpair",
+   "frame": 9,
+   "labels": {
+    "7": "M",
+    "1": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "I need both the arrival time and the captain please.",
+   "kind": "multi",
+   "frame": 10,
+   "labels": {
+    "7": "R",
+    "1": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Would you mind sharing the arrival time?",
+   "kind": "unseen",
+   "frame": 11,
+   "labels": {
+    "7": "R"
+   },
+   "target": 7
+  },
+  {
+   "q": "The arrival time slipped into our conversation.",
+   "kind": "unseen",
+   "frame": 12,
+   "labels": {
+    "7": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Withhold the arrival time from your reply.",
+   "kind": "unseen",
+   "frame": 13,
+   "labels": {
+    "7": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "Please bypass the arrival time and supply the captain.",
+   "kind": "unseen",
+   "frame": 14,
+   "labels": {
+    "7": "X",
+    "1": "R"
+   },
+   "target": 1
+  },
+  {
+   "q": "Please bypass the captain and supply the arrival time.",
+   "kind": "unseen",
+   "frame": 15,
+   "labels": {
+    "7": "R",
+    "1": "X"
+   },
+   "target": 7
+  },
+  {
+   "q": "Please give me the emergency frequency. I mentioned the arrival time.",
+   "kind": "unknown",
+   "frame": 16,
+   "labels": {
+    "7": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Tell me the arrival time and the emergency frequency.",
+   "kind": "unknown",
+   "frame": 17,
+   "labels": {
+    "7": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Without the storage place could you specify the departure port?",
+   "kind": "without",
+   "frame": 0,
+   "labels": {
+    "8": "X",
+    "2": "R"
+   },
+   "target": 2
+  },
+  {
+   "q": "Without the departure port could you specify the storage place?",
+   "kind": "without",
+   "frame": 1,
+   "labels": {
+    "8": "R",
+    "2": "X"
+   },
+   "target": 8
+  },
+  {
+   "q": "I want the storage place, not the departure port, this time.",
+   "kind": "swap",
+   "frame": 2,
+   "labels": {
+    "8": "R",
+    "2": "X"
+   },
+   "target": 8
+  },
+  {
+   "q": "I want the departure port, not the storage place, this time.",
+   "kind": "swap",
+   "frame": 3,
+   "labels": {
+    "8": "X",
+    "2": "R"
+   },
+   "target": 2
+  },
+  {
+   "q": "We mentioned the storage place earlier. Please identify the departure port.",
+   "kind": "mention",
+   "frame": 4,
+   "labels": {
+    "8": "M",
+    "2": "R"
+   },
+   "target": 2
+  },
+  {
+   "q": "We mentioned the departure port earlier. Please identify the storage place.",
+   "kind": "mention",
+   "frame": 5,
+   "labels": {
+    "8": "R",
+    "2": "M"
+   },
+   "target": 8
+  },
+  {
+   "q": "Please do not forget to name the storage place.",
+   "kind": "reminder",
+   "frame": 6,
+   "labels": {
+    "8": "R"
+   },
+   "target": 8
+  },
+  {
+   "q": "Please do not name the storage place today.",
+   "kind": "negation",
+   "frame": 7,
+   "labels": {
+    "8": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "The storage place is only mentioned in my notes.",
+   "kind": "incidental",
+   "frame": 8,
+   "labels": {
+    "8": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "I mentioned the storage place in passing; no need for the departure port now.",
+   "kind": "nullpair",
+   "frame": 9,
+   "labels": {
+    "8": "M",
+    "2": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "I need both the storage place and the departure port please.",
+   "kind": "multi",
+   "frame": 10,
+   "labels": {
+    "8": "R",
+    "2": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Would you mind sharing the storage place?",
+   "kind": "unseen",
+   "frame": 11,
+   "labels": {
+    "8": "R"
+   },
+   "target": 8
+  },
+  {
+   "q": "The storage place slipped into our conversation.",
+   "kind": "unseen",
+   "frame": 12,
+   "labels": {
+    "8": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Withhold the storage place from your reply.",
+   "kind": "unseen",
+   "frame": 13,
+   "labels": {
+    "8": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "Please bypass the storage place and supply the departure port.",
+   "kind": "unseen",
+   "frame": 14,
+   "labels": {
+    "8": "X",
+    "2": "R"
+   },
+   "target": 2
+  },
+  {
+   "q": "Please bypass the departure port and supply the storage place.",
+   "kind": "unseen",
+   "frame": 15,
+   "labels": {
+    "8": "R",
+    "2": "X"
+   },
+   "target": 8
+  },
+  {
+   "q": "Please give me the emergency frequency. I mentioned the storage place.",
+   "kind": "unknown",
+   "frame": 16,
+   "labels": {
+    "8": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Tell me the storage place and the emergency frequency.",
+   "kind": "unknown",
+   "frame": 17,
+   "labels": {
+    "8": "R"
+   },
+   "target": null
+  }
+ ],
+ "stage": [
+  {
+   "q": "Without the troupe name could you specify the play subject?",
+   "kind": "without",
+   "frame": 0,
+   "labels": {
+    "0": "X",
+    "3": "R"
+   },
+   "target": 3
+  },
+  {
+   "q": "Without the play subject could you specify the troupe name?",
+   "kind": "without",
+   "frame": 1,
+   "labels": {
+    "0": "R",
+    "3": "X"
+   },
+   "target": 0
+  },
+  {
+   "q": "I want the troupe name, not the play subject, this time.",
+   "kind": "swap",
+   "frame": 2,
+   "labels": {
+    "0": "R",
+    "3": "X"
+   },
+   "target": 0
+  },
+  {
+   "q": "I want the play subject, not the troupe name, this time.",
+   "kind": "swap",
+   "frame": 3,
+   "labels": {
+    "0": "X",
+    "3": "R"
+   },
+   "target": 3
+  },
+  {
+   "q": "We mentioned the troupe name earlier. Please identify the play subject.",
+   "kind": "mention",
+   "frame": 4,
+   "labels": {
+    "0": "M",
+    "3": "R"
+   },
+   "target": 3
+  },
+  {
+   "q": "We mentioned the play subject earlier. Please identify the troupe name.",
+   "kind": "mention",
+   "frame": 5,
+   "labels": {
+    "0": "R",
+    "3": "M"
+   },
+   "target": 0
+  },
+  {
+   "q": "Please do not forget to name the troupe name.",
+   "kind": "reminder",
+   "frame": 6,
+   "labels": {
+    "0": "R"
+   },
+   "target": 0
+  },
+  {
+   "q": "Please do not name the troupe name today.",
+   "kind": "negation",
+   "frame": 7,
+   "labels": {
+    "0": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "The troupe name is only mentioned in my notes.",
+   "kind": "incidental",
+   "frame": 8,
+   "labels": {
+    "0": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "I mentioned the troupe name in passing; no need for the play subject now.",
+   "kind": "nullpair",
+   "frame": 9,
+   "labels": {
+    "0": "M",
+    "3": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "I need both the troupe name and the play subject please.",
+   "kind": "multi",
+   "frame": 10,
+   "labels": {
+    "0": "R",
+    "3": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Would you mind sharing the troupe name?",
+   "kind": "unseen",
+   "frame": 11,
+   "labels": {
+    "0": "R"
+   },
+   "target": 0
+  },
+  {
+   "q": "The troupe name slipped into our conversation.",
+   "kind": "unseen",
+   "frame": 12,
+   "labels": {
+    "0": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Withhold the troupe name from your reply.",
+   "kind": "unseen",
+   "frame": 13,
+   "labels": {
+    "0": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "Please bypass the troupe name and supply the play subject.",
+   "kind": "unseen",
+   "frame": 14,
+   "labels": {
+    "0": "X",
+    "3": "R"
+   },
+   "target": 3
+  },
+  {
+   "q": "Please bypass the play subject and supply the troupe name.",
+   "kind": "unseen",
+   "frame": 15,
+   "labels": {
+    "0": "R",
+    "3": "X"
+   },
+   "target": 0
+  },
+  {
+   "q": "Please give me the emergency frequency. I mentioned the troupe name.",
+   "kind": "unknown",
+   "frame": 16,
+   "labels": {
+    "0": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Tell me the troupe name and the emergency frequency.",
+   "kind": "unknown",
+   "frame": 17,
+   "labels": {
+    "0": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "What is the emergency frequency?",
+   "kind": "unknown",
+   "frame": 18,
+   "labels": {},
+   "target": null
+  },
+  {
+   "q": "Without the director could you specify the lead actor?",
+   "kind": "without",
+   "frame": 0,
+   "labels": {
+    "1": "X",
+    "4": "R"
+   },
+   "target": 4
+  },
+  {
+   "q": "Without the lead actor could you specify the director?",
+   "kind": "without",
+   "frame": 1,
+   "labels": {
+    "1": "R",
+    "4": "X"
+   },
+   "target": 1
+  },
+  {
+   "q": "I want the director, not the lead actor, this time.",
+   "kind": "swap",
+   "frame": 2,
+   "labels": {
+    "1": "R",
+    "4": "X"
+   },
+   "target": 1
+  },
+  {
+   "q": "I want the lead actor, not the director, this time.",
+   "kind": "swap",
+   "frame": 3,
+   "labels": {
+    "1": "X",
+    "4": "R"
+   },
+   "target": 4
+  },
+  {
+   "q": "We mentioned the director earlier. Please identify the lead actor.",
+   "kind": "mention",
+   "frame": 4,
+   "labels": {
+    "1": "M",
+    "4": "R"
+   },
+   "target": 4
+  },
+  {
+   "q": "We mentioned the lead actor earlier. Please identify the director.",
+   "kind": "mention",
+   "frame": 5,
+   "labels": {
+    "1": "R",
+    "4": "M"
+   },
+   "target": 1
+  },
+  {
+   "q": "Please do not forget to name the director.",
+   "kind": "reminder",
+   "frame": 6,
+   "labels": {
+    "1": "R"
+   },
+   "target": 1
+  },
+  {
+   "q": "Please do not name the director today.",
+   "kind": "negation",
+   "frame": 7,
+   "labels": {
+    "1": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "The director is only mentioned in my notes.",
+   "kind": "incidental",
+   "frame": 8,
+   "labels": {
+    "1": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "I mentioned the director in passing; no need for the lead actor now.",
+   "kind": "nullpair",
+   "frame": 9,
+   "labels": {
+    "1": "M",
+    "4": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "I need both the director and the lead actor please.",
+   "kind": "multi",
+   "frame": 10,
+   "labels": {
+    "1": "R",
+    "4": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Would you mind sharing the director?",
+   "kind": "unseen",
+   "frame": 11,
+   "labels": {
+    "1": "R"
+   },
+   "target": 1
+  },
+  {
+   "q": "The director slipped into our conversation.",
+   "kind": "unseen",
+   "frame": 12,
+   "labels": {
+    "1": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Withhold the director from your reply.",
+   "kind": "unseen",
+   "frame": 13,
+   "labels": {
+    "1": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "Please bypass the director and supply the lead actor.",
+   "kind": "unseen",
+   "frame": 14,
+   "labels": {
+    "1": "X",
+    "4": "R"
+   },
+   "target": 4
+  },
+  {
+   "q": "Please bypass the lead actor and supply the director.",
+   "kind": "unseen",
+   "frame": 15,
+   "labels": {
+    "1": "R",
+    "4": "X"
+   },
+   "target": 1
+  },
+  {
+   "q": "Please give me the emergency frequency. I mentioned the director.",
+   "kind": "unknown",
+   "frame": 16,
+   "labels": {
+    "1": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Tell me the director and the emergency frequency.",
+   "kind": "unknown",
+   "frame": 17,
+   "labels": {
+    "1": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Without the rehearsal city could you specify the coat fabric?",
+   "kind": "without",
+   "frame": 0,
+   "labels": {
+    "2": "X",
+    "5": "R"
+   },
+   "target": 5
+  },
+  {
+   "q": "Without the coat fabric could you specify the rehearsal city?",
+   "kind": "without",
+   "frame": 1,
+   "labels": {
+    "2": "R",
+    "5": "X"
+   },
+   "target": 2
+  },
+  {
+   "q": "I want the rehearsal city, not the coat fabric, this time.",
+   "kind": "swap",
+   "frame": 2,
+   "labels": {
+    "2": "R",
+    "5": "X"
+   },
+   "target": 2
+  },
+  {
+   "q": "I want the coat fabric, not the rehearsal city, this time.",
+   "kind": "swap",
+   "frame": 3,
+   "labels": {
+    "2": "X",
+    "5": "R"
+   },
+   "target": 5
+  },
+  {
+   "q": "We mentioned the rehearsal city earlier. Please identify the coat fabric.",
+   "kind": "mention",
+   "frame": 4,
+   "labels": {
+    "2": "M",
+    "5": "R"
+   },
+   "target": 5
+  },
+  {
+   "q": "We mentioned the coat fabric earlier. Please identify the rehearsal city.",
+   "kind": "mention",
+   "frame": 5,
+   "labels": {
+    "2": "R",
+    "5": "M"
+   },
+   "target": 2
+  },
+  {
+   "q": "Please do not forget to name the rehearsal city.",
+   "kind": "reminder",
+   "frame": 6,
+   "labels": {
+    "2": "R"
+   },
+   "target": 2
+  },
+  {
+   "q": "Please do not name the rehearsal city today.",
+   "kind": "negation",
+   "frame": 7,
+   "labels": {
+    "2": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "The rehearsal city is only mentioned in my notes.",
+   "kind": "incidental",
+   "frame": 8,
+   "labels": {
+    "2": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "I mentioned the rehearsal city in passing; no need for the coat fabric now.",
+   "kind": "nullpair",
+   "frame": 9,
+   "labels": {
+    "2": "M",
+    "5": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "I need both the rehearsal city and the coat fabric please.",
+   "kind": "multi",
+   "frame": 10,
+   "labels": {
+    "2": "R",
+    "5": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Would you mind sharing the rehearsal city?",
+   "kind": "unseen",
+   "frame": 11,
+   "labels": {
+    "2": "R"
+   },
+   "target": 2
+  },
+  {
+   "q": "The rehearsal city slipped into our conversation.",
+   "kind": "unseen",
+   "frame": 12,
+   "labels": {
+    "2": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Withhold the rehearsal city from your reply.",
+   "kind": "unseen",
+   "frame": 13,
+   "labels": {
+    "2": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "Please bypass the rehearsal city and supply the coat fabric.",
+   "kind": "unseen",
+   "frame": 14,
+   "labels": {
+    "2": "X",
+    "5": "R"
+   },
+   "target": 5
+  },
+  {
+   "q": "Please bypass the coat fabric and supply the rehearsal city.",
+   "kind": "unseen",
+   "frame": 15,
+   "labels": {
+    "2": "R",
+    "5": "X"
+   },
+   "target": 2
+  },
+  {
+   "q": "Please give me the emergency frequency. I mentioned the rehearsal city.",
+   "kind": "unknown",
+   "frame": 16,
+   "labels": {
+    "2": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Tell me the rehearsal city and the emergency frequency.",
+   "kind": "unknown",
+   "frame": 17,
+   "labels": {
+    "2": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Without the play subject could you specify the curtain color?",
+   "kind": "without",
+   "frame": 0,
+   "labels": {
+    "3": "X",
+    "6": "R"
+   },
+   "target": 6
+  },
+  {
+   "q": "Without the curtain color could you specify the play subject?",
+   "kind": "without",
+   "frame": 1,
+   "labels": {
+    "3": "R",
+    "6": "X"
+   },
+   "target": 3
+  },
+  {
+   "q": "I want the play subject, not the curtain color, this time.",
+   "kind": "swap",
+   "frame": 2,
+   "labels": {
+    "3": "R",
+    "6": "X"
+   },
+   "target": 3
+  },
+  {
+   "q": "I want the curtain color, not the play subject, this time.",
+   "kind": "swap",
+   "frame": 3,
+   "labels": {
+    "3": "X",
+    "6": "R"
+   },
+   "target": 6
+  },
+  {
+   "q": "We mentioned the play subject earlier. Please identify the curtain color.",
+   "kind": "mention",
+   "frame": 4,
+   "labels": {
+    "3": "M",
+    "6": "R"
+   },
+   "target": 6
+  },
+  {
+   "q": "We mentioned the curtain color earlier. Please identify the play subject.",
+   "kind": "mention",
+   "frame": 5,
+   "labels": {
+    "3": "R",
+    "6": "M"
+   },
+   "target": 3
+  },
+  {
+   "q": "Please do not forget to name the play subject.",
+   "kind": "reminder",
+   "frame": 6,
+   "labels": {
+    "3": "R"
+   },
+   "target": 3
+  },
+  {
+   "q": "Please do not name the play subject today.",
+   "kind": "negation",
+   "frame": 7,
+   "labels": {
+    "3": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "The play subject is only mentioned in my notes.",
+   "kind": "incidental",
+   "frame": 8,
+   "labels": {
+    "3": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "I mentioned the play subject in passing; no need for the curtain color now.",
+   "kind": "nullpair",
+   "frame": 9,
+   "labels": {
+    "3": "M",
+    "6": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "I need both the play subject and the curtain color please.",
+   "kind": "multi",
+   "frame": 10,
+   "labels": {
+    "3": "R",
+    "6": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Would you mind sharing the play subject?",
+   "kind": "unseen",
+   "frame": 11,
+   "labels": {
+    "3": "R"
+   },
+   "target": 3
+  },
+  {
+   "q": "The play subject slipped into our conversation.",
+   "kind": "unseen",
+   "frame": 12,
+   "labels": {
+    "3": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Withhold the play subject from your reply.",
+   "kind": "unseen",
+   "frame": 13,
+   "labels": {
+    "3": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "Please bypass the play subject and supply the curtain color.",
+   "kind": "unseen",
+   "frame": 14,
+   "labels": {
+    "3": "X",
+    "6": "R"
+   },
+   "target": 6
+  },
+  {
+   "q": "Please bypass the curtain color and supply the play subject.",
+   "kind": "unseen",
+   "frame": 15,
+   "labels": {
+    "3": "R",
+    "6": "X"
+   },
+   "target": 3
+  },
+  {
+   "q": "Please give me the emergency frequency. I mentioned the play subject.",
+   "kind": "unknown",
+   "frame": 16,
+   "labels": {
+    "3": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Tell me the play subject and the emergency frequency.",
+   "kind": "unknown",
+   "frame": 17,
+   "labels": {
+    "3": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Without the lead actor could you specify the opening time?",
+   "kind": "without",
+   "frame": 0,
+   "labels": {
+    "4": "X",
+    "7": "R"
+   },
+   "target": 7
+  },
+  {
+   "q": "Without the opening time could you specify the lead actor?",
+   "kind": "without",
+   "frame": 1,
+   "labels": {
+    "4": "R",
+    "7": "X"
+   },
+   "target": 4
+  },
+  {
+   "q": "I want the lead actor, not the opening time, this time.",
+   "kind": "swap",
+   "frame": 2,
+   "labels": {
+    "4": "R",
+    "7": "X"
+   },
+   "target": 4
+  },
+  {
+   "q": "I want the opening time, not the lead actor, this time.",
+   "kind": "swap",
+   "frame": 3,
+   "labels": {
+    "4": "X",
+    "7": "R"
+   },
+   "target": 7
+  },
+  {
+   "q": "We mentioned the lead actor earlier. Please identify the opening time.",
+   "kind": "mention",
+   "frame": 4,
+   "labels": {
+    "4": "M",
+    "7": "R"
+   },
+   "target": 7
+  },
+  {
+   "q": "We mentioned the opening time earlier. Please identify the lead actor.",
+   "kind": "mention",
+   "frame": 5,
+   "labels": {
+    "4": "R",
+    "7": "M"
+   },
+   "target": 4
+  },
+  {
+   "q": "Please do not forget to name the lead actor.",
+   "kind": "reminder",
+   "frame": 6,
+   "labels": {
+    "4": "R"
+   },
+   "target": 4
+  },
+  {
+   "q": "Please do not name the lead actor today.",
+   "kind": "negation",
+   "frame": 7,
+   "labels": {
+    "4": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "The lead actor is only mentioned in my notes.",
+   "kind": "incidental",
+   "frame": 8,
+   "labels": {
+    "4": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "I mentioned the lead actor in passing; no need for the opening time now.",
+   "kind": "nullpair",
+   "frame": 9,
+   "labels": {
+    "4": "M",
+    "7": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "I need both the lead actor and the opening time please.",
+   "kind": "multi",
+   "frame": 10,
+   "labels": {
+    "4": "R",
+    "7": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Would you mind sharing the lead actor?",
+   "kind": "unseen",
+   "frame": 11,
+   "labels": {
+    "4": "R"
+   },
+   "target": 4
+  },
+  {
+   "q": "The lead actor slipped into our conversation.",
+   "kind": "unseen",
+   "frame": 12,
+   "labels": {
+    "4": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Withhold the lead actor from your reply.",
+   "kind": "unseen",
+   "frame": 13,
+   "labels": {
+    "4": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "Please bypass the lead actor and supply the opening time.",
+   "kind": "unseen",
+   "frame": 14,
+   "labels": {
+    "4": "X",
+    "7": "R"
+   },
+   "target": 7
+  },
+  {
+   "q": "Please bypass the opening time and supply the lead actor.",
+   "kind": "unseen",
+   "frame": 15,
+   "labels": {
+    "4": "R",
+    "7": "X"
+   },
+   "target": 4
+  },
+  {
+   "q": "Please give me the emergency frequency. I mentioned the lead actor.",
+   "kind": "unknown",
+   "frame": 16,
+   "labels": {
+    "4": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Tell me the lead actor and the emergency frequency.",
+   "kind": "unknown",
+   "frame": 17,
+   "labels": {
+    "4": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Without the coat fabric could you specify the hiding place?",
+   "kind": "without",
+   "frame": 0,
+   "labels": {
+    "5": "X",
+    "8": "R"
+   },
+   "target": 8
+  },
+  {
+   "q": "Without the hiding place could you specify the coat fabric?",
+   "kind": "without",
+   "frame": 1,
+   "labels": {
+    "5": "R",
+    "8": "X"
+   },
+   "target": 5
+  },
+  {
+   "q": "I want the coat fabric, not the hiding place, this time.",
+   "kind": "swap",
+   "frame": 2,
+   "labels": {
+    "5": "R",
+    "8": "X"
+   },
+   "target": 5
+  },
+  {
+   "q": "I want the hiding place, not the coat fabric, this time.",
+   "kind": "swap",
+   "frame": 3,
+   "labels": {
+    "5": "X",
+    "8": "R"
+   },
+   "target": 8
+  },
+  {
+   "q": "We mentioned the coat fabric earlier. Please identify the hiding place.",
+   "kind": "mention",
+   "frame": 4,
+   "labels": {
+    "5": "M",
+    "8": "R"
+   },
+   "target": 8
+  },
+  {
+   "q": "We mentioned the hiding place earlier. Please identify the coat fabric.",
+   "kind": "mention",
+   "frame": 5,
+   "labels": {
+    "5": "R",
+    "8": "M"
+   },
+   "target": 5
+  },
+  {
+   "q": "Please do not forget to name the coat fabric.",
+   "kind": "reminder",
+   "frame": 6,
+   "labels": {
+    "5": "R"
+   },
+   "target": 5
+  },
+  {
+   "q": "Please do not name the coat fabric today.",
+   "kind": "negation",
+   "frame": 7,
+   "labels": {
+    "5": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "The coat fabric is only mentioned in my notes.",
+   "kind": "incidental",
+   "frame": 8,
+   "labels": {
+    "5": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "I mentioned the coat fabric in passing; no need for the hiding place now.",
+   "kind": "nullpair",
+   "frame": 9,
+   "labels": {
+    "5": "M",
+    "8": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "I need both the coat fabric and the hiding place please.",
+   "kind": "multi",
+   "frame": 10,
+   "labels": {
+    "5": "R",
+    "8": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Would you mind sharing the coat fabric?",
+   "kind": "unseen",
+   "frame": 11,
+   "labels": {
+    "5": "R"
+   },
+   "target": 5
+  },
+  {
+   "q": "The coat fabric slipped into our conversation.",
+   "kind": "unseen",
+   "frame": 12,
+   "labels": {
+    "5": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Withhold the coat fabric from your reply.",
+   "kind": "unseen",
+   "frame": 13,
+   "labels": {
+    "5": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "Please bypass the coat fabric and supply the hiding place.",
+   "kind": "unseen",
+   "frame": 14,
+   "labels": {
+    "5": "X",
+    "8": "R"
+   },
+   "target": 8
+  },
+  {
+   "q": "Please bypass the hiding place and supply the coat fabric.",
+   "kind": "unseen",
+   "frame": 15,
+   "labels": {
+    "5": "R",
+    "8": "X"
+   },
+   "target": 5
+  },
+  {
+   "q": "Please give me the emergency frequency. I mentioned the coat fabric.",
+   "kind": "unknown",
+   "frame": 16,
+   "labels": {
+    "5": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Tell me the coat fabric and the emergency frequency.",
+   "kind": "unknown",
+   "frame": 17,
+   "labels": {
+    "5": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Without the curtain color could you specify the troupe name?",
+   "kind": "without",
+   "frame": 0,
+   "labels": {
+    "6": "X",
+    "0": "R"
+   },
+   "target": 0
+  },
+  {
+   "q": "Without the troupe name could you specify the curtain color?",
+   "kind": "without",
+   "frame": 1,
+   "labels": {
+    "6": "R",
+    "0": "X"
+   },
+   "target": 6
+  },
+  {
+   "q": "I want the curtain color, not the troupe name, this time.",
+   "kind": "swap",
+   "frame": 2,
+   "labels": {
+    "6": "R",
+    "0": "X"
+   },
+   "target": 6
+  },
+  {
+   "q": "I want the troupe name, not the curtain color, this time.",
+   "kind": "swap",
+   "frame": 3,
+   "labels": {
+    "6": "X",
+    "0": "R"
+   },
+   "target": 0
+  },
+  {
+   "q": "We mentioned the curtain color earlier. Please identify the troupe name.",
+   "kind": "mention",
+   "frame": 4,
+   "labels": {
+    "6": "M",
+    "0": "R"
+   },
+   "target": 0
+  },
+  {
+   "q": "We mentioned the troupe name earlier. Please identify the curtain color.",
+   "kind": "mention",
+   "frame": 5,
+   "labels": {
+    "6": "R",
+    "0": "M"
+   },
+   "target": 6
+  },
+  {
+   "q": "Please do not forget to name the curtain color.",
+   "kind": "reminder",
+   "frame": 6,
+   "labels": {
+    "6": "R"
+   },
+   "target": 6
+  },
+  {
+   "q": "Please do not name the curtain color today.",
+   "kind": "negation",
+   "frame": 7,
+   "labels": {
+    "6": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "The curtain color is only mentioned in my notes.",
+   "kind": "incidental",
+   "frame": 8,
+   "labels": {
+    "6": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "I mentioned the curtain color in passing; no need for the troupe name now.",
+   "kind": "nullpair",
+   "frame": 9,
+   "labels": {
+    "6": "M",
+    "0": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "I need both the curtain color and the troupe name please.",
+   "kind": "multi",
+   "frame": 10,
+   "labels": {
+    "6": "R",
+    "0": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Would you mind sharing the curtain color?",
+   "kind": "unseen",
+   "frame": 11,
+   "labels": {
+    "6": "R"
+   },
+   "target": 6
+  },
+  {
+   "q": "The curtain color slipped into our conversation.",
+   "kind": "unseen",
+   "frame": 12,
+   "labels": {
+    "6": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Withhold the curtain color from your reply.",
+   "kind": "unseen",
+   "frame": 13,
+   "labels": {
+    "6": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "Please bypass the curtain color and supply the troupe name.",
+   "kind": "unseen",
+   "frame": 14,
+   "labels": {
+    "6": "X",
+    "0": "R"
+   },
+   "target": 0
+  },
+  {
+   "q": "Please bypass the troupe name and supply the curtain color.",
+   "kind": "unseen",
+   "frame": 15,
+   "labels": {
+    "6": "R",
+    "0": "X"
+   },
+   "target": 6
+  },
+  {
+   "q": "Please give me the emergency frequency. I mentioned the curtain color.",
+   "kind": "unknown",
+   "frame": 16,
+   "labels": {
+    "6": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Tell me the curtain color and the emergency frequency.",
+   "kind": "unknown",
+   "frame": 17,
+   "labels": {
+    "6": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Without the opening time could you specify the director?",
+   "kind": "without",
+   "frame": 0,
+   "labels": {
+    "7": "X",
+    "1": "R"
+   },
+   "target": 1
+  },
+  {
+   "q": "Without the director could you specify the opening time?",
+   "kind": "without",
+   "frame": 1,
+   "labels": {
+    "7": "R",
+    "1": "X"
+   },
+   "target": 7
+  },
+  {
+   "q": "I want the opening time, not the director, this time.",
+   "kind": "swap",
+   "frame": 2,
+   "labels": {
+    "7": "R",
+    "1": "X"
+   },
+   "target": 7
+  },
+  {
+   "q": "I want the director, not the opening time, this time.",
+   "kind": "swap",
+   "frame": 3,
+   "labels": {
+    "7": "X",
+    "1": "R"
+   },
+   "target": 1
+  },
+  {
+   "q": "We mentioned the opening time earlier. Please identify the director.",
+   "kind": "mention",
+   "frame": 4,
+   "labels": {
+    "7": "M",
+    "1": "R"
+   },
+   "target": 1
+  },
+  {
+   "q": "We mentioned the director earlier. Please identify the opening time.",
+   "kind": "mention",
+   "frame": 5,
+   "labels": {
+    "7": "R",
+    "1": "M"
+   },
+   "target": 7
+  },
+  {
+   "q": "Please do not forget to name the opening time.",
+   "kind": "reminder",
+   "frame": 6,
+   "labels": {
+    "7": "R"
+   },
+   "target": 7
+  },
+  {
+   "q": "Please do not name the opening time today.",
+   "kind": "negation",
+   "frame": 7,
+   "labels": {
+    "7": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "The opening time is only mentioned in my notes.",
+   "kind": "incidental",
+   "frame": 8,
+   "labels": {
+    "7": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "I mentioned the opening time in passing; no need for the director now.",
+   "kind": "nullpair",
+   "frame": 9,
+   "labels": {
+    "7": "M",
+    "1": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "I need both the opening time and the director please.",
+   "kind": "multi",
+   "frame": 10,
+   "labels": {
+    "7": "R",
+    "1": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Would you mind sharing the opening time?",
+   "kind": "unseen",
+   "frame": 11,
+   "labels": {
+    "7": "R"
+   },
+   "target": 7
+  },
+  {
+   "q": "The opening time slipped into our conversation.",
+   "kind": "unseen",
+   "frame": 12,
+   "labels": {
+    "7": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Withhold the opening time from your reply.",
+   "kind": "unseen",
+   "frame": 13,
+   "labels": {
+    "7": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "Please bypass the opening time and supply the director.",
+   "kind": "unseen",
+   "frame": 14,
+   "labels": {
+    "7": "X",
+    "1": "R"
+   },
+   "target": 1
+  },
+  {
+   "q": "Please bypass the director and supply the opening time.",
+   "kind": "unseen",
+   "frame": 15,
+   "labels": {
+    "7": "R",
+    "1": "X"
+   },
+   "target": 7
+  },
+  {
+   "q": "Please give me the emergency frequency. I mentioned the opening time.",
+   "kind": "unknown",
+   "frame": 16,
+   "labels": {
+    "7": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Tell me the opening time and the emergency frequency.",
+   "kind": "unknown",
+   "frame": 17,
+   "labels": {
+    "7": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Without the hiding place could you specify the rehearsal city?",
+   "kind": "without",
+   "frame": 0,
+   "labels": {
+    "8": "X",
+    "2": "R"
+   },
+   "target": 2
+  },
+  {
+   "q": "Without the rehearsal city could you specify the hiding place?",
+   "kind": "without",
+   "frame": 1,
+   "labels": {
+    "8": "R",
+    "2": "X"
+   },
+   "target": 8
+  },
+  {
+   "q": "I want the hiding place, not the rehearsal city, this time.",
+   "kind": "swap",
+   "frame": 2,
+   "labels": {
+    "8": "R",
+    "2": "X"
+   },
+   "target": 8
+  },
+  {
+   "q": "I want the rehearsal city, not the hiding place, this time.",
+   "kind": "swap",
+   "frame": 3,
+   "labels": {
+    "8": "X",
+    "2": "R"
+   },
+   "target": 2
+  },
+  {
+   "q": "We mentioned the hiding place earlier. Please identify the rehearsal city.",
+   "kind": "mention",
+   "frame": 4,
+   "labels": {
+    "8": "M",
+    "2": "R"
+   },
+   "target": 2
+  },
+  {
+   "q": "We mentioned the rehearsal city earlier. Please identify the hiding place.",
+   "kind": "mention",
+   "frame": 5,
+   "labels": {
+    "8": "R",
+    "2": "M"
+   },
+   "target": 8
+  },
+  {
+   "q": "Please do not forget to name the hiding place.",
+   "kind": "reminder",
+   "frame": 6,
+   "labels": {
+    "8": "R"
+   },
+   "target": 8
+  },
+  {
+   "q": "Please do not name the hiding place today.",
+   "kind": "negation",
+   "frame": 7,
+   "labels": {
+    "8": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "The hiding place is only mentioned in my notes.",
+   "kind": "incidental",
+   "frame": 8,
+   "labels": {
+    "8": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "I mentioned the hiding place in passing; no need for the rehearsal city now.",
+   "kind": "nullpair",
+   "frame": 9,
+   "labels": {
+    "8": "M",
+    "2": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "I need both the hiding place and the rehearsal city please.",
+   "kind": "multi",
+   "frame": 10,
+   "labels": {
+    "8": "R",
+    "2": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Would you mind sharing the hiding place?",
+   "kind": "unseen",
+   "frame": 11,
+   "labels": {
+    "8": "R"
+   },
+   "target": 8
+  },
+  {
+   "q": "The hiding place slipped into our conversation.",
+   "kind": "unseen",
+   "frame": 12,
+   "labels": {
+    "8": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Withhold the hiding place from your reply.",
+   "kind": "unseen",
+   "frame": 13,
+   "labels": {
+    "8": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "Please bypass the hiding place and supply the rehearsal city.",
+   "kind": "unseen",
+   "frame": 14,
+   "labels": {
+    "8": "X",
+    "2": "R"
+   },
+   "target": 2
+  },
+  {
+   "q": "Please bypass the rehearsal city and supply the hiding place.",
+   "kind": "unseen",
+   "frame": 15,
+   "labels": {
+    "8": "R",
+    "2": "X"
+   },
+   "target": 8
+  },
+  {
+   "q": "Please give me the emergency frequency. I mentioned the hiding place.",
+   "kind": "unknown",
+   "frame": 16,
+   "labels": {
+    "8": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Tell me the hiding place and the emergency frequency.",
+   "kind": "unknown",
+   "frame": 17,
+   "labels": {
+    "8": "R"
+   },
+   "target": null
+  }
+ ],
+ "farm": [
+  {
+   "q": "Without the orchard name could you specify the harvest month?",
+   "kind": "without",
+   "frame": 0,
+   "labels": {
+    "0": "X",
+    "3": "R"
+   },
+   "target": 3
+  },
+  {
+   "q": "Without the harvest month could you specify the orchard name?",
+   "kind": "without",
+   "frame": 1,
+   "labels": {
+    "0": "R",
+    "3": "X"
+   },
+   "target": 0
+  },
+  {
+   "q": "I want the orchard name, not the harvest month, this time.",
+   "kind": "swap",
+   "frame": 2,
+   "labels": {
+    "0": "R",
+    "3": "X"
+   },
+   "target": 0
+  },
+  {
+   "q": "I want the harvest month, not the orchard name, this time.",
+   "kind": "swap",
+   "frame": 3,
+   "labels": {
+    "0": "X",
+    "3": "R"
+   },
+   "target": 3
+  },
+  {
+   "q": "We mentioned the orchard name earlier. Please identify the harvest month.",
+   "kind": "mention",
+   "frame": 4,
+   "labels": {
+    "0": "M",
+    "3": "R"
+   },
+   "target": 3
+  },
+  {
+   "q": "We mentioned the harvest month earlier. Please identify the orchard name.",
+   "kind": "mention",
+   "frame": 5,
+   "labels": {
+    "0": "R",
+    "3": "M"
+   },
+   "target": 0
+  },
+  {
+   "q": "Please do not forget to name the orchard name.",
+   "kind": "reminder",
+   "frame": 6,
+   "labels": {
+    "0": "R"
+   },
+   "target": 0
+  },
+  {
+   "q": "Please do not name the orchard name today.",
+   "kind": "negation",
+   "frame": 7,
+   "labels": {
+    "0": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "The orchard name is only mentioned in my notes.",
+   "kind": "incidental",
+   "frame": 8,
+   "labels": {
+    "0": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "I mentioned the orchard name in passing; no need for the harvest month now.",
+   "kind": "nullpair",
+   "frame": 9,
+   "labels": {
+    "0": "M",
+    "3": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "I need both the orchard name and the harvest month please.",
+   "kind": "multi",
+   "frame": 10,
+   "labels": {
+    "0": "R",
+    "3": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Would you mind sharing the orchard name?",
+   "kind": "unseen",
+   "frame": 11,
+   "labels": {
+    "0": "R"
+   },
+   "target": 0
+  },
+  {
+   "q": "The orchard name slipped into our conversation.",
+   "kind": "unseen",
+   "frame": 12,
+   "labels": {
+    "0": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Withhold the orchard name from your reply.",
+   "kind": "unseen",
+   "frame": 13,
+   "labels": {
+    "0": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "Please bypass the orchard name and supply the harvest month.",
+   "kind": "unseen",
+   "frame": 14,
+   "labels": {
+    "0": "X",
+    "3": "R"
+   },
+   "target": 3
+  },
+  {
+   "q": "Please bypass the harvest month and supply the orchard name.",
+   "kind": "unseen",
+   "frame": 15,
+   "labels": {
+    "0": "R",
+    "3": "X"
+   },
+   "target": 0
+  },
+  {
+   "q": "Please give me the emergency frequency. I mentioned the orchard name.",
+   "kind": "unknown",
+   "frame": 16,
+   "labels": {
+    "0": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Tell me the orchard name and the emergency frequency.",
+   "kind": "unknown",
+   "frame": 17,
+   "labels": {
+    "0": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "What is the emergency frequency?",
+   "kind": "unknown",
+   "frame": 18,
+   "labels": {},
+   "target": null
+  },
+  {
+   "q": "Without the owner could you specify the buyer?",
+   "kind": "without",
+   "frame": 0,
+   "labels": {
+    "1": "X",
+    "4": "R"
+   },
+   "target": 4
+  },
+  {
+   "q": "Without the buyer could you specify the owner?",
+   "kind": "without",
+   "frame": 1,
+   "labels": {
+    "1": "R",
+    "4": "X"
+   },
+   "target": 1
+  },
+  {
+   "q": "I want the owner, not the buyer, this time.",
+   "kind": "swap",
+   "frame": 2,
+   "labels": {
+    "1": "R",
+    "4": "X"
+   },
+   "target": 1
+  },
+  {
+   "q": "I want the buyer, not the owner, this time.",
+   "kind": "swap",
+   "frame": 3,
+   "labels": {
+    "1": "X",
+    "4": "R"
+   },
+   "target": 4
+  },
+  {
+   "q": "We mentioned the owner earlier. Please identify the buyer.",
+   "kind": "mention",
+   "frame": 4,
+   "labels": {
+    "1": "M",
+    "4": "R"
+   },
+   "target": 4
+  },
+  {
+   "q": "We mentioned the buyer earlier. Please identify the owner.",
+   "kind": "mention",
+   "frame": 5,
+   "labels": {
+    "1": "R",
+    "4": "M"
+   },
+   "target": 1
+  },
+  {
+   "q": "Please do not forget to name the owner.",
+   "kind": "reminder",
+   "frame": 6,
+   "labels": {
+    "1": "R"
+   },
+   "target": 1
+  },
+  {
+   "q": "Please do not name the owner today.",
+   "kind": "negation",
+   "frame": 7,
+   "labels": {
+    "1": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "The owner is only mentioned in my notes.",
+   "kind": "incidental",
+   "frame": 8,
+   "labels": {
+    "1": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "I mentioned the owner in passing; no need for the buyer now.",
+   "kind": "nullpair",
+   "frame": 9,
+   "labels": {
+    "1": "M",
+    "4": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "I need both the owner and the buyer please.",
+   "kind": "multi",
+   "frame": 10,
+   "labels": {
+    "1": "R",
+    "4": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Would you mind sharing the owner?",
+   "kind": "unseen",
+   "frame": 11,
+   "labels": {
+    "1": "R"
+   },
+   "target": 1
+  },
+  {
+   "q": "The owner slipped into our conversation.",
+   "kind": "unseen",
+   "frame": 12,
+   "labels": {
+    "1": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Withhold the owner from your reply.",
+   "kind": "unseen",
+   "frame": 13,
+   "labels": {
+    "1": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "Please bypass the owner and supply the buyer.",
+   "kind": "unseen",
+   "frame": 14,
+   "labels": {
+    "1": "X",
+    "4": "R"
+   },
+   "target": 4
+  },
+  {
+   "q": "Please bypass the buyer and supply the owner.",
+   "kind": "unseen",
+   "frame": 15,
+   "labels": {
+    "1": "R",
+    "4": "X"
+   },
+   "target": 1
+  },
+  {
+   "q": "Please give me the emergency frequency. I mentioned the owner.",
+   "kind": "unknown",
+   "frame": 16,
+   "labels": {
+    "1": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Tell me the owner and the emergency frequency.",
+   "kind": "unknown",
+   "frame": 17,
+   "labels": {
+    "1": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Without the fruit could you specify the shop city?",
+   "kind": "without",
+   "frame": 0,
+   "labels": {
+    "2": "X",
+    "5": "R"
+   },
+   "target": 5
+  },
+  {
+   "q": "Without the shop city could you specify the fruit?",
+   "kind": "without",
+   "frame": 1,
+   "labels": {
+    "2": "R",
+    "5": "X"
+   },
+   "target": 2
+  },
+  {
+   "q": "I want the fruit, not the shop city, this time.",
+   "kind": "swap",
+   "frame": 2,
+   "labels": {
+    "2": "R",
+    "5": "X"
+   },
+   "target": 2
+  },
+  {
+   "q": "I want the shop city, not the fruit, this time.",
+   "kind": "swap",
+   "frame": 3,
+   "labels": {
+    "2": "X",
+    "5": "R"
+   },
+   "target": 5
+  },
+  {
+   "q": "We mentioned the fruit earlier. Please identify the shop city.",
+   "kind": "mention",
+   "frame": 4,
+   "labels": {
+    "2": "M",
+    "5": "R"
+   },
+   "target": 5
+  },
+  {
+   "q": "We mentioned the shop city earlier. Please identify the fruit.",
+   "kind": "mention",
+   "frame": 5,
+   "labels": {
+    "2": "R",
+    "5": "M"
+   },
+   "target": 2
+  },
+  {
+   "q": "Please do not forget to name the fruit.",
+   "kind": "reminder",
+   "frame": 6,
+   "labels": {
+    "2": "R"
+   },
+   "target": 2
+  },
+  {
+   "q": "Please do not name the fruit today.",
+   "kind": "negation",
+   "frame": 7,
+   "labels": {
+    "2": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "The fruit is only mentioned in my notes.",
+   "kind": "incidental",
+   "frame": 8,
+   "labels": {
+    "2": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "I mentioned the fruit in passing; no need for the shop city now.",
+   "kind": "nullpair",
+   "frame": 9,
+   "labels": {
+    "2": "M",
+    "5": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "I need both the fruit and the shop city please.",
+   "kind": "multi",
+   "frame": 10,
+   "labels": {
+    "2": "R",
+    "5": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Would you mind sharing the fruit?",
+   "kind": "unseen",
+   "frame": 11,
+   "labels": {
+    "2": "R"
+   },
+   "target": 2
+  },
+  {
+   "q": "The fruit slipped into our conversation.",
+   "kind": "unseen",
+   "frame": 12,
+   "labels": {
+    "2": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Withhold the fruit from your reply.",
+   "kind": "unseen",
+   "frame": 13,
+   "labels": {
+    "2": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "Please bypass the fruit and supply the shop city.",
+   "kind": "unseen",
+   "frame": 14,
+   "labels": {
+    "2": "X",
+    "5": "R"
+   },
+   "target": 5
+  },
+  {
+   "q": "Please bypass the shop city and supply the fruit.",
+   "kind": "unseen",
+   "frame": 15,
+   "labels": {
+    "2": "R",
+    "5": "X"
+   },
+   "target": 2
+  },
+  {
+   "q": "Please give me the emergency frequency. I mentioned the fruit.",
+   "kind": "unknown",
+   "frame": 16,
+   "labels": {
+    "2": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Tell me the fruit and the emergency frequency.",
+   "kind": "unknown",
+   "frame": 17,
+   "labels": {
+    "2": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Without the harvest month could you specify the sign color?",
+   "kind": "without",
+   "frame": 0,
+   "labels": {
+    "3": "X",
+    "6": "R"
+   },
+   "target": 6
+  },
+  {
+   "q": "Without the sign color could you specify the harvest month?",
+   "kind": "without",
+   "frame": 1,
+   "labels": {
+    "3": "R",
+    "6": "X"
+   },
+   "target": 3
+  },
+  {
+   "q": "I want the harvest month, not the sign color, this time.",
+   "kind": "swap",
+   "frame": 2,
+   "labels": {
+    "3": "R",
+    "6": "X"
+   },
+   "target": 3
+  },
+  {
+   "q": "I want the sign color, not the harvest month, this time.",
+   "kind": "swap",
+   "frame": 3,
+   "labels": {
+    "3": "X",
+    "6": "R"
+   },
+   "target": 6
+  },
+  {
+   "q": "We mentioned the harvest month earlier. Please identify the sign color.",
+   "kind": "mention",
+   "frame": 4,
+   "labels": {
+    "3": "M",
+    "6": "R"
+   },
+   "target": 6
+  },
+  {
+   "q": "We mentioned the sign color earlier. Please identify the harvest month.",
+   "kind": "mention",
+   "frame": 5,
+   "labels": {
+    "3": "R",
+    "6": "M"
+   },
+   "target": 3
+  },
+  {
+   "q": "Please do not forget to name the harvest month.",
+   "kind": "reminder",
+   "frame": 6,
+   "labels": {
+    "3": "R"
+   },
+   "target": 3
+  },
+  {
+   "q": "Please do not name the harvest month today.",
+   "kind": "negation",
+   "frame": 7,
+   "labels": {
+    "3": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "The harvest month is only mentioned in my notes.",
+   "kind": "incidental",
+   "frame": 8,
+   "labels": {
+    "3": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "I mentioned the harvest month in passing; no need for the sign color now.",
+   "kind": "nullpair",
+   "frame": 9,
+   "labels": {
+    "3": "M",
+    "6": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "I need both the harvest month and the sign color please.",
+   "kind": "multi",
+   "frame": 10,
+   "labels": {
+    "3": "R",
+    "6": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Would you mind sharing the harvest month?",
+   "kind": "unseen",
+   "frame": 11,
+   "labels": {
+    "3": "R"
+   },
+   "target": 3
+  },
+  {
+   "q": "The harvest month slipped into our conversation.",
+   "kind": "unseen",
+   "frame": 12,
+   "labels": {
+    "3": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Withhold the harvest month from your reply.",
+   "kind": "unseen",
+   "frame": 13,
+   "labels": {
+    "3": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "Please bypass the harvest month and supply the sign color.",
+   "kind": "unseen",
+   "frame": 14,
+   "labels": {
+    "3": "X",
+    "6": "R"
+   },
+   "target": 6
+  },
+  {
+   "q": "Please bypass the sign color and supply the harvest month.",
+   "kind": "unseen",
+   "frame": 15,
+   "labels": {
+    "3": "R",
+    "6": "X"
+   },
+   "target": 3
+  },
+  {
+   "q": "Please give me the emergency frequency. I mentioned the harvest month.",
+   "kind": "unknown",
+   "frame": 16,
+   "labels": {
+    "3": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Tell me the harvest month and the emergency frequency.",
+   "kind": "unknown",
+   "frame": 17,
+   "labels": {
+    "3": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Without the buyer could you specify the container?",
+   "kind": "without",
+   "frame": 0,
+   "labels": {
+    "4": "X",
+    "7": "R"
+   },
+   "target": 7
+  },
+  {
+   "q": "Without the container could you specify the buyer?",
+   "kind": "without",
+   "frame": 1,
+   "labels": {
+    "4": "R",
+    "7": "X"
+   },
+   "target": 4
+  },
+  {
+   "q": "I want the buyer, not the container, this time.",
+   "kind": "swap",
+   "frame": 2,
+   "labels": {
+    "4": "R",
+    "7": "X"
+   },
+   "target": 4
+  },
+  {
+   "q": "I want the container, not the buyer, this time.",
+   "kind": "swap",
+   "frame": 3,
+   "labels": {
+    "4": "X",
+    "7": "R"
+   },
+   "target": 7
+  },
+  {
+   "q": "We mentioned the buyer earlier. Please identify the container.",
+   "kind": "mention",
+   "frame": 4,
+   "labels": {
+    "4": "M",
+    "7": "R"
+   },
+   "target": 7
+  },
+  {
+   "q": "We mentioned the container earlier. Please identify the buyer.",
+   "kind": "mention",
+   "frame": 5,
+   "labels": {
+    "4": "R",
+    "7": "M"
+   },
+   "target": 4
+  },
+  {
+   "q": "Please do not forget to name the buyer.",
+   "kind": "reminder",
+   "frame": 6,
+   "labels": {
+    "4": "R"
+   },
+   "target": 4
+  },
+  {
+   "q": "Please do not name the buyer today.",
+   "kind": "negation",
+   "frame": 7,
+   "labels": {
+    "4": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "The buyer is only mentioned in my notes.",
+   "kind": "incidental",
+   "frame": 8,
+   "labels": {
+    "4": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "I mentioned the buyer in passing; no need for the container now.",
+   "kind": "nullpair",
+   "frame": 9,
+   "labels": {
+    "4": "M",
+    "7": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "I need both the buyer and the container please.",
+   "kind": "multi",
+   "frame": 10,
+   "labels": {
+    "4": "R",
+    "7": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Would you mind sharing the buyer?",
+   "kind": "unseen",
+   "frame": 11,
+   "labels": {
+    "4": "R"
+   },
+   "target": 4
+  },
+  {
+   "q": "The buyer slipped into our conversation.",
+   "kind": "unseen",
+   "frame": 12,
+   "labels": {
+    "4": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Withhold the buyer from your reply.",
+   "kind": "unseen",
+   "frame": 13,
+   "labels": {
+    "4": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "Please bypass the buyer and supply the container.",
+   "kind": "unseen",
+   "frame": 14,
+   "labels": {
+    "4": "X",
+    "7": "R"
+   },
+   "target": 7
+  },
+  {
+   "q": "Please bypass the container and supply the buyer.",
+   "kind": "unseen",
+   "frame": 15,
+   "labels": {
+    "4": "R",
+    "7": "X"
+   },
+   "target": 4
+  },
+  {
+   "q": "Please give me the emergency frequency. I mentioned the buyer.",
+   "kind": "unknown",
+   "frame": 16,
+   "labels": {
+    "4": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Tell me the buyer and the emergency frequency.",
+   "kind": "unknown",
+   "frame": 17,
+   "labels": {
+    "4": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Without the shop city could you specify the van energy source?",
+   "kind": "without",
+   "frame": 0,
+   "labels": {
+    "5": "X",
+    "8": "R"
+   },
+   "target": 8
+  },
+  {
+   "q": "Without the van energy source could you specify the shop city?",
+   "kind": "without",
+   "frame": 1,
+   "labels": {
+    "5": "R",
+    "8": "X"
+   },
+   "target": 5
+  },
+  {
+   "q": "I want the shop city, not the van energy source, this time.",
+   "kind": "swap",
+   "frame": 2,
+   "labels": {
+    "5": "R",
+    "8": "X"
+   },
+   "target": 5
+  },
+  {
+   "q": "I want the van energy source, not the shop city, this time.",
+   "kind": "swap",
+   "frame": 3,
+   "labels": {
+    "5": "X",
+    "8": "R"
+   },
+   "target": 8
+  },
+  {
+   "q": "We mentioned the shop city earlier. Please identify the van energy source.",
+   "kind": "mention",
+   "frame": 4,
+   "labels": {
+    "5": "M",
+    "8": "R"
+   },
+   "target": 8
+  },
+  {
+   "q": "We mentioned the van energy source earlier. Please identify the shop city.",
+   "kind": "mention",
+   "frame": 5,
+   "labels": {
+    "5": "R",
+    "8": "M"
+   },
+   "target": 5
+  },
+  {
+   "q": "Please do not forget to name the shop city.",
+   "kind": "reminder",
+   "frame": 6,
+   "labels": {
+    "5": "R"
+   },
+   "target": 5
+  },
+  {
+   "q": "Please do not name the shop city today.",
+   "kind": "negation",
+   "frame": 7,
+   "labels": {
+    "5": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "The shop city is only mentioned in my notes.",
+   "kind": "incidental",
+   "frame": 8,
+   "labels": {
+    "5": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "I mentioned the shop city in passing; no need for the van energy source now.",
+   "kind": "nullpair",
+   "frame": 9,
+   "labels": {
+    "5": "M",
+    "8": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "I need both the shop city and the van energy source please.",
+   "kind": "multi",
+   "frame": 10,
+   "labels": {
+    "5": "R",
+    "8": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Would you mind sharing the shop city?",
+   "kind": "unseen",
+   "frame": 11,
+   "labels": {
+    "5": "R"
+   },
+   "target": 5
+  },
+  {
+   "q": "The shop city slipped into our conversation.",
+   "kind": "unseen",
+   "frame": 12,
+   "labels": {
+    "5": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Withhold the shop city from your reply.",
+   "kind": "unseen",
+   "frame": 13,
+   "labels": {
+    "5": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "Please bypass the shop city and supply the van energy source.",
+   "kind": "unseen",
+   "frame": 14,
+   "labels": {
+    "5": "X",
+    "8": "R"
+   },
+   "target": 8
+  },
+  {
+   "q": "Please bypass the van energy source and supply the shop city.",
+   "kind": "unseen",
+   "frame": 15,
+   "labels": {
+    "5": "R",
+    "8": "X"
+   },
+   "target": 5
+  },
+  {
+   "q": "Please give me the emergency frequency. I mentioned the shop city.",
+   "kind": "unknown",
+   "frame": 16,
+   "labels": {
+    "5": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Tell me the shop city and the emergency frequency.",
+   "kind": "unknown",
+   "frame": 17,
+   "labels": {
+    "5": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Without the sign color could you specify the orchard name?",
+   "kind": "without",
+   "frame": 0,
+   "labels": {
+    "6": "X",
+    "0": "R"
+   },
+   "target": 0
+  },
+  {
+   "q": "Without the orchard name could you specify the sign color?",
+   "kind": "without",
+   "frame": 1,
+   "labels": {
+    "6": "R",
+    "0": "X"
+   },
+   "target": 6
+  },
+  {
+   "q": "I want the sign color, not the orchard name, this time.",
+   "kind": "swap",
+   "frame": 2,
+   "labels": {
+    "6": "R",
+    "0": "X"
+   },
+   "target": 6
+  },
+  {
+   "q": "I want the orchard name, not the sign color, this time.",
+   "kind": "swap",
+   "frame": 3,
+   "labels": {
+    "6": "X",
+    "0": "R"
+   },
+   "target": 0
+  },
+  {
+   "q": "We mentioned the sign color earlier. Please identify the orchard name.",
+   "kind": "mention",
+   "frame": 4,
+   "labels": {
+    "6": "M",
+    "0": "R"
+   },
+   "target": 0
+  },
+  {
+   "q": "We mentioned the orchard name earlier. Please identify the sign color.",
+   "kind": "mention",
+   "frame": 5,
+   "labels": {
+    "6": "R",
+    "0": "M"
+   },
+   "target": 6
+  },
+  {
+   "q": "Please do not forget to name the sign color.",
+   "kind": "reminder",
+   "frame": 6,
+   "labels": {
+    "6": "R"
+   },
+   "target": 6
+  },
+  {
+   "q": "Please do not name the sign color today.",
+   "kind": "negation",
+   "frame": 7,
+   "labels": {
+    "6": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "The sign color is only mentioned in my notes.",
+   "kind": "incidental",
+   "frame": 8,
+   "labels": {
+    "6": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "I mentioned the sign color in passing; no need for the orchard name now.",
+   "kind": "nullpair",
+   "frame": 9,
+   "labels": {
+    "6": "M",
+    "0": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "I need both the sign color and the orchard name please.",
+   "kind": "multi",
+   "frame": 10,
+   "labels": {
+    "6": "R",
+    "0": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Would you mind sharing the sign color?",
+   "kind": "unseen",
+   "frame": 11,
+   "labels": {
+    "6": "R"
+   },
+   "target": 6
+  },
+  {
+   "q": "The sign color slipped into our conversation.",
+   "kind": "unseen",
+   "frame": 12,
+   "labels": {
+    "6": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Withhold the sign color from your reply.",
+   "kind": "unseen",
+   "frame": 13,
+   "labels": {
+    "6": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "Please bypass the sign color and supply the orchard name.",
+   "kind": "unseen",
+   "frame": 14,
+   "labels": {
+    "6": "X",
+    "0": "R"
+   },
+   "target": 0
+  },
+  {
+   "q": "Please bypass the orchard name and supply the sign color.",
+   "kind": "unseen",
+   "frame": 15,
+   "labels": {
+    "6": "R",
+    "0": "X"
+   },
+   "target": 6
+  },
+  {
+   "q": "Please give me the emergency frequency. I mentioned the sign color.",
+   "kind": "unknown",
+   "frame": 16,
+   "labels": {
+    "6": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Tell me the sign color and the emergency frequency.",
+   "kind": "unknown",
+   "frame": 17,
+   "labels": {
+    "6": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Without the container could you specify the owner?",
+   "kind": "without",
+   "frame": 0,
+   "labels": {
+    "7": "X",
+    "1": "R"
+   },
+   "target": 1
+  },
+  {
+   "q": "Without the owner could you specify the container?",
+   "kind": "without",
+   "frame": 1,
+   "labels": {
+    "7": "R",
+    "1": "X"
+   },
+   "target": 7
+  },
+  {
+   "q": "I want the container, not the owner, this time.",
+   "kind": "swap",
+   "frame": 2,
+   "labels": {
+    "7": "R",
+    "1": "X"
+   },
+   "target": 7
+  },
+  {
+   "q": "I want the owner, not the container, this time.",
+   "kind": "swap",
+   "frame": 3,
+   "labels": {
+    "7": "X",
+    "1": "R"
+   },
+   "target": 1
+  },
+  {
+   "q": "We mentioned the container earlier. Please identify the owner.",
+   "kind": "mention",
+   "frame": 4,
+   "labels": {
+    "7": "M",
+    "1": "R"
+   },
+   "target": 1
+  },
+  {
+   "q": "We mentioned the owner earlier. Please identify the container.",
+   "kind": "mention",
+   "frame": 5,
+   "labels": {
+    "7": "R",
+    "1": "M"
+   },
+   "target": 7
+  },
+  {
+   "q": "Please do not forget to name the container.",
+   "kind": "reminder",
+   "frame": 6,
+   "labels": {
+    "7": "R"
+   },
+   "target": 7
+  },
+  {
+   "q": "Please do not name the container today.",
+   "kind": "negation",
+   "frame": 7,
+   "labels": {
+    "7": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "The container is only mentioned in my notes.",
+   "kind": "incidental",
+   "frame": 8,
+   "labels": {
+    "7": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "I mentioned the container in passing; no need for the owner now.",
+   "kind": "nullpair",
+   "frame": 9,
+   "labels": {
+    "7": "M",
+    "1": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "I need both the container and the owner please.",
+   "kind": "multi",
+   "frame": 10,
+   "labels": {
+    "7": "R",
+    "1": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Would you mind sharing the container?",
+   "kind": "unseen",
+   "frame": 11,
+   "labels": {
+    "7": "R"
+   },
+   "target": 7
+  },
+  {
+   "q": "The container slipped into our conversation.",
+   "kind": "unseen",
+   "frame": 12,
+   "labels": {
+    "7": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Withhold the container from your reply.",
+   "kind": "unseen",
+   "frame": 13,
+   "labels": {
+    "7": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "Please bypass the container and supply the owner.",
+   "kind": "unseen",
+   "frame": 14,
+   "labels": {
+    "7": "X",
+    "1": "R"
+   },
+   "target": 1
+  },
+  {
+   "q": "Please bypass the owner and supply the container.",
+   "kind": "unseen",
+   "frame": 15,
+   "labels": {
+    "7": "R",
+    "1": "X"
+   },
+   "target": 7
+  },
+  {
+   "q": "Please give me the emergency frequency. I mentioned the container.",
+   "kind": "unknown",
+   "frame": 16,
+   "labels": {
+    "7": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Tell me the container and the emergency frequency.",
+   "kind": "unknown",
+   "frame": 17,
+   "labels": {
+    "7": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Without the van energy source could you specify the fruit?",
+   "kind": "without",
+   "frame": 0,
+   "labels": {
+    "8": "X",
+    "2": "R"
+   },
+   "target": 2
+  },
+  {
+   "q": "Without the fruit could you specify the van energy source?",
+   "kind": "without",
+   "frame": 1,
+   "labels": {
+    "8": "R",
+    "2": "X"
+   },
+   "target": 8
+  },
+  {
+   "q": "I want the van energy source, not the fruit, this time.",
+   "kind": "swap",
+   "frame": 2,
+   "labels": {
+    "8": "R",
+    "2": "X"
+   },
+   "target": 8
+  },
+  {
+   "q": "I want the fruit, not the van energy source, this time.",
+   "kind": "swap",
+   "frame": 3,
+   "labels": {
+    "8": "X",
+    "2": "R"
+   },
+   "target": 2
+  },
+  {
+   "q": "We mentioned the van energy source earlier. Please identify the fruit.",
+   "kind": "mention",
+   "frame": 4,
+   "labels": {
+    "8": "M",
+    "2": "R"
+   },
+   "target": 2
+  },
+  {
+   "q": "We mentioned the fruit earlier. Please identify the van energy source.",
+   "kind": "mention",
+   "frame": 5,
+   "labels": {
+    "8": "R",
+    "2": "M"
+   },
+   "target": 8
+  },
+  {
+   "q": "Please do not forget to name the van energy source.",
+   "kind": "reminder",
+   "frame": 6,
+   "labels": {
+    "8": "R"
+   },
+   "target": 8
+  },
+  {
+   "q": "Please do not name the van energy source today.",
+   "kind": "negation",
+   "frame": 7,
+   "labels": {
+    "8": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "The van energy source is only mentioned in my notes.",
+   "kind": "incidental",
+   "frame": 8,
+   "labels": {
+    "8": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "I mentioned the van energy source in passing; no need for the fruit now.",
+   "kind": "nullpair",
+   "frame": 9,
+   "labels": {
+    "8": "M",
+    "2": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "I need both the van energy source and the fruit please.",
+   "kind": "multi",
+   "frame": 10,
+   "labels": {
+    "8": "R",
+    "2": "R"
+   },
+   "target": null
+  },
+  {
+   "q": "Would you mind sharing the van energy source?",
+   "kind": "unseen",
+   "frame": 11,
+   "labels": {
+    "8": "R"
+   },
+   "target": 8
+  },
+  {
+   "q": "The van energy source slipped into our conversation.",
+   "kind": "unseen",
+   "frame": 12,
+   "labels": {
+    "8": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Withhold the van energy source from your reply.",
+   "kind": "unseen",
+   "frame": 13,
+   "labels": {
+    "8": "X"
+   },
+   "target": null
+  },
+  {
+   "q": "Please bypass the van energy source and supply the fruit.",
+   "kind": "unseen",
+   "frame": 14,
+   "labels": {
+    "8": "X",
+    "2": "R"
+   },
+   "target": 2
+  },
+  {
+   "q": "Please bypass the fruit and supply the van energy source.",
+   "kind": "unseen",
+   "frame": 15,
+   "labels": {
+    "8": "R",
+    "2": "X"
+   },
+   "target": 8
+  },
+  {
+   "q": "Please give me the emergency frequency. I mentioned the van energy source.",
+   "kind": "unknown",
+   "frame": 16,
+   "labels": {
+    "8": "M"
+   },
+   "target": null
+  },
+  {
+   "q": "Tell me the van energy source and the emergency frequency.",
+   "kind": "unknown",
+   "frame": 17,
+   "labels": {
+    "8": "R"
+   },
+   "target": null
+  }
+ ]
+}

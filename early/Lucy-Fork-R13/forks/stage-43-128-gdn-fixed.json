@@ -1,0 +1,463 @@
+{
+ "events": [
+  {
+   "step": 2,
+   "index": 1,
+   "view": 0,
+   "parent": -1,
+   "threshold": 9283,
+   "score": 0.3928819000720978,
+   "options": 14,
+   "reason": "scheduled"
+  },
+  {
+   "step": 3,
+   "index": 2,
+   "view": 0,
+   "parent": -1,
+   "threshold": 9325,
+   "score": 0.28241589665412903,
+   "options": 14,
+   "reason": "scheduled"
+  },
+  {
+   "step": 4,
+   "index": 3,
+   "view": 0,
+   "parent": -1,
+   "threshold": 9294,
+   "score": 0.44779452681541443,
+   "options": 14,
+   "reason": "scheduled"
+  },
+  {
+   "step": 6,
+   "index": 5,
+   "view": 0,
+   "parent": -1,
+   "threshold": 9337,
+   "score": 0.4716865122318268,
+   "options": 14,
+   "reason": "scheduled"
+  },
+  {
+   "step": 7,
+   "index": 6,
+   "view": 0,
+   "parent": -1,
+   "threshold": 9298,
+   "score": 0.2790239155292511,
+   "options": 14,
+   "reason": "scheduled"
+  },
+  {
+   "step": 9,
+   "index": 8,
+   "view": 0,
+   "parent": -1,
+   "threshold": 9179,
+   "score": 0.6194028854370117,
+   "options": 14,
+   "reason": "scheduled"
+  },
+  {
+   "step": 10,
+   "index": 9,
+   "view": 0,
+   "parent": -1,
+   "threshold": 9160,
+   "score": 0.4530472159385681,
+   "options": 14,
+   "reason": "scheduled"
+  },
+  {
+   "step": 12,
+   "index": 11,
+   "view": 0,
+   "parent": -1,
+   "threshold": 9239,
+   "score": 0.8092072010040283,
+   "options": 14,
+   "reason": "scheduled"
+  },
+  {
+   "step": 13,
+   "index": 12,
+   "view": 0,
+   "parent": -1,
+   "threshold": 9215,
+   "score": 0.4200255870819092,
+   "options": 14,
+   "reason": "scheduled"
+  },
+  {
+   "step": 14,
+   "index": 13,
+   "view": 0,
+   "parent": -1,
+   "threshold": 9257,
+   "score": 0.47926148772239685,
+   "options": 14,
+   "reason": "scheduled"
+  },
+  {
+   "step": 16,
+   "index": 15,
+   "view": 0,
+   "parent": -1,
+   "threshold": 9321,
+   "score": 0.4520912766456604,
+   "options": 14,
+   "reason": "scheduled"
+  },
+  {
+   "step": 17,
+   "index": 16,
+   "view": 0,
+   "parent": -1,
+   "threshold": 9285,
+   "score": 0.22656293213367462,
+   "options": 14,
+   "reason": "scheduled"
+  },
+  {
+   "step": 19,
+   "index": 18,
+   "view": 0,
+   "parent": -1,
+   "threshold": 9305,
+   "score": 0.3900825083255768,
+   "options": 14,
+   "reason": "scheduled"
+  },
+  {
+   "step": 20,
+   "index": 19,
+   "view": 0,
+   "parent": -1,
+   "threshold": 9351,
+   "score": 0.16430744528770447,
+   "options": 14,
+   "reason": "scheduled"
+  },
+  {
+   "step": 22,
+   "index": 21,
+   "view": 0,
+   "parent": -1,
+   "threshold": 9315,
+   "score": 0.37672144174575806,
+   "options": 14,
+   "reason": "scheduled"
+  },
+  {
+   "step": 23,
+   "index": 22,
+   "view": 0,
+   "parent": -1,
+   "threshold": 9304,
+   "score": 0.19878382980823517,
+   "options": 14,
+   "reason": "scheduled"
+  },
+  {
+   "step": 24,
+   "index": 23,
+   "view": 0,
+   "parent": -1,
+   "threshold": 9114,
+   "score": 0.851004958152771,
+   "options": 14,
+   "reason": "scheduled"
+  },
+  {
+   "step": 26,
+   "index": 25,
+   "view": 0,
+   "parent": -1,
+   "threshold": 8911,
+   "score": 1.2614195346832275,
+   "options": 14,
+   "reason": "scheduled"
+  },
+  {
+   "step": 27,
+   "index": 26,
+   "view": 0,
+   "parent": -1,
+   "threshold": 8903,
+   "score": 0.8056468963623047,
+   "options": 14,
+   "reason": "scheduled"
+  },
+  {
+   "step": 29,
+   "index": 28,
+   "view": 0,
+   "parent": -1,
+   "threshold": 8975,
+   "score": 1.178501844406128,
+   "options": 14,
+   "reason": "scheduled"
+  },
+  {
+   "step": 30,
+   "index": 29,
+   "view": 0,
+   "parent": -1,
+   "threshold": 8936,
+   "score": 0.3107564449310303,
+   "options": 14,
+   "reason": "scheduled"
+  },
+  {
+   "step": 32,
+   "index": 30,
+   "view": 0,
+   "parent": -1,
+   "threshold": 9192,
+   "score": 0.3639307916164398,
+   "options": 14,
+   "reason": "scheduled"
+  },
+  {
+   "step": 33,
+   "index": 31,
+   "view": 0,
+   "parent": -1,
+   "threshold": 9224,
+   "score": 0.14165914058685303,
+   "options": 14,
+   "reason": "scheduled"
+  },
+  {
+   "step": 35,
+   "index": 32,
+   "view": 0,
+   "parent": -1,
+   "threshold": 9013,
+   "score": 0.8818776607513428,
+   "options": 14,
+   "reason": "scheduled"
+  }
+ ],
+ "updates": 2086,
+ "training": [
+  [
+   null,
+   0
+  ],
+  [
+   " naro.",
+   18
+  ],
+  [
+   " naro.",
+   21
+  ],
+  [
+   " naro.",
+   19
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   " Oslo.",
+   22
+  ],
+  [
+   " Osro.",
+   21
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   " Oslo.",
+   22
+  ],
+  [
+   " Hnlo.",
+   22
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   " Hnoo.",
+   22
+  ],
+  [
+   " Hogo.",
+   19
+  ],
+  [
+   " Hnoo.",
+   14
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   " Hugo.",
+   15
+  ],
+  [
+   " Hooo.",
+   21
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   " pool.",
+   16
+  ],
+  [
+   " pool.",
+   16
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   " nooo.",
+   21
+  ],
+  [
+   " nooo.",
+   19
+  ],
+  [
+   " nooo.",
+   13
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   " nreo.",
+   12
+  ],
+  [
+   " nree.",
+   11
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   " nreo.",
+   10
+  ],
+  [
+   " nreo.",
+   12
+  ],
+  [
+   " naro.",
+   15
+  ],
+  [
+   " naro.",
+   15
+  ],
+  [
+   " Nslo.",
+   9
+  ],
+  [
+   " Oslo.",
+   12
+  ],
+  [
+   " Oslo.",
+   12
+  ],
+  [
+   " Onoo.",
+   15
+  ],
+  [
+   " Onlo.",
+   14
+  ],
+  [
+   " Onlo.",
+   13
+  ],
+  [
+   " Hnoo.",
+   12
+  ],
+  [
+   " Nuol.",
+   8
+  ],
+  [
+   " wuol.",
+   6
+  ],
+  [
+   " wuol.",
+   5
+  ],
+  [
+   " wool.",
+   3
+  ],
+  [
+   " wool.",
+   3
+  ],
+  [
+   " nooo.",
+   12
+  ],
+  [
+   " nooo.",
+   11
+  ],
+  [
+   " nreo.",
+   8
+  ],
+  [
+   " nreo.",
+   10
+  ],
+  [
+   " nreo.",
+   11
+  ],
+  [
+   " nreo.",
+   11
+  ],
+  [
+   " nreo.",
+   9
+  ],
+  [
+   " Oslo.",
+   18
+  ],
+  [
+   " wool.",
+   5
+  ],
+  [
+   " nreo.",
+   13
+  ]
+ ]
+}

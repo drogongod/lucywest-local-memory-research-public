@@ -1,0 +1,2 @@
+oracle max abs error 2.7200464103316335e-15
+temporal gradient isolation passed

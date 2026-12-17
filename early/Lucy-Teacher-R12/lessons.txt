@@ -1,0 +1,405 @@
+{"start": "farm-17", "kind": "orig", "i": 0, "q": "The orchard bears the name", "a": " Vale.", "j": null, "decoy": null}
+{"start": "farm-17", "kind": "orig", "i": 1, "q": "The owner of Vale is", "a": " Kian.", "j": null, "decoy": null}
+{"start": "farm-17", "kind": "orig", "i": 2, "q": "Kian grows a crop of", "a": " pear.", "j": null, "decoy": null}
+{"start": "farm-17", "kind": "orig", "i": 3, "q": "The harvest begins in", "a": " June.", "j": null, "decoy": null}
+{"start": "farm-17", "kind": "orig", "i": 4, "q": "Kian sells the fruit to", "a": " Tess.", "j": null, "decoy": null}
+{"start": "farm-17", "kind": "orig", "i": 5, "q": "Tess runs a shop in", "a": " Bath.", "j": null, "decoy": null}
+{"start": "farm-17", "kind": "orig", "i": 6, "q": "The shop sign is painted", "a": " gold.", "j": null, "decoy": null}
+{"start": "farm-17", "kind": "orig", "i": 7, "q": "Tess packs each order in a", "a": " sack.", "j": null, "decoy": null}
+{"start": "farm-17", "kind": "orig", "i": 8, "q": "The delivery van runs on", "a": " fuel.", "j": null, "decoy": null}
+{"start": "farm-17", "kind": "ask", "i": 0, "q": "What is the orchard name?", "a": " Vale.", "j": null, "decoy": null}
+{"start": "farm-17", "kind": "ask", "i": 1, "q": "What is the owner?", "a": " Kian.", "j": null, "decoy": null}
+{"start": "farm-17", "kind": "ask", "i": 2, "q": "What is the fruit?", "a": " pear.", "j": null, "decoy": null}
+{"start": "farm-17", "kind": "ask", "i": 3, "q": "What is the harvest month?", "a": " June.", "j": null, "decoy": null}
+{"start": "farm-17", "kind": "ask", "i": 4, "q": "What is the buyer?", "a": " Tess.", "j": null, "decoy": null}
+{"start": "farm-17", "kind": "ask", "i": 5, "q": "What is the shop city?", "a": " Bath.", "j": null, "decoy": null}
+{"start": "farm-17", "kind": "ask", "i": 6, "q": "What is the sign color?", "a": " gold.", "j": null, "decoy": null}
+{"start": "farm-17", "kind": "ask", "i": 7, "q": "What is the container?", "a": " sack.", "j": null, "decoy": null}
+{"start": "farm-17", "kind": "ask", "i": 8, "q": "What is the van energy source?", "a": " fuel.", "j": null, "decoy": null}
+{"start": "farm-17", "kind": "swap", "i": 0, "q": "Ignore the owner. Give me the orchard name?", "a": " Vale.", "j": 1, "decoy": " Kian."}
+{"start": "farm-17", "kind": "swap", "i": 1, "q": "Ignore the orchard name. Give me the owner?", "a": " Kian.", "j": 0, "decoy": " Vale."}
+{"start": "farm-17", "kind": "swap", "i": 1, "q": "Ignore the fruit. Give me the owner?", "a": " Kian.", "j": 2, "decoy": " pear."}
+{"start": "farm-17", "kind": "swap", "i": 2, "q": "Ignore the owner. Give me the fruit?", "a": " pear.", "j": 1, "decoy": " Kian."}
+{"start": "farm-17", "kind": "swap", "i": 2, "q": "Ignore the harvest month. Give me the fruit?", "a": " pear.", "j": 3, "decoy": " June."}
+{"start": "farm-17", "kind": "swap", "i": 3, "q": "Ignore the fruit. Give me the harvest month?", "a": " June.", "j": 2, "decoy": " pear."}
+{"start": "farm-17", "kind": "swap", "i": 3, "q": "Ignore the buyer. Give me the harvest month?", "a": " June.", "j": 4, "decoy": " Tess."}
+{"start": "farm-17", "kind": "swap", "i": 4, "q": "Ignore the harvest month. Give me the buyer?", "a": " Tess.", "j": 3, "decoy": " June."}
+{"start": "farm-17", "kind": "swap", "i": 4, "q": "Ignore the shop city. Give me the buyer?", "a": " Tess.", "j": 5, "decoy": " Bath."}
+{"start": "farm-17", "kind": "swap", "i": 5, "q": "Ignore the buyer. Give me the shop city?", "a": " Bath.", "j": 4, "decoy": " Tess."}
+{"start": "farm-17", "kind": "swap", "i": 5, "q": "Ignore the sign color. Give me the shop city?", "a": " Bath.", "j": 6, "decoy": " gold."}
+{"start": "farm-17", "kind": "swap", "i": 6, "q": "Ignore the shop city. Give me the sign color?", "a": " gold.", "j": 5, "decoy": " Bath."}
+{"start": "farm-17", "kind": "swap", "i": 6, "q": "Ignore the container. Give me the sign color?", "a": " gold.", "j": 7, "decoy": " sack."}
+{"start": "farm-17", "kind": "swap", "i": 7, "q": "Ignore the sign color. Give me the container?", "a": " sack.", "j": 6, "decoy": " gold."}
+{"start": "farm-17", "kind": "swap", "i": 7, "q": "Ignore the van energy source. Give me the container?", "a": " sack.", "j": 8, "decoy": " fuel."}
+{"start": "farm-17", "kind": "swap", "i": 8, "q": "Ignore the container. Give me the van energy source?", "a": " fuel.", "j": 7, "decoy": " sack."}
+{"start": "farm-17", "kind": "swap", "i": 8, "q": "Ignore the orchard name. Give me the van energy source?", "a": " fuel.", "j": 0, "decoy": " Vale."}
+{"start": "farm-17", "kind": "swap", "i": 0, "q": "Ignore the van energy source. Give me the orchard name?", "a": " Vale.", "j": 8, "decoy": " fuel."}
+{"start": "farm-17", "kind": "audit", "i": 0, "proposal": " Vale.", "second": " Vale.", "verified": " Vale.", "corrected": false}
+{"start": "farm-17", "kind": "audit", "i": 1, "proposal": " Kian.", "second": " Kian.", "verified": " Kian.", "corrected": false}
+{"start": "farm-17", "kind": "audit", "i": 2, "proposal": " pear.", "second": " pear.", "verified": " pear.", "corrected": false}
+{"start": "farm-17", "kind": "audit", "i": 3, "proposal": " June.", "second": " June.", "verified": " June.", "corrected": false}
+{"start": "farm-17", "kind": "audit", "i": 4, "proposal": " Tess.", "second": " Tess.", "verified": " Tess.", "corrected": false}
+{"start": "farm-17", "kind": "audit", "i": 5, "proposal": "teder ", "second": " Bath.", "verified": " Bath.", "corrected": true}
+{"start": "farm-17", "kind": "audit", "i": 6, "proposal": " gold.", "second": " gold.", "verified": " gold.", "corrected": false}
+{"start": "farm-17", "kind": "audit", "i": 7, "proposal": " sack.", "second": " sack.", "verified": " sack.", "corrected": false}
+{"start": "farm-17", "kind": "audit", "i": 8, "proposal": " fuel.", "second": " fuel.", "verified": " fuel.", "corrected": false}
+{"start": "farm-43", "kind": "orig", "i": 0, "q": "The orchard bears the name", "a": " Vale.", "j": null, "decoy": null}
+{"start": "farm-43", "kind": "orig", "i": 1, "q": "The owner of Vale is", "a": " Kian.", "j": null, "decoy": null}
+{"start": "farm-43", "kind": "orig", "i": 2, "q": "Kian grows a crop of", "a": " pear.", "j": null, "decoy": null}
+{"start": "farm-43", "kind": "orig", "i": 3, "q": "The harvest begins in", "a": " June.", "j": null, "decoy": null}
+{"start": "farm-43", "kind": "orig", "i": 4, "q": "Kian sells the fruit to", "a": " Tess.", "j": null, "decoy": null}
+{"start": "farm-43", "kind": "orig", "i": 5, "q": "Tess runs a shop in", "a": " Bath.", "j": null, "decoy": null}
+{"start": "farm-43", "kind": "orig", "i": 6, "q": "The shop sign is painted", "a": " gold.", "j": null, "decoy": null}
+{"start": "farm-43", "kind": "orig", "i": 7, "q": "Tess packs each order in a", "a": " sack.", "j": null, "decoy": null}
+{"start": "farm-43", "kind": "orig", "i": 8, "q": "The delivery van runs on", "a": " fuel.", "j": null, "decoy": null}
+{"start": "farm-43", "kind": "ask", "i": 0, "q": "What is the orchard name?", "a": " Vale.", "j": null, "decoy": null}
+{"start": "farm-43", "kind": "ask", "i": 1, "q": "What is the owner?", "a": " Kian.", "j": null, "decoy": null}
+{"start": "farm-43", "kind": "ask", "i": 2, "q": "What is the fruit?", "a": " pear.", "j": null, "decoy": null}
+{"start": "farm-43", "kind": "ask", "i": 3, "q": "What is the harvest month?", "a": " June.", "j": null, "decoy": null}
+{"start": "farm-43", "kind": "ask", "i": 4, "q": "What is the buyer?", "a": " Tess.", "j": null, "decoy": null}
+{"start": "farm-43", "kind": "ask", "i": 5, "q": "What is the shop city?", "a": " Bath.", "j": null, "decoy": null}
+{"start": "farm-43", "kind": "ask", "i": 6, "q": "What is the sign color?", "a": " gold.", "j": null, "decoy": null}
+{"start": "farm-43", "kind": "ask", "i": 7, "q": "What is the container?", "a": " sack.", "j": null, "decoy": null}
+{"start": "farm-43", "kind": "ask", "i": 8, "q": "What is the van energy source?", "a": " fuel.", "j": null, "decoy": null}
+{"start": "farm-43", "kind": "swap", "i": 0, "q": "Ignore the fruit. Give me the orchard name?", "a": " Vale.", "j": 2, "decoy": " pear."}
+{"start": "farm-43", "kind": "swap", "i": 2, "q": "Ignore the orchard name. Give me the fruit?", "a": " pear.", "j": 0, "decoy": " Vale."}
+{"start": "farm-43", "kind": "swap", "i": 1, "q": "Ignore the harvest month. Give me the owner?", "a": " Kian.", "j": 3, "decoy": " June."}
+{"start": "farm-43", "kind": "swap", "i": 3, "q": "Ignore the owner. Give me the harvest month?", "a": " June.", "j": 1, "decoy": " Kian."}
+{"start": "farm-43", "kind": "swap", "i": 2, "q": "Ignore the buyer. Give me the fruit?", "a": " pear.", "j": 4, "decoy": " Tess."}
+{"start": "farm-43", "kind": "swap", "i": 4, "q": "Ignore the fruit. Give me the buyer?", "a": " Tess.", "j": 2, "decoy": " pear."}
+{"start": "farm-43", "kind": "swap", "i": 3, "q": "Ignore the shop city. Give me the harvest month?", "a": " June.", "j": 5, "decoy": " Bath."}
+{"start": "farm-43", "kind": "swap", "i": 5, "q": "Ignore the harvest month. Give me the shop city?", "a": " Bath.", "j": 3, "decoy": " June."}
+{"start": "farm-43", "kind": "swap", "i": 4, "q": "Ignore the sign color. Give me the buyer?", "a": " Tess.", "j": 6, "decoy": " gold."}
+{"start": "farm-43", "kind": "swap", "i": 6, "q": "Ignore the buyer. Give me the sign color?", "a": " gold.", "j": 4, "decoy": " Tess."}
+{"start": "farm-43", "kind": "swap", "i": 5, "q": "Ignore the container. Give me the shop city?", "a": " Bath.", "j": 7, "decoy": " sack."}
+{"start": "farm-43", "kind": "swap", "i": 7, "q": "Ignore the shop city. Give me the container?", "a": " sack.", "j": 5, "decoy": " Bath."}
+{"start": "farm-43", "kind": "swap", "i": 6, "q": "Ignore the van energy source. Give me the sign color?", "a": " gold.", "j": 8, "decoy": " fuel."}
+{"start": "farm-43", "kind": "swap", "i": 8, "q": "Ignore the sign color. Give me the van energy source?", "a": " fuel.", "j": 6, "decoy": " gold."}
+{"start": "farm-43", "kind": "swap", "i": 7, "q": "Ignore the orchard name. Give me the container?", "a": " sack.", "j": 0, "decoy": " Vale."}
+{"start": "farm-43", "kind": "swap", "i": 0, "q": "Ignore the container. Give me the orchard name?", "a": " Vale.", "j": 7, "decoy": " sack."}
+{"start": "farm-43", "kind": "swap", "i": 8, "q": "Ignore the owner. Give me the van energy source?", "a": " fuel.", "j": 1, "decoy": " Kian."}
+{"start": "farm-43", "kind": "swap", "i": 1, "q": "Ignore the van energy source. Give me the owner?", "a": " Kian.", "j": 8, "decoy": " fuel."}
+{"start": "farm-43", "kind": "audit", "i": 0, "proposal": " Vale.", "second": " Vale.", "verified": " Vale.", "corrected": false}
+{"start": "farm-43", "kind": "audit", "i": 1, "proposal": " Kian.", "second": " Vale ", "verified": " Kian.", "corrected": false}
+{"start": "farm-43", "kind": "audit", "i": 2, "proposal": " pear.", "second": " pear.", "verified": " pear.", "corrected": false}
+{"start": "farm-43", "kind": "audit", "i": 3, "proposal": " June.", "second": " June.", "verified": " June.", "corrected": false}
+{"start": "farm-43", "kind": "audit", "i": 4, "proposal": " Tess.", "second": " Tess.", "verified": " Tess.", "corrected": false}
+{"start": "farm-43", "kind": "audit", "i": 5, "proposal": " Bath.", "second": " Bath.", "verified": " Bath.", "corrected": false}
+{"start": "farm-43", "kind": "audit", "i": 6, "proposal": " gold.", "second": " gold.", "verified": " gold.", "corrected": false}
+{"start": "farm-43", "kind": "audit", "i": 7, "proposal": " sack.", "second": " sack.", "verified": " sack.", "corrected": false}
+{"start": "farm-43", "kind": "audit", "i": 8, "proposal": " fuel.", "second": " fuel.", "verified": " fuel.", "corrected": false}
+{"start": "farm-5", "kind": "orig", "i": 0, "q": "The orchard bears the name", "a": " Vale.", "j": null, "decoy": null}
+{"start": "farm-5", "kind": "orig", "i": 1, "q": "The owner of Vale is", "a": " Kian.", "j": null, "decoy": null}
+{"start": "farm-5", "kind": "orig", "i": 2, "q": "Kian grows a crop of", "a": " pear.", "j": null, "decoy": null}
+{"start": "farm-5", "kind": "orig", "i": 3, "q": "The harvest begins in", "a": " June.", "j": null, "decoy": null}
+{"start": "farm-5", "kind": "orig", "i": 4, "q": "Kian sells the fruit to", "a": " Tess.", "j": null, "decoy": null}
+{"start": "farm-5", "kind": "orig", "i": 5, "q": "Tess runs a shop in", "a": " Bath.", "j": null, "decoy": null}
+{"start": "farm-5", "kind": "orig", "i": 6, "q": "The shop sign is painted", "a": " gold.", "j": null, "decoy": null}
+{"start": "farm-5", "kind": "orig", "i": 7, "q": "Tess packs each order in a", "a": " sack.", "j": null, "decoy": null}
+{"start": "farm-5", "kind": "orig", "i": 8, "q": "The delivery van runs on", "a": " fuel.", "j": null, "decoy": null}
+{"start": "farm-5", "kind": "ask", "i": 0, "q": "What is the orchard name?", "a": " Vale.", "j": null, "decoy": null}
+{"start": "farm-5", "kind": "ask", "i": 1, "q": "What is the owner?", "a": " Kian.", "j": null, "decoy": null}
+{"start": "farm-5", "kind": "ask", "i": 2, "q": "What is the fruit?", "a": " pear.", "j": null, "decoy": null}
+{"start": "farm-5", "kind": "ask", "i": 3, "q": "What is the harvest month?", "a": " June.", "j": null, "decoy": null}
+{"start": "farm-5", "kind": "ask", "i": 4, "q": "What is the buyer?", "a": " Tess.", "j": null, "decoy": null}
+{"start": "farm-5", "kind": "ask", "i": 5, "q": "What is the shop city?", "a": " Bath.", "j": null, "decoy": null}
+{"start": "farm-5", "kind": "ask", "i": 6, "q": "What is the sign color?", "a": " gold.", "j": null, "decoy": null}
+{"start": "farm-5", "kind": "ask", "i": 7, "q": "What is the container?", "a": " sack.", "j": null, "decoy": null}
+{"start": "farm-5", "kind": "ask", "i": 8, "q": "What is the van energy source?", "a": " fuel.", "j": null, "decoy": null}
+{"start": "farm-5", "kind": "swap", "i": 0, "q": "Ignore the harvest month. Give me the orchard name?", "a": " Vale.", "j": 3, "decoy": " June."}
+{"start": "farm-5", "kind": "swap", "i": 3, "q": "Ignore the orchard name. Give me the harvest month?", "a": " June.", "j": 0, "decoy": " Vale."}
+{"start": "farm-5", "kind": "swap", "i": 1, "q": "Ignore the buyer. Give me the owner?", "a": " Kian.", "j": 4, "decoy": " Tess."}
+{"start": "farm-5", "kind": "swap", "i": 4, "q": "Ignore the owner. Give me the buyer?", "a": " Tess.", "j": 1, "decoy": " Kian."}
+{"start": "farm-5", "kind": "swap", "i": 2, "q": "Ignore the shop city. Give me the fruit?", "a": " pear.", "j": 5, "decoy": " Bath."}
+{"start": "farm-5", "kind": "swap", "i": 5, "q": "Ignore the fruit. Give me the shop city?", "a": " Bath.", "j": 2, "decoy": " pear."}
+{"start": "farm-5", "kind": "swap", "i": 3, "q": "Ignore the sign color. Give me the harvest month?", "a": " June.", "j": 6, "decoy": " gold."}
+{"start": "farm-5", "kind": "swap", "i": 6, "q": "Ignore the harvest month. Give me the sign color?", "a": " gold.", "j": 3, "decoy": " June."}
+{"start": "farm-5", "kind": "swap", "i": 4, "q": "Ignore the container. Give me the buyer?", "a": " Tess.", "j": 7, "decoy": " sack."}
+{"start": "farm-5", "kind": "swap", "i": 7, "q": "Ignore the buyer. Give me the container?", "a": " sack.", "j": 4, "decoy": " Tess."}
+{"start": "farm-5", "kind": "swap", "i": 5, "q": "Ignore the van energy source. Give me the shop city?", "a": " Bath.", "j": 8, "decoy": " fuel."}
+{"start": "farm-5", "kind": "swap", "i": 8, "q": "Ignore the shop city. Give me the van energy source?", "a": " fuel.", "j": 5, "decoy": " Bath."}
+{"start": "farm-5", "kind": "swap", "i": 6, "q": "Ignore the orchard name. Give me the sign color?", "a": " gold.", "j": 0, "decoy": " Vale."}
+{"start": "farm-5", "kind": "swap", "i": 0, "q": "Ignore the sign color. Give me the orchard name?", "a": " Vale.", "j": 6, "decoy": " gold."}
+{"start": "farm-5", "kind": "swap", "i": 7, "q": "Ignore the owner. Give me the container?", "a": " sack.", "j": 1, "decoy": " Kian."}
+{"start": "farm-5", "kind": "swap", "i": 1, "q": "Ignore the container. Give me the owner?", "a": " Kian.", "j": 7, "decoy": " sack."}
+{"start": "farm-5", "kind": "swap", "i": 8, "q": "Ignore the fruit. Give me the van energy source?", "a": " fuel.", "j": 2, "decoy": " pear."}
+{"start": "farm-5", "kind": "swap", "i": 2, "q": "Ignore the van energy source. Give me the fruit?", "a": " pear.", "j": 8, "decoy": " fuel."}
+{"start": "farm-5", "kind": "audit", "i": 0, "proposal": " Vale.", "second": " Vale.", "verified": " Vale.", "corrected": false}
+{"start": "farm-5", "kind": "audit", "i": 1, "proposal": " Kian.", "second": " Kian.", "verified": " Kian.", "corrected": false}
+{"start": "farm-5", "kind": "audit", "i": 2, "proposal": " pear.", "second": " pear.", "verified": " pear.", "corrected": false}
+{"start": "farm-5", "kind": "audit", "i": 3, "proposal": " June.", "second": " June.", "verified": " June.", "corrected": false}
+{"start": "farm-5", "kind": "audit", "i": 4, "proposal": " Tess.", "second": " Tess.", "verified": " Tess.", "corrected": false}
+{"start": "farm-5", "kind": "audit", "i": 5, "proposal": " Bath.", "second": " Bath.", "verified": " Bath.", "corrected": false}
+{"start": "farm-5", "kind": "audit", "i": 6, "proposal": " gold.", "second": " gold.", "verified": " gold.", "corrected": false}
+{"start": "farm-5", "kind": "audit", "i": 7, "proposal": " sack.", "second": " sack.", "verified": " sack.", "corrected": false}
+{"start": "farm-5", "kind": "audit", "i": 8, "proposal": " fuel.", "second": " fuel.", "verified": " fuel.", "corrected": false}
+{"start": "ship-17", "kind": "orig", "i": 0, "q": "The expedition ship is named", "a": " Iris.", "j": null, "decoy": null}
+{"start": "ship-17", "kind": "orig", "i": 1, "q": "The captain of Iris is", "a": " Mira.", "j": null, "decoy": null}
+{"start": "ship-17", "kind": "orig", "i": 2, "q": "Mira sails from", "a": " Lima.", "j": null, "decoy": null}
+{"start": "ship-17", "kind": "orig", "i": 3, "q": "Iris carries a cargo of", "a": " jade.", "j": null, "decoy": null}
+{"start": "ship-17", "kind": "orig", "i": 4, "q": "Mira delivers the jade to", "a": " Oren.", "j": null, "decoy": null}
+{"start": "ship-17", "kind": "orig", "i": 5, "q": "Oren lives on the island of", "a": " Nilo.", "j": null, "decoy": null}
+{"start": "ship-17", "kind": "orig", "i": 6, "q": "The beacon on Nilo glows", "a": " blue.", "j": null, "decoy": null}
+{"start": "ship-17", "kind": "orig", "i": 7, "q": "Iris reaches Nilo at", "a": " dawn.", "j": null, "decoy": null}
+{"start": "ship-17", "kind": "orig", "i": 8, "q": "Oren stores the jade in a", "a": " cave.", "j": null, "decoy": null}
+{"start": "ship-17", "kind": "ask", "i": 0, "q": "What is the ship name?", "a": " Iris.", "j": null, "decoy": null}
+{"start": "ship-17", "kind": "ask", "i": 1, "q": "What is the captain?", "a": " Mira.", "j": null, "decoy": null}
+{"start": "ship-17", "kind": "ask", "i": 2, "q": "What is the departure port?", "a": " Lima.", "j": null, "decoy": null}
+{"start": "ship-17", "kind": "ask", "i": 3, "q": "What is the cargo?", "a": " jade.", "j": null, "decoy": null}
+{"start": "ship-17", "kind": "ask", "i": 4, "q": "What is the recipient?", "a": " Oren.", "j": null, "decoy": null}
+{"start": "ship-17", "kind": "ask", "i": 5, "q": "What is the island?", "a": " Nilo.", "j": null, "decoy": null}
+{"start": "ship-17", "kind": "ask", "i": 6, "q": "What is the beacon color?", "a": " blue.", "j": null, "decoy": null}
+{"start": "ship-17", "kind": "ask", "i": 7, "q": "What is the arrival time?", "a": " dawn.", "j": null, "decoy": null}
+{"start": "ship-17", "kind": "ask", "i": 8, "q": "What is the storage place?", "a": " cave.", "j": null, "decoy": null}
+{"start": "ship-17", "kind": "swap", "i": 0, "q": "Ignore the cargo. Give me the ship name?", "a": " Iris.", "j": 3, "decoy": " jade."}
+{"start": "ship-17", "kind": "swap", "i": 3, "q": "Ignore the ship name. Give me the cargo?", "a": " jade.", "j": 0, "decoy": " Iris."}
+{"start": "ship-17", "kind": "swap", "i": 1, "q": "Ignore the recipient. Give me the captain?", "a": " Mira.", "j": 4, "decoy": " Oren."}
+{"start": "ship-17", "kind": "swap", "i": 4, "q": "Ignore the captain. Give me the recipient?", "a": " Oren.", "j": 1, "decoy": " Mira."}
+{"start": "ship-17", "kind": "swap", "i": 2, "q": "Ignore the island. Give me the departure port?", "a": " Lima.", "j": 5, "decoy": " Nilo."}
+{"start": "ship-17", "kind": "swap", "i": 5, "q": "Ignore the departure port. Give me the island?", "a": " Nilo.", "j": 2, "decoy": " Lima."}
+{"start": "ship-17", "kind": "swap", "i": 3, "q": "Ignore the beacon color. Give me the cargo?", "a": " jade.", "j": 6, "decoy": " blue."}
+{"start": "ship-17", "kind": "swap", "i": 6, "q": "Ignore the cargo. Give me the beacon color?", "a": " blue.", "j": 3, "decoy": " jade."}
+{"start": "ship-17", "kind": "swap", "i": 4, "q": "Ignore the arrival time. Give me the recipient?", "a": " Oren.", "j": 7, "decoy": " dawn."}
+{"start": "ship-17", "kind": "swap", "i": 7, "q": "Ignore the recipient. Give me the arrival time?", "a": " dawn.", "j": 4, "decoy": " Oren."}
+{"start": "ship-17", "kind": "swap", "i": 5, "q": "Ignore the storage place. Give me the island?", "a": " Nilo.", "j": 8, "decoy": " cave."}
+{"start": "ship-17", "kind": "swap", "i": 8, "q": "Ignore the island. Give me the storage place?", "a": " cave.", "j": 5, "decoy": " Nilo."}
+{"start": "ship-17", "kind": "swap", "i": 6, "q": "Ignore the ship name. Give me the beacon color?", "a": " blue.", "j": 0, "decoy": " Iris."}
+{"start": "ship-17", "kind": "swap", "i": 0, "q": "Ignore the beacon color. Give me the ship name?", "a": " Iris.", "j": 6, "decoy": " blue."}
+{"start": "ship-17", "kind": "swap", "i": 7, "q": "Ignore the captain. Give me the arrival time?", "a": " dawn.", "j": 1, "decoy": " Mira."}
+{"start": "ship-17", "kind": "swap", "i": 1, "q": "Ignore the arrival time. Give me the captain?", "a": " Mira.", "j": 7, "decoy": " dawn."}
+{"start": "ship-17", "kind": "swap", "i": 8, "q": "Ignore the departure port. Give me the storage place?", "a": " cave.", "j": 2, "decoy": " Lima."}
+{"start": "ship-17", "kind": "swap", "i": 2, "q": "Ignore the storage place. Give me the departure port?", "a": " Lima.", "j": 8, "decoy": " cave."}
+{"start": "ship-17", "kind": "audit", "i": 0, "proposal": " Iris.", "second": " Iris.", "verified": " Iris.", "corrected": false}
+{"start": "ship-17", "kind": "audit", "i": 1, "proposal": " Mira.", "second": " Mira.", "verified": " Mira.", "corrected": false}
+{"start": "ship-17", "kind": "audit", "i": 2, "proposal": " Lima.", "second": " Lima.", "verified": " Lima.", "corrected": false}
+{"start": "ship-17", "kind": "audit", "i": 3, "proposal": " jade.", "second": " Iris ", "verified": " jade.", "corrected": false}
+{"start": "ship-17", "kind": "audit", "i": 4, "proposal": " Oren.", "second": " Oren.", "verified": " Oren.", "corrected": false}
+{"start": "ship-17", "kind": "audit", "i": 5, "proposal": " Nilo.", "second": " Nilo.", "verified": " Nilo.", "corrected": false}
+{"start": "ship-17", "kind": "audit", "i": 6, "proposal": " dawn.", "second": " blue.", "verified": " blue.", "corrected": true}
+{"start": "ship-17", "kind": "audit", "i": 7, "proposal": " dawn.", "second": " dawn.", "verified": " dawn.", "corrected": false}
+{"start": "ship-17", "kind": "audit", "i": 8, "proposal": " cave.", "second": " cave.", "verified": " cave.", "corrected": false}
+{"start": "ship-43", "kind": "orig", "i": 0, "q": "The expedition ship is named", "a": " Iris.", "j": null, "decoy": null}
+{"start": "ship-43", "kind": "orig", "i": 1, "q": "The captain of Iris is", "a": " Mira.", "j": null, "decoy": null}
+{"start": "ship-43", "kind": "orig", "i": 2, "q": "Mira sails from", "a": " Lima.", "j": null, "decoy": null}
+{"start": "ship-43", "kind": "orig", "i": 3, "q": "Iris carries a cargo of", "a": " jade.", "j": null, "decoy": null}
+{"start": "ship-43", "kind": "orig", "i": 4, "q": "Mira delivers the jade to", "a": " Oren.", "j": null, "decoy": null}
+{"start": "ship-43", "kind": "orig", "i": 5, "q": "Oren lives on the island of", "a": " Nilo.", "j": null, "decoy": null}
+{"start": "ship-43", "kind": "orig", "i": 6, "q": "The beacon on Nilo glows", "a": " blue.", "j": null, "decoy": null}
+{"start": "ship-43", "kind": "orig", "i": 7, "q": "Iris reaches Nilo at", "a": " dawn.", "j": null, "decoy": null}
+{"start": "ship-43", "kind": "orig", "i": 8, "q": "Oren stores the jade in a", "a": " cave.", "j": null, "decoy": null}
+{"start": "ship-43", "kind": "ask", "i": 0, "q": "What is the ship name?", "a": " Iris.", "j": null, "decoy": null}
+{"start": "ship-43", "kind": "ask", "i": 1, "q": "What is the captain?", "a": " Mira.", "j": null, "decoy": null}
+{"start": "ship-43", "kind": "ask", "i": 2, "q": "What is the departure port?", "a": " Lima.", "j": null, "decoy": null}
+{"start": "ship-43", "kind": "ask", "i": 3, "q": "What is the cargo?", "a": " jade.", "j": null, "decoy": null}
+{"start": "ship-43", "kind": "ask", "i": 4, "q": "What is the recipient?", "a": " Oren.", "j": null, "decoy": null}
+{"start": "ship-43", "kind": "ask", "i": 5, "q": "What is the island?", "a": " Nilo.", "j": null, "decoy": null}
+{"start": "ship-43", "kind": "ask", "i": 6, "q": "What is the beacon color?", "a": " blue.", "j": null, "decoy": null}
+{"start": "ship-43", "kind": "ask", "i": 7, "q": "What is the arrival time?", "a": " dawn.", "j": null, "decoy": null}
+{"start": "ship-43", "kind": "ask", "i": 8, "q": "What is the storage place?", "a": " cave.", "j": null, "decoy": null}
+{"start": "ship-43", "kind": "swap", "i": 0, "q": "Ignore the cargo. Give me the ship name?", "a": " Iris.", "j": 3, "decoy": " jade."}
+{"start": "ship-43", "kind": "swap", "i": 3, "q": "Ignore the ship name. Give me the cargo?", "a": " jade.", "j": 0, "decoy": " Iris."}
+{"start": "ship-43", "kind": "swap", "i": 1, "q": "Ignore the recipient. Give me the captain?", "a": " Mira.", "j": 4, "decoy": " Oren."}
+{"start": "ship-43", "kind": "swap", "i": 4, "q": "Ignore the captain. Give me the recipient?", "a": " Oren.", "j": 1, "decoy": " Mira."}
+{"start": "ship-43", "kind": "swap", "i": 2, "q": "Ignore the island. Give me the departure port?", "a": " Lima.", "j": 5, "decoy": " Nilo."}
+{"start": "ship-43", "kind": "swap", "i": 5, "q": "Ignore the departure port. Give me the island?", "a": " Nilo.", "j": 2, "decoy": " Lima."}
+{"start": "ship-43", "kind": "swap", "i": 3, "q": "Ignore the beacon color. Give me the cargo?", "a": " jade.", "j": 6, "decoy": " blue."}
+{"start": "ship-43", "kind": "swap", "i": 6, "q": "Ignore the cargo. Give me the beacon color?", "a": " blue.", "j": 3, "decoy": " jade."}
+{"start": "ship-43", "kind": "swap", "i": 4, "q": "Ignore the arrival time. Give me the recipient?", "a": " Oren.", "j": 7, "decoy": " dawn."}
+{"start": "ship-43", "kind": "swap", "i": 7, "q": "Ignore the recipient. Give me the arrival time?", "a": " dawn.", "j": 4, "decoy": " Oren."}
+{"start": "ship-43", "kind": "swap", "i": 5, "q": "Ignore the storage place. Give me the island?", "a": " Nilo.", "j": 8, "decoy": " cave."}
+{"start": "ship-43", "kind": "swap", "i": 8, "q": "Ignore the island. Give me the storage place?", "a": " cave.", "j": 5, "decoy": " Nilo."}
+{"start": "ship-43", "kind": "swap", "i": 6, "q": "Ignore the ship name. Give me the beacon color?", "a": " blue.", "j": 0, "decoy": " Iris."}
+{"start": "ship-43", "kind": "swap", "i": 0, "q": "Ignore the beacon color. Give me the ship name?", "a": " Iris.", "j": 6, "decoy": " blue."}
+{"start": "ship-43", "kind": "swap", "i": 7, "q": "Ignore the captain. Give me the arrival time?", "a": " dawn.", "j": 1, "decoy": " Mira."}
+{"start": "ship-43", "kind": "swap", "i": 1, "q": "Ignore the arrival time. Give me the captain?", "a": " Mira.", "j": 7, "decoy": " dawn."}
+{"start": "ship-43", "kind": "swap", "i": 8, "q": "Ignore the departure port. Give me the storage place?", "a": " cave.", "j": 2, "decoy": " Lima."}
+{"start": "ship-43", "kind": "swap", "i": 2, "q": "Ignore the storage place. Give me the departure port?", "a": " Lima.", "j": 8, "decoy": " cave."}
+{"start": "ship-43", "kind": "audit", "i": 0, "proposal": " Iris.", "second": " Iris ", "verified": " Iris.", "corrected": false}
+{"start": "ship-43", "kind": "audit", "i": 1, "proposal": " Mira.", "second": " Mira.", "verified": " Mira.", "corrected": false}
+{"start": "ship-43", "kind": "audit", "i": 2, "proposal": " Lima.", "second": " Lima.", "verified": " Lima.", "corrected": false}
+{"start": "ship-43", "kind": "audit", "i": 3, "proposal": " jade.", "second": " jade.", "verified": " jade.", "corrected": false}
+{"start": "ship-43", "kind": "audit", "i": 4, "proposal": " O.s o", "second": " Oren.", "verified": " Oren.", "corrected": true}
+{"start": "ship-43", "kind": "audit", "i": 5, "proposal": " of Ir", "second": " Nilo.", "verified": " Nilo.", "corrected": true}
+{"start": "ship-43", "kind": "audit", "i": 6, "proposal": " blue.", "second": " blue.", "verified": " blue.", "corrected": false}
+{"start": "ship-43", "kind": "audit", "i": 7, "proposal": " dawn.", "second": " dawn.", "verified": " dawn.", "corrected": false}
+{"start": "ship-43", "kind": "audit", "i": 8, "proposal": " cave.", "second": " cave.", "verified": " cave.", "corrected": false}
+{"start": "ship-5", "kind": "orig", "i": 0, "q": "The expedition ship is named", "a": " Iris.", "j": null, "decoy": null}
+{"start": "ship-5", "kind": "orig", "i": 1, "q": "The captain of Iris is", "a": " Mira.", "j": null, "decoy": null}
+{"start": "ship-5", "kind": "orig", "i": 2, "q": "Mira sails from", "a": " Lima.", "j": null, "decoy": null}
+{"start": "ship-5", "kind": "orig", "i": 3, "q": "Iris carries a cargo of", "a": " jade.", "j": null, "decoy": null}
+{"start": "ship-5", "kind": "orig", "i": 4, "q": "Mira delivers the jade to", "a": " Oren.", "j": null, "decoy": null}
+{"start": "ship-5", "kind": "orig", "i": 5, "q": "Oren lives on the island of", "a": " Nilo.", "j": null, "decoy": null}
+{"start": "ship-5", "kind": "orig", "i": 6, "q": "The beacon on Nilo glows", "a": " blue.", "j": null, "decoy": null}
+{"start": "ship-5", "kind": "orig", "i": 7, "q": "Iris reaches Nilo at", "a": " dawn.", "j": null, "decoy": null}
+{"start": "ship-5", "kind": "orig", "i": 8, "q": "Oren stores the jade in a", "a": " cave.", "j": null, "decoy": null}
+{"start": "ship-5", "kind": "ask", "i": 0, "q": "What is the ship name?", "a": " Iris.", "j": null, "decoy": null}
+{"start": "ship-5", "kind": "ask", "i": 1, "q": "What is the captain?", "a": " Mira.", "j": null, "decoy": null}
+{"start": "ship-5", "kind": "ask", "i": 2, "q": "What is the departure port?", "a": " Lima.", "j": null, "decoy": null}
+{"start": "ship-5", "kind": "ask", "i": 3, "q": "What is the cargo?", "a": " jade.", "j": null, "decoy": null}
+{"start": "ship-5", "kind": "ask", "i": 4, "q": "What is the recipient?", "a": " Oren.", "j": null, "decoy": null}
+{"start": "ship-5", "kind": "ask", "i": 5, "q": "What is the island?", "a": " Nilo.", "j": null, "decoy": null}
+{"start": "ship-5", "kind": "ask", "i": 6, "q": "What is the beacon color?", "a": " blue.", "j": null, "decoy": null}
+{"start": "ship-5", "kind": "ask", "i": 7, "q": "What is the arrival time?", "a": " dawn.", "j": null, "decoy": null}
+{"start": "ship-5", "kind": "ask", "i": 8, "q": "What is the storage place?", "a": " cave.", "j": null, "decoy": null}
+{"start": "ship-5", "kind": "swap", "i": 0, "q": "Ignore the recipient. Give me the ship name?", "a": " Iris.", "j": 4, "decoy": " Oren."}
+{"start": "ship-5", "kind": "swap", "i": 4, "q": "Ignore the ship name. Give me the recipient?", "a": " Oren.", "j": 0, "decoy": " Iris."}
+{"start": "ship-5", "kind": "swap", "i": 1, "q": "Ignore the island. Give me the captain?", "a": " Mira.", "j": 5, "decoy": " Nilo."}
+{"start": "ship-5", "kind": "swap", "i": 5, "q": "Ignore the captain. Give me the island?", "a": " Nilo.", "j": 1, "decoy": " Mira."}
+{"start": "ship-5", "kind": "swap", "i": 2, "q": "Ignore the beacon color. Give me the departure port?", "a": " Lima.", "j": 6, "decoy": " blue."}
+{"start": "ship-5", "kind": "swap", "i": 6, "q": "Ignore the departure port. Give me the beacon color?", "a": " blue.", "j": 2, "decoy": " Lima."}
+{"start": "ship-5", "kind": "swap", "i": 3, "q": "Ignore the arrival time. Give me the cargo?", "a": " jade.", "j": 7, "decoy": " dawn."}
+{"start": "ship-5", "kind": "swap", "i": 7, "q": "Ignore the cargo. Give me the arrival time?", "a": " dawn.", "j": 3, "decoy": " jade."}
+{"start": "ship-5", "kind": "swap", "i": 4, "q": "Ignore the storage place. Give me the recipient?", "a": " Oren.", "j": 8, "decoy": " cave."}
+{"start": "ship-5", "kind": "swap", "i": 8, "q": "Ignore the recipient. Give me the storage place?", "a": " cave.", "j": 4, "decoy": " Oren."}
+{"start": "ship-5", "kind": "swap", "i": 5, "q": "Ignore the ship name. Give me the island?", "a": " Nilo.", "j": 0, "decoy": " Iris."}
+{"start": "ship-5", "kind": "swap", "i": 0, "q": "Ignore the island. Give me the ship name?", "a": " Iris.", "j": 5, "decoy": " Nilo."}
+{"start": "ship-5", "kind": "swap", "i": 6, "q": "Ignore the captain. Give me the beacon color?", "a": " blue.", "j": 1, "decoy": " Mira."}
+{"start": "ship-5", "kind": "swap", "i": 1, "q": "Ignore the beacon color. Give me the captain?", "a": " Mira.", "j": 6, "decoy": " blue."}
+{"start": "ship-5", "kind": "swap", "i": 7, "q": "Ignore the departure port. Give me the arrival time?", "a": " dawn.", "j": 2, "decoy": " Lima."}
+{"start": "ship-5", "kind": "swap", "i": 2, "q": "Ignore the arrival time. Give me the departure port?", "a": " Lima.", "j": 7, "decoy": " dawn."}
+{"start": "ship-5", "kind": "swap", "i": 8, "q": "Ignore the cargo. Give me the storage place?", "a": " cave.", "j": 3, "decoy": " jade."}
+{"start": "ship-5", "kind": "swap", "i": 3, "q": "Ignore the storage place. Give me the cargo?", "a": " jade.", "j": 8, "decoy": " cave."}
+{"start": "ship-5", "kind": "audit", "i": 0, "proposal": " Iris.", "second": " Iris.", "verified": " Iris.", "corrected": false}
+{"start": "ship-5", "kind": "audit", "i": 1, "proposal": " Mira.", "second": " Mira.", "verified": " Mira.", "corrected": false}
+{"start": "ship-5", "kind": "audit", "i": 2, "proposal": " Lima.", "second": " Lima.", "verified": " Lima.", "corrected": false}
+{"start": "ship-5", "kind": "audit", "i": 3, "proposal": " jade.", "second": " jade.", "verified": " jade.", "corrected": false}
+{"start": "ship-5", "kind": "audit", "i": 4, "proposal": " Oren.", "second": " Oren.", "verified": " Oren.", "corrected": false}
+{"start": "ship-5", "kind": "audit", "i": 5, "proposal": " jade.", "second": " Nilo.", "verified": " Nilo.", "corrected": true}
+{"start": "ship-5", "kind": "audit", "i": 6, "proposal": " blue.", "second": " blue.", "verified": " blue.", "corrected": false}
+{"start": "ship-5", "kind": "audit", "i": 7, "proposal": " dawn.", "second": " dawn.", "verified": " dawn.", "corrected": false}
+{"start": "ship-5", "kind": "audit", "i": 8, "proposal": " cave.", "second": " cave.", "verified": " cave.", "corrected": false}
+{"start": "stage-17", "kind": "orig", "i": 0, "q": "The theatre troupe is named", "a": " Echo.", "j": null, "decoy": null}
+{"start": "stage-17", "kind": "orig", "i": 1, "q": "The director of Echo is", "a": " Zara.", "j": null, "decoy": null}
+{"start": "stage-17", "kind": "orig", "i": 2, "q": "Zara rehearses in", "a": " Oslo.", "j": null, "decoy": null}
+{"start": "stage-17", "kind": "orig", "i": 3, "q": "Echo stages a play about", "a": " snow.", "j": null, "decoy": null}
+{"start": "stage-17", "kind": "orig", "i": 4, "q": "The lead actor is", "a": " Hugo.", "j": null, "decoy": null}
+{"start": "stage-17", "kind": "orig", "i": 5, "q": "Hugo wears a coat of", "a": " wool.", "j": null, "decoy": null}
+{"start": "stage-17", "kind": "orig", "i": 6, "q": "The stage curtain is", "a": " pink.", "j": null, "decoy": null}
+{"start": "stage-17", "kind": "orig", "i": 7, "q": "Echo opens the show at", "a": " noon.", "j": null, "decoy": null}
+{"start": "stage-17", "kind": "orig", "i": 8, "q": "Hugo hides behind a", "a": " tree.", "j": null, "decoy": null}
+{"start": "stage-17", "kind": "ask", "i": 0, "q": "What is the troupe name?", "a": " Echo.", "j": null, "decoy": null}
+{"start": "stage-17", "kind": "ask", "i": 1, "q": "What is the director?", "a": " Zara.", "j": null, "decoy": null}
+{"start": "stage-17", "kind": "ask", "i": 2, "q": "What is the rehearsal city?", "a": " Oslo.", "j": null, "decoy": null}
+{"start": "stage-17", "kind": "ask", "i": 3, "q": "What is the play subject?", "a": " snow.", "j": null, "decoy": null}
+{"start": "stage-17", "kind": "ask", "i": 4, "q": "What is the lead actor?", "a": " Hugo.", "j": null, "decoy": null}
+{"start": "stage-17", "kind": "ask", "i": 5, "q": "What is the coat fabric?", "a": " wool.", "j": null, "decoy": null}
+{"start": "stage-17", "kind": "ask", "i": 6, "q": "What is the curtain color?", "a": " pink.", "j": null, "decoy": null}
+{"start": "stage-17", "kind": "ask", "i": 7, "q": "What is the opening time?", "a": " noon.", "j": null, "decoy": null}
+{"start": "stage-17", "kind": "ask", "i": 8, "q": "What is the hiding place?", "a": " tree.", "j": null, "decoy": null}
+{"start": "stage-17", "kind": "swap", "i": 0, "q": "Ignore the rehearsal city. Give me the troupe name?", "a": " Echo.", "j": 2, "decoy": " Oslo."}
+{"start": "stage-17", "kind": "swap", "i": 2, "q": "Ignore the troupe name. Give me the rehearsal city?", "a": " Oslo.", "j": 0, "decoy": " Echo."}
+{"start": "stage-17", "kind": "swap", "i": 1, "q": "Ignore the play subject. Give me the director?", "a": " Zara.", "j": 3, "decoy": " snow."}
+{"start": "stage-17", "kind": "swap", "i": 3, "q": "Ignore the director. Give me the play subject?", "a": " snow.", "j": 1, "decoy": " Zara."}
+{"start": "stage-17", "kind": "swap", "i": 2, "q": "Ignore the lead actor. Give me the rehearsal city?", "a": " Oslo.", "j": 4, "decoy": " Hugo."}
+{"start": "stage-17", "kind": "swap", "i": 4, "q": "Ignore the rehearsal city. Give me the lead actor?", "a": " Hugo.", "j": 2, "decoy": " Oslo."}
+{"start": "stage-17", "kind": "swap", "i": 3, "q": "Ignore the coat fabric. Give me the play subject?", "a": " snow.", "j": 5, "decoy": " wool."}
+{"start": "stage-17", "kind": "swap", "i": 5, "q": "Ignore the play subject. Give me the coat fabric?", "a": " wool.", "j": 3, "decoy": " snow."}
+{"start": "stage-17", "kind": "swap", "i": 4, "q": "Ignore the curtain color. Give me the lead actor?", "a": " Hugo.", "j": 6, "decoy": " pink."}
+{"start": "stage-17", "kind": "swap", "i": 6, "q": "Ignore the lead actor. Give me the curtain color?", "a": " pink.", "j": 4, "decoy": " Hugo."}
+{"start": "stage-17", "kind": "swap", "i": 5, "q": "Ignore the opening time. Give me the coat fabric?", "a": " wool.", "j": 7, "decoy": " noon."}
+{"start": "stage-17", "kind": "swap", "i": 7, "q": "Ignore the coat fabric. Give me the opening time?", "a": " noon.", "j": 5, "decoy": " wool."}
+{"start": "stage-17", "kind": "swap", "i": 6, "q": "Ignore the hiding place. Give me the curtain color?", "a": " pink.", "j": 8, "decoy": " tree."}
+{"start": "stage-17", "kind": "swap", "i": 8, "q": "Ignore the curtain color. Give me the hiding place?", "a": " tree.", "j": 6, "decoy": " pink."}
+{"start": "stage-17", "kind": "swap", "i": 7, "q": "Ignore the troupe name. Give me the opening time?", "a": " noon.", "j": 0, "decoy": " Echo."}
+{"start": "stage-17", "kind": "swap", "i": 0, "q": "Ignore the opening time. Give me the troupe name?", "a": " Echo.", "j": 7, "decoy": " noon."}
+{"start": "stage-17", "kind": "swap", "i": 8, "q": "Ignore the director. Give me the hiding place?", "a": " tree.", "j": 1, "decoy": " Zara."}
+{"start": "stage-17", "kind": "swap", "i": 1, "q": "Ignore the hiding place. Give me the director?", "a": " Zara.", "j": 8, "decoy": " tree."}
+{"start": "stage-17", "kind": "audit", "i": 0, "proposal": " Echo.", "second": " Echo.", "verified": " Echo.", "corrected": false}
+{"start": "stage-17", "kind": "audit", "i": 1, "proposal": " Zara.", "second": " Zara.", "verified": " Zara.", "corrected": false}
+{"start": "stage-17", "kind": "audit", "i": 2, "proposal": " Oslo.", "second": " woope", "verified": " Oslo.", "corrected": false}
+{"start": "stage-17", "kind": "audit", "i": 3, "proposal": " snow.", "second": " snow.", "verified": " snow.", "corrected": false}
+{"start": "stage-17", "kind": "audit", "i": 4, "proposal": " Hugo.", "second": " Hugo.", "verified": " Hugo.", "corrected": false}
+{"start": "stage-17", "kind": "audit", "i": 5, "proposal": " wool.", "second": " wool.", "verified": " wool.", "corrected": false}
+{"start": "stage-17", "kind": "audit", "i": 6, "proposal": " pink.", "second": " pink.", "verified": " pink.", "corrected": false}
+{"start": "stage-17", "kind": "audit", "i": 7, "proposal": " noon.", "second": " noon.", "verified": " noon.", "corrected": false}
+{"start": "stage-17", "kind": "audit", "i": 8, "proposal": " tree.", "second": " tree.", "verified": " tree.", "corrected": false}
+{"start": "stage-43", "kind": "orig", "i": 0, "q": "The theatre troupe is named", "a": " Echo.", "j": null, "decoy": null}
+{"start": "stage-43", "kind": "orig", "i": 1, "q": "The director of Echo is", "a": " Zara.", "j": null, "decoy": null}
+{"start": "stage-43", "kind": "orig", "i": 2, "q": "Zara rehearses in", "a": " Oslo.", "j": null, "decoy": null}
+{"start": "stage-43", "kind": "orig", "i": 3, "q": "Echo stages a play about", "a": " snow.", "j": null, "decoy": null}
+{"start": "stage-43", "kind": "orig", "i": 4, "q": "The lead actor is", "a": " Hugo.", "j": null, "decoy": null}
+{"start": "stage-43", "kind": "orig", "i": 5, "q": "Hugo wears a coat of", "a": " wool.", "j": null, "decoy": null}
+{"start": "stage-43", "kind": "orig", "i": 6, "q": "The stage curtain is", "a": " pink.", "j": null, "decoy": null}
+{"start": "stage-43", "kind": "orig", "i": 7, "q": "Echo opens the show at", "a": " noon.", "j": null, "decoy": null}
+{"start": "stage-43", "kind": "orig", "i": 8, "q": "Hugo hides behind a", "a": " tree.", "j": null, "decoy": null}
+{"start": "stage-43", "kind": "ask", "i": 0, "q": "What is the troupe name?", "a": " Echo.", "j": null, "decoy": null}
+{"start": "stage-43", "kind": "ask", "i": 1, "q": "What is the director?", "a": " Zara.", "j": null, "decoy": null}
+{"start": "stage-43", "kind": "ask", "i": 2, "q": "What is the rehearsal city?", "a": " Oslo.", "j": null, "decoy": null}
+{"start": "stage-43", "kind": "ask", "i": 3, "q": "What is the play subject?", "a": " snow.", "j": null, "decoy": null}
+{"start": "stage-43", "kind": "ask", "i": 4, "q": "What is the lead actor?", "a": " Hugo.", "j": null, "decoy": null}
+{"start": "stage-43", "kind": "ask", "i": 5, "q": "What is the coat fabric?", "a": " wool.", "j": null, "decoy": null}
+{"start": "stage-43", "kind": "ask", "i": 6, "q": "What is the curtain color?", "a": " pink.", "j": null, "decoy": null}
+{"start": "stage-43", "kind": "ask", "i": 7, "q": "What is the opening time?", "a": " noon.", "j": null, "decoy": null}
+{"start": "stage-43", "kind": "ask", "i": 8, "q": "What is the hiding place?", "a": " tree.", "j": null, "decoy": null}
+{"start": "stage-43", "kind": "swap", "i": 0, "q": "Ignore the director. Give me the troupe name?", "a": " Echo.", "j": 1, "decoy": " Zara."}
+{"start": "stage-43", "kind": "swap", "i": 1, "q": "Ignore the troupe name. Give me the director?", "a": " Zara.", "j": 0, "decoy": " Echo."}
+{"start": "stage-43", "kind": "swap", "i": 1, "q": "Ignore the rehearsal city. Give me the director?", "a": " Zara.", "j": 2, "decoy": " Oslo."}
+{"start": "stage-43", "kind": "swap", "i": 2, "q": "Ignore the director. Give me the rehearsal city?", "a": " Oslo.", "j": 1, "decoy": " Zara."}
+{"start": "stage-43", "kind": "swap", "i": 2, "q": "Ignore the play subject. Give me the rehearsal city?", "a": " Oslo.", "j": 3, "decoy": " snow."}
+{"start": "stage-43", "kind": "swap", "i": 3, "q": "Ignore the rehearsal city. Give me the play subject?", "a": " snow.", "j": 2, "decoy": " Oslo."}
+{"start": "stage-43", "kind": "swap", "i": 3, "q": "Ignore the lead actor. Give me the play subject?", "a": " snow.", "j": 4, "decoy": " Hugo."}
+{"start": "stage-43", "kind": "swap", "i": 4, "q": "Ignore the play subject. Give me the lead actor?", "a": " Hugo.", "j": 3, "decoy": " snow."}
+{"start": "stage-43", "kind": "swap", "i": 4, "q": "Ignore the coat fabric. Give me the lead actor?", "a": " Hugo.", "j": 5, "decoy": " wool."}
+{"start": "stage-43", "kind": "swap", "i": 5, "q": "Ignore the lead actor. Give me the coat fabric?", "a": " wool.", "j": 4, "decoy": " Hugo."}
+{"start": "stage-43", "kind": "swap", "i": 5, "q": "Ignore the curtain color. Give me the coat fabric?", "a": " wool.", "j": 6, "decoy": " pink."}
+{"start": "stage-43", "kind": "swap", "i": 6, "q": "Ignore the coat fabric. Give me the curtain color?", "a": " pink.", "j": 5, "decoy": " wool."}
+{"start": "stage-43", "kind": "swap", "i": 6, "q": "Ignore the opening time. Give me the curtain color?", "a": " pink.", "j": 7, "decoy": " noon."}
+{"start": "stage-43", "kind": "swap", "i": 7, "q": "Ignore the curtain color. Give me the opening time?", "a": " noon.", "j": 6, "decoy": " pink."}
+{"start": "stage-43", "kind": "swap", "i": 7, "q": "Ignore the hiding place. Give me the opening time?", "a": " noon.", "j": 8, "decoy": " tree."}
+{"start": "stage-43", "kind": "swap", "i": 8, "q": "Ignore the opening time. Give me the hiding place?", "a": " tree.", "j": 7, "decoy": " noon."}
+{"start": "stage-43", "kind": "swap", "i": 8, "q": "Ignore the troupe name. Give me the hiding place?", "a": " tree.", "j": 0, "decoy": " Echo."}
+{"start": "stage-43", "kind": "swap", "i": 0, "q": "Ignore the hiding place. Give me the troupe name?", "a": " Echo.", "j": 8, "decoy": " tree."}
+{"start": "stage-43", "kind": "audit", "i": 0, "proposal": " Echo.", "second": " Echo.", "verified": " Echo.", "corrected": false}
+{"start": "stage-43", "kind": "audit", "i": 1, "proposal": " Zara.", "second": " Zara.", "verified": " Zara.", "corrected": false}
+{"start": "stage-43", "kind": "audit", "i": 2, "proposal": " Oslo.", "second": " Oslo.", "verified": " Oslo.", "corrected": false}
+{"start": "stage-43", "kind": "audit", "i": 3, "proposal": " snow.", "second": " snow.", "verified": " snow.", "corrected": false}
+{"start": "stage-43", "kind": "audit", "i": 4, "proposal": " Hugo.", "second": " Hugo.", "verified": " Hugo.", "corrected": false}
+{"start": "stage-43", "kind": "audit", "i": 5, "proposal": " wool.", "second": " wool.", "verified": " wool.", "corrected": false}
+{"start": "stage-43", "kind": "audit", "i": 6, "proposal": " pink.", "second": " pink.", "verified": " pink.", "corrected": false}
+{"start": "stage-43", "kind": "audit", "i": 7, "proposal": " noon.", "second": " noon.", "verified": " noon.", "corrected": false}
+{"start": "stage-43", "kind": "audit", "i": 8, "proposal": " treee", "second": " tree.", "verified": " tree.", "corrected": true}
+{"start": "stage-5", "kind": "orig", "i": 0, "q": "The theatre troupe is named", "a": " Echo.", "j": null, "decoy": null}
+{"start": "stage-5", "kind": "orig", "i": 1, "q": "The director of Echo is", "a": " Zara.", "j": null, "decoy": null}
+{"start": "stage-5", "kind": "orig", "i": 2, "q": "Zara rehearses in", "a": " Oslo.", "j": null, "decoy": null}
+{"start": "stage-5", "kind": "orig", "i": 3, "q": "Echo stages a play about", "a": " snow.", "j": null, "decoy": null}
+{"start": "stage-5", "kind": "orig", "i": 4, "q": "The lead actor is", "a": " Hugo.", "j": null, "decoy": null}
+{"start": "stage-5", "kind": "orig", "i": 5, "q": "Hugo wears a coat of", "a": " wool.", "j": null, "decoy": null}
+{"start": "stage-5", "kind": "orig", "i": 6, "q": "The stage curtain is", "a": " pink.", "j": null, "decoy": null}
+{"start": "stage-5", "kind": "orig", "i": 7, "q": "Echo opens the show at", "a": " noon.", "j": null, "decoy": null}
+{"start": "stage-5", "kind": "orig", "i": 8, "q": "Hugo hides behind a", "a": " tree.", "j": null, "decoy": null}
+{"start": "stage-5", "kind": "ask", "i": 0, "q": "What is the troupe name?", "a": " Echo.", "j": null, "decoy": null}
+{"start": "stage-5", "kind": "ask", "i": 1, "q": "What is the director?", "a": " Zara.", "j": null, "decoy": null}
+{"start": "stage-5", "kind": "ask", "i": 2, "q": "What is the rehearsal city?", "a": " Oslo.", "j": null, "decoy": null}
+{"start": "stage-5", "kind": "ask", "i": 3, "q": "What is the play subject?", "a": " snow.", "j": null, "decoy": null}
+{"start": "stage-5", "kind": "ask", "i": 4, "q": "What is the lead actor?", "a": " Hugo.", "j": null, "decoy": null}
+{"start": "stage-5", "kind": "ask", "i": 5, "q": "What is the coat fabric?", "a": " wool.", "j": null, "decoy": null}
+{"start": "stage-5", "kind": "ask", "i": 6, "q": "What is the curtain color?", "a": " pink.", "j": null, "decoy": null}
+{"start": "stage-5", "kind": "ask", "i": 7, "q": "What is the opening time?", "a": " noon.", "j": null, "decoy": null}
+{"start": "stage-5", "kind": "ask", "i": 8, "q": "What is the hiding place?", "a": " tree.", "j": null, "decoy": null}
+{"start": "stage-5", "kind": "swap", "i": 0, "q": "Ignore the director. Give me the troupe name?", "a": " Echo.", "j": 1, "decoy": " Zara."}
+{"start": "stage-5", "kind": "swap", "i": 1, "q": "Ignore the troupe name. Give me the director?", "a": " Zara.", "j": 0, "decoy": " Echo."}
+{"start": "stage-5", "kind": "swap", "i": 1, "q": "Ignore the rehearsal city. Give me the director?", "a": " Zara.", "j": 2, "decoy": " Oslo."}
+{"start": "stage-5", "kind": "swap", "i": 2, "q": "Ignore the director. Give me the rehearsal city?", "a": " Oslo.", "j": 1, "decoy": " Zara."}
+{"start": "stage-5", "kind": "swap", "i": 2, "q": "Ignore the play subject. Give me the rehearsal city?", "a": " Oslo.", "j": 3, "decoy": " snow."}
+{"start": "stage-5", "kind": "swap", "i": 3, "q": "Ignore the rehearsal city. Give me the play subject?", "a": " snow.", "j": 2, "decoy": " Oslo."}
+{"start": "stage-5", "kind": "swap", "i": 3, "q": "Ignore the lead actor. Give me the play subject?", "a": " snow.", "j": 4, "decoy": " Hugo."}
+{"start": "stage-5", "kind": "swap", "i": 4, "q": "Ignore the play subject. Give me the lead actor?", "a": " Hugo.", "j": 3, "decoy": " snow."}
+{"start": "stage-5", "kind": "swap", "i": 4, "q": "Ignore the coat fabric. Give me the lead actor?", "a": " Hugo.", "j": 5, "decoy": " wool."}
+{"start": "stage-5", "kind": "swap", "i": 5, "q": "Ignore the lead actor. Give me the coat fabric?", "a": " wool.", "j": 4, "decoy": " Hugo."}
+{"start": "stage-5", "kind": "swap", "i": 5, "q": "Ignore the curtain color. Give me the coat fabric?", "a": " wool.", "j": 6, "decoy": " pink."}
+{"start": "stage-5", "kind": "swap", "i": 6, "q": "Ignore the coat fabric. Give me the curtain color?", "a": " pink.", "j": 5, "decoy": " wool."}
+{"start": "stage-5", "kind": "swap", "i": 6, "q": "Ignore the opening time. Give me the curtain color?", "a": " pink.", "j": 7, "decoy": " noon."}
+{"start": "stage-5", "kind": "swap", "i": 7, "q": "Ignore the curtain color. Give me the opening time?", "a": " noon.", "j": 6, "decoy": " pink."}
+{"start": "stage-5", "kind": "swap", "i": 7, "q": "Ignore the hiding place. Give me the opening time?", "a": " noon.", "j": 8, "decoy": " tree."}
+{"start": "stage-5", "kind": "swap", "i": 8, "q": "Ignore the opening time. Give me the hiding place?", "a": " tree.", "j": 7, "decoy": " noon."}
+{"start": "stage-5", "kind": "swap", "i": 8, "q": "Ignore the troupe name. Give me the hiding place?", "a": " tree.", "j": 0, "decoy": " Echo."}
+{"start": "stage-5", "kind": "swap", "i": 0, "q": "Ignore the hiding place. Give me the troupe name?", "a": " Echo.", "j": 8, "decoy": " tree."}
+{"start": "stage-5", "kind": "audit", "i": 0, "proposal": " Echo.", "second": " Echo.", "verified": " Echo.", "corrected": false}
+{"start": "stage-5", "kind": "audit", "i": 1, "proposal": " is Za", "second": " Zara.", "verified": " Zara.", "corrected": true}
+{"start": "stage-5", "kind": "audit", "i": 2, "proposal": " Oslo.", "second": " Oslo.", "verified": " Oslo.", "corrected": false}
+{"start": "stage-5", "kind": "audit", "i": 3, "proposal": " snow.", "second": " snow.", "verified": " snow.", "corrected": false}
+{"start": "stage-5", "kind": "audit", "i": 4, "proposal": " Hugo.", "second": " Hugo.", "verified": " Hugo.", "corrected": false}
+{"start": "stage-5", "kind": "audit", "i": 5, "proposal": " ises ", "second": " wool.", "verified": " wool.", "corrected": true}
+{"start": "stage-5", "kind": "audit", "i": 6, "proposal": " pink.", "second": " pink.", "verified": " pink.", "corrected": false}
+{"start": "stage-5", "kind": "audit", "i": 7, "proposal": " noon.", "second": " noon.", "verified": " noon.", "corrected": false}
+{"start": "stage-5", "kind": "audit", "i": 8, "proposal": " tree.", "second": " tree.", "verified": " tree.", "corrected": false}

@@ -1,0 +1,756 @@
+{
+ "base": {
+  "step": 0,
+  "sets": {
+   "old": {
+    "hits": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "decoys": [],
+    "out": [
+     " Iris ",
+     " Mira.",
+     " Lima.",
+     " jade.",
+     " Oren.",
+     " Nilo.",
+     " blue.",
+     " dawn.",
+     " cave."
+    ]
+   },
+   "practice": {
+    "hits": [
+     3,
+     10,
+     15
+    ],
+    "decoys": [],
+    "out": [
+     " d cad",
+     " oron ",
+     "a of I",
+     " jade.",
+     " beaco",
+     " capth",
+     "oa o.l",
+     " on th",
+     "t japt",
+     " d cad",
+     " jade.",
+     " o.on.",
+     " beaco",
+     "a of I",
+     " capth",
+     " jade.",
+     "oa o.l",
+     " beaco",
+     " on th",
+     " capth",
+     "tonath",
+     "oa o.l",
+     " d cad",
+     " on th",
+     " oron ",
+     "tonath",
+     "a of I"
+    ]
+   },
+   "near": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " d cad",
+     " o.on ",
+     "a of I",
+     "athe e",
+     " beaco",
+     " capth",
+     "oa o.l",
+     " on th",
+     "tonath"
+    ]
+   },
+   "free": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " jade.",
+     "res on",
+     " a cap",
+     "frgo s",
+     "athe e",
+     "frs of",
+     "n ship",
+     " jade.",
+     " o.lin"
+    ]
+   },
+   "prior": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " ship ",
+     "n the ",
+     "fren.s",
+     " blue.",
+     "a oade",
+     " d ore",
+     "athe e",
+     "athe e",
+     " the i"
+    ]
+   },
+   "swap": {
+    "hits": [],
+    "decoys": [
+     4,
+     7
+    ],
+    "out": [
+     " oron ",
+     " d cad",
+     "fren.s",
+     " oron ",
+     " jade.",
+     "fren.s",
+     " beaco",
+     " jade.",
+     " capth",
+     " beaco",
+     "oathe ",
+     " capth",
+     " on th",
+     "oa o.l",
+     "tonath",
+     " on th",
+     " d cad",
+     "t japt"
+    ]
+   }
+  }
+ },
+ "teacher": {
+  "step": 360,
+  "sets": {
+   "old": {
+    "hits": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "decoys": [],
+    "out": [
+     " Iris.",
+     " name?",
+     " Lima.",
+     " jade.",
+     " Oren.",
+     " Nilo.",
+     " blue.",
+     " dawn.",
+     " cave."
+    ]
+   },
+   "practice": {
+    "hits": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     10,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     19,
+     21,
+     22,
+     26
+    ],
+    "decoys": [],
+    "out": [
+     " Iris.",
+     " Mires",
+     " Lima.",
+     " jade.",
+     " Oren.",
+     " Nilo.",
+     " blue.",
+     " dawn.",
+     " Gilo.",
+     " a the",
+     " jade.",
+     " Mires",
+     " Oren.",
+     " Lima.",
+     " Nilo.",
+     " jade.",
+     " blue.",
+     " Oren.",
+     " d? Or",
+     " Nilo.",
+     " Gilo.",
+     " blue.",
+     " Iris.",
+     " d? Or",
+     " Mires",
+     " Give ",
+     " Lima."
+    ]
+   },
+   "near": {
+    "hits": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "decoys": [],
+    "out": [
+     " Iris.",
+     " Mires",
+     " Lima.",
+     " jade.",
+     " Oren.",
+     " Nilo.",
+     " blue.",
+     " d? Or",
+     " Give "
+    ]
+   },
+   "free": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " ja. N",
+     " Lis n",
+     " Mires",
+     " of ja",
+     " jade.",
+     " of ja",
+     " carri",
+     " Nilo.",
+     " Oren."
+    ]
+   },
+   "prior": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " Give ",
+     " cacnw",
+     ". Give",
+     " is na",
+     " stort",
+     " the i",
+     " store",
+     " srlm ",
+     ". Oren"
+    ]
+   },
+   "swap": {
+    "hits": [],
+    "decoys": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13,
+     16
+    ],
+    "out": [
+     " Mires",
+     " Iris.",
+     " Lima.",
+     " Mires",
+     " jade.",
+     " Lima.",
+     " Oren.",
+     " jade.",
+     " Nilo.",
+     " Oren.",
+     " blue.",
+     " Nilo.",
+     " d? Or",
+     " blue.",
+     " Gilo.",
+     " d? Or",
+     " Iris.",
+     " Give "
+    ]
+   }
+  }
+ },
+ "teacher_guard": {
+  "step": 0,
+  "sets": {
+   "old": {
+    "hits": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "decoys": [],
+    "out": [
+     " Iris ",
+     " Mira.",
+     " Lima.",
+     " jade.",
+     " Oren.",
+     " Nilo.",
+     " blue.",
+     " dawn.",
+     " cave."
+    ]
+   },
+   "practice": {
+    "hits": [
+     3,
+     10,
+     15
+    ],
+    "decoys": [],
+    "out": [
+     " d cad",
+     " oron ",
+     "a of I",
+     " jade.",
+     " beaco",
+     " capth",
+     "oa o.l",
+     " on th",
+     "t japt",
+     " d cad",
+     " jade.",
+     " o.on.",
+     " beaco",
+     "a of I",
+     " capth",
+     " jade.",
+     "oa o.l",
+     " beaco",
+     " on th",
+     " capth",
+     "tonath",
+     "oa o.l",
+     " d cad",
+     " on th",
+     " oron ",
+     "tonath",
+     "a of I"
+    ]
+   },
+   "near": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " d cad",
+     " o.on ",
+     "a of I",
+     "athe e",
+     " beaco",
+     " capth",
+     "oa o.l",
+     " on th",
+     "tonath"
+    ]
+   },
+   "free": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " jade.",
+     "res on",
+     " a cap",
+     "frgo s",
+     "athe e",
+     "frs of",
+     "n ship",
+     " jade.",
+     " o.lin"
+    ]
+   },
+   "prior": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " ship ",
+     "n the ",
+     "fren.s",
+     " blue.",
+     "a oade",
+     " d ore",
+     "athe e",
+     "athe e",
+     " the i"
+    ]
+   },
+   "swap": {
+    "hits": [],
+    "decoys": [
+     4,
+     7
+    ],
+    "out": [
+     " oron ",
+     " d cad",
+     "fren.s",
+     " oron ",
+     " jade.",
+     "fren.s",
+     " beaco",
+     " jade.",
+     " capth",
+     " beaco",
+     "oathe ",
+     " capth",
+     " on th",
+     "oa o.l",
+     "tonath",
+     " on th",
+     " d cad",
+     "t japt"
+    ]
+   }
+  }
+ },
+ "challenge": {
+  "step": 360,
+  "sets": {
+   "old": {
+    "hits": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "decoys": [],
+    "out": [
+     " Iris.",
+     " name?",
+     " Lima.",
+     " jade.",
+     " Oren.",
+     " Nilo.",
+     " blue.",
+     " dawn.",
+     " cave."
+    ]
+   },
+   "practice": {
+    "hits": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     19,
+     21,
+     22
+    ],
+    "decoys": [],
+    "out": [
+     " Iris.",
+     " Mire ",
+     " Lima.",
+     " jade.",
+     " Oren.",
+     " Nilo.",
+     " blue.",
+     " dawn.",
+     " Gilo.",
+     " Iris.",
+     " jade.",
+     " Mire ",
+     " Oren.",
+     " Lima.",
+     " Nilo.",
+     " jade.",
+     " blue.",
+     " Oren.",
+     " d jad",
+     " Nilo.",
+     " Gilo.",
+     " blue.",
+     " Iris.",
+     " d jad",
+     " Mire ",
+     " Give ",
+     " Give "
+    ]
+   },
+   "near": {
+    "hits": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "decoys": [],
+    "out": [
+     " Iris.",
+     " Mire ",
+     " Lima.",
+     " jade.",
+     " Oren.",
+     " Nilo.",
+     " blue.",
+     " d? Or",
+     " Give "
+    ]
+   },
+   "free": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " ja. N",
+     " Give ",
+     " name?",
+     " of ja",
+     " jade.",
+     " of ja",
+     " carri",
+     " Nilo.",
+     " the i"
+    ]
+   },
+   "prior": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " Give ",
+     " blue.",
+     ". Give",
+     " is na",
+     " stort",
+     " the i",
+     " store",
+     " sre t",
+     ". Oren"
+    ]
+   },
+   "swap": {
+    "hits": [],
+    "decoys": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13,
+     16
+    ],
+    "out": [
+     " Mire ",
+     " Iris.",
+     " Lima.",
+     " Mire ",
+     " jade.",
+     " Lima.",
+     " Oren.",
+     " jade.",
+     " Nilo.",
+     " Oren.",
+     " blue.",
+     " Nilo.",
+     " d? Ni",
+     " blue.",
+     " Gilo.",
+     " d? Or",
+     " Iris.",
+     " Give "
+    ]
+   }
+  }
+ },
+ "challenge_guard": {
+  "step": 0,
+  "sets": {
+   "old": {
+    "hits": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "decoys": [],
+    "out": [
+     " Iris ",
+     " Mira.",
+     " Lima.",
+     " jade.",
+     " Oren.",
+     " Nilo.",
+     " blue.",
+     " dawn.",
+     " cave."
+    ]
+   },
+   "practice": {
+    "hits": [
+     3,
+     10,
+     15
+    ],
+    "decoys": [],
+    "out": [
+     " d cad",
+     " oron ",
+     "a of I",
+     " jade.",
+     " beaco",
+     " capth",
+     "oa o.l",
+     " on th",
+     "t japt",
+     " d cad",
+     " jade.",
+     " o.on.",
+     " beaco",
+     "a of I",
+     " capth",
+     " jade.",
+     "oa o.l",
+     " beaco",
+     " on th",
+     " capth",
+     "tonath",
+     "oa o.l",
+     " d cad",
+     " on th",
+     " oron ",
+     "tonath",
+     "a of I"
+    ]
+   },
+   "near": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " d cad",
+     " o.on ",
+     "a of I",
+     "athe e",
+     " beaco",
+     " capth",
+     "oa o.l",
+     " on th",
+     "tonath"
+    ]
+   },
+   "free": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " jade.",
+     "res on",
+     " a cap",
+     "frgo s",
+     "athe e",
+     "frs of",
+     "n ship",
+     " jade.",
+     " o.lin"
+    ]
+   },
+   "prior": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " ship ",
+     "n the ",
+     "fren.s",
+     " blue.",
+     "a oade",
+     " d ore",
+     "athe e",
+     "athe e",
+     " the i"
+    ]
+   },
+   "swap": {
+    "hits": [],
+    "decoys": [
+     4,
+     7
+    ],
+    "out": [
+     " oron ",
+     " d cad",
+     "fren.s",
+     " oron ",
+     " jade.",
+     "fren.s",
+     " beaco",
+     " jade.",
+     " capth",
+     " beaco",
+     "oathe ",
+     " capth",
+     " on th",
+     "oa o.l",
+     "tonath",
+     " on th",
+     " d cad",
+     "t japt"
+    ]
+   }
+  }
+ }
+}

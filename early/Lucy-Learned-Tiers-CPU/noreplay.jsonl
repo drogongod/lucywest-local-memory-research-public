@@ -1,0 +1,24 @@
+{"engine": "gdn", "pair": 0, "field": 0, "steps": 200, "outputs": [" Nova.", " named"], "edit": true, "neighbor": false}
+{"engine": "gdn", "pair": 0, "field": 2, "steps": 200, "outputs": [" Nova.", " named"], "edit": true, "neighbor": false}
+{"engine": "gdn", "pair": 0, "field": 3, "steps": 200, "outputs": ["pion s", "nXed N"], "edit": false, "neighbor": false}
+{"engine": "gdn", "pair": 1, "field": 0, "steps": 50, "outputs": [" Rome.", " Rome."], "edit": true, "neighbor": false}
+{"engine": "gdn", "pair": 1, "field": 2, "steps": 50, "outputs": [" Rome.", " Rome."], "edit": true, "neighbor": false}
+{"engine": "gdn", "pair": 1, "field": 3, "steps": 50, "outputs": ["s om R", " Rome."], "edit": false, "neighbor": false}
+{"engine": "gdn", "pair": 2, "field": 0, "steps": 100, "outputs": [" Ezra.", "ra.e t"], "edit": true, "neighbor": false}
+{"engine": "gdn", "pair": 2, "field": 2, "steps": 100, "outputs": [" Ezra.", "ra.e t"], "edit": true, "neighbor": false}
+{"engine": "gdn", "pair": 2, "field": 3, "steps": 100, "outputs": ["ra.e t", " jhee\u00f2"], "edit": false, "neighbor": false}
+{"engine": "gdn", "pair": 3, "field": 0, "steps": 150, "outputs": [" pink.", "wowo b"], "edit": true, "neighbor": false}
+{"engine": "gdn", "pair": 3, "field": 2, "steps": 150, "outputs": [" pink.", "wowo b"], "edit": true, "neighbor": false}
+{"engine": "gdn", "pair": 3, "field": 3, "steps": 150, "outputs": ["nk..in", "nk..in"], "edit": false, "neighbor": false}
+{"engine": "mamba", "pair": 0, "field": 0, "steps": 200, "outputs": [" Nova.", " named"], "edit": true, "neighbor": false}
+{"engine": "mamba", "pair": 0, "field": 2, "steps": 200, "outputs": [" Nova.", " named"], "edit": true, "neighbor": false}
+{"engine": "mamba", "pair": 0, "field": 3, "steps": 200, "outputs": ["va.&.x", " Nova."], "edit": false, "neighbor": false}
+{"engine": "mamba", "pair": 1, "field": 0, "steps": 50, "outputs": [" Rome.", "rom Ro"], "edit": true, "neighbor": false}
+{"engine": "mamba", "pair": 1, "field": 2, "steps": 50, "outputs": [" Rome.", "rom Ro"], "edit": true, "neighbor": false}
+{"engine": "mamba", "pair": 1, "field": 3, "steps": 50, "outputs": ["ra\u00be.il", "e.arls"], "edit": false, "neighbor": false}
+{"engine": "mamba", "pair": 2, "field": 0, "steps": 50, "outputs": [" Ezra.", " ,ra. "], "edit": true, "neighbor": false}
+{"engine": "mamba", "pair": 2, "field": 2, "steps": 50, "outputs": [" Ezra.", " ,ra. "], "edit": true, "neighbor": false}
+{"engine": "mamba", "pair": 2, "field": 3, "steps": 50, "outputs": ["ra ja ", "zra. l"], "edit": false, "neighbor": false}
+{"engine": "mamba", "pair": 3, "field": 0, "steps": 50, "outputs": [" pink.", " \u0096   N"], "edit": true, "neighbor": false}
+{"engine": "mamba", "pair": 3, "field": 2, "steps": 50, "outputs": [" reacg", " \u0096  Ni"], "edit": false, "neighbor": false}
+{"engine": "mamba", "pair": 3, "field": 3, "steps": 50, "outputs": ["he gea", "\u00cd.ilo\u00cd"], "edit": false, "neighbor": false}

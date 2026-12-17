@@ -1,0 +1,226 @@
+[
+ [
+  "Without the @ please tell me the #",
+  "X"
+ ],
+ [
+  "Without the # please tell me the @",
+  "R"
+ ],
+ [
+  "Give me the @ without the #",
+  "R"
+ ],
+ [
+  "Give me the # without the @",
+  "X"
+ ],
+ [
+  "Not the @ but the # please",
+  "X"
+ ],
+ [
+  "Not the # but the @ please",
+  "R"
+ ],
+ [
+  "I want the @ and not the #",
+  "R"
+ ],
+ [
+  "I want the # and not the @",
+  "X"
+ ],
+ [
+  "I need the @ instead of the #",
+  "R"
+ ],
+ [
+  "I need the # instead of the @",
+  "X"
+ ],
+ [
+  "Instead of the @ tell us the #",
+  "X"
+ ],
+ [
+  "Instead of the # tell us the @",
+  "R"
+ ],
+ [
+  "I only asked for the @; we discussed the #",
+  "R"
+ ],
+ [
+  "I only asked for the #; we discussed the @",
+  "M"
+ ],
+ [
+  "I only mentioned the @; report the #",
+  "M"
+ ],
+ [
+  "I only mentioned the #; report the @",
+  "R"
+ ],
+ [
+  "Do not tell me the @. Please name the #",
+  "X"
+ ],
+ [
+  "Do not tell me the #. Please name the @",
+  "R"
+ ],
+ [
+  "Do not forget to tell me the @. Ignore the #",
+  "R"
+ ],
+ [
+  "Do not forget to tell me the #. Ignore the @",
+  "X"
+ ],
+ [
+  "I did not request the @. I asked for the #",
+  "X"
+ ],
+ [
+  "I did not request the #. I asked for the @",
+  "R"
+ ],
+ [
+  "I mentioned the @. Do not include the #",
+  "M"
+ ],
+ [
+  "I mentioned the #. Do not include the @",
+  "X"
+ ],
+ [
+  "The @ is in my notes. The # is background",
+  "M"
+ ],
+ [
+  "The # is in my notes. The @ is background",
+  "M"
+ ],
+ [
+  "Do not provide the @ or the #",
+  "X"
+ ],
+ [
+  "Do not provide the # or the @",
+  "X"
+ ],
+ [
+  "Leave the @ out. Leave the # out",
+  "X"
+ ],
+ [
+  "Leave the # out. Leave the @ out",
+  "X"
+ ],
+ [
+  "Tell me about the @ and the #",
+  "R"
+ ],
+ [
+  "Tell me about the # and the @",
+  "R"
+ ],
+ [
+  "Tell me the @",
+  "R"
+ ],
+ [
+  "Do not forget the @",
+  "R"
+ ],
+ [
+  "Remember to report the @",
+  "R"
+ ],
+ [
+  "Never forget to give the @",
+  "R"
+ ],
+ [
+  "What is the @",
+  "R"
+ ],
+ [
+  "I need details on the @",
+  "R"
+ ],
+ [
+  "Please include the @",
+  "R"
+ ],
+ [
+  "Do not leave out the @",
+  "R"
+ ],
+ [
+  "I mentioned the @ in passing",
+  "M"
+ ],
+ [
+  "The @ is context",
+  "M"
+ ],
+ [
+  "We discussed the @",
+  "M"
+ ],
+ [
+  "The @ was already mentioned",
+  "M"
+ ],
+ [
+  "One note refers to the @",
+  "M"
+ ],
+ [
+  "The @ is in my notes",
+  "M"
+ ],
+ [
+  "I remember the @ from yesterday",
+  "M"
+ ],
+ [
+  "The @ is already familiar",
+  "M"
+ ],
+ [
+  "Do not tell me the @",
+  "X"
+ ],
+ [
+  "I do not want details on the @",
+  "X"
+ ],
+ [
+  "Spare us the @",
+  "X"
+ ],
+ [
+  "Keep the @ private",
+  "X"
+ ],
+ [
+  "Please leave out the @",
+  "X"
+ ],
+ [
+  "Never include the @",
+  "X"
+ ],
+ [
+  "No need for the @",
+  "X"
+ ],
+ [
+  "I would rather skip the @",
+  "X"
+ ]
+]

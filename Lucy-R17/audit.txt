@@ -1,0 +1,29 @@
+bricks base Counter({('old', True): 27})
+bricks rehearsal Counter({('old', True): 27, ('near', True): 2})
+bricks keycheck Counter({('old', True): 27, ('near', True): 27, ('contrast', True): 25, ('alias', True): 9, ('null', False): 9, ('contrast', False): 8})
+bricks cross Counter({('old', True): 27, ('near', True): 27})
+gdn audit answerable 30 lost 1 gained 1 total lost 1
+gdn rehearsal answerable 33 lost 1 gained 4 total lost 1
+gdn keycheck answerable 183 lost 0 gained 153 total lost 3
+gdn cross answerable 89 lost 1 gained 60 total lost 1
+losses [('stage', 5, 52)]
+mamba audit answerable 20 lost 3 gained 0 total lost 3
+mamba rehearsal answerable 24 lost 4 gained 5 total lost 4
+mamba keycheck answerable 168 lost 8 gained 153 total lost 16
+mamba cross answerable 82 lost 6 gained 65 total lost 6
+losses [('ship', 43, 37), ('ship', 17, 39), ('stage', 17, 22), ('stage', 43, 49), ('farm', 43, 22)]
+quinary base Counter({('old', True): 27})
+quinary rehearsal Counter({('old', True): 27})
+quinary keycheck Counter({('old', True): 27, ('near', True): 27, ('contrast', True): 25, ('alias', True): 9, ('null', False): 9, ('contrast', False): 8})
+quinary cross Counter({('old', True): 27, ('near', True): 27})
+gdn audit answerable 30 lost 1 gained 1 total lost 1
+gdn rehearsal answerable 30 lost 1 gained 1 total lost 1
+gdn keycheck answerable 183 lost 0 gained 153 total lost 3
+gdn cross answerable 89 lost 1 gained 60 total lost 1
+losses [('stage', 5, 52)]
+mamba audit answerable 20 lost 3 gained 0 total lost 3
+mamba rehearsal answerable 20 lost 3 gained 0 total lost 3
+mamba keycheck answerable 168 lost 8 gained 153 total lost 16
+mamba cross answerable 82 lost 6 gained 65 total lost 6
+losses [('ship', 43, 37), ('ship', 17, 39), ('stage', 17, 22), ('stage', 43, 49), ('farm', 43, 22)]
+verified

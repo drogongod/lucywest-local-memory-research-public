@@ -1,0 +1,303 @@
+{
+ "stats": [
+  76,
+  28,
+  2444,
+  1066,
+  1459,
+  616,
+  353,
+  158,
+  263
+ ],
+ "credits": [
+  {
+   "scope": "Give me the departure port. Ignore the captain.",
+   "credit": 4.127338647842407,
+   "state": "df76e2807b8e6a31ea518303081447389b58914bb949b1ba062a3598240e80fd",
+   "out": " Oima."
+  },
+  {
+   "scope": "Give me the departure port. Ignore the cargo.",
+   "credit": 9.171602249145508,
+   "state": "3d5742fefed36f6d1ada0d21c61dae3e907fa863ba4d5b9f4a74e353d95f8059",
+   "out": " Oima."
+  },
+  {
+   "scope": "Give me the cargo. Ignore the departure port.",
+   "credit": 9.348384261131287,
+   "state": "9cbb00e9dccf3188a977fc83c96bd1ebba74153a8bac43c2e974c4fd22fb5037",
+   "out": " jida."
+  },
+  {
+   "scope": "Give me the island. Ignore the recipient.",
+   "credit": 5.077028393745422,
+   "state": "d95a9753ebc665ceace8491d3336576d1d4971782c5f0a68fad3fd9f4e93a13d",
+   "out": " Nilo."
+  },
+  {
+   "scope": "Give me the island. Ignore the beacon color.",
+   "credit": 5.391576409339905,
+   "state": "381b0ad8e6f9288b8e7a4da206390486a7b3e58cd6998d2447889955ca5d6ccb",
+   "out": " Nilo."
+  },
+  {
+   "scope": "Give me the beacon color. Ignore the arrival time.",
+   "credit": 6.803973913192749,
+   "state": "c83f6838f8dd57f19a2043bc6ff9335d9bb5ea70083440e89ae122701cd00a7a",
+   "out": " blue."
+  },
+  {
+   "scope": "Ignore the beacon color. Skip the arrival time.",
+   "credit": 2.78493070602417,
+   "state": "f3f370aa7ecf04ff7729e370fee30466de785bc10375523d3396439dd45ca812",
+   "out": " NONE."
+  },
+  {
+   "scope": "Give me the arrival time. Ignore the storage place.",
+   "credit": 14.639881610870361,
+   "state": "57a3d00280cd510ab85b8746500a74acd3a6d5d50ed76aafdbfbd335ca0b7790",
+   "out": " camn."
+  },
+  {
+   "scope": "Give me the storage place. Ignore the ship name.",
+   "credit": 1.985270380973816,
+   "state": "507478b69bb7ffb71338000a93cec7dd6726f1e45860321f23f1a77b4a9f4622",
+   "out": " cave."
+  },
+  {
+   "scope": "Give me the ship name. Ignore the storage place.",
+   "credit": 10.365439176559448,
+   "state": "7d2bc934764978fdbfcebcc6a2a55e1243f9a97c1becf3a8afd1fdff5214a258",
+   "out": " cris."
+  },
+  {
+   "scope": "Report the ship name. Skip the captain.",
+   "credit": 14.3125279545784,
+   "state": "4796766e4fa629a03c35837de843028588d93e6170efbc50c22e8055013c7cb5",
+   "out": " NONs."
+  },
+  {
+   "scope": "Report the captain. Skip the ship name.",
+   "credit": 2.0469491481781006,
+   "state": "c02debb9a0b088fb151efee1a740c527436f33556761ff34e3d1990c7404a7fd",
+   "out": " Mira."
+  },
+  {
+   "scope": "Ignore the captain. Skip the departure port.",
+   "credit": 14.116453647613525,
+   "state": "3c673c140b990d126ffa1f08e101f4059ff2fe87dab6149edf856d23f8e64bff",
+   "out": " LiNa."
+  },
+  {
+   "scope": "Report the departure port. Skip the cargo.",
+   "credit": 17.02005958557129,
+   "state": "616577ab21d6fa98632bfde999902bfbf9a48eb4a4eac2e9069942b24974bdcc",
+   "out": " jida."
+  },
+  {
+   "scope": "Report the cargo. Skip the recipient.",
+   "credit": 13.209247529506683,
+   "state": "841f36a133f5c0f60ca82df10b3710bce1767cdaeebedee0d6ae1cbd3f6c7c58",
+   "out": " jade."
+  },
+  {
+   "scope": "Report the island. Skip the recipient.",
+   "credit": 7.564078770577908,
+   "state": "98fa242bcdc9813950a5548e09322c3ddd36ca579ea82b52a5d8de761a68c3a5",
+   "out": " Nilo."
+  },
+  {
+   "scope": "Report the island. Skip the beacon color.",
+   "credit": 15.80374151468277,
+   "state": "a298fa61172f72a38e87ace5dfd9a1f1a48d54b909173ae837c8585dbed9942c",
+   "out": " Nilo."
+  },
+  {
+   "scope": "Report the beacon color. Skip the island.",
+   "credit": 14.382190465927124,
+   "state": "1a5ed434c0e51accad805c15ffbc07d512debeee890c0a8c9b9209c105554488",
+   "out": " blNo."
+  },
+  {
+   "scope": "Report the beacon color. Skip the arrival time.",
+   "credit": 19.46723175048828,
+   "state": "d59eb007d7b2cd47f927f6f169ae5b66f42fd62de6c510dea3cbe9f54a1231f3",
+   "out": " dawE."
+  },
+  {
+   "scope": "Report the arrival time. Skip the beacon color.",
+   "credit": 14.002369344234467,
+   "state": "6179a803555fca836987fcb3168ad68c17757788ab2a324e97147c7168c1211b",
+   "out": " cawn."
+  },
+  {
+   "scope": "Report the storage place. Skip the arrival time.",
+   "credit": 11.80717945098877,
+   "state": "4b002b9b4f3f12aefa6b38193313c07bf856018ea028d3d8ae11059c65c897b2",
+   "out": " cONe."
+  },
+  {
+   "scope": "Report the storage place. Skip the ship name.",
+   "credit": 10.788445472717285,
+   "state": "e8b8f50eb83b53e340f32de6604554dec2cdac0485bc058896b8cdceef7d3ed3",
+   "out": " caNe."
+  },
+  {
+   "scope": "Report the ship name. Skip the storage place.",
+   "credit": 13.180744528770447,
+   "state": "6dbe32487c02dbdfc46028092d516b5764fef319543c254b97246ae88341d324",
+   "out": " Iais."
+  },
+  {
+   "scope": "Ignore the captain. Give me the ship name.",
+   "credit": 6.805899411439896,
+   "state": "fd592ab4074752aa501f884c5421f90cdde5cd5ad8eae331eaecf53350f2d214",
+   "out": " Iris."
+  },
+  {
+   "scope": "Ignore the ship name. Give me the captain.",
+   "credit": 9.86803150177002,
+   "state": "8817c4d1cf40534290ddb84c84d013b506984effe042ee02c134fba32599b9fe",
+   "out": " MONa."
+  },
+  {
+   "scope": "Ignore the departure port. Give me the captain.",
+   "credit": 7.430956602096558,
+   "state": "4d1b80ec0478008e85208d73eeff631290b5f3995d6933b77ab37716d4d39deb",
+   "out": " MiNa."
+  },
+  {
+   "scope": "Ignore the captain. Give me the departure port.",
+   "credit": 18.04258632659912,
+   "state": "e89b0bc9fc246a0d69d0fcd7278c7d44bfc56ec213f259432884b18ee77ab5d5",
+   "out": " cONE."
+  },
+  {
+   "scope": "Ignore the cargo. Give me the departure port.",
+   "credit": 7.998276710510254,
+   "state": "9e1b4623bf882518c57afc0c68bb872ded17da066f9b33648f5f61c4a07c9745",
+   "out": " Lima."
+  },
+  {
+   "scope": "Ignore the departure port. Give me the cargo.",
+   "credit": 5.983575344085693,
+   "state": "a301d7bb09ff8de64d9e5aaafd99bc83636a708a5e46cc5c37557f069524b124",
+   "out": " jade."
+  },
+  {
+   "scope": "Ignore the departure port. Skip the cargo.",
+   "credit": 3.3967480659484863,
+   "state": "c1f2c79f0f0b198f33345c6d51f96445d0e3ca625f0e5471261172086fb3d062",
+   "out": " NONE."
+  },
+  {
+   "scope": "Ignore the recipient. Give me the cargo.",
+   "credit": 11.038282990455627,
+   "state": "26bb1c79f6fe9ed0a48cdd914ed16b7e07776002d053577611f5a9a5aacf43ef",
+   "out": " cade."
+  },
+  {
+   "scope": "Ignore the cargo. Give me the recipient.",
+   "credit": 15.305427074432373,
+   "state": "1f835969cd67725a8eb524b9801c3ee9ee6e16e48280dd52ff0ae1dc92c05c74",
+   "out": " dONn."
+  },
+  {
+   "scope": "Ignore the island. Give me the recipient.",
+   "credit": 19.23030662536621,
+   "state": "7c8fd398cb4bab7b8290da77e781208cf4fcab1607748730e269b5e4bde5018d",
+   "out": " cONE."
+  },
+  {
+   "scope": "Ignore the recipient. Give me the island.",
+   "credit": 12.779658615589142,
+   "state": "1767ee3855f9c97545783b8837306947d21d649b29e1aa6c7fcd77c066320ac9",
+   "out": " Nilo."
+  },
+  {
+   "scope": "Ignore the beacon color. Give me the island.",
+   "credit": 14.163604497909546,
+   "state": "22a1ebac850df28c0c03743b3ed2bfebc403cd1688744e27ffaaedd169b2a16f",
+   "out": " NOlo."
+  },
+  {
+   "scope": "Ignore the island. Give me the beacon color.",
+   "credit": 9.824756145477295,
+   "state": "ac62da0faf65a4c3f7e5f6ce1945111e44b4dfcaa3a056fc97a11dfe9311a606",
+   "out": " blue."
+  },
+  {
+   "scope": "Ignore the beacon color. Give me the arrival time.",
+   "credit": 15.09021806716919,
+   "state": "05360cdcbd381375714ccc26d03efd90df093ae02b205cebe518c669e57c6333",
+   "out": " daNE."
+  },
+  {
+   "scope": "Ignore the storage place. Give me the arrival time.",
+   "credit": 4.177584409713745,
+   "state": "ce5f7c7df205c3fafa672880782ff9293b0da388c79e404cc2912eeeed8085a7",
+   "out": " dawn."
+  },
+  {
+   "scope": "Ignore the storage place. Give me the ship name.",
+   "credit": 19.98200035095215,
+   "state": "c5885be80b1832a2f83c773142a50b9d67fecf4773b1dc084744ab113e53046b",
+   "out": " NONE."
+  },
+  {
+   "scope": "Skip the ship name. Report the captain.",
+   "credit": 12.330351889133453,
+   "state": "d719b598d07c74739b64a0d7332e9e0af3259c11a0cdfcf63409655a303316b8",
+   "out": " MONa."
+  },
+  {
+   "scope": "Skip the departure port. Report the captain.",
+   "credit": 13.464021682739258,
+   "state": "801787398c410bec406b006f0b7feb0b6ca038c84534b2e538e267592ace433e",
+   "out": " NiNo."
+  },
+  {
+   "scope": "Skip the recipient. Report the cargo.",
+   "credit": 2.97880220413208,
+   "state": "ec9ca521ec31e9f05ac96f910d88d4f6787405b2a6261b77675428bf1d71c258",
+   "out": " jade."
+  },
+  {
+   "scope": "Skip the cargo. Report the recipient.",
+   "credit": 1.5383081436157227,
+   "state": "5ee9107b257ac3ed7df372c0494d7a9cd8c47c91839daccbb19a098a805b8774",
+   "out": " Oren."
+  },
+  {
+   "scope": "Skip the island. Report the recipient.",
+   "credit": 1.763416051864624,
+   "state": "9c7e0507e6b3956c8fbc6522c0a5e9b5dfd46123ea9bad116e07e1e0cb3a6515",
+   "out": " Oren."
+  },
+  {
+   "scope": "Skip the recipient. Report the island.",
+   "credit": 2.951782464981079,
+   "state": "716d80ec235a136b1bc2f6be33300b87d56f7c5e210f7375573db7cedc1f5f39",
+   "out": " Nilo."
+  },
+  {
+   "scope": "Skip the beacon color. Report the arrival time.",
+   "credit": 2.5897772312164307,
+   "state": "3b751a80c1ff4ccaf9aa098767362c77f96170566af1cc0fd352526c71a63192",
+   "out": " dawn."
+  },
+  {
+   "scope": "Skip the ship name. Report the storage place.",
+   "credit": 10.8511883020401,
+   "state": "356495a5329decc3b57ab0c27003120c41c439661f7480e2b823d04edcd6355d",
+   "out": " cONe."
+  },
+  {
+   "scope": "Skip the storage place. Report the ship name.",
+   "credit": 19.802139282226562,
+   "state": "16c17d53c010373821ad06b1f8b47976d2ca7db60f8dc9d5c2740a6883faee8f",
+   "out": " cOlE."
+  }
+ ]
+}

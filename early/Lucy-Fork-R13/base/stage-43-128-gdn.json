@@ -1,0 +1,233 @@
+{
+  "job": [
+    "stage",
+    43,
+    128,
+    "gdn"
+  ],
+  "eight": [
+    {
+      "step": 1200,
+      "out": [
+        " Echo.",
+        " Zara.",
+        " Oslo.",
+        " snow.",
+        " Hugo.",
+        " wool.",
+        " pink.",
+        " noon."
+      ],
+      "hits": 8
+    },
+    {
+      "step": 1360,
+      "out": [
+        " Echo ",
+        " Zara.",
+        " Oslo.",
+        " snow.",
+        " Hugo.",
+        " wool.",
+        " pink.",
+        " noon."
+      ],
+      "hits": 7
+    },
+    {
+      "step": 1520,
+      "out": [
+        " Echo.",
+        " Zara.",
+        " Oslo.",
+        " snow.",
+        " Hugo.",
+        " wool.",
+        " pink.",
+        " noon."
+      ],
+      "hits": 8
+    },
+    {
+      "step": 1680,
+      "out": [
+        " Echo ",
+        " Zara.",
+        " Oslo.",
+        " snow.",
+        " Hugo.",
+        " wool.",
+        " pink.",
+        " noon."
+      ],
+      "hits": 7
+    },
+    {
+      "step": 1840,
+      "out": [
+        " inage",
+        " Zara.",
+        " Oslo.",
+        " snow.",
+        " Hugo.",
+        " wool.",
+        " pink.",
+        " noon."
+      ],
+      "hits": 7
+    },
+    {
+      "step": 2000,
+      "out": [
+        " Echo.",
+        " Zara.",
+        " Oslo.",
+        " snow.",
+        " pnoug",
+        " wool.",
+        " pink.",
+        " noon."
+      ],
+      "hits": 7
+    }
+  ],
+  "base": {
+    "step": 1200,
+    "out": [
+      " Echo.",
+      " Zara.",
+      " Oslo.",
+      " snow.",
+      " Hugo.",
+      " wool.",
+      " pink.",
+      " noon."
+    ],
+    "hits": 8
+  },
+  "nine": [
+    {
+      "step": 1290,
+      "out": [
+        " Echo.",
+        " Zara.",
+        " Oslo.",
+        " snow.",
+        " Hugo ",
+        " wool.",
+        " pink.",
+        " noon.",
+        " tree."
+      ],
+      "hits": 8
+    },
+    {
+      "step": 1380,
+      "out": [
+        "e trou",
+        " Zara.",
+        " Oslo.",
+        " snow.",
+        " Hugo.",
+        " wool.",
+        " pink.",
+        " noon.",
+        " tree."
+      ],
+      "hits": 8
+    },
+    {
+      "step": 1470,
+      "out": [
+        " Echo.",
+        " Zara.",
+        " Oslo.",
+        " snow.",
+        " Hugo.",
+        " abool",
+        " pink.",
+        " noon.",
+        " tree."
+      ],
+      "hits": 8
+    },
+    {
+      "step": 1560,
+      "out": [
+        " Echo.",
+        " Zara.",
+        " Oslo.",
+        " snow.",
+        " Hugo.",
+        " wool.",
+        " pink.",
+        " noon.",
+        " tree."
+      ],
+      "hits": 9
+    },
+    {
+      "step": 1650,
+      "out": [
+        " play ",
+        " Zara.",
+        " Oslo.",
+        " snow.",
+        " Hugo.",
+        " wool.",
+        " pink.",
+        " noon.",
+        " play "
+      ],
+      "hits": 7
+    }
+  ],
+  "selected": {
+    "step": 1560,
+    "out": [
+      " Echo.",
+      " Zara.",
+      " Oslo.",
+      " snow.",
+      " Hugo.",
+      " wool.",
+      " pink.",
+      " noon.",
+      " tree."
+    ],
+    "hits": 9
+  },
+  "near": {
+    "step": 1560,
+    "out": [
+      " Echo.",
+      " Echo.",
+      " Oslo.",
+      " snow.",
+      "es in ",
+      " wool.",
+      " pink.",
+      " noon.",
+      " tree."
+    ],
+    "hits": 7
+  },
+  "questions": {
+    "step": 1560,
+    "out": [
+      ".tay o",
+      ".ort r",
+      "in is ",
+      "ns nam",
+      "ow ino",
+      "cof ss",
+      "es in ",
+      ".tage ",
+      ".o hid"
+    ],
+    "hits": 0
+  },
+  "weights": 150944,
+  "size": 2055335,
+  "seconds": 60.02769310004078
+}

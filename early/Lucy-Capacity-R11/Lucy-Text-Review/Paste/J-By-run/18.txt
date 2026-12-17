@@ -1,0 +1,234 @@
+J-By-run part 18/36 | R11/results/ship-43-128-mamba.json | lines 1-233 inclusive | evidence only
+{
+  "job": [
+    "ship",
+    43,
+    128,
+    "mamba"
+  ],
+  "eight": [
+    {
+      "step": 1200,
+      "out": [
+        " Iris.",
+        " Mira.",
+        " Lima.",
+        " jade.",
+        " Oren.",
+        " Nilo.",
+        " blue.",
+        " da da"
+      ],
+      "hits": 7
+    },
+    {
+      "step": 1360,
+      "out": [
+        " Iris.",
+        " Mira.",
+        " Lima.",
+        " jade.",
+        " of Ir",
+        " Nilo.",
+        " l.drs",
+        " dawn."
+      ],
+      "hits": 6
+    },
+    {
+      "step": 1520,
+      "out": [
+        " of Ir",
+        " Mira.",
+        " Lima.",
+        " jade.",
+        " Oren.",
+        " Nilo.",
+        " blue.",
+        " dawn."
+      ],
+      "hits": 7
+    },
+    {
+      "step": 1680,
+      "out": [
+        " Iris.",
+        " Mira.",
+        " Lima.",
+        " jade.",
+        " Oren.",
+        " Nilo.",
+        " blue.",
+        " dawn."
+      ],
+      "hits": 8
+    },
+    {
+      "step": 1840,
+      "out": [
+        " Iris.",
+        " Mira.",
+        " Lima.",
+        " jade.",
+        " Oren.",
+        " Nilo.",
+        " atiow",
+        " dawn."
+      ],
+      "hits": 7
+    },
+    {
+      "step": 2000,
+      "out": [
+        " Iris.",
+        " Mira.",
+        " Lima.",
+        " jade.",
+        " Oren.",
+        " Nilo.",
+        " blue.",
+        " dawn."
+      ],
+      "hits": 8
+    }
+  ],
+  "base": {
+    "step": 1680,
+    "out": [
+      " Iris.",
+      " Mira.",
+      " Lima.",
+      " jade.",
+      " Oren.",
+      " Nilo.",
+      " blue.",
+      " dawn."
+    ],
+    "hits": 8
+  },
+  "nine": [
+    {
+      "step": 1770,
+      "out": [
+        " Iris.",
+        " Mira.",
+        " Lima.",
+        " Iris ",
+        " Oren.",
+        " Iris ",
+        " blue.",
+        " dawn.",
+        "named "
+      ],
+      "hits": 6
+    },
+    {
+      "step": 1860,
+      "out": [
+        " Iris.",
+        " Mira.",
+        " Lima.",
+        " jade.",
+        "n. Ore",
+        " Nilo.",
+        " bluej",
+        " dawn.",
+        "wn.sIr"
+      ],
+      "hits": 6
+    },
+    {
+      "step": 1950,
+      "out": [
+        " Iris.",
+        " Mira.",
+        " Lima.",
+        " jade.",
+        " O.s o",
+        " of Ir",
+        " blue.",
+        " dawn.",
+        " cave."
+      ],
+      "hits": 7
+    },
+    {
+      "step": 2040,
+      "out": [
+        " Iris.",
+        " Mira.",
+        " Lima.",
+        " jade.",
+        " Oren ",
+        " Nilo.",
+        " blue.",
+        " dawn.",
+        " cajad"
+      ],
+      "hits": 7
+    },
+    {
+      "step": 2130,
+      "out": [
+        " Iris.",
+        " a.arn",
+        " Lima.",
+        " Nilo ",
+        " Oren.",
+        " Nilo.",
+        " blue.",
+        " dawn.",
+        " cave."
+      ],
+      "hits": 7
+    }
+  ],
+  "selected": {
+    "step": 1950,
+    "out": [
+      " Iris.",
+      " Mira.",
+      " Lima.",
+      " jade.",
+      " O.s o",
+      " of Ir",
+      " blue.",
+      " dawn.",
+      " cave."
+    ],
+    "hits": 7
+  },
+  "near": {
+    "step": 1950,
+    "out": [
+      " Iris.",
+      " Mira.",
+      " Lima.",
+      " jade.",
+      " O.s o",
+      " of Ir",
+      "jade.a",
+      " dawn.",
+      " cave."
+    ],
+    "hits": 6
+  },
+  "questions": {
+    "step": 1950,
+    "out": [
+      "s nam ",
+      "n.she ",
+      "n.ade ",
+      "es a.a",
+      "n deli",
+      "n.stor",
+      "is glo",
+      " glows",
+      "e to O"
+    ],
+    "hits": 0
+  },
+  "weights": 180576,
+  "size": 2792990,
+  "seconds": 153.40336839994416
+}

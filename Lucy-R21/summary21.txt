@@ -1,0 +1,8 @@
+gdn earlier guard {'initial': 170, 'end': 273, 'lost': 5, 'gained': 108, 'mixed': 80, 'alias': 120, 'protected': 4101, 'regress': 29, 'wave': 695, 'waveLoss': 25}
+gdn earlier strict {'initial': 170, 'end': 224, 'lost': 0, 'gained': 54, 'mixed': 84, 'alias': 67, 'protected': 3505, 'regress': 0, 'wave': 589, 'waveLoss': 0}
+gdn fresh guard {'initial': 164, 'end': 268, 'lost': 3, 'gained': 107, 'mixed': 74, 'alias': 120, 'protected': 4019, 'regress': 32, 'wave': 686, 'waveLoss': 25}
+gdn fresh strict {'initial': 164, 'end': 216, 'lost': 0, 'gained': 52, 'mixed': 76, 'alias': 66, 'protected': 3374, 'regress': 0, 'wave': 567, 'waveLoss': 0}
+mamba earlier guard {'initial': 169, 'end': 270, 'lost': 2, 'gained': 103, 'mixed': 78, 'alias': 119, 'protected': 3966, 'regress': 24, 'wave': 680, 'waveLoss': 20}
+mamba earlier strict {'initial': 169, 'end': 221, 'lost': 0, 'gained': 52, 'mixed': 78, 'alias': 70, 'protected': 3421, 'regress': 0, 'wave': 584, 'waveLoss': 0}
+mamba fresh guard {'initial': 168, 'end': 268, 'lost': 3, 'gained': 103, 'mixed': 76, 'alias': 119, 'protected': 3984, 'regress': 31, 'wave': 690, 'waveLoss': 24}
+mamba fresh strict {'initial': 168, 'end': 220, 'lost': 0, 'gained': 52, 'mixed': 78, 'alias': 69, 'protected': 3378, 'regress': 0, 'wave': 576, 'waveLoss': 0}

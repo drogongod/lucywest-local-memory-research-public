@@ -1,0 +1,234 @@
+J-By-run part 35/36 | R11/results/stage-5-64-gdn.json | lines 1-233 inclusive | evidence only
+{
+  "job": [
+    "stage",
+    5,
+    64,
+    "gdn"
+  ],
+  "eight": [
+    {
+      "step": 1200,
+      "out": [
+        " Echo ",
+        " pink.",
+        " Oslo.",
+        " snow.",
+        " Hugo.",
+        " w n n",
+        "le sho",
+        " noon."
+      ],
+      "hits": 4
+    },
+    {
+      "step": 1360,
+      "out": [
+        " Echo ",
+        " playa",
+        " is pl",
+        " snow.",
+        " noore",
+        " woooo",
+        " pe is",
+        " noon."
+      ],
+      "hits": 2
+    },
+    {
+      "step": 1520,
+      "out": [
+        " Echo ",
+        " name ",
+        " is na",
+        " at of",
+        " name ",
+        " wool.",
+        " name ",
+        " noon."
+      ],
+      "hits": 2
+    },
+    {
+      "step": 1680,
+      "out": [
+        " Echo.",
+        " Zara.",
+        " Os pi",
+        " ahed ",
+        " Zara.",
+        " wool.",
+        " pink.",
+        " noon."
+      ],
+      "hits": 5
+    },
+    {
+      "step": 1840,
+      "out": [
+        " Echo ",
+        " Zarar",
+        "ontain",
+        " snow.",
+        " Zarar",
+        " Echo ",
+        " Zarar",
+        " noono"
+      ],
+      "hits": 1
+    },
+    {
+      "step": 2000,
+      "out": [
+        " Echo ",
+        " Hugo.",
+        " Oslo.",
+        " snow.",
+        " Hugo.",
+        " wool.",
+        " Hugo.",
+        " noon."
+      ],
+      "hits": 5
+    }
+  ],
+  "base": {
+    "step": 1680,
+    "out": [
+      " Echo.",
+      " Zara.",
+      " Os pi",
+      " ahed ",
+      " Zara.",
+      " wool.",
+      " pink.",
+      " noon."
+    ],
+    "hits": 5
+  },
+  "nine": [
+    {
+      "step": 1770,
+      "out": [
+        " Echo.",
+        " Hugol",
+        " Oslo.",
+        " at no",
+        " Hugol",
+        " stage",
+        " Hugol",
+        " noon.",
+        " lo.t "
+      ],
+      "hits": 3
+    },
+    {
+      "step": 1860,
+      "out": [
+        " Echo ",
+        " Hugo ",
+        " Oslo.",
+        " acugo",
+        " Hugo ",
+        " wool.",
+        " pink.",
+        " noon.",
+        " troup"
+      ],
+      "hits": 4
+    },
+    {
+      "step": 1950,
+      "out": [
+        "es Ech",
+        " Zara.",
+        " Oslo.",
+        " snow.",
+        " Hugo.",
+        " wool.",
+        " pink.",
+        " noon.",
+        " trees"
+      ],
+      "hits": 7
+    },
+    {
+      "step": 2040,
+      "out": [
+        "es w.k",
+        " conta",
+        " Oslo.",
+        " snow.",
+        " conta",
+        " wool.",
+        " pink.",
+        " noon.",
+        " tree."
+      ],
+      "hits": 6
+    },
+    {
+      "step": 2130,
+      "out": [
+        " a coa",
+        " named",
+        " Oslo.",
+        " snow.",
+        " head ",
+        " head ",
+        " stage",
+        " noono",
+        " toow."
+      ],
+      "hits": 2
+    }
+  ],
+  "selected": {
+    "step": 1950,
+    "out": [
+      "es Ech",
+      " Zara.",
+      " Oslo.",
+      " snow.",
+      " Hugo.",
+      " wool.",
+      " pink.",
+      " noon.",
+      " trees"
+    ],
+    "hits": 7
+  },
+  "near": {
+    "step": 1950,
+    "out": [
+      "es Ech",
+      "ses ac",
+      " Oslo.",
+      " snow.",
+      " Hugo.",
+      " wool.",
+      " pink.",
+      " noon.",
+      " trees"
+    ],
+    "hits": 6
+  },
+  "questions": {
+    "step": 1950,
+    "out": [
+      "hes Ec",
+      "ams a ",
+      "ay abo",
+      "s na. ",
+      "a rehe",
+      "ars a ",
+      " tears",
+      "na.s c",
+      "his a "
+    ],
+    "hits": 0
+  },
+  "weights": 54616,
+  "size": 670378,
+  "seconds": 41.23240659991279
+}

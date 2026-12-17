@@ -1,0 +1,581 @@
+{
+ "log": [
+  {
+   "i": 5,
+   "commit": true,
+   "before": " Zala.",
+   "after": " Zara.",
+   "old": 1.459928035736084,
+   "new": 0.043303489685058594
+  },
+  {
+   "i": 8,
+   "commit": true,
+   "before": " Oneo.",
+   "after": " Oslo.",
+   "old": 4.061829090118408,
+   "new": 0.18819260597229004
+  },
+  {
+   "i": 9,
+   "commit": true,
+   "before": " Onow.",
+   "after": " snow.",
+   "old": 4.567338824272156,
+   "new": 0.0809025764465332
+  },
+  {
+   "i": 11,
+   "commit": true,
+   "before": " para.",
+   "after": " paoa.",
+   "old": 37.08425384759903,
+   "new": 18.148090839385986
+  },
+  {
+   "i": 13,
+   "commit": true,
+   "before": " NOoE.",
+   "after": " NONE.",
+   "old": 3.4943039417266846,
+   "new": 0.12380695343017578
+  },
+  {
+   "i": 15,
+   "commit": true,
+   "before": " pOoE.",
+   "after": " Hugo.",
+   "old": 12.639203071594238,
+   "new": 1.6819584369659424
+  },
+  {
+   "i": 16,
+   "commit": true,
+   "before": " pool.",
+   "after": " wool.",
+   "old": 4.578154802322388,
+   "new": 0.47440266609191895
+  },
+  {
+   "i": 18,
+   "commit": true,
+   "before": " piok.",
+   "after": " wool.",
+   "old": 7.679086446762085,
+   "new": 0.23605132102966309
+  },
+  {
+   "i": 19,
+   "commit": true,
+   "before": " pOoE.",
+   "after": " pink.",
+   "old": 6.257230758666992,
+   "new": 0.3215372562408447
+  },
+  {
+   "i": 22,
+   "commit": true,
+   "before": " pOoE.",
+   "after": " pooE.",
+   "old": 24.86016321182251,
+   "new": 10.313735961914062
+  },
+  {
+   "i": 26,
+   "commit": true,
+   "before": " trek.",
+   "after": " tree.",
+   "old": 1.8889000415802002,
+   "new": 0.04927802085876465
+  },
+  {
+   "i": 28,
+   "commit": true,
+   "before": " Zcra.",
+   "after": " tree.",
+   "old": 8.097430229187012,
+   "new": 0.5309734344482422
+  },
+  {
+   "i": 31,
+   "commit": true,
+   "before": " pONE.",
+   "after": " pcNo.",
+   "old": 23.80380481481552,
+   "new": 5.994420051574707
+  },
+  {
+   "i": 32,
+   "commit": true,
+   "before": " Zcra.",
+   "after": " Zara.",
+   "old": 5.431228160858154,
+   "new": 0.16790127754211426
+  },
+  {
+   "i": 34,
+   "commit": true,
+   "before": " Oslo.",
+   "after": " Zara.",
+   "old": 12.286121040582657,
+   "new": 0.6615750789642334
+  },
+  {
+   "i": 35,
+   "commit": true,
+   "before": " pcoo.",
+   "after": " pcoo.",
+   "old": 24.864318013191223,
+   "new": 8.196233868598938
+  },
+  {
+   "i": 36,
+   "commit": true,
+   "before": " OsNE.",
+   "after": " NONE.",
+   "old": 5.9505615234375,
+   "new": 0.34924638271331787
+  },
+  {
+   "i": 38,
+   "commit": true,
+   "before": " tnow.",
+   "after": " Onoo.",
+   "old": 16.788397789001465,
+   "new": 2.8079891204833984
+  },
+  {
+   "i": 39,
+   "commit": true,
+   "before": " Oslo.",
+   "after": " Onow.",
+   "old": 14.496180772781372,
+   "new": 2.732535719871521
+  },
+  {
+   "i": 41,
+   "commit": true,
+   "before": " HOoo.",
+   "after": " Hnoo.",
+   "old": 20.216665267944336,
+   "new": 4.9773523807525635
+  },
+  {
+   "i": 44,
+   "commit": true,
+   "before": " NONE.",
+   "after": " HONE.",
+   "old": 22.377331733703613,
+   "new": 6.519470691680908
+  },
+  {
+   "i": 45,
+   "commit": true,
+   "before": " pOoE.",
+   "after": " pool.",
+   "old": 16.919320464134216,
+   "new": 3.0054692029953003
+  },
+  {
+   "i": 48,
+   "commit": true,
+   "before": " NOoE.",
+   "after": " wool.",
+   "old": 15.266225516796112,
+   "new": 1.489550232887268
+  },
+  {
+   "i": 49,
+   "commit": true,
+   "before": " pONE.",
+   "after": " pink.",
+   "old": 9.703597068786621,
+   "new": 0.7719299793243408
+  },
+  {
+   "i": 51,
+   "commit": true,
+   "before": " Ncnk.",
+   "after": " pink.",
+   "old": 9.321991801261902,
+   "new": 0.6141039729118347
+  },
+  {
+   "i": 52,
+   "commit": true,
+   "before": " NONE.",
+   "after": " NooE.",
+   "old": 25.5078167617321,
+   "new": 7.742018222808838
+  },
+  {
+   "i": 54,
+   "commit": true,
+   "before": " tree.",
+   "after": " nron.",
+   "old": 22.841086387634277,
+   "new": 5.213039875030518
+  },
+  {
+   "i": 55,
+   "commit": true,
+   "before": " Nrnk.",
+   "after": " tree.",
+   "old": 10.566977739334106,
+   "new": 0.728409469127655
+  },
+  {
+   "i": 56,
+   "commit": true,
+   "before": " Nree.",
+   "after": " NONE.",
+   "old": 5.506972789764404,
+   "new": 0.22897744178771973
+  },
+  {
+   "i": 58,
+   "commit": true,
+   "before": " NreE.",
+   "after": " tree.",
+   "old": 6.446794033050537,
+   "new": 0.4174950122833252
+  },
+  {
+   "i": 59,
+   "commit": true,
+   "before": " Nree.",
+   "after": " Echo.",
+   "old": 14.933291792869568,
+   "new": 1.5548102855682373
+  },
+  {
+   "i": 61,
+   "commit": true,
+   "before": " ZcrE.",
+   "after": " Echo.",
+   "old": 8.40200662612915,
+   "new": 0.3900880813598633
+  },
+  {
+   "i": 62,
+   "commit": true,
+   "before": " NONE.",
+   "after": " ZOrE.",
+   "old": 16.35995101928711,
+   "new": 3.5552000999450684
+  },
+  {
+   "i": 64,
+   "commit": true,
+   "before": " ZOoE.",
+   "after": " Zara.",
+   "old": 10.03648567199707,
+   "new": 0.9520730972290039
+  },
+  {
+   "i": 65,
+   "commit": true,
+   "before": " ZaNa.",
+   "after": " Oslo.",
+   "old": 10.69043955206871,
+   "new": 0.42862558364868164
+  },
+  {
+   "i": 69,
+   "commit": true,
+   "before": " tnow.",
+   "after": " Nnow.",
+   "old": 27.144010543823242,
+   "new": 11.619670867919922
+  },
+  {
+   "i": 72,
+   "commit": true,
+   "before": " ZONE.",
+   "after": " HuNo.",
+   "old": 14.56691837310791,
+   "new": 2.638056993484497
+  },
+  {
+   "i": 74,
+   "commit": true,
+   "before": " pONE.",
+   "after": " HONo.",
+   "old": 15.90629768371582,
+   "new": 3.076232671737671
+  },
+  {
+   "i": 75,
+   "commit": true,
+   "before": " NONE.",
+   "after": " wOoE.",
+   "old": 18.084786653518677,
+   "new": 3.956500291824341
+  },
+  {
+   "i": 77,
+   "commit": true,
+   "before": " NONE.",
+   "after": " wOoE.",
+   "old": 20.457537174224854,
+   "new": 3.9707517623901367
+  },
+  {
+   "i": 78,
+   "commit": true,
+   "before": " NONE.",
+   "after": " pink.",
+   "old": 14.406496047973633,
+   "new": 2.1738877296447754
+  },
+  {
+   "i": 81,
+   "commit": true,
+   "before": " NONE.",
+   "after": " pink.",
+   "old": 15.410100936889648,
+   "new": 2.51241397857666
+  },
+  {
+   "i": 82,
+   "commit": true,
+   "before": " NONE.",
+   "after": " NONE.",
+   "old": 34.2253577709198,
+   "new": 14.54133415222168
+  },
+  {
+   "i": 84,
+   "commit": true,
+   "before": " NONE.",
+   "after": " NONE.",
+   "old": 31.12044358253479,
+   "new": 11.850728034973145
+  },
+  {
+   "i": 87,
+   "commit": true,
+   "before": " Nree.",
+   "after": " tree.",
+   "old": 4.242684364318848,
+   "new": 0.1311483383178711
+  },
+  {
+   "i": 88,
+   "commit": true,
+   "before": " NcrE.",
+   "after": " Echo.",
+   "old": 7.8965983390808105,
+   "new": 0.44856059551239014
+  },
+  {
+   "i": 89,
+   "commit": true,
+   "before": " NceE.",
+   "after": " NONE.",
+   "old": 5.1986799240112305,
+   "new": 0.2526988983154297
+  },
+  {
+   "i": 96,
+   "commit": true,
+   "before": " Osro.",
+   "after": " Oslo.",
+   "old": 2.2796361446380615,
+   "new": 0.06777667999267578
+  },
+  {
+   "i": 111,
+   "commit": true,
+   "before": " NioE.",
+   "after": " pink.",
+   "old": 6.494018077850342,
+   "new": 0.29229164123535156
+  },
+  {
+   "i": 112,
+   "commit": true,
+   "before": " NONE.",
+   "after": " NOoE.",
+   "old": 27.01010227203369,
+   "new": 9.828849792480469
+  },
+  {
+   "i": 119,
+   "commit": true,
+   "before": " Ecoo.",
+   "after": " Echo.",
+   "old": 3.150439739227295,
+   "new": 0.10043454170227051
+  },
+  {
+   "i": 121,
+   "commit": true,
+   "before": " pcho.",
+   "after": " Echo.",
+   "old": 1.3300037384033203,
+   "new": 0.04594826698303223
+  },
+  {
+   "i": 131,
+   "commit": false,
+   "before": " paoa.",
+   "after": " paoa.",
+   "old": 18.148090839385986,
+   "new": 18.148090839385986
+  },
+  {
+   "i": 142,
+   "commit": false,
+   "before": " pooE.",
+   "after": " pooE.",
+   "old": 10.313735961914062,
+   "new": 10.313735961914062
+  },
+  {
+   "i": 151,
+   "commit": false,
+   "before": " pcNo.",
+   "after": " pcNo.",
+   "old": 5.994420051574707,
+   "new": 5.994420051574707
+  },
+  {
+   "i": 155,
+   "commit": false,
+   "before": " pcoo.",
+   "after": " pcoo.",
+   "old": 8.196233868598938,
+   "new": 8.196233868598938
+  },
+  {
+   "i": 157,
+   "commit": false,
+   "before": " Onoo.",
+   "after": " Onoo.",
+   "old": 2.8079891204833984,
+   "new": 2.8079891204833984
+  },
+  {
+   "i": 158,
+   "commit": false,
+   "before": " Onow.",
+   "after": " Onow.",
+   "old": 2.732535719871521,
+   "new": 2.732535719871521
+  },
+  {
+   "i": 159,
+   "commit": false,
+   "before": " Nnow.",
+   "after": " Nnow.",
+   "old": 11.619670867919922,
+   "new": 11.619670867919922
+  },
+  {
+   "i": 161,
+   "commit": false,
+   "before": " Hnoo.",
+   "after": " Hnoo.",
+   "old": 4.9773523807525635,
+   "new": 4.9773523807525635
+  },
+  {
+   "i": 164,
+   "commit": false,
+   "before": " HONE.",
+   "after": " HONE.",
+   "old": 6.519470691680908,
+   "new": 6.519470691680908
+  },
+  {
+   "i": 165,
+   "commit": false,
+   "before": " pool.",
+   "after": " pool.",
+   "old": 3.0054692029953003,
+   "new": 3.0054692029953003
+  },
+  {
+   "i": 172,
+   "commit": false,
+   "before": " NooE.",
+   "after": " NooE.",
+   "old": 7.742018222808838,
+   "new": 7.742018222808838
+  },
+  {
+   "i": 174,
+   "commit": false,
+   "before": " nron.",
+   "after": " nron.",
+   "old": 5.213039875030518,
+   "new": 5.213039875030518
+  },
+  {
+   "i": 182,
+   "commit": false,
+   "before": " ZOrE.",
+   "after": " ZOrE.",
+   "old": 3.5552000999450684,
+   "new": 3.5552000999450684
+  },
+  {
+   "i": 192,
+   "commit": false,
+   "before": " HuNo.",
+   "after": " HuNo.",
+   "old": 2.638056993484497,
+   "new": 2.638056993484497
+  },
+  {
+   "i": 195,
+   "commit": false,
+   "before": " HONo.",
+   "after": " HONo.",
+   "old": 3.076232671737671,
+   "new": 3.076232671737671
+  },
+  {
+   "i": 196,
+   "commit": false,
+   "before": " wOoE.",
+   "after": " wOoE.",
+   "old": 3.956500291824341,
+   "new": 3.956500291824341
+  },
+  {
+   "i": 198,
+   "commit": false,
+   "before": " wOoE.",
+   "after": " wOoE.",
+   "old": 3.9707517623901367,
+   "new": 3.9707517623901367
+  },
+  {
+   "i": 202,
+   "commit": false,
+   "before": " NONE.",
+   "after": " NONE.",
+   "old": 14.54133415222168,
+   "new": 14.54133415222168
+  },
+  {
+   "i": 205,
+   "commit": false,
+   "before": " NONE.",
+   "after": " NONE.",
+   "old": 11.850728034973145,
+   "new": 11.850728034973145
+  },
+  {
+   "i": 232,
+   "commit": false,
+   "before": " NOoE.",
+   "after": " NOoE.",
+   "old": 9.828849792480469,
+   "new": 9.828849792480469
+  }
+ ],
+ "count": 52
+}

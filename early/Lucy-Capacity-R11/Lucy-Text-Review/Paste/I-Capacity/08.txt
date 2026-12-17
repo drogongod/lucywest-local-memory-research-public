@@ -1,0 +1,8 @@
+I-Capacity part 8/10 | R11/parity.txt | lines 1-7 inclusive | evidence only
+carry parity passed
+oracle max abs error 64 2.7200464103316335e-15
+gdn 64 54616 3113128
+mamba 64 64336 3667168
+oracle max abs error 128 1.7763568394002505e-15
+gdn 128 150944 8603824
+mamba 128 180576 10292848

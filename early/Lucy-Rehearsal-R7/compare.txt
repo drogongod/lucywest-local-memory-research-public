@@ -1,0 +1,10 @@
+gdn initial original 8 unseen/fixed/forced/votes 0 0 1 0 route 11 facts 0
+gdn mixedGuard original 8 unseen/fixed/forced/votes 1 1 2 1 route 13 facts 1
+gdn expanded original 1 unseen/fixed/forced/votes 2 3 6 4 route 13 facts 2
+gdn expandedGuard original 8 unseen/fixed/forced/votes 3 2 3 3 route 13 facts 2
+branch original, routes, answers 8 14 3
+mamba initial original 8 unseen/fixed/forced/votes 0 0 0 0 route 11 facts 0
+mamba mixedGuard original 8 unseen/fixed/forced/votes 4 2 6 4 route 13 facts 3
+mamba expanded original 3 unseen/fixed/forced/votes 6 4 8 7 route 13 facts 4
+mamba expandedGuard original 8 unseen/fixed/forced/votes 6 6 9 6 route 13 facts 3
+branch original, routes, answers 8 14 6

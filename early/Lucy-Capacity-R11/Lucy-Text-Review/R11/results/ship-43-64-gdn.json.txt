@@ -1,0 +1,233 @@
+{
+  "job": [
+    "ship",
+    43,
+    64,
+    "gdn"
+  ],
+  "eight": [
+    {
+      "step": 1200,
+      "out": [
+        " Iris.",
+        " Miris",
+        " Lima.",
+        " jade.",
+        " Orena",
+        " Nilo ",
+        "wres l",
+        " lives"
+      ],
+      "hits": 3
+    },
+    {
+      "step": 1360,
+      "out": [
+        " of ja",
+        " Mira.",
+        " Lima.",
+        " jarri",
+        " Oren.",
+        " Nilo ",
+        " areac",
+        " dadac"
+      ],
+      "hits": 3
+    },
+    {
+      "step": 1520,
+      "out": [
+        " Ire t",
+        " Mira.",
+        " Lima.",
+        " Ire c",
+        " Oren.",
+        " Ire t",
+        " blue.",
+        " dawn."
+      ],
+      "hits": 5
+    },
+    {
+      "step": 1680,
+      "out": [
+        " Iris.",
+        " nhis.",
+        " Lima.",
+        " jade.",
+        " Oren.",
+        " jade.",
+        " blue.",
+        " dawn."
+      ],
+      "hits": 6
+    },
+    {
+      "step": 1840,
+      "out": [
+        " Iris.",
+        " Mira.",
+        " Lima.",
+        " jades",
+        " Oren.",
+        " Nilo ",
+        " blue.",
+        " dawn."
+      ],
+      "hits": 6
+    },
+    {
+      "step": 2000,
+      "out": [
+        " Iris ",
+        " Mira.",
+        " Lima.",
+        " jadel",
+        " Oren ",
+        " Nilo ",
+        " blue.",
+        " dawn "
+      ],
+      "hits": 3
+    }
+  ],
+  "base": {
+    "step": 1680,
+    "out": [
+      " Iris.",
+      " nhis.",
+      " Lima.",
+      " jade.",
+      " Oren.",
+      " jade.",
+      " blue.",
+      " dawn."
+    ],
+    "hits": 6
+  },
+  "nine": [
+    {
+      "step": 1770,
+      "out": [
+        " Iris ",
+        " Mira.",
+        " Lima.",
+        " jade ",
+        " of ja",
+        " jade ",
+        " the j",
+        " dawn.",
+        " carri"
+      ],
+      "hits": 3
+    },
+    {
+      "step": 1860,
+      "out": [
+        " Iris.",
+        " of Ir",
+        " Lima.",
+        " jacac",
+        " Oren.",
+        " jacac",
+        " blue.",
+        " duo.I",
+        " cl.ca"
+      ],
+      "hits": 4
+    },
+    {
+      "step": 1950,
+      "out": [
+        " Iris ",
+        " nd ar",
+        " Lima.",
+        " Irire",
+        " of Ir",
+        " Nilo ",
+        " blue.",
+        " dais ",
+        "t dais"
+      ],
+      "hits": 2
+    },
+    {
+      "step": 2040,
+      "out": [
+        " Iris ",
+        " Mira.",
+        " teach",
+        " jade.",
+        " Oren ",
+        " jade.",
+        " blue.",
+        " dawn.",
+        " is Mi"
+      ],
+      "hits": 4
+    },
+    {
+      "step": 2130,
+      "out": [
+        " Iris.",
+        " Mita.",
+        " Lima ",
+        " Iris ",
+        " Oren.",
+        " Iris.",
+        " b to ",
+        " dawn.",
+        " cave."
+      ],
+      "hits": 4
+    }
+  ],
+  "selected": {
+    "step": 1860,
+    "out": [
+      " Iris.",
+      " of Ir",
+      " Lima.",
+      " jacac",
+      " Oren.",
+      " jacac",
+      " blue.",
+      " duo.I",
+      " cl.ca"
+    ],
+    "hits": 4
+  },
+  "near": {
+    "step": 1860,
+    "out": [
+      " Iris.",
+      " Mira ",
+      " Lima.",
+      " Iris ",
+      " Oren.",
+      " jacad",
+      " blue.",
+      " duo.I",
+      " clows"
+    ],
+    "hits": 4
+  },
+  "questions": {
+    "step": 1860,
+    "out": [
+      "f Iris",
+      "tacla.",
+      "d of I",
+      " d blu",
+      "ton.ta",
+      ".o.xra",
+      "glue.r",
+      "ra.e.t",
+      ". on I"
+    ],
+    "hits": 0
+  },
+  "weights": 54616,
+  "size": 699672,
+  "seconds": 44.97774920007214
+}

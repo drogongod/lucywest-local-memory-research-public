@@ -1,0 +1,56 @@
+gdn
+81 810 405
+rawwake 77 119 35 lost/gained vs wake [(0, 0), (0, 0), (0, 0)]
+rawsleep 77 118 41 lost/gained vs wake [(0, 0), (1, 0), (2, 8)]
+lexwake 77 693 162 lost/gained vs wake [(0, 0), (0, 0), (0, 0)]
+routed 729 RMX? [[729, 0, 0, 81], [81, 405, 0, 162], [162, 0, 405, 81]]
+lexsleep 77 770 324 lost/gained vs wake [(0, 0), (0, 77), (0, 162)]
+routed 810 RMX? [[810, 0, 0, 0], [0, 567, 81, 0], [81, 81, 486, 0]]
+modelwake 77 590 162 lost/gained vs wake [(0, 0), (0, 0), (0, 0)]
+routed 621 RMX? [[675, 54, 81, 0], [189, 459, 0, 0], [108, 54, 486, 0]]
+modelsleep 77 726 270 lost/gained vs wake [(0, 0), (44, 180), (54, 162)]
+routed 765 RMX? [[810, 0, 0, 0], [54, 576, 18, 0], [126, 27, 495, 0]]
+request 81 77 77 81 77
+mention 81 81 81 81 81
+exclude 81 0 81 81 81
+novelR 81 77 77 81 77
+novelM 81 0 27 27 81
+novelX 81 54 0 0 0
+vsMention 162 154 154 162 154
+vsExclude 162 102 154 162 154
+neither 81 27 81 81 81
+three 81 26 77 81 77
+reverse 81 0 77 81 77
+scope 81 77 77 81 77
+bare 81 77 33 36 77
+old 81 77 77 81 77
+paired both correct 154
+same route as lexical 1116
+mamba
+81 810 405
+rawwake 73 77 65 lost/gained vs wake [(0, 0), (0, 0), (0, 0)]
+rawsleep 73 80 68 lost/gained vs wake [(0, 0), (0, 3), (1, 4)]
+lexwake 73 657 162 lost/gained vs wake [(0, 0), (0, 0), (0, 0)]
+routed 729 RMX? [[729, 0, 0, 81], [81, 405, 0, 162], [162, 0, 405, 81]]
+lexsleep 73 730 324 lost/gained vs wake [(0, 0), (0, 73), (0, 162)]
+routed 810 RMX? [[810, 0, 0, 0], [0, 567, 81, 0], [81, 81, 486, 0]]
+modelwake 73 584 99 lost/gained vs wake [(0, 0), (0, 0), (0, 0)]
+routed 648 RMX? [[729, 72, 9, 0], [243, 405, 0, 0], [144, 72, 432, 0]]
+modelsleep 73 714 324 lost/gained vs wake [(0, 0), (16, 146), (18, 243)]
+routed 792 RMX? [[810, 0, 0, 0], [18, 576, 54, 0], [81, 36, 531, 0]]
+request 81 73 73 81 73
+mention 81 81 81 81 81
+exclude 81 0 81 81 81
+novelR 81 73 73 81 73
+novelM 81 0 63 63 81
+novelX 81 18 18 18 0
+vsMention 162 146 146 162 146
+vsExclude 162 146 146 162 146
+neither 81 0 81 81 81
+three 81 0 73 81 73
+reverse 81 0 73 81 73
+scope 81 73 73 81 73
+bare 81 73 57 63 73
+old 81 73 73 81 73
+paired both correct 146
+same route as lexical 1161

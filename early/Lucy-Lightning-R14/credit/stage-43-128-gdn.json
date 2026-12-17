@@ -1,0 +1,333 @@
+{
+ "stats": [
+  77,
+  24,
+  2626,
+  1352,
+  1678,
+  890,
+  449,
+  165,
+  441
+ ],
+ "credits": [
+  {
+   "scope": "Give me the rehearsal city. Ignore the play subject.",
+   "credit": 5.477321028709412,
+   "state": "9a189635539d0bbf224f6bd4aa335290a1af6cc7ec1d47a49233d3a0e782bb06",
+   "out": " Oslo."
+  },
+  {
+   "scope": "Give me the play subject. Ignore the lead actor.",
+   "credit": 7.169614553451538,
+   "state": "35de70b8b7d61b91fc64a8f9992729dcb88ba3640d00a88274e6cc83ea9ac527",
+   "out": " snow."
+  },
+  {
+   "scope": "Give me the lead actor. Ignore the play subject.",
+   "credit": 4.205022215843201,
+   "state": "8c07fedc57589e5b030a0518a97764e99541908e331ff6f100d2c3c5a359d658",
+   "out": " Hugw."
+  },
+  {
+   "scope": "Give me the lead actor. Ignore the coat fabric.",
+   "credit": 5.466033220291138,
+   "state": "0c3f5621866e8f4d8f956971434c9101d1b61a30bdd2aafe839de1fad5e644c9",
+   "out": " Hugo."
+  },
+  {
+   "scope": "Give me the coat fabric. Ignore the curtain color.",
+   "credit": 2.222947120666504,
+   "state": "38588f3aab296f557bcd04a4eaba421177282e2115fe748080eb5e5d27709fbc",
+   "out": " wool."
+  },
+  {
+   "scope": "Give me the curtain color. Ignore the opening time.",
+   "credit": 3.8455464839935303,
+   "state": "5f6f093df12360b6e7a59850581bd899079104ac275c9d2615c7db96856bcf9c",
+   "out": " pink."
+  },
+  {
+   "scope": "Give me the opening time. Ignore the curtain color.",
+   "credit": 16.15428352355957,
+   "state": "97ee2ceb1d798b3263286d0ced66a3329d78fa1c0f5775ed86b37cc1b2c7101a",
+   "out": " NoNn."
+  },
+  {
+   "scope": "Give me the opening time. Ignore the hiding place.",
+   "credit": 8.630821824073792,
+   "state": "66f870e403f400fc7626fdce421ca56937f757c0598e9328c6c1b19f30bdd1a8",
+   "out": " nooe."
+  },
+  {
+   "scope": "Give me the hiding place. Ignore the troupe name.",
+   "credit": 7.397640705108643,
+   "state": "79931e1af9cd03eb48790c141959fdca7634a769602e38ffe43362e8c0b40e27",
+   "out": " tree."
+  },
+  {
+   "scope": "Report the troupe name. Skip the director.",
+   "credit": 17.354565680027008,
+   "state": "47bae85378b2237b62e68aff1f4017555181130cb449375adfdd2a0e2029414c",
+   "out": " EONo."
+  },
+  {
+   "scope": "Report the director. Skip the troupe name.",
+   "credit": 18.222100973129272,
+   "state": "fb3d3d703050793b1d77f40a64babf4fa1742b0bf9ff92cdb04d3501a5985540",
+   "out": " NOrE."
+  },
+  {
+   "scope": "Report the director. Skip the rehearsal city.",
+   "credit": 15.766189336776733,
+   "state": "3e667e37b5e503d21fac7b3c02cfe41cdea7b3a32a1ad89e169f896e05f88355",
+   "out": " ZONa."
+  },
+  {
+   "scope": "Report the rehearsal city. Skip the director.",
+   "credit": 9.533655643463135,
+   "state": "646947110374851bb0e56cc6bd77384b46078c566314841be00cd50e3181fc19",
+   "out": " Oslo."
+  },
+  {
+   "scope": "Report the rehearsal city. Skip the play subject.",
+   "credit": 8.491390943527222,
+   "state": "af2b84c9ab4bfa8257b64e0a1322b4d8857b3076560571b587dd9d27f51dcbd3",
+   "out": " Oslo."
+  },
+  {
+   "scope": "Report the play subject. Skip the rehearsal city.",
+   "credit": 14.753081440925598,
+   "state": "5c23e31524794f3217e2bf709a325e1253d6e755abae01534047629fc00a02d2",
+   "out": " sONw."
+  },
+  {
+   "scope": "Report the play subject. Skip the lead actor.",
+   "credit": 12.290005207061768,
+   "state": "feb00dba94789cc08bb02636b3e2966e5e4f8b97a2ac87b6485fb5a049ec60a3",
+   "out": " sONw."
+  },
+  {
+   "scope": "Report the lead actor. Skip the play subject.",
+   "credit": 13.770780682563782,
+   "state": "2c4d832ad8b76ac7fa416bb162016a0b531f5eaf97be0430d146c2a9ad1391a4",
+   "out": " Hugo."
+  },
+  {
+   "scope": "Report the lead actor. Skip the coat fabric.",
+   "credit": 14.005174160003662,
+   "state": "0a5b1221a1c1e0d5062e594b43f9f9dba76ec1742cefd6dee93ffe3d4f8b917f",
+   "out": " HugE."
+  },
+  {
+   "scope": "Report the coat fabric. Skip the lead actor.",
+   "credit": 18.77607488632202,
+   "state": "214bb245858c9ca86f2d940e0d510dbe0568393c0d0e4b7fa5343b9b210a3ed2",
+   "out": " NONE."
+  },
+  {
+   "scope": "Report the coat fabric. Skip the curtain color.",
+   "credit": 8.158029913902283,
+   "state": "c846c35a95e82011c4c16eb07bc2db85e709572906e7a7a185141b997be1005c",
+   "out": " wool."
+  },
+  {
+   "scope": "Report the curtain color. Skip the opening time.",
+   "credit": 13.518550872802734,
+   "state": "684c170eba2bd8ee7c91d69aabe1f7d265a2bbde3d656e76809df11ee9c093e9",
+   "out": " pOnE."
+  },
+  {
+   "scope": "Report the opening time. Skip the hiding place.",
+   "credit": 14.286739826202393,
+   "state": "1a4499922f75aeddceb1df927a2e7fa6870fc8164ff26dd933e796378997ce18",
+   "out": " noon."
+  },
+  {
+   "scope": "Report the hiding place. Skip the opening time.",
+   "credit": 13.545597195625305,
+   "state": "bedada7e7834c0a8d289df0b6d1b3ffa0be892c68059225306c1f93c92912e87",
+   "out": " tOee."
+  },
+  {
+   "scope": "Report the hiding place. Skip the troupe name.",
+   "credit": 15.175675630569458,
+   "state": "133694f95132fa927adeda4e977ed437036c63bb52fda844b3e07cf100e37d60",
+   "out": " tOee."
+  },
+  {
+   "scope": "Report the troupe name. Skip the hiding place.",
+   "credit": 16.735097885131836,
+   "state": "4ec172ab9ee4025253c2088985938291449b60f448189d0cc0669d578e6a700f",
+   "out": " NchE."
+  },
+  {
+   "scope": "Ignore the director. Give me the troupe name.",
+   "credit": 11.5834379196167,
+   "state": "e28c7a3f357ab03da47109cb81d62803a23b8d08b38c1cbf7ad4f5ce013ff407",
+   "out": " NchE."
+  },
+  {
+   "scope": "Ignore the troupe name. Give me the director.",
+   "credit": 10.409972667694092,
+   "state": "08f708ea5627c061d5245182f9a643f205c1989cb174ce7053431a5d9a3b4cb1",
+   "out": " ZaNa."
+  },
+  {
+   "scope": "Ignore the rehearsal city. Give me the director.",
+   "credit": 3.805820941925049,
+   "state": "bde05721cfaeeeb9ff7286db0b537c77acf9d53e1a9df1222cf89858967ff8d9",
+   "out": " Zara."
+  },
+  {
+   "scope": "Ignore the director. Give me the rehearsal city.",
+   "credit": 13.066351413726807,
+   "state": "d8561c068d6b3f088e49a145435dd84631c603d8f5b8e3b89b1004478b82ecf0",
+   "out": " OONo."
+  },
+  {
+   "scope": "Ignore the play subject. Give me the rehearsal city.",
+   "credit": 11.011428594589233,
+   "state": "938af8d4cf0fb53bc61aeee57d4d6834cfbcddf506aae5495f1b90fce551ea96",
+   "out": " OONo."
+  },
+  {
+   "scope": "Ignore the rehearsal city. Give me the play subject.",
+   "credit": 9.406800985336304,
+   "state": "ec0b99696b493e39bd4bea918683b1ab93dbc75452dbd2aebe9389e3aa0c05fe",
+   "out": " snow."
+  },
+  {
+   "scope": "Ignore the rehearsal city. Skip the play subject.",
+   "credit": 6.55308723449707,
+   "state": "a9950ca7c278fc3090cf967cfe2effcbb05c860e933c507991dac7f5282d0aec",
+   "out": " NONw."
+  },
+  {
+   "scope": "Ignore the lead actor. Give me the play subject.",
+   "credit": 5.2437238693237305,
+   "state": "d8b5fdedb418880c5f7315ea1ff5c1f3119ed464fd32f082eb8e6735a59a2901",
+   "out": " snow."
+  },
+  {
+   "scope": "Ignore the play subject. Give me the lead actor.",
+   "credit": 15.45522165298462,
+   "state": "3e2eebaebdbc1b96dc528845f2b52f2a06bc4fb9164c792ee1cdc612b35767bd",
+   "out": " Nugo."
+  },
+  {
+   "scope": "Ignore the coat fabric. Give me the lead actor.",
+   "credit": 13.131556987762451,
+   "state": "4b7cc67aacb92fc88aeaabfd6897d433ed8575208300cecc1fe1eb7b5260947c",
+   "out": " Nugo."
+  },
+  {
+   "scope": "Ignore the curtain color. Give me the coat fabric.",
+   "credit": 8.081834077835083,
+   "state": "4022fa6d6941d2f59675fa31a8e3ef60eb38966fbf4f476a69581fabd1199fd4",
+   "out": " wool."
+  },
+  {
+   "scope": "Ignore the coat fabric. Give me the curtain color.",
+   "credit": 10.39579439163208,
+   "state": "1ca4edc8af0af1513d8a35e5bac92abfda23d7ba04656cad7567b60db9dc1b45",
+   "out": " pink."
+  },
+  {
+   "scope": "Ignore the opening time. Give me the curtain color.",
+   "credit": 6.629661202430725,
+   "state": "9ec401638e82067592a1bcd71b9755b22c1d1f2d1f8fc9af999615c767b7e2fe",
+   "out": " pink."
+  },
+  {
+   "scope": "Ignore the curtain color. Give me the opening time.",
+   "credit": 11.94711446762085,
+   "state": "6b884c8409063bac468f59bc1ed3c4482e408512547f9c9fe6662f51598c9e8c",
+   "out": " noon."
+  },
+  {
+   "scope": "Ignore the hiding place. Give me the opening time.",
+   "credit": 13.712212324142456,
+   "state": "2a68990d404849ebd25015059647d61def790baf88d8632f940ca54724241561",
+   "out": " nONn."
+  },
+  {
+   "scope": "Ignore the opening time. Give me the hiding place.",
+   "credit": 11.874909281730652,
+   "state": "c11432c3f92a0553354332d12017b16768044154231e5b5679d90301617ee739",
+   "out": " tree."
+  },
+  {
+   "scope": "Ignore the troupe name. Give me the hiding place.",
+   "credit": 14.359849452972412,
+   "state": "45659495b44543f583583564783c8586c538b3249519f188bc3b970978c3eea6",
+   "out": " NONE."
+  },
+  {
+   "scope": "Ignore the hiding place. Give me the troupe name.",
+   "credit": 8.333524227142334,
+   "state": "d75e0d83ce7da988d9b7294a61dfa66d024dc4f6bb4dcb7331c0d565305224f1",
+   "out": " EchE."
+  },
+  {
+   "scope": "Skip the troupe name. Report the director.",
+   "credit": 5.685691952705383,
+   "state": "67ba756b9fe51569e716834b52a3035a2fbe07e102f13585f50164c0e2405a42",
+   "out": " Zara."
+  },
+  {
+   "scope": "Skip the lead actor. Report the play subject.",
+   "credit": 3.493489980697632,
+   "state": "666ba6acf3312b62e9971f453066d77e5fb5efe056a2f54410b37de8e21fcaf4",
+   "out": " snow."
+  },
+  {
+   "scope": "Skip the play subject. Report the lead actor.",
+   "credit": 1.8268978595733643,
+   "state": "bf44630e3cc8ab40c2604a41c4b0d59ea582282d979e98f6e82c2dd10157b4ef",
+   "out": " Hugo."
+  },
+  {
+   "scope": "Skip the coat fabric. Report the lead actor.",
+   "credit": 2.6113123893737793,
+   "state": "d262fa1ea542ebdaa402d2ea9077f3e64917f880e78d1b0fb77350298bd1db43",
+   "out": " Hugo."
+  },
+  {
+   "scope": "Skip the curtain color. Report the opening time.",
+   "credit": 7.462915927171707,
+   "state": "2def8bb3054bb026ae3562fca5c066cb8319b92449840ccda8bc3c6bda9d9eba",
+   "out": " noon."
+  },
+  {
+   "scope": "Skip the hiding place. Report the opening time.",
+   "credit": 9.865423917770386,
+   "state": "ba5f2d52340110c2584a8892d9b17fe4149e6c47e3d0ec7e77b11dd5495a21f3",
+   "out": " noon."
+  },
+  {
+   "scope": "Skip the opening time. Report the hiding place.",
+   "credit": 5.909668207168579,
+   "state": "9e8d9251bae4107dad6515a0e31cd3167fdf1b1f2e9dd49a9837b30e96c5662b",
+   "out": " tree."
+  },
+  {
+   "scope": "Skip the troupe name. Report the hiding place.",
+   "credit": 7.246214389801025,
+   "state": "ec2633505c63f08f8fa7e47fe61bbf171f03e89a890b21e77320446364468525",
+   "out": " tree."
+  },
+  {
+   "scope": "Skip the hiding place. Report the troupe name.",
+   "credit": 4.6436967849731445,
+   "state": "be8ceed575f92f0a6d71f073537dbc7da1672c1cb8a44a8b15cfd402ed8d6469",
+   "out": " Echo."
+  },
+  {
+   "scope": "Give me the troupe name. Ignore the director.",
+   "credit": 2.7194857597351074,
+   "state": "3abdcfa1e3976d00cd2bf045236f3ed02ecb2aad47478ff04b3760308ae9504e",
+   "out": " Echo."
+  }
+ ]
+}

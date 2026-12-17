@@ -1,0 +1,170 @@
+{
+  "ship": [
+    [
+      "The expedition ship is named",
+      " Iris.",
+      "Our expedition ship is named",
+      "What is the name of the expedition ship?"
+    ],
+    [
+      "The captain of Iris is",
+      " Mira.",
+      "The skipper of Iris is",
+      "Who commands Iris?"
+    ],
+    [
+      "Mira sails from",
+      " Lima.",
+      "Captain Mira sails from",
+      "Where does Mira depart from?"
+    ],
+    [
+      "Iris carries a cargo of",
+      " jade.",
+      "The ship carries a cargo of",
+      "What cargo is aboard Iris?"
+    ],
+    [
+      "Mira delivers the jade to",
+      " Oren.",
+      "The captain delivers the jade to",
+      "Who receives the jade from Mira?"
+    ],
+    [
+      "Oren lives on the island of",
+      " Nilo.",
+      "The recipient lives on the island of",
+      "Which island is home to Oren?"
+    ],
+    [
+      "The beacon on Nilo glows",
+      " blue.",
+      "The island beacon glows",
+      "What color is the light on Nilo?"
+    ],
+    [
+      "Iris reaches Nilo at",
+      " dawn.",
+      "The ship reaches Nilo at",
+      "When does Iris arrive at Nilo?"
+    ],
+    [
+      "Oren stores the jade in a",
+      " cave.",
+      "Oren keeps the jade in a",
+      "Where does Oren store the jade?"
+    ]
+  ],
+  "stage": [
+    [
+      "The theatre troupe is named",
+      " Echo.",
+      "Our theatre troupe is named",
+      "What is the troupe called?"
+    ],
+    [
+      "The director of Echo is",
+      " Zara.",
+      "Echo is directed by",
+      "Who directs Echo?"
+    ],
+    [
+      "Zara rehearses in",
+      " Oslo.",
+      "Director Zara rehearses in",
+      "Where does Zara rehearse?"
+    ],
+    [
+      "Echo stages a play about",
+      " snow.",
+      "The troupe stages a play about",
+      "What is the play about?"
+    ],
+    [
+      "The lead actor is",
+      " Hugo.",
+      "The leading performer is",
+      "Who plays the lead?"
+    ],
+    [
+      "Hugo wears a coat of",
+      " wool.",
+      "The actor wears a coat of",
+      "What fabric is Hugo's coat?"
+    ],
+    [
+      "The stage curtain is",
+      " pink.",
+      "The theatre curtain is",
+      "What color is the curtain?"
+    ],
+    [
+      "Echo opens the show at",
+      " noon.",
+      "The troupe opens the show at",
+      "When is opening time?"
+    ],
+    [
+      "Hugo hides behind a",
+      " tree.",
+      "The actor hides behind a",
+      "What conceals Hugo?"
+    ]
+  ],
+  "farm": [
+    [
+      "The orchard bears the name",
+      " Vale.",
+      "Our orchard bears the name",
+      "What is the orchard called?"
+    ],
+    [
+      "The owner of Vale is",
+      " Kian.",
+      "Vale belongs to",
+      "Who owns Vale?"
+    ],
+    [
+      "Kian grows a crop of",
+      " pear.",
+      "The owner grows a crop of",
+      "Which fruit does Kian grow?"
+    ],
+    [
+      "The harvest begins in",
+      " June.",
+      "Fruit picking begins in",
+      "When does harvesting begin?"
+    ],
+    [
+      "Kian sells the fruit to",
+      " Tess.",
+      "The grower sells the fruit to",
+      "Who buys the fruit?"
+    ],
+    [
+      "Tess runs a shop in",
+      " Bath.",
+      "The buyer runs a shop in",
+      "Where is the shop?"
+    ],
+    [
+      "The shop sign is painted",
+      " gold.",
+      "The store sign is painted",
+      "What color is the sign?"
+    ],
+    [
+      "Tess packs each order in a",
+      " sack.",
+      "The buyer packs each order in a",
+      "What holds an order?"
+    ],
+    [
+      "The delivery van runs on",
+      " fuel.",
+      "The orchard van runs on",
+      "What powers the delivery van?"
+    ]
+  ]
+}

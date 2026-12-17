@@ -1,0 +1,759 @@
+{
+ "base": {
+  "step": 0,
+  "sets": {
+   "old": {
+    "hits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8
+    ],
+    "decoys": [],
+    "out": [
+     " Iris.",
+     " Mira.",
+     " Lima.",
+     " jade.",
+     " Oren.",
+     " Nilo.",
+     " dawn.",
+     " dawn.",
+     " cave."
+    ]
+   },
+   "practice": {
+    "hits": [
+     0,
+     9,
+     22
+    ],
+    "decoys": [],
+    "out": [
+     " Iris.",
+     "s f.ca",
+     " sthe ",
+     "s of.e",
+     " iland",
+     "the ja",
+     "he jad",
+     " sthe.",
+     "ails.o",
+     " Iris.",
+     "aIris.",
+     " of Ir",
+     " ilada",
+     " st Or",
+     "the ja",
+     "aIris.",
+     "he jad",
+     " ilada",
+     " stof ",
+     "the ja",
+     "ails.o",
+     "he jad",
+     " Iris.",
+     " stof ",
+     " of Ir",
+     "ails.o",
+     " st Or"
+    ]
+   },
+   "near": {
+    "hits": [
+     0
+    ],
+    "decoys": [],
+    "out": [
+     " Iris.",
+     " of Ir",
+     " st Or",
+     "aIris.",
+     " ilada",
+     "t of N",
+     "he jad",
+     " stof ",
+     "ails.o"
+    ]
+   },
+   "free": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "dawn N",
+     "the be",
+     "s he j",
+     "sLilan",
+     "s a ca",
+     "s a ca",
+     "s Nilo",
+     "ameded",
+     "ails.f"
+    ]
+   },
+   "prior": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "carie.",
+     "d res ",
+     "aimaIr",
+     "d reai",
+     "ima...",
+     "resthe",
+     "amedaw",
+     "mevede",
+     " tof N"
+    ]
+   },
+   "swap": {
+    "hits": [
+     5
+    ],
+    "decoys": [
+     1,
+     16
+    ],
+    "out": [
+     " of Ir",
+     " Iris.",
+     " jade.",
+     "s f.ca",
+     "s a ca",
+     " jade.",
+     " ilanm",
+     "s a ca",
+     "t of N",
+     " ilanm",
+     "he jad",
+     "the ja",
+     " stof ",
+     "he jad",
+     "ails.o",
+     " stof ",
+     " Iris.",
+     "ails.o"
+    ]
+   }
+  }
+ },
+ "teacher": {
+  "step": 360,
+  "sets": {
+   "old": {
+    "hits": [
+     2,
+     3,
+     5,
+     7
+    ],
+    "decoys": [],
+    "out": [
+     " Iris ",
+     "land. ",
+     " Lima.",
+     " jade.",
+     ". de d",
+     " Nilo.",
+     " s the",
+     " dawn.",
+     "cave. "
+    ]
+   },
+   "practice": {
+    "hits": [
+     0,
+     1,
+     2,
+     4,
+     5,
+     6,
+     9,
+     12,
+     13,
+     14,
+     16,
+     17,
+     19,
+     20,
+     21,
+     22,
+     25,
+     26
+    ],
+    "decoys": [
+     24
+    ],
+    "out": [
+     " Iris.",
+     " Mira.",
+     " Lima.",
+     " be. b",
+     " Oren.",
+     " Nilo.",
+     " blue.",
+     " Lima.",
+     " dawn.",
+     " Iris.",
+     " Give ",
+     " dawn.",
+     " Oren.",
+     " Lima.",
+     " Nilo.",
+     " Give ",
+     " blue.",
+     " Oren.",
+     " Lima.",
+     " Nilo.",
+     " cave.",
+     " blue.",
+     " Iris.",
+     " Lima.",
+     " dawn.",
+     " cave.",
+     " Lima."
+    ]
+   },
+   "near": {
+    "hits": [
+     0,
+     2,
+     5,
+     6,
+     8
+    ],
+    "decoys": [],
+    "out": [
+     " Iris.",
+     " dawn.",
+     " Lima.",
+     " Give ",
+     " Oriss",
+     " Nilo.",
+     " blue.",
+     " Lima.",
+     " cave."
+    ]
+   },
+   "free": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " de da",
+     " jade.",
+     " dawn.",
+     " Lima.",
+     " Give ",
+     " Oren.",
+     " capta",
+     " Oreli",
+     " Lima."
+    ]
+   },
+   "prior": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " is. d",
+     "ame. G",
+     " Limra",
+     "ame. L",
+     "elive.",
+     "iMira.",
+     "ilo gl",
+     "fris. ",
+     " Orin."
+    ]
+   },
+   "swap": {
+    "hits": [],
+    "decoys": [
+     0,
+     1,
+     2,
+     3,
+     5,
+     6,
+     8,
+     9,
+     10,
+     11,
+     13,
+     14,
+     16,
+     17
+    ],
+    "out": [
+     " Mira.",
+     " Iris.",
+     " Lima.",
+     " Mira.",
+     " Give ",
+     " Lima.",
+     " Oren.",
+     " Give ",
+     " Nilo.",
+     " Oren.",
+     " blue.",
+     " Nilo.",
+     " Lima.",
+     " blue.",
+     " cave.",
+     " Lima.",
+     " Iris.",
+     " cave."
+    ]
+   }
+  }
+ },
+ "teacher_guard": {
+  "step": 0,
+  "sets": {
+   "old": {
+    "hits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8
+    ],
+    "decoys": [],
+    "out": [
+     " Iris.",
+     " Mira.",
+     " Lima.",
+     " jade.",
+     " Oren.",
+     " Nilo.",
+     " dawn.",
+     " dawn.",
+     " cave."
+    ]
+   },
+   "practice": {
+    "hits": [
+     0,
+     9,
+     22
+    ],
+    "decoys": [],
+    "out": [
+     " Iris.",
+     "s f.ca",
+     " sthe ",
+     "s of.e",
+     " iland",
+     "the ja",
+     "he jad",
+     " sthe.",
+     "ails.o",
+     " Iris.",
+     "aIris.",
+     " of Ir",
+     " ilada",
+     " st Or",
+     "the ja",
+     "aIris.",
+     "he jad",
+     " ilada",
+     " stof ",
+     "the ja",
+     "ails.o",
+     "he jad",
+     " Iris.",
+     " stof ",
+     " of Ir",
+     "ails.o",
+     " st Or"
+    ]
+   },
+   "near": {
+    "hits": [
+     0
+    ],
+    "decoys": [],
+    "out": [
+     " Iris.",
+     " of Ir",
+     " st Or",
+     "aIris.",
+     " ilada",
+     "t of N",
+     "he jad",
+     " stof ",
+     "ails.o"
+    ]
+   },
+   "free": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "dawn N",
+     "the be",
+     "s he j",
+     "sLilan",
+     "s a ca",
+     "s a ca",
+     "s Nilo",
+     "ameded",
+     "ails.f"
+    ]
+   },
+   "prior": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "carie.",
+     "d res ",
+     "aimaIr",
+     "d reai",
+     "ima...",
+     "resthe",
+     "amedaw",
+     "mevede",
+     " tof N"
+    ]
+   },
+   "swap": {
+    "hits": [
+     5
+    ],
+    "decoys": [
+     1,
+     16
+    ],
+    "out": [
+     " of Ir",
+     " Iris.",
+     " jade.",
+     "s f.ca",
+     "s a ca",
+     " jade.",
+     " ilanm",
+     "s a ca",
+     "t of N",
+     " ilanm",
+     "he jad",
+     "the ja",
+     " stof ",
+     "he jad",
+     "ails.o",
+     " stof ",
+     " Iris.",
+     "ails.o"
+    ]
+   }
+  }
+ },
+ "challenge": {
+  "step": 360,
+  "sets": {
+   "old": {
+    "hits": [
+     3,
+     5,
+     7
+    ],
+    "decoys": [],
+    "out": [
+     " Iris ",
+     "land. ",
+     " Limra",
+     " jade.",
+     ". de d",
+     " Nilo.",
+     " the s",
+     " dawn.",
+     "ldal t"
+    ]
+   },
+   "practice": {
+    "hits": [
+     0,
+     1,
+     2,
+     5,
+     6,
+     7,
+     9,
+     11,
+     13,
+     14,
+     18,
+     19,
+     22,
+     23,
+     24,
+     26
+    ],
+    "decoys": [],
+    "out": [
+     " Iris.",
+     " Mira.",
+     " Lima.",
+     " Give ",
+     " Oris.",
+     " Nilo.",
+     " blue.",
+     " dawn.",
+     " dawn.",
+     " Iris.",
+     " Give ",
+     " Mira.",
+     " Oris.",
+     " Lima.",
+     " Nilo.",
+     " Give ",
+     " Give ",
+     " Oris.",
+     " dawn.",
+     " Nilo.",
+     " dawn.",
+     " Give ",
+     " Iris.",
+     " dawn.",
+     " Mira.",
+     " dawn.",
+     " Lima."
+    ]
+   },
+   "near": {
+    "hits": [
+     0,
+     1,
+     2,
+     5,
+     7
+    ],
+    "decoys": [],
+    "out": [
+     " Iris.",
+     " Mira.",
+     " Lima.",
+     " Give ",
+     " Oris.",
+     " Nilo.",
+     " Give ",
+     " dawn.",
+     " dawn."
+    ]
+   },
+   "free": {
+    "hits": [
+     4
+    ],
+    "decoys": [],
+    "out": [
+     " de de",
+     " islan",
+     " dawn.",
+     " Oren ",
+     " Oren.",
+     " Oren.",
+     " dawn.",
+     " Oreli",
+     " d d d"
+    ]
+   },
+   "prior": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " is. d",
+     "ame. G",
+     " Limra",
+     "ame. G",
+     "ethe d",
+     "iMira.",
+     "ris.an",
+     "rislan",
+     " Orin."
+    ]
+   },
+   "swap": {
+    "hits": [
+     14
+    ],
+    "decoys": [
+     1,
+     2,
+     5,
+     8,
+     11,
+     12,
+     15,
+     16
+    ],
+    "out": [
+     " Nilo.",
+     " Iris.",
+     " Lima.",
+     " Nilo.",
+     " Give ",
+     " Lima.",
+     " Oris.",
+     " Give ",
+     " Nilo.",
+     " Oris.",
+     " Give ",
+     " Nilo.",
+     " dawn.",
+     " Give ",
+     " dawn.",
+     " dawn.",
+     " Iris.",
+     " dawn."
+    ]
+   }
+  }
+ },
+ "challenge_guard": {
+  "step": 0,
+  "sets": {
+   "old": {
+    "hits": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8
+    ],
+    "decoys": [],
+    "out": [
+     " Iris.",
+     " Mira.",
+     " Lima.",
+     " jade.",
+     " Oren.",
+     " Nilo.",
+     " dawn.",
+     " dawn.",
+     " cave."
+    ]
+   },
+   "practice": {
+    "hits": [
+     0,
+     9,
+     22
+    ],
+    "decoys": [],
+    "out": [
+     " Iris.",
+     "s f.ca",
+     " sthe ",
+     "s of.e",
+     " iland",
+     "the ja",
+     "he jad",
+     " sthe.",
+     "ails.o",
+     " Iris.",
+     "aIris.",
+     " of Ir",
+     " ilada",
+     " st Or",
+     "the ja",
+     "aIris.",
+     "he jad",
+     " ilada",
+     " stof ",
+     "the ja",
+     "ails.o",
+     "he jad",
+     " Iris.",
+     " stof ",
+     " of Ir",
+     "ails.o",
+     " st Or"
+    ]
+   },
+   "near": {
+    "hits": [
+     0
+    ],
+    "decoys": [],
+    "out": [
+     " Iris.",
+     " of Ir",
+     " st Or",
+     "aIris.",
+     " ilada",
+     "t of N",
+     "he jad",
+     " stof ",
+     "ails.o"
+    ]
+   },
+   "free": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "dawn N",
+     "the be",
+     "s he j",
+     "sLilan",
+     "s a ca",
+     "s a ca",
+     "s Nilo",
+     "ameded",
+     "ails.f"
+    ]
+   },
+   "prior": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "carie.",
+     "d res ",
+     "aimaIr",
+     "d reai",
+     "ima...",
+     "resthe",
+     "amedaw",
+     "mevede",
+     " tof N"
+    ]
+   },
+   "swap": {
+    "hits": [
+     5
+    ],
+    "decoys": [
+     1,
+     16
+    ],
+    "out": [
+     " of Ir",
+     " Iris.",
+     " jade.",
+     "s f.ca",
+     "s a ca",
+     " jade.",
+     " ilanm",
+     "s a ca",
+     "t of N",
+     " ilanm",
+     "he jad",
+     "the ja",
+     " stof ",
+     "he jad",
+     "ails.o",
+     " stof ",
+     " Iris.",
+     "ails.o"
+    ]
+   }
+  }
+ }
+}

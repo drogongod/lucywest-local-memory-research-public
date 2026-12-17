@@ -1,0 +1,581 @@
+{
+ "log": [
+  {
+   "i": 8,
+   "commit": true,
+   "before": " Lama.",
+   "after": " Lama.",
+   "old": 5.829280376434326,
+   "new": 1.9598067998886108
+  },
+  {
+   "i": 9,
+   "commit": true,
+   "before": " Lada.",
+   "after": " jade.",
+   "old": 8.130688548088074,
+   "new": 0.3116103410720825
+  },
+  {
+   "i": 11,
+   "commit": true,
+   "before": " Oade.",
+   "after": " jade.",
+   "old": 7.5019450187683105,
+   "new": 0.363445520401001
+  },
+  {
+   "i": 12,
+   "commit": true,
+   "before": " Oaen.",
+   "after": " Oren.",
+   "old": 2.5996503829956055,
+   "new": 0.09093379974365234
+  },
+  {
+   "i": 15,
+   "commit": true,
+   "before": " blun.",
+   "after": " Oren.",
+   "old": 5.705860137939453,
+   "new": 0.2835525870323181
+  },
+  {
+   "i": 16,
+   "commit": true,
+   "before": " Oaen.",
+   "after": " Naln.",
+   "old": 23.684690475463867,
+   "new": 6.670581340789795
+  },
+  {
+   "i": 19,
+   "commit": true,
+   "before": " Nlun.",
+   "after": " Nlun.",
+   "old": 24.731980562210083,
+   "new": 11.629767656326294
+  },
+  {
+   "i": 26,
+   "commit": true,
+   "before": " Iave.",
+   "after": " cave.",
+   "old": 2.138545513153076,
+   "new": 0.07172417640686035
+  },
+  {
+   "i": 31,
+   "commit": true,
+   "before": " NONa.",
+   "after": " Iris.",
+   "old": 17.744012027978897,
+   "new": 2.0812463760375977
+  },
+  {
+   "i": 32,
+   "commit": true,
+   "before": " IONE.",
+   "after": " MONE.",
+   "old": 34.4838650226593,
+   "new": 15.091344118118286
+  },
+  {
+   "i": 36,
+   "commit": true,
+   "before": " LiNa.",
+   "after": " NONE.",
+   "old": 6.5470805168151855,
+   "new": 0.34631335735321045
+  },
+  {
+   "i": 39,
+   "commit": true,
+   "before": " NaNa.",
+   "after": " jada.",
+   "old": 20.40136069059372,
+   "new": 3.9480795860290527
+  },
+  {
+   "i": 41,
+   "commit": true,
+   "before": " NONE.",
+   "after": " NONE.",
+   "old": 45.26613199710846,
+   "new": 25.29429590702057
+  },
+  {
+   "i": 42,
+   "commit": true,
+   "before": " Nadn.",
+   "after": " Oren.",
+   "old": 17.693813681602478,
+   "new": 2.2912139892578125
+  },
+  {
+   "i": 48,
+   "commit": true,
+   "before": " NONE.",
+   "after": " Nilo.",
+   "old": 7.126184940338135,
+   "new": 0.5051771402359009
+  },
+  {
+   "i": 49,
+   "commit": true,
+   "before": " NOln.",
+   "after": " Nlun.",
+   "old": 21.17228615283966,
+   "new": 6.91705048084259
+  },
+  {
+   "i": 51,
+   "commit": true,
+   "before": " NONE.",
+   "after": " NONE.",
+   "old": 41.84771466255188,
+   "new": 21.89980411529541
+  },
+  {
+   "i": 52,
+   "commit": true,
+   "before": " NONE.",
+   "after": " dawn.",
+   "old": 12.775963366031647,
+   "new": 1.1464923620224
+  },
+  {
+   "i": 54,
+   "commit": true,
+   "before": " NOwE.",
+   "after": " dawE.",
+   "old": 12.088721692562103,
+   "new": 1.9764301776885986
+  },
+  {
+   "i": 55,
+   "commit": true,
+   "before": " NONE.",
+   "after": " cOvE.",
+   "old": 14.654651641845703,
+   "new": 2.800776243209839
+  },
+  {
+   "i": 56,
+   "commit": true,
+   "before": " cONE.",
+   "after": " NONE.",
+   "old": 1.0048655271530151,
+   "new": 0.030328035354614258
+  },
+  {
+   "i": 58,
+   "commit": true,
+   "before": " IONE.",
+   "after": " cavE.",
+   "old": 13.279744625091553,
+   "new": 1.5866923332214355
+  },
+  {
+   "i": 61,
+   "commit": true,
+   "before": " NONE.",
+   "after": " IOiE.",
+   "old": 18.83487892150879,
+   "new": 6.49720573425293
+  },
+  {
+   "i": 62,
+   "commit": true,
+   "before": " NONE.",
+   "after": " Mira.",
+   "old": 16.967832565307617,
+   "new": 2.3678674697875977
+  },
+  {
+   "i": 64,
+   "commit": true,
+   "before": " Mrra.",
+   "after": " Mira.",
+   "old": 3.988158702850342,
+   "new": 0.15236163139343262
+  },
+  {
+   "i": 65,
+   "commit": true,
+   "before": " LiNa.",
+   "after": " Lima.",
+   "old": 4.2653422355651855,
+   "new": 0.2002575397491455
+  },
+  {
+   "i": 68,
+   "commit": true,
+   "before": " Lama.",
+   "after": " jade.",
+   "old": 9.099348902702332,
+   "new": 0.35096192359924316
+  },
+  {
+   "i": 69,
+   "commit": true,
+   "before": " LOma.",
+   "after": " NONE.",
+   "old": 7.5002899169921875,
+   "new": 0.4527587890625
+  },
+  {
+   "i": 72,
+   "commit": true,
+   "before": " NONE.",
+   "after": " OONE.",
+   "old": 15.547201156616211,
+   "new": 3.2196178436279297
+  },
+  {
+   "i": 74,
+   "commit": true,
+   "before": " NONE.",
+   "after": " Oren.",
+   "old": 11.670473992824554,
+   "new": 0.5092580318450928
+  },
+  {
+   "i": 75,
+   "commit": true,
+   "before": " NrNE.",
+   "after": " Nilo.",
+   "old": 10.966801643371582,
+   "new": 1.1878533363342285
+  },
+  {
+   "i": 77,
+   "commit": true,
+   "before": " NONE.",
+   "after": " NOlo.",
+   "old": 8.879182815551758,
+   "new": 1.1774195432662964
+  },
+  {
+   "i": 78,
+   "commit": true,
+   "before": " NONE.",
+   "after": " blue.",
+   "old": 17.224111795425415,
+   "new": 1.6132493019104004
+  },
+  {
+   "i": 81,
+   "commit": true,
+   "before": " NONE.",
+   "after": " blue.",
+   "old": 12.69593870639801,
+   "new": 1.2712080478668213
+  },
+  {
+   "i": 82,
+   "commit": true,
+   "before": " NONE.",
+   "after": " NONE.",
+   "old": 29.6514892578125,
+   "new": 13.911728858947754
+  },
+  {
+   "i": 84,
+   "commit": true,
+   "before": " NONE.",
+   "after": " dOwE.",
+   "old": 23.263139486312866,
+   "new": 5.9061665534973145
+  },
+  {
+   "i": 85,
+   "commit": true,
+   "before": " NONE.",
+   "after": " cavE.",
+   "old": 13.569485783576965,
+   "new": 1.7544578313827515
+  },
+  {
+   "i": 87,
+   "commit": true,
+   "before": " NONE.",
+   "after": " cONE.",
+   "old": 19.75712776184082,
+   "new": 6.726548194885254
+  },
+  {
+   "i": 88,
+   "commit": true,
+   "before": " IONE.",
+   "after": " IOiE.",
+   "old": 15.919725716114044,
+   "new": 3.6387925148010254
+  },
+  {
+   "i": 91,
+   "commit": true,
+   "before": " cais.",
+   "after": " cais.",
+   "old": 15.846463203430176,
+   "new": 5.11850118637085
+  },
+  {
+   "i": 92,
+   "commit": true,
+   "before": " cave.",
+   "after": " Mira.",
+   "old": 10.082950592041016,
+   "new": 0.9289026260375977
+  },
+  {
+   "i": 95,
+   "commit": true,
+   "before": " Mama.",
+   "after": " Mira.",
+   "old": 2.650596857070923,
+   "new": 0.08246088027954102
+  },
+  {
+   "i": 99,
+   "commit": true,
+   "before": " jama.",
+   "after": " jade.",
+   "old": 2.6633238792419434,
+   "new": 0.06640625
+  },
+  {
+   "i": 108,
+   "commit": true,
+   "before": " Nrlo.",
+   "after": " Nilo.",
+   "old": 2.4042015075683594,
+   "new": 0.0934298038482666
+  },
+  {
+   "i": 109,
+   "commit": true,
+   "before": " Nllo.",
+   "after": " blue.",
+   "old": 6.021341562271118,
+   "new": 0.1577460765838623
+  },
+  {
+   "i": 112,
+   "commit": true,
+   "before": " IONE.",
+   "after": " dawE.",
+   "old": 18.749788284301758,
+   "new": 6.098819732666016
+  },
+  {
+   "i": 115,
+   "commit": true,
+   "before": " cave.",
+   "after": " cawe.",
+   "old": 16.682888209819794,
+   "new": 3.285146474838257
+  },
+  {
+   "i": 116,
+   "commit": true,
+   "before": " cawE.",
+   "after": " cave.",
+   "old": 3.1150243282318115,
+   "new": 0.08640861511230469
+  },
+  {
+   "i": 121,
+   "commit": true,
+   "before": " Lris.",
+   "after": " Iris.",
+   "old": 1.967736840248108,
+   "new": 0.07917499542236328
+  },
+  {
+   "i": 122,
+   "commit": true,
+   "before": " Mais.",
+   "after": " Mira.",
+   "old": 10.642173767089844,
+   "new": 1.200831413269043
+  },
+  {
+   "i": 128,
+   "commit": false,
+   "before": " Lama.",
+   "after": " Lama.",
+   "old": 1.9598067998886108,
+   "new": 1.9598067998886108
+  },
+  {
+   "i": 135,
+   "commit": false,
+   "before": " Naln.",
+   "after": " Naln.",
+   "old": 6.670581340789795,
+   "new": 6.670581340789795
+  },
+  {
+   "i": 139,
+   "commit": false,
+   "before": " Nlun.",
+   "after": " Nlun.",
+   "old": 11.629767656326294,
+   "new": 11.629767656326294
+  },
+  {
+   "i": 152,
+   "commit": false,
+   "before": " MONE.",
+   "after": " MONE.",
+   "old": 15.091344118118286,
+   "new": 15.091344118118286
+  },
+  {
+   "i": 158,
+   "commit": false,
+   "before": " jada.",
+   "after": " jada.",
+   "old": 3.9480795860290527,
+   "new": 3.9480795860290527
+  },
+  {
+   "i": 161,
+   "commit": false,
+   "before": " NONE.",
+   "after": " NONE.",
+   "old": 25.29429590702057,
+   "new": 25.29429590702057
+  },
+  {
+   "i": 168,
+   "commit": false,
+   "before": " Nlun.",
+   "after": " Nlun.",
+   "old": 6.91705048084259,
+   "new": 6.91705048084259
+  },
+  {
+   "i": 171,
+   "commit": false,
+   "before": " NONE.",
+   "after": " NONE.",
+   "old": 21.89980411529541,
+   "new": 21.89980411529541
+  },
+  {
+   "i": 174,
+   "commit": false,
+   "before": " dawE.",
+   "after": " dawE.",
+   "old": 1.9764301776885986,
+   "new": 1.9764301776885986
+  },
+  {
+   "i": 175,
+   "commit": false,
+   "before": " cOvE.",
+   "after": " cOvE.",
+   "old": 2.800776243209839,
+   "new": 2.800776243209839
+  },
+  {
+   "i": 177,
+   "commit": false,
+   "before": " cavE.",
+   "after": " cavE.",
+   "old": 1.5866923332214355,
+   "new": 1.5866923332214355
+  },
+  {
+   "i": 181,
+   "commit": false,
+   "before": " IOiE.",
+   "after": " IOiE.",
+   "old": 6.49720573425293,
+   "new": 6.49720573425293
+  },
+  {
+   "i": 192,
+   "commit": false,
+   "before": " OONE.",
+   "after": " OONE.",
+   "old": 3.2196178436279297,
+   "new": 3.2196178436279297
+  },
+  {
+   "i": 198,
+   "commit": false,
+   "before": " NOlo.",
+   "after": " NOlo.",
+   "old": 1.1774195432662964,
+   "new": 1.1774195432662964
+  },
+  {
+   "i": 202,
+   "commit": false,
+   "before": " NONE.",
+   "after": " NONE.",
+   "old": 13.911728858947754,
+   "new": 13.911728858947754
+  },
+  {
+   "i": 205,
+   "commit": false,
+   "before": " dOwE.",
+   "after": " dOwE.",
+   "old": 5.9061665534973145,
+   "new": 5.9061665534973145
+  },
+  {
+   "i": 206,
+   "commit": false,
+   "before": " cavE.",
+   "after": " cavE.",
+   "old": 1.7544578313827515,
+   "new": 1.7544578313827515
+  },
+  {
+   "i": 208,
+   "commit": false,
+   "before": " cONE.",
+   "after": " cONE.",
+   "old": 6.726548194885254,
+   "new": 6.726548194885254
+  },
+  {
+   "i": 209,
+   "commit": false,
+   "before": " IOiE.",
+   "after": " IOiE.",
+   "old": 3.6387925148010254,
+   "new": 3.6387925148010254
+  },
+  {
+   "i": 211,
+   "commit": false,
+   "before": " cais.",
+   "after": " cais.",
+   "old": 5.11850118637085,
+   "new": 5.11850118637085
+  },
+  {
+   "i": 232,
+   "commit": false,
+   "before": " dawE.",
+   "after": " dawE.",
+   "old": 6.098819732666016,
+   "new": 6.098819732666016
+  },
+  {
+   "i": 234,
+   "commit": false,
+   "before": " cawe.",
+   "after": " cawe.",
+   "old": 3.285146474838257,
+   "new": 3.285146474838257
+  }
+ ],
+ "count": 50
+}

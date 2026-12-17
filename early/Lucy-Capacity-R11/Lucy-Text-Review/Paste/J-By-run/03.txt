@@ -1,0 +1,234 @@
+J-By-run part 3/36 | R11/results/farm-17-64-gdn.json | lines 1-233 inclusive | evidence only
+{
+  "job": [
+    "farm",
+    17,
+    64,
+    "gdn"
+  ],
+  "eight": [
+    {
+      "step": 1200,
+      "out": [
+        " is Ki",
+        " Kian.",
+        " p Kia",
+        " Ba..t",
+        " Tess.",
+        " June ",
+        " gold ",
+        " sack."
+      ],
+      "hits": 3
+    },
+    {
+      "step": 1360,
+      "out": [
+        " iale.",
+        " Kian ",
+        " peard",
+        " a sac",
+        " Tess.",
+        " Bath.",
+        " gold.",
+        " sack."
+      ],
+      "hits": 4
+    },
+    {
+      "step": 1520,
+      "out": [
+        " Vale.",
+        " Kian ",
+        " Vale.",
+        " June.",
+        " Tesse",
+        " Bath.",
+        " gn or",
+        " sact "
+      ],
+      "hits": 3
+    },
+    {
+      "step": 1680,
+      "out": [
+        " Vale ",
+        " packs",
+        " pear.",
+        " Bath.",
+        " Tess ",
+        " Bath.",
+        " gold.",
+        " sack."
+      ],
+      "hits": 4
+    },
+    {
+      "step": 1840,
+      "out": [
+        " Vale.",
+        " Kian.",
+        " begin",
+        " Bame ",
+        " Tess.",
+        " Bath.",
+        " gold.",
+        " sack."
+      ],
+      "hits": 6
+    },
+    {
+      "step": 2000,
+      "out": [
+        " is Ki",
+        " Kian.",
+        " pear.",
+        " packs",
+        " Tess ",
+        " Bath.",
+        " gold.",
+        " sack."
+      ],
+      "hits": 5
+    }
+  ],
+  "base": {
+    "step": 1840,
+    "out": [
+      " Vale.",
+      " Kian.",
+      " begin",
+      " Bame ",
+      " Tess.",
+      " Bath.",
+      " gold.",
+      " sack."
+    ],
+    "hits": 6
+  },
+  "nine": [
+    {
+      "step": 1930,
+      "out": [
+        " Vale ",
+        " Kian.",
+        " pearv",
+        " Vame ",
+        " Tess ",
+        " Bath.",
+        " ruera",
+        " sarow",
+        " fuel."
+      ],
+      "hits": 3
+    },
+    {
+      "step": 2020,
+      "out": [
+        " Vant ",
+        " Kian.",
+        " pear.",
+        " June.",
+        " Tess.",
+        " June.",
+        " gold.",
+        " order",
+        " fuel."
+      ],
+      "hits": 6
+    },
+    {
+      "step": 2110,
+      "out": [
+        " Vale ",
+        " Te n ",
+        " V Tes",
+        " Jue i",
+        " Tess.",
+        " Bath.",
+        " gold.",
+        " sh f ",
+        " Bath."
+      ],
+      "hits": 3
+    },
+    {
+      "step": 2200,
+      "out": [
+        " Vale.",
+        " Kian.",
+        " Vale.",
+        " June.",
+        "lder i",
+        " Ban c",
+        " gold.",
+        " sacks",
+        " fruit"
+      ],
+      "hits": 4
+    },
+    {
+      "step": 2290,
+      "out": [
+        " Vale.",
+        " pack.",
+        " pells",
+        " June.",
+        " Tess.",
+        " Junel",
+        " gold.",
+        " sack.",
+        " Tels "
+      ],
+      "hits": 5
+    }
+  ],
+  "selected": {
+    "step": 2020,
+    "out": [
+      " Vant ",
+      " Kian.",
+      " pear.",
+      " June.",
+      " Tess.",
+      " June.",
+      " gold.",
+      " order",
+      " fuel."
+    ],
+    "hits": 6
+  },
+  "near": {
+    "step": 2020,
+    "out": [
+      " Vant ",
+      " Tess.",
+      " pear.",
+      " June.",
+      " Tess.",
+      " June.",
+      " gold.",
+      " order",
+      " fuel."
+    ],
+    "hits": 5
+  },
+  "questions": {
+    "step": 2020,
+    "out": [
+      "[cha s",
+      "ker in",
+      "\u0017f in ",
+      "of Vam",
+      "tess.d",
+      " packs",
+      "of Vam",
+      "tharve",
+      "mess p"
+    ],
+    "hits": 0
+  },
+  "weights": 54616,
+  "size": 727387,
+  "seconds": 37.38877190020867
+}

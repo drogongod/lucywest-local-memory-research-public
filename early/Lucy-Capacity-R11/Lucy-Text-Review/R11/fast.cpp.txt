@@ -1,0 +1,28 @@
+#include <stdint.h>
+#include <math.h>
+using I=int64_t;
+extern "C" __declspec(dllexport) int update(int n,int t,float* s,int8_t* l,I* hi,I* lo,I* vel,I* er,I* l1,I* nr,I* rest){
+ const I R=I(1)<<60;
+ for(int i=0;i<n;i++){
+    double x=double(s[i])*536870912.;
+    I g=I(x);
+    double y=(x-double(g))*double(R);
+    I h=I(y),b=I((y-double(h))*double(R))+lo[i];
+    h+=hi[i]+b/R;
+    lo[i]=b%R;hi[i]=h%R;g+=h/R;
+    I a=er[i]+(g-vel[i]);er[i]=a%8;vel[i]+=a/8;
+    I v=vel[i];
+    l1[i]+=((v<0?-v:v)-l1[i])/8;
+    I num=nr[i]+v*500,den=l1[i]+1;
+    I m=num/den,rem=num%den;
+    if(rem<0){m--;rem+=den;}
+    nr[i]=rem;
+    I total=rest[i]+m;
+    if(total<=-R||total>=R)return 1;
+    I level=l[i]-total/t;
+    level=level<-2?-2:(level>2?2:level);
+    rest[i]=total-(l[i]-level)*t;
+    l[i]=int8_t(level);
+ }
+ return 0;
+}

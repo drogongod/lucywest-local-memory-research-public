@@ -1,0 +1,233 @@
+{
+ "events": [
+  {
+   "step": 2,
+   "index": 1,
+   "view": 0,
+   "parent": -1,
+   "threshold": 7538,
+   "score": 0.8483624458312988,
+   "options": 14,
+   "reason": "scheduled"
+  }
+ ],
+ "updates": 49,
+ "training": [
+  [
+   null,
+   0
+  ],
+  [
+   " JONE.",
+   1
+  ],
+  [
+   " JONE.",
+   1
+  ],
+  [
+   " JONE.",
+   1
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   " JONE.",
+   1
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   " JONE.",
+   1
+  ],
+  [
+   " JONE.",
+   1
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   " JONE.",
+   1
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   " JONE.",
+   1
+  ],
+  [
+   " JONE.",
+   1
+  ],
+  [
+   " JONE.",
+   1
+  ],
+  [
+   " JONE.",
+   1
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   " JONE.",
+   1
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   null,
+   0
+  ],
+  [
+   " JONE.",
+   1
+  ]
+ ]
+}

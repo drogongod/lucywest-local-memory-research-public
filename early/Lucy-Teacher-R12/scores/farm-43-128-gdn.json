@@ -1,0 +1,685 @@
+{
+ "base": {
+  "step": 0,
+  "sets": {
+   "old": {
+    "hits": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "decoys": [],
+    "out": [
+     " Vale.",
+     " Vale ",
+     " pear.",
+     " June.",
+     " Tess.",
+     " Bath.",
+     " gold.",
+     " sack.",
+     " fuel."
+    ]
+   },
+   "practice": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "s the ",
+     "s the ",
+     "ss. to",
+     "gins i",
+     "s the ",
+     "ss run",
+     "erves ",
+     "s the ",
+     "ss run",
+     "s the ",
+     "s pain",
+     "s a cr",
+     "gins i",
+     "s pain",
+     "s the ",
+     "gins i",
+     "ss run",
+     "s the ",
+     "erves ",
+     "ss run",
+     "s the ",
+     "erves ",
+     "ss run",
+     "s the ",
+     "s the ",
+     "ss run",
+     "s the "
+    ]
+   },
+   "near": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "s the ",
+     "s a cr",
+     "ss pai",
+     "gins i",
+     "t ton ",
+     "s pain",
+     "erves ",
+     "s the ",
+     "ss run"
+    ]
+   },
+   "free": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "s the ",
+     "s the ",
+     " of pe",
+     ".an s ",
+     "s the ",
+     " Vale.",
+     "s s Va",
+     "s pain",
+     "s a cr"
+    ]
+   },
+   "prior": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " the n",
+     "s.el t",
+     ".igord",
+     "s Vale",
+     "s pain",
+     "te Val",
+     "s s th",
+     " the f",
+     " orop "
+    ]
+   },
+   "swap": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "s the ",
+     "s the ",
+     "s pain",
+     "s a cr",
+     "gins i",
+     "ss pai",
+     ". ton ",
+     "gins i",
+     "ss run",
+     ". ton ",
+     "erves ",
+     "s pain",
+     "s the ",
+     "erves ",
+     "ss run",
+     "s the ",
+     "s the ",
+     "ss run"
+    ]
+   }
+  }
+ },
+ "teacher": {
+  "step": 360,
+  "sets": {
+   "old": {
+    "hits": [
+     2,
+     6
+    ],
+    "decoys": [],
+    "out": [
+     "? gyer",
+     " Kiano",
+     " pear.",
+     " sells",
+     " Testh",
+     " the h",
+     " gold.",
+     " shop ",
+     " sells"
+    ]
+   },
+   "practice": {
+    "hits": [
+     2,
+     5,
+     6,
+     10,
+     13,
+     18,
+     21
+    ],
+    "decoys": [],
+    "out": [
+     " gy ru",
+     " sack.",
+     " pear.",
+     " sarun",
+     " sack.",
+     " Bath.",
+     " gold.",
+     " Kiano",
+     " Vale.",
+     " gy ru",
+     " pear.",
+     " sack.",
+     " sarun",
+     " pear.",
+     " gy fu",
+     " sarun",
+     " mowne",
+     " gy fu",
+     " gold.",
+     " mowne",
+     " Kiano",
+     " gold.",
+     " Vale.",
+     " Kiano",
+     " gyer?",
+     " Vale.",
+     " sack."
+    ]
+   },
+   "near": {
+    "hits": [
+     2,
+     6
+    ],
+    "decoys": [],
+    "out": [
+     " gy ru",
+     " sack.",
+     " pear.",
+     " sarun",
+     " gy f ",
+     " mowne",
+     " gold.",
+     " Kiano",
+     " Vale."
+    ]
+   },
+   "free": {
+    "hits": [
+     7
+    ],
+    "decoys": [],
+    "out": [
+     " runs ",
+     " runth",
+     " is at",
+     " crop ",
+     " mowne",
+     " begis",
+     " the o",
+     " sack.",
+     " of se"
+    ]
+   },
+   "prior": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " begis",
+     " Test ",
+     " begin",
+     " the s",
+     " pear.",
+     " sarui",
+     " the o",
+     " sells",
+     "egis t"
+    ]
+   },
+   "swap": {
+    "hits": [
+     17
+    ],
+    "decoys": [
+     2,
+     5,
+     8,
+     11,
+     13
+    ],
+    "out": [
+     " sack.",
+     " gy ru",
+     " pear.",
+     " sack.",
+     " sarun",
+     " pear.",
+     " sack.",
+     " sarun",
+     " Bath.",
+     " sack.",
+     " gyer?",
+     " Bath.",
+     " Kiano",
+     " gold.",
+     " Vale.",
+     " Kiano",
+     " gy ru",
+     " Vale."
+    ]
+   }
+  }
+ },
+ "teacher_guard": {
+  "step": 0,
+  "sets": {
+   "old": {
+    "hits": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "decoys": [],
+    "out": [
+     " Vale.",
+     " Vale ",
+     " pear.",
+     " June.",
+     " Tess.",
+     " Bath.",
+     " gold.",
+     " sack.",
+     " fuel."
+    ]
+   },
+   "practice": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "s the ",
+     "s the ",
+     "ss. to",
+     "gins i",
+     "s the ",
+     "ss run",
+     "erves ",
+     "s the ",
+     "ss run",
+     "s the ",
+     "s pain",
+     "s a cr",
+     "gins i",
+     "s pain",
+     "s the ",
+     "gins i",
+     "ss run",
+     "s the ",
+     "erves ",
+     "ss run",
+     "s the ",
+     "erves ",
+     "ss run",
+     "s the ",
+     "s the ",
+     "ss run",
+     "s the "
+    ]
+   },
+   "near": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "s the ",
+     "s a cr",
+     "ss pai",
+     "gins i",
+     "t ton ",
+     "s pain",
+     "erves ",
+     "s the ",
+     "ss run"
+    ]
+   },
+   "free": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "s the ",
+     "s the ",
+     " of pe",
+     ".an s ",
+     "s the ",
+     " Vale.",
+     "s s Va",
+     "s pain",
+     "s a cr"
+    ]
+   },
+   "prior": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " the n",
+     "s.el t",
+     ".igord",
+     "s Vale",
+     "s pain",
+     "te Val",
+     "s s th",
+     " the f",
+     " orop "
+    ]
+   },
+   "swap": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "s the ",
+     "s the ",
+     "s pain",
+     "s a cr",
+     "gins i",
+     "ss pai",
+     ". ton ",
+     "gins i",
+     "ss run",
+     ". ton ",
+     "erves ",
+     "s pain",
+     "s the ",
+     "erves ",
+     "ss run",
+     "s the ",
+     "s the ",
+     "ss run"
+    ]
+   }
+  }
+ },
+ "challenge": {
+  "step": 360,
+  "sets": {
+   "old": {
+    "hits": [
+     2,
+     6
+    ],
+    "decoys": [],
+    "out": [
+     "? gyer",
+     " the b",
+     " pear.",
+     " sells",
+     " Testh",
+     " a sho",
+     " gold.",
+     " shop ",
+     "thop s"
+    ]
+   },
+   "practice": {
+    "hits": [
+     2,
+     5,
+     10,
+     13,
+     16,
+     19
+    ],
+    "decoys": [],
+    "out": [
+     " gy ru",
+     " sarve",
+     " pear.",
+     " sarun",
+     " sack.",
+     " Bath.",
+     " gane?",
+     " Kiano",
+     " Vale.",
+     " gyer?",
+     " pear.",
+     " sack.",
+     " sarun",
+     " pear.",
+     " Test ",
+     " sarun",
+     " Bath.",
+     " Test ",
+     " gane?",
+     " Bath.",
+     " Kiano",
+     " gane?",
+     " Vale.",
+     " Kiano",
+     " gyer?",
+     " Vale.",
+     " sack."
+    ]
+   },
+   "near": {
+    "hits": [
+     2,
+     5
+    ],
+    "decoys": [],
+    "out": [
+     " gy ru",
+     " sack.",
+     " pear.",
+     " sarun",
+     " Test ",
+     " Bath.",
+     " gane?",
+     " Kiano",
+     " Vale."
+    ]
+   },
+   "free": {
+    "hits": [
+     7
+    ],
+    "decoys": [],
+    "out": [
+     " runs ",
+     " runs ",
+     " Give ",
+     " Give ",
+     " mowne",
+     " bath.",
+     " the o",
+     " sack.",
+     " of se"
+    ]
+   },
+   "prior": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " bath.",
+     " Test ",
+     " begis",
+     " the s",
+     " pear.",
+     " sarui",
+     " the b",
+     " sarve",
+     "egis t"
+    ]
+   },
+   "swap": {
+    "hits": [
+     17
+    ],
+    "decoys": [
+     2,
+     5,
+     8,
+     11
+    ],
+    "out": [
+     " sack.",
+     " gy ru",
+     " pear.",
+     " sack.",
+     " sarun",
+     " pear.",
+     " sack.",
+     " sarun",
+     " Bath.",
+     " sack.",
+     " gane?",
+     " Bath.",
+     " Kiano",
+     " gane?",
+     " Vale.",
+     " Kiano",
+     " gy ru",
+     " Vale."
+    ]
+   }
+  }
+ },
+ "challenge_guard": {
+  "step": 0,
+  "sets": {
+   "old": {
+    "hits": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "decoys": [],
+    "out": [
+     " Vale.",
+     " Vale ",
+     " pear.",
+     " June.",
+     " Tess.",
+     " Bath.",
+     " gold.",
+     " sack.",
+     " fuel."
+    ]
+   },
+   "practice": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "s the ",
+     "s the ",
+     "ss. to",
+     "gins i",
+     "s the ",
+     "ss run",
+     "erves ",
+     "s the ",
+     "ss run",
+     "s the ",
+     "s pain",
+     "s a cr",
+     "gins i",
+     "s pain",
+     "s the ",
+     "gins i",
+     "ss run",
+     "s the ",
+     "erves ",
+     "ss run",
+     "s the ",
+     "erves ",
+     "ss run",
+     "s the ",
+     "s the ",
+     "ss run",
+     "s the "
+    ]
+   },
+   "near": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "s the ",
+     "s a cr",
+     "ss pai",
+     "gins i",
+     "t ton ",
+     "s pain",
+     "erves ",
+     "s the ",
+     "ss run"
+    ]
+   },
+   "free": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "s the ",
+     "s the ",
+     " of pe",
+     ".an s ",
+     "s the ",
+     " Vale.",
+     "s s Va",
+     "s pain",
+     "s a cr"
+    ]
+   },
+   "prior": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     " the n",
+     "s.el t",
+     ".igord",
+     "s Vale",
+     "s pain",
+     "te Val",
+     "s s th",
+     " the f",
+     " orop "
+    ]
+   },
+   "swap": {
+    "hits": [],
+    "decoys": [],
+    "out": [
+     "s the ",
+     "s the ",
+     "s pain",
+     "s a cr",
+     "gins i",
+     "ss pai",
+     ". ton ",
+     "gins i",
+     "ss run",
+     ". ton ",
+     "erves ",
+     "s pain",
+     "s the ",
+     "erves ",
+     "ss run",
+     "s the ",
+     "s the ",
+     "ss run"
+    ]
+   }
+  }
+ }
+}

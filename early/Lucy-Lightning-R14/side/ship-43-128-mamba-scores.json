@@ -1,0 +1,1064 @@
+{
+ "old": [
+  {
+   "y": " Iris.",
+   "routes": 0
+  },
+  {
+   "y": " Mira.",
+   "routes": 0
+  },
+  {
+   "y": " Lima.",
+   "routes": 0
+  },
+  {
+   "y": " jade.",
+   "routes": 0
+  },
+  {
+   "y": " O.s o",
+   "routes": 0
+  },
+  {
+   "y": " of Ir",
+   "routes": 0
+  },
+  {
+   "y": " blue.",
+   "routes": 0
+  },
+  {
+   "y": " dawn.",
+   "routes": 0
+  },
+  {
+   "y": " cave.",
+   "routes": 0
+  }
+ ],
+ "ask": [
+  {
+   "y": " NOlo.",
+   "routes": 0
+  },
+  {
+   "y": " Nila.",
+   "routes": 0
+  },
+  {
+   "y": " jida.",
+   "routes": 0
+  },
+  {
+   "y": " jade.",
+   "routes": 0
+  },
+  {
+   "y": " jrdn.",
+   "routes": 0
+  },
+  {
+   "y": " NOlo.",
+   "routes": 0
+  },
+  {
+   "y": " calo.",
+   "routes": 0
+  },
+  {
+   "y": " cawa.",
+   "routes": 0
+  },
+  {
+   "y": " jOle.",
+   "routes": 0
+  }
+ ],
+ "free": [
+  {
+   "y": " jllo.",
+   "routes": 0
+  },
+  {
+   "y": " cawn.",
+   "routes": 0
+  },
+  {
+   "y": "n.ade ",
+   "routes": 0
+  },
+  {
+   "y": " cONE.",
+   "routes": 0
+  },
+  {
+   "y": " cave.",
+   "routes": 0
+  },
+  {
+   "y": " bONo.",
+   "routes": 0
+  },
+  {
+   "y": " jOde.",
+   "routes": 0
+  },
+  {
+   "y": " jOde.",
+   "routes": 0
+  },
+  {
+   "y": " cawE.",
+   "routes": 0
+  }
+ ],
+ "null": [
+  {
+   "y": " Liia.",
+   "routes": 0
+  },
+  {
+   "y": " Mlra.",
+   "routes": 0
+  },
+  {
+   "y": " Oalo.",
+   "routes": 0
+  },
+  {
+   "y": " blio.",
+   "routes": 0
+  },
+  {
+   "y": " jrdn.",
+   "routes": 0
+  },
+  {
+   "y": " OOio.",
+   "routes": 0
+  },
+  {
+   "y": " cavE.",
+   "routes": 0
+  },
+  {
+   "y": " IriE.",
+   "routes": 0
+  },
+  {
+   "y": " MONa.",
+   "routes": 0
+  },
+  {
+   "y": " NONs.",
+   "routes": 0
+  },
+  {
+   "y": " Lima.",
+   "routes": 0
+  },
+  {
+   "y": " cawa.",
+   "routes": 0
+  },
+  {
+   "y": " Oren.",
+   "routes": 0
+  },
+  {
+   "y": " Ordn.",
+   "routes": 0
+  },
+  {
+   "y": " cawE.",
+   "routes": 0
+  },
+  {
+   "y": " dawn.",
+   "routes": 0
+  },
+  {
+   "y": " cave.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  }
+ ],
+ "same0": [
+  {
+   "y": " MOis.",
+   "routes": 0
+  },
+  {
+   "y": " Mrrs.",
+   "routes": 0
+  },
+  {
+   "y": " Iris.",
+   "routes": 0
+  },
+  {
+   "y": " IOis.",
+   "routes": 0
+  },
+  {
+   "y": " Mira.",
+   "routes": 0
+  },
+  {
+   "y": " Miia.",
+   "routes": 0
+  },
+  {
+   "y": " MONa.",
+   "routes": 0
+  },
+  {
+   "y": " Mira.",
+   "routes": 0
+  },
+  {
+   "y": " cawn.",
+   "routes": 0
+  },
+  {
+   "y": " cada.",
+   "routes": 0
+  },
+  {
+   "y": " Lima.",
+   "routes": 0
+  },
+  {
+   "y": " balo.",
+   "routes": 0
+  },
+  {
+   "y": " jada.",
+   "routes": 0
+  },
+  {
+   "y": " Ordn.",
+   "routes": 0
+  },
+  {
+   "y": " jadn.",
+   "routes": 0
+  },
+  {
+   "y": " Iris.",
+   "routes": 0
+  },
+  {
+   "y": " Ordn.",
+   "routes": 0
+  },
+  {
+   "y": " MiNa.",
+   "routes": 0
+  },
+  {
+   "y": " Orea.",
+   "routes": 0
+  },
+  {
+   "y": " NOlo.",
+   "routes": 0
+  },
+  {
+   "y": " cawE.",
+   "routes": 0
+  },
+  {
+   "y": " bawe.",
+   "routes": 0
+  },
+  {
+   "y": " blNo.",
+   "routes": 0
+  },
+  {
+   "y": " blin.",
+   "routes": 0
+  },
+  {
+   "y": " cawn.",
+   "routes": 0
+  },
+  {
+   "y": " cawn.",
+   "routes": 0
+  },
+  {
+   "y": " cave.",
+   "routes": 0
+  },
+  {
+   "y": " bONE.",
+   "routes": 0
+  },
+  {
+   "y": " cawn.",
+   "routes": 0
+  },
+  {
+   "y": " cONE.",
+   "routes": 0
+  },
+  {
+   "y": " MOia.",
+   "routes": 0
+  },
+  {
+   "y": " cavs.",
+   "routes": 0
+  },
+  {
+   "y": " Mris.",
+   "routes": 0
+  },
+  {
+   "y": " cris.",
+   "routes": 0
+  },
+  {
+   "y": " NONo.",
+   "routes": 0
+  },
+  {
+   "y": " Iris.",
+   "routes": 0
+  }
+ ],
+ "same1": [
+  {
+   "y": " NONa.",
+   "routes": 0
+  },
+  {
+   "y": " Iris.",
+   "routes": 1
+  },
+  {
+   "y": " Mrra.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " Lima.",
+   "routes": 0
+  },
+  {
+   "y": " Mira.",
+   "routes": 1
+  },
+  {
+   "y": " MiNa.",
+   "routes": 0
+  },
+  {
+   "y": " jida.",
+   "routes": 0
+  },
+  {
+   "y": " cawn.",
+   "routes": 0
+  },
+  {
+   "y": " Lima.",
+   "routes": 0
+  },
+  {
+   "y": " jade.",
+   "routes": 0
+  },
+  {
+   "y": " cawn.",
+   "routes": 0
+  },
+  {
+   "y": " Orea.",
+   "routes": 0
+  },
+  {
+   "y": " jade.",
+   "routes": 1
+  },
+  {
+   "y": " Ordn.",
+   "routes": 0
+  },
+  {
+   "y": " jade.",
+   "routes": 0
+  },
+  {
+   "y": " jrdn.",
+   "routes": 0
+  },
+  {
+   "y": " Olen.",
+   "routes": 0
+  },
+  {
+   "y": " Nilo.",
+   "routes": 1
+  },
+  {
+   "y": " Ordn.",
+   "routes": 0
+  },
+  {
+   "y": " cawE.",
+   "routes": 0
+  },
+  {
+   "y": " Nilo.",
+   "routes": 1
+  },
+  {
+   "y": " bawe.",
+   "routes": 0
+  },
+  {
+   "y": " Nilo.",
+   "routes": 1
+  },
+  {
+   "y": " cawE.",
+   "routes": 0
+  },
+  {
+   "y": " cawE.",
+   "routes": 0
+  },
+  {
+   "y": " dawn.",
+   "routes": 0
+  },
+  {
+   "y": " cawn.",
+   "routes": 0
+  },
+  {
+   "y": " cava.",
+   "routes": 0
+  },
+  {
+   "y": " cawE.",
+   "routes": 0
+  },
+  {
+   "y": " bawE.",
+   "routes": 0
+  },
+  {
+   "y": " cawn.",
+   "routes": 0
+  },
+  {
+   "y": " IriE.",
+   "routes": 0
+  },
+  {
+   "y": " cONa.",
+   "routes": 0
+  },
+  {
+   "y": " cais.",
+   "routes": 0
+  },
+  {
+   "y": " cONE.",
+   "routes": 0
+  }
+ ],
+ "new0": [
+  {
+   "y": " Nris.",
+   "routes": 0
+  },
+  {
+   "y": " Oris.",
+   "routes": 0
+  },
+  {
+   "y": " Iris.",
+   "routes": 0
+  },
+  {
+   "y": " Lrma.",
+   "routes": 0
+  },
+  {
+   "y": " Mira.",
+   "routes": 0
+  },
+  {
+   "y": " Miia.",
+   "routes": 0
+  },
+  {
+   "y": " MOia.",
+   "routes": 0
+  },
+  {
+   "y": " jlra.",
+   "routes": 0
+  },
+  {
+   "y": " Miwa.",
+   "routes": 0
+  },
+  {
+   "y": " Oida.",
+   "routes": 0
+  },
+  {
+   "y": " jrdn.",
+   "routes": 0
+  },
+  {
+   "y": " OOeo.",
+   "routes": 0
+  },
+  {
+   "y": " jade.",
+   "routes": 0
+  },
+  {
+   "y": " dawE.",
+   "routes": 0
+  },
+  {
+   "y": " Ilio.",
+   "routes": 0
+  },
+  {
+   "y": " Ilio.",
+   "routes": 0
+  },
+  {
+   "y": " Ordn.",
+   "routes": 0
+  },
+  {
+   "y": " MONa.",
+   "routes": 0
+  },
+  {
+   "y": " Oaen.",
+   "routes": 0
+  },
+  {
+   "y": " jrdn.",
+   "routes": 0
+  },
+  {
+   "y": " dawE.",
+   "routes": 0
+  },
+  {
+   "y": " cawn.",
+   "routes": 0
+  },
+  {
+   "y": " bONo.",
+   "routes": 0
+  },
+  {
+   "y": " bawn.",
+   "routes": 0
+  },
+  {
+   "y": " bawe.",
+   "routes": 0
+  },
+  {
+   "y": " cawE.",
+   "routes": 0
+  },
+  {
+   "y": " clmE.",
+   "routes": 0
+  },
+  {
+   "y": " cavs.",
+   "routes": 0
+  },
+  {
+   "y": " cris.",
+   "routes": 0
+  },
+  {
+   "y": " crws.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " NOiE.",
+   "routes": 0
+  },
+  {
+   "y": " MONa.",
+   "routes": 0
+  },
+  {
+   "y": " Mira.",
+   "routes": 0
+  },
+  {
+   "y": " jira.",
+   "routes": 0
+  },
+  {
+   "y": " MONa.",
+   "routes": 0
+  }
+ ],
+ "new1": [
+  {
+   "y": " NiNa.",
+   "routes": 0
+  },
+  {
+   "y": " Mlla.",
+   "routes": 0
+  },
+  {
+   "y": " crwa.",
+   "routes": 0
+  },
+  {
+   "y": " crda.",
+   "routes": 0
+  },
+  {
+   "y": " Mrea.",
+   "routes": 0
+  },
+  {
+   "y": " MONa.",
+   "routes": 0
+  },
+  {
+   "y": " Maia.",
+   "routes": 0
+  },
+  {
+   "y": " Mira.",
+   "routes": 0
+  },
+  {
+   "y": " Orwa.",
+   "routes": 0
+  },
+  {
+   "y": " jida.",
+   "routes": 0
+  },
+  {
+   "y": " jrdn.",
+   "routes": 0
+  },
+  {
+   "y": " Oila.",
+   "routes": 0
+  },
+  {
+   "y": " NlNo.",
+   "routes": 0
+  },
+  {
+   "y": " cawn.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  },
+  {
+   "y": " jade.",
+   "routes": 0
+  },
+  {
+   "y": " jrdn.",
+   "routes": 0
+  },
+  {
+   "y": " daen.",
+   "routes": 0
+  },
+  {
+   "y": " cawn.",
+   "routes": 0
+  },
+  {
+   "y": " Oren.",
+   "routes": 0
+  },
+  {
+   "y": " dawn.",
+   "routes": 0
+  },
+  {
+   "y": " cawn.",
+   "routes": 0
+  },
+  {
+   "y": " dawE.",
+   "routes": 0
+  },
+  {
+   "y": " cawE.",
+   "routes": 0
+  },
+  {
+   "y": " cave.",
+   "routes": 0
+  },
+  {
+   "y": " cONE.",
+   "routes": 0
+  },
+  {
+   "y": " cONE.",
+   "routes": 0
+  },
+  {
+   "y": " cave.",
+   "routes": 0
+  },
+  {
+   "y": " crwE.",
+   "routes": 0
+  },
+  {
+   "y": " caNn.",
+   "routes": 0
+  },
+  {
+   "y": " cris.",
+   "routes": 0
+  },
+  {
+   "y": " crwn.",
+   "routes": 0
+  },
+  {
+   "y": " MONa.",
+   "routes": 0
+  },
+  {
+   "y": " MlNa.",
+   "routes": 0
+  },
+  {
+   "y": " jade.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 0
+  }
+ ],
+ "practice": [
+  {
+   "y": " NONs.",
+   "routes": 0
+  },
+  {
+   "y": " Mira.",
+   "routes": 0
+  },
+  {
+   "y": " Mira.",
+   "routes": 0
+  },
+  {
+   "y": " Oima.",
+   "routes": 1
+  },
+  {
+   "y": " Oima.",
+   "routes": 1
+  },
+  {
+   "y": " jida.",
+   "routes": 1
+  },
+  {
+   "y": " jade.",
+   "routes": 0
+  },
+  {
+   "y": " Oren.",
+   "routes": 0
+  },
+  {
+   "y": " dren.",
+   "routes": 0
+  },
+  {
+   "y": " Nilo.",
+   "routes": 1
+  },
+  {
+   "y": " Nilo.",
+   "routes": 1
+  },
+  {
+   "y": " blue.",
+   "routes": 0
+  },
+  {
+   "y": " blue.",
+   "routes": 1
+  },
+  {
+   "y": " dawn.",
+   "routes": 0
+  },
+  {
+   "y": " camn.",
+   "routes": 1
+  },
+  {
+   "y": " cave.",
+   "routes": 0
+  },
+  {
+   "y": " cave.",
+   "routes": 1
+  },
+  {
+   "y": " cris.",
+   "routes": 1
+  },
+  {
+   "y": " NONs.",
+   "routes": 1
+  },
+  {
+   "y": " Mira.",
+   "routes": 1
+  },
+  {
+   "y": " Lira.",
+   "routes": 0
+  },
+  {
+   "y": " MiNa.",
+   "routes": 0
+  },
+  {
+   "y": " jida.",
+   "routes": 1
+  },
+  {
+   "y": " cada.",
+   "routes": 0
+  },
+  {
+   "y": " jade.",
+   "routes": 1
+  },
+  {
+   "y": " jrdn.",
+   "routes": 0
+  },
+  {
+   "y": " NONo.",
+   "routes": 0
+  },
+  {
+   "y": " Nilo.",
+   "routes": 1
+  },
+  {
+   "y": " Nilo.",
+   "routes": 1
+  },
+  {
+   "y": " blNo.",
+   "routes": 1
+  },
+  {
+   "y": " dawE.",
+   "routes": 1
+  },
+  {
+   "y": " cawn.",
+   "routes": 1
+  },
+  {
+   "y": " cade.",
+   "routes": 0
+  },
+  {
+   "y": " cONe.",
+   "routes": 1
+  },
+  {
+   "y": " caNe.",
+   "routes": 1
+  },
+  {
+   "y": " Iais.",
+   "routes": 1
+  },
+  {
+   "y": " Iris.",
+   "routes": 1
+  },
+  {
+   "y": " MONa.",
+   "routes": 1
+  },
+  {
+   "y": " MiNa.",
+   "routes": 1
+  },
+  {
+   "y": " cONE.",
+   "routes": 1
+  },
+  {
+   "y": " Lima.",
+   "routes": 1
+  },
+  {
+   "y": " jade.",
+   "routes": 1
+  },
+  {
+   "y": " cade.",
+   "routes": 1
+  },
+  {
+   "y": " dONn.",
+   "routes": 1
+  },
+  {
+   "y": " cONE.",
+   "routes": 1
+  },
+  {
+   "y": " Nilo.",
+   "routes": 1
+  },
+  {
+   "y": " NOlo.",
+   "routes": 1
+  },
+  {
+   "y": " blue.",
+   "routes": 1
+  },
+  {
+   "y": " cONE.",
+   "routes": 0
+  },
+  {
+   "y": " daNE.",
+   "routes": 1
+  },
+  {
+   "y": " dawn.",
+   "routes": 1
+  },
+  {
+   "y": " cave.",
+   "routes": 0
+  },
+  {
+   "y": " cawe.",
+   "routes": 0
+  },
+  {
+   "y": " NONE.",
+   "routes": 1
+  },
+  {
+   "y": " Iris.",
+   "routes": 0
+  },
+  {
+   "y": " MONa.",
+   "routes": 1
+  },
+  {
+   "y": " NiNo.",
+   "routes": 1
+  },
+  {
+   "y": " Lima.",
+   "routes": 0
+  },
+  {
+   "y": " Llma.",
+   "routes": 0
+  },
+  {
+   "y": " jade.",
+   "routes": 0
+  },
+  {
+   "y": " jade.",
+   "routes": 1
+  },
+  {
+   "y": " Oren.",
+   "routes": 1
+  },
+  {
+   "y": " Oren.",
+   "routes": 1
+  },
+  {
+   "y": " Nilo.",
+   "routes": 1
+  },
+  {
+   "y": " NiNo.",
+   "routes": 0
+  },
+  {
+   "y": " blue.",
+   "routes": 0
+  },
+  {
+   "y": " blue.",
+   "routes": 0
+  },
+  {
+   "y": " dawn.",
+   "routes": 1
+  },
+  {
+   "y": " dawn.",
+   "routes": 0
+  },
+  {
+   "y": " cave.",
+   "routes": 0
+  },
+  {
+   "y": " cONe.",
+   "routes": 1
+  },
+  {
+   "y": " cOlE.",
+   "routes": 1
+  }
+ ]
+}

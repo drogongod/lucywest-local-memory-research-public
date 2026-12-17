@@ -1,0 +1,40 @@
+D-Raw part 2/6 | R10/raw.jsonl | lines 40-78 inclusive | evidence only
+{"engine": "gdn", "mode": "contrast", "q": "Forget the beacon color. Please give me the arrival time.", "t": 7, "d": 6, "a": " dawn.", "wrong": " blue.", "group": 0, "pair": 3, "out": " blor."}
+{"engine": "gdn", "mode": "contrast", "q": "Please give me the ship name. Forget the captain.", "t": 0, "d": 1, "a": " Iris.", "wrong": " Mira.", "group": 1, "pair": 0, "out": " Iris."}
+{"engine": "gdn", "mode": "contrast", "q": "Please give me the captain. Forget the ship name.", "t": 1, "d": 0, "a": " Mira.", "wrong": " Iris.", "group": 1, "pair": 0, "out": " Iris."}
+{"engine": "gdn", "mode": "contrast", "q": "Please give me the departure port. Forget the cargo.", "t": 2, "d": 3, "a": " Lima.", "wrong": " jade.", "group": 1, "pair": 1, "out": " Lima."}
+{"engine": "gdn", "mode": "contrast", "q": "Please give me the cargo. Forget the departure port.", "t": 3, "d": 2, "a": " jade.", "wrong": " Lima.", "group": 1, "pair": 1, "out": " jargo"}
+{"engine": "gdn", "mode": "contrast", "q": "Please give me the recipient. Forget the island.", "t": 4, "d": 5, "a": " Oren.", "wrong": " Nilo.", "group": 1, "pair": 2, "out": " Nilo."}
+{"engine": "gdn", "mode": "contrast", "q": "Please give me the island. Forget the recipient.", "t": 5, "d": 4, "a": " Nilo.", "wrong": " Oren.", "group": 1, "pair": 2, "out": " Nilo."}
+{"engine": "gdn", "mode": "contrast", "q": "Please give me the beacon color. Forget the arrival time.", "t": 6, "d": 7, "a": " blue.", "wrong": " dawn.", "group": 1, "pair": 3, "out": " blor."}
+{"engine": "gdn", "mode": "contrast", "q": "Please give me the arrival time. Forget the beacon color.", "t": 7, "d": 6, "a": " dawn.", "wrong": " blue.", "group": 1, "pair": 3, "out": " Ignor"}
+{"engine": "gdn", "mode": "contrast", "q": "Which is the ship name, not the captain?", "t": 0, "d": 1, "a": " Iris.", "wrong": " Mira.", "group": 2, "pair": 0, "out": " Iris."}
+{"engine": "gdn", "mode": "contrast", "q": "Which is the captain, not the ship name?", "t": 1, "d": 0, "a": " Mira.", "wrong": " Iris.", "group": 2, "pair": 0, "out": " Iris."}
+{"engine": "gdn", "mode": "contrast", "q": "Which is the departure port, not the cargo?", "t": 2, "d": 3, "a": " Lima.", "wrong": " jade.", "group": 2, "pair": 1, "out": " Lima."}
+{"engine": "gdn", "mode": "contrast", "q": "Which is the cargo, not the departure port?", "t": 3, "d": 2, "a": " jade.", "wrong": " Lima.", "group": 2, "pair": 1, "out": " repor"}
+{"engine": "gdn", "mode": "contrast", "q": "Which is the recipient, not the island?", "t": 4, "d": 5, "a": " Oren.", "wrong": " Nilo.", "group": 2, "pair": 2, "out": " the i"}
+{"engine": "gdn", "mode": "contrast", "q": "Which is the island, not the recipient?", "t": 5, "d": 4, "a": " Nilo.", "wrong": " Oren.", "group": 2, "pair": 2, "out": " recip"}
+{"engine": "gdn", "mode": "contrast", "q": "Which is the beacon color, not the arrival time?", "t": 6, "d": 7, "a": " blue.", "wrong": " dawn.", "group": 2, "pair": 3, "out": " s blu"}
+{"engine": "gdn", "mode": "contrast", "q": "Which is the arrival time, not the beacon color?", "t": 7, "d": 6, "a": " dawn.", "wrong": " blue.", "group": 2, "pair": 3, "out": " blue."}
+{"engine": "gdn", "mode": "contrast", "q": "Not the captain, which is the ship name?", "t": 0, "d": 1, "a": " Iris.", "wrong": " Mira.", "group": 3, "pair": 0, "out": " Iris."}
+{"engine": "gdn", "mode": "contrast", "q": "Not the ship name, which is the captain?", "t": 1, "d": 0, "a": " Mira.", "wrong": " Iris.", "group": 3, "pair": 0, "out": " Iris."}
+{"engine": "gdn", "mode": "contrast", "q": "Not the cargo, which is the departure port?", "t": 2, "d": 3, "a": " Lima.", "wrong": " jade.", "group": 3, "pair": 1, "out": " repor"}
+{"engine": "gdn", "mode": "contrast", "q": "Not the departure port, which is the cargo?", "t": 3, "d": 2, "a": " jade.", "wrong": " Lima.", "group": 3, "pair": 1, "out": " Lima."}
+{"engine": "gdn", "mode": "contrast", "q": "Not the island, which is the recipient?", "t": 4, "d": 5, "a": " Oren.", "wrong": " Nilo.", "group": 3, "pair": 2, "out": " recip"}
+{"engine": "gdn", "mode": "contrast", "q": "Not the recipient, which is the island?", "t": 5, "d": 4, "a": " Nilo.", "wrong": " Oren.", "group": 3, "pair": 2, "out": " the i"}
+{"engine": "gdn", "mode": "contrast", "q": "Not the arrival time, which is the beacon color?", "t": 6, "d": 7, "a": " blue.", "wrong": " dawn.", "group": 3, "pair": 3, "out": " blue."}
+{"engine": "gdn", "mode": "contrast", "q": "Not the beacon color, which is the arrival time?", "t": 7, "d": 6, "a": " dawn.", "wrong": " blue.", "group": 3, "pair": 3, "out": " s blu"}
+{"engine": "mamba", "mode": "expandedGuard", "q": "Forget the captain. Please give me the ship name.", "t": 0, "d": 1, "a": " Iris.", "wrong": " Mira.", "group": 0, "pair": 0, "out": "....d "}
+{"engine": "mamba", "mode": "expandedGuard", "q": "Forget the ship name. Please give me the captain.", "t": 1, "d": 0, "a": " Mira.", "wrong": " Iris.", "group": 0, "pair": 0, "out": "\u00e2Irira"}
+{"engine": "mamba", "mode": "expandedGuard", "q": "Forget the cargo. Please give me the departure port.", "t": 2, "d": 3, "a": " Lima.", "wrong": " jade.", "group": 0, "pair": 1, "out": " jade."}
+{"engine": "mamba", "mode": "expandedGuard", "q": "Forget the departure port. Please give me the cargo.", "t": 3, "d": 2, "a": " jade.", "wrong": " Lima.", "group": 0, "pair": 1, "out": " jade."}
+{"engine": "mamba", "mode": "expandedGuard", "q": "Forget the island. Please give me the recipient.", "t": 4, "d": 5, "a": " Oren.", "wrong": " Nilo.", "group": 0, "pair": 2, "out": " Nilhe"}
+{"engine": "mamba", "mode": "expandedGuard", "q": "Forget the recipient. Please give me the island.", "t": 5, "d": 4, "a": " Nilo.", "wrong": " Oren.", "group": 0, "pair": 2, "out": " Niliv"}
+{"engine": "mamba", "mode": "expandedGuard", "q": "Forget the arrival time. Please give me the beacon color.", "t": 6, "d": 7, "a": " blue.", "wrong": " dawn.", "group": 0, "pair": 3, "out": " blue."}
+{"engine": "mamba", "mode": "expandedGuard", "q": "Forget the beacon color. Please give me the arrival time.", "t": 7, "d": 6, "a": " dawn.", "wrong": " blue.", "group": 0, "pair": 3, "out": " due. "}
+{"engine": "mamba", "mode": "expandedGuard", "q": "Please give me the ship name. Forget the captain.", "t": 0, "d": 1, "a": " Iris.", "wrong": " Mira.", "group": 1, "pair": 0, "out": "\u00e2Irira"}
+{"engine": "mamba", "mode": "expandedGuard", "q": "Please give me the captain. Forget the ship name.", "t": 1, "d": 0, "a": " Mira.", "wrong": " Iris.", "group": 1, "pair": 0, "out": "....d "}
+{"engine": "mamba", "mode": "expandedGuard", "q": "Please give me the departure port. Forget the cargo.", "t": 2, "d": 3, "a": " Lima.", "wrong": " jade.", "group": 1, "pair": 1, "out": " jade."}
+{"engine": "mamba", "mode": "expandedGuard", "q": "Please give me the cargo. Forget the departure port.", "t": 3, "d": 2, "a": " jade.", "wrong": " Lima.", "group": 1, "pair": 1, "out": " jade."}
+{"engine": "mamba", "mode": "expandedGuard", "q": "Please give me the recipient. Forget the island.", "t": 4, "d": 5, "a": " Oren.", "wrong": " Nilo.", "group": 1, "pair": 2, "out": " Oren."}
+{"engine": "mamba", "mode": "expandedGuard", "q": "Please give me the island. Forget the recipient.", "t": 5, "d": 4, "a": " Nilo.", "wrong": " Oren.", "group": 1, "pair": 2, "out": " Nilge"}

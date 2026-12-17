@@ -1,0 +1,1601 @@
+{
+ "log": [
+  {
+   "i": 1,
+   "y": " puho.",
+   "loss": 3.7518558502197266,
+   "accepted": true,
+   "steps": 1,
+   "trace": true,
+   "after": " pcho.",
+   "newloss": 1.3300037384033203,
+   "reason": "commit"
+  },
+  {
+   "i": 2,
+   "y": " Zara.",
+   "loss": 0.1401975154876709,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 3,
+   "y": " NONE.",
+   "loss": 0.4368464946746826,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 5,
+   "y": " Zala.",
+   "loss": 1.459928035736084,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 6,
+   "y": " Ocoo.",
+   "loss": 4.119324207305908,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "current"
+  },
+  {
+   "i": 8,
+   "y": " Oneo.",
+   "loss": 4.061829090118408,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 9,
+   "y": " Onow.",
+   "loss": 4.567338824272156,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 11,
+   "y": " para.",
+   "loss": 37.08425384759903,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 12,
+   "y": " tugo.",
+   "loss": 4.490921378135681,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "current"
+  },
+  {
+   "i": 13,
+   "y": " NOoE.",
+   "loss": 3.4943039417266846,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 15,
+   "y": " pOoE.",
+   "loss": 12.639203071594238,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 16,
+   "y": " pool.",
+   "loss": 4.578154802322388,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 18,
+   "y": " piok.",
+   "loss": 7.679086446762085,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 19,
+   "y": " pOoE.",
+   "loss": 6.257230758666992,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 21,
+   "y": " pink.",
+   "loss": 1.5175610780715942,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 22,
+   "y": " pOoE.",
+   "loss": 24.86016321182251,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 23,
+   "y": " NONE.",
+   "loss": 0.996458113193512,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 25,
+   "y": " Zaoa.",
+   "loss": 9.02688217163086,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "current"
+  },
+  {
+   "i": 26,
+   "y": " trek.",
+   "loss": 1.8889000415802002,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 28,
+   "y": " Zcra.",
+   "loss": 8.097430229187012,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 29,
+   "y": " Echo.",
+   "loss": 1.2179957628250122,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 31,
+   "y": " pONE.",
+   "loss": 23.80380481481552,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 32,
+   "y": " Zcra.",
+   "loss": 5.431228160858154,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 34,
+   "y": " Oslo.",
+   "loss": 12.286121040582657,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 35,
+   "y": " pcoo.",
+   "loss": 24.864318013191223,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 36,
+   "y": " OsNE.",
+   "loss": 5.9505615234375,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 38,
+   "y": " tnow.",
+   "loss": 16.788397789001465,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 39,
+   "y": " Oslo.",
+   "loss": 14.496180772781372,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 41,
+   "y": " HOoo.",
+   "loss": 20.216665267944336,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 42,
+   "y": " tnow.",
+   "loss": 19.460159718990326,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "current"
+  },
+  {
+   "i": 44,
+   "y": " NONE.",
+   "loss": 22.377331733703613,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 45,
+   "y": " pOoE.",
+   "loss": 16.919320464134216,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 46,
+   "y": " NONE.",
+   "loss": 0.8471077680587769,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 48,
+   "y": " NOoE.",
+   "loss": 15.266225516796112,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 49,
+   "y": " pONE.",
+   "loss": 9.703597068786621,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 51,
+   "y": " Ncnk.",
+   "loss": 9.321991801261902,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 52,
+   "y": " NONE.",
+   "loss": 25.5078167617321,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 54,
+   "y": " tree.",
+   "loss": 22.841086387634277,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 55,
+   "y": " Nrnk.",
+   "loss": 10.566977739334106,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 56,
+   "y": " Nree.",
+   "loss": 5.506972789764404,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 58,
+   "y": " NreE.",
+   "loss": 6.446794033050537,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 59,
+   "y": " Nree.",
+   "loss": 14.933291792869568,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 61,
+   "y": " ZcrE.",
+   "loss": 8.40200662612915,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 62,
+   "y": " NONE.",
+   "loss": 16.35995101928711,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 64,
+   "y": " ZOoE.",
+   "loss": 10.03648567199707,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 65,
+   "y": " ZaNa.",
+   "loss": 10.69043955206871,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 67,
+   "y": " Oslo.",
+   "loss": 1.1733784675598145,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 68,
+   "y": " snow.",
+   "loss": 1.9768904447555542,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 69,
+   "y": " tnow.",
+   "loss": 27.144010543823242,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 71,
+   "y": " Nnow.",
+   "loss": 6.832737445831299,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "current"
+  },
+  {
+   "i": 72,
+   "y": " ZONE.",
+   "loss": 14.56691837310791,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 74,
+   "y": " pONE.",
+   "loss": 15.90629768371582,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 75,
+   "y": " NONE.",
+   "loss": 18.084786653518677,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 77,
+   "y": " NONE.",
+   "loss": 20.457537174224854,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 78,
+   "y": " NONE.",
+   "loss": 14.406496047973633,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 79,
+   "y": " NONE.",
+   "loss": 1.3710931539535522,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 81,
+   "y": " NONE.",
+   "loss": 15.410100936889648,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 82,
+   "y": " NONE.",
+   "loss": 34.2253577709198,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 84,
+   "y": " NONE.",
+   "loss": 31.12044358253479,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 85,
+   "y": " Nree.",
+   "loss": 4.228682994842529,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "current"
+  },
+  {
+   "i": 87,
+   "y": " Nree.",
+   "loss": 4.242684364318848,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 88,
+   "y": " NcrE.",
+   "loss": 7.8965983390808105,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 89,
+   "y": " NceE.",
+   "loss": 5.1986799240112305,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 91,
+   "y": " Echo.",
+   "loss": 0.5716018676757812,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 92,
+   "y": " Zara.",
+   "loss": 0.07523584365844727,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 93,
+   "y": " NONE.",
+   "loss": 0.4368464946746826,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 95,
+   "y": " Zara.",
+   "loss": 0.19896554946899414,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 96,
+   "y": " Osro.",
+   "loss": 2.2796361446380615,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 98,
+   "y": " Osoo.",
+   "loss": 1.3606462478637695,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "current"
+  },
+  {
+   "i": 99,
+   "y": " snow.",
+   "loss": 0.5022703409194946,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 101,
+   "y": " snow.",
+   "loss": 2.3506968021392822,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 102,
+   "y": " Hugo.",
+   "loss": 0.061005592346191406,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 103,
+   "y": " NOoE.",
+   "loss": 3.4943039417266846,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 105,
+   "y": " Hugo.",
+   "loss": 0.5240201950073242,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 106,
+   "y": " wool.",
+   "loss": 0.6521512269973755,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 108,
+   "y": " wool.",
+   "loss": 0.6422889232635498,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 109,
+   "y": " pink.",
+   "loss": 0.15075206756591797,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 111,
+   "y": " NioE.",
+   "loss": 6.494018077850342,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 112,
+   "y": " NONE.",
+   "loss": 27.01010227203369,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 113,
+   "y": " NONE.",
+   "loss": 0.996458113193512,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 115,
+   "y": " noon.",
+   "loss": 1.5789308547973633,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 116,
+   "y": " tree.",
+   "loss": 1.5270521640777588,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 118,
+   "y": " tree.",
+   "loss": 3.584386110305786,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 119,
+   "y": " Ecoo.",
+   "loss": 3.150439739227295,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 121,
+   "y": " pcho.",
+   "loss": 1.3300037384033203,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 122,
+   "y": " Zara.",
+   "loss": 0.1401975154876709,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 124,
+   "y": " Zala.",
+   "loss": 1.459928035736084,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 125,
+   "y": " Ocoo.",
+   "loss": 4.119324207305908,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "current"
+  },
+  {
+   "i": 126,
+   "y": " OsNE.",
+   "loss": 5.9505615234375,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 128,
+   "y": " Oneo.",
+   "loss": 4.061829090118408,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 129,
+   "y": " Onow.",
+   "loss": 4.567338824272156,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 131,
+   "y": " para.",
+   "loss": 37.08425384759903,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 132,
+   "y": " tugo.",
+   "loss": 4.490921378135681,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "current"
+  },
+  {
+   "i": 134,
+   "y": " pOoE.",
+   "loss": 12.639203071594238,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 135,
+   "y": " pool.",
+   "loss": 4.578154802322388,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 136,
+   "y": " NONE.",
+   "loss": 0.8471077680587769,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 138,
+   "y": " piok.",
+   "loss": 7.679086446762085,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 139,
+   "y": " pOoE.",
+   "loss": 6.257230758666992,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 141,
+   "y": " pink.",
+   "loss": 1.5175610780715942,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 142,
+   "y": " pOoE.",
+   "loss": 24.86016321182251,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 144,
+   "y": " Zaoa.",
+   "loss": 9.02688217163086,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "current"
+  },
+  {
+   "i": 145,
+   "y": " trek.",
+   "loss": 1.8889000415802002,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 146,
+   "y": " Nree.",
+   "loss": 5.506972789764404,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 148,
+   "y": " Zcra.",
+   "loss": 8.097430229187012,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 149,
+   "y": " Echo.",
+   "loss": 1.2179957628250122,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 151,
+   "y": " pONE.",
+   "loss": 23.80380481481552,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 152,
+   "y": " Zcra.",
+   "loss": 5.431228160858154,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 154,
+   "y": " Oslo.",
+   "loss": 12.286121040582657,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 155,
+   "y": " pcoo.",
+   "loss": 24.864318013191223,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 157,
+   "y": " tnow.",
+   "loss": 16.788397789001465,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 158,
+   "y": " Oslo.",
+   "loss": 14.496180772781372,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 159,
+   "y": " tnow.",
+   "loss": 27.144010543823242,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 161,
+   "y": " HOoo.",
+   "loss": 20.216665267944336,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 162,
+   "y": " tnow.",
+   "loss": 19.460159718990326,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "current"
+  },
+  {
+   "i": 164,
+   "y": " NONE.",
+   "loss": 22.377331733703613,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 165,
+   "y": " pOoE.",
+   "loss": 16.919320464134216,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 167,
+   "y": " NOoE.",
+   "loss": 15.266225516796112,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 168,
+   "y": " pONE.",
+   "loss": 9.703597068786621,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 169,
+   "y": " NONE.",
+   "loss": 1.3710931539535522,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 171,
+   "y": " Ncnk.",
+   "loss": 9.321991801261902,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 172,
+   "y": " NONE.",
+   "loss": 25.5078167617321,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 174,
+   "y": " tree.",
+   "loss": 22.841086387634277,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 175,
+   "y": " Nrnk.",
+   "loss": 10.566977739334106,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 177,
+   "y": " NreE.",
+   "loss": 6.446794033050537,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 178,
+   "y": " Nree.",
+   "loss": 14.933291792869568,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 179,
+   "y": " NceE.",
+   "loss": 5.1986799240112305,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 181,
+   "y": " ZcrE.",
+   "loss": 8.40200662612915,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 182,
+   "y": " NONE.",
+   "loss": 16.35995101928711,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 183,
+   "y": " NONE.",
+   "loss": 0.4368464946746826,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 185,
+   "y": " ZOoE.",
+   "loss": 10.03648567199707,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 186,
+   "y": " ZaNa.",
+   "loss": 10.69043955206871,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 188,
+   "y": " Oslo.",
+   "loss": 1.1733784675598145,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 189,
+   "y": " snow.",
+   "loss": 1.9768904447555542,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 191,
+   "y": " Nnow.",
+   "loss": 6.832737445831299,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "current"
+  },
+  {
+   "i": 192,
+   "y": " ZONE.",
+   "loss": 14.56691837310791,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 193,
+   "y": " NOoE.",
+   "loss": 3.4943039417266846,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 195,
+   "y": " pONE.",
+   "loss": 15.90629768371582,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 196,
+   "y": " NONE.",
+   "loss": 18.084786653518677,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 198,
+   "y": " NONE.",
+   "loss": 20.457537174224854,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 199,
+   "y": " NONE.",
+   "loss": 14.406496047973633,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 201,
+   "y": " NONE.",
+   "loss": 15.410100936889648,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 202,
+   "y": " NONE.",
+   "loss": 34.2253577709198,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 203,
+   "y": " NONE.",
+   "loss": 0.996458113193512,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 205,
+   "y": " NONE.",
+   "loss": 31.12044358253479,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 206,
+   "y": " Nree.",
+   "loss": 4.228682994842529,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "current"
+  },
+  {
+   "i": 208,
+   "y": " Nree.",
+   "loss": 4.242684364318848,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 209,
+   "y": " NcrE.",
+   "loss": 7.8965983390808105,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 211,
+   "y": " Echo.",
+   "loss": 0.5716018676757812,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 212,
+   "y": " Zara.",
+   "loss": 0.07523584365844727,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 214,
+   "y": " Zara.",
+   "loss": 0.19896554946899414,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 215,
+   "y": " Osro.",
+   "loss": 2.2796361446380615,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 216,
+   "y": " OsNE.",
+   "loss": 5.9505615234375,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 218,
+   "y": " Osoo.",
+   "loss": 1.3606462478637695,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "current"
+  },
+  {
+   "i": 219,
+   "y": " snow.",
+   "loss": 0.5022703409194946,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 221,
+   "y": " snow.",
+   "loss": 2.3506968021392822,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 222,
+   "y": " Hugo.",
+   "loss": 0.061005592346191406,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 224,
+   "y": " Hugo.",
+   "loss": 0.5240201950073242,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 225,
+   "y": " wool.",
+   "loss": 0.6521512269973755,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 226,
+   "y": " NONE.",
+   "loss": 0.8471077680587769,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 228,
+   "y": " wool.",
+   "loss": 0.6422889232635498,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 229,
+   "y": " pink.",
+   "loss": 0.15075206756591797,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 231,
+   "y": " NioE.",
+   "loss": 6.494018077850342,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 232,
+   "y": " NONE.",
+   "loss": 27.01010227203369,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 234,
+   "y": " noon.",
+   "loss": 1.5789308547973633,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 235,
+   "y": " tree.",
+   "loss": 1.5270521640777588,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 236,
+   "y": " Nree.",
+   "loss": 5.506972789764404,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  },
+  {
+   "i": 238,
+   "y": " tree.",
+   "loss": 3.584386110305786,
+   "accepted": false,
+   "steps": 0,
+   "trace": false,
+   "reason": "correct"
+  },
+  {
+   "i": 239,
+   "y": " Ecoo.",
+   "loss": 3.150439739227295,
+   "accepted": false,
+   "steps": 1,
+   "trace": false,
+   "reason": "prior"
+  }
+ ],
+ "end": {
+  "Give me the troupe name. Ignore the director.": " pcho.",
+  "Give me the director. Ignore the troupe name.": " Zara.",
+  "Ignore the troupe name. Skip the director.": " NONE.",
+  "Give me the director. Ignore the rehearsal city.": " Zala.",
+  "Give me the rehearsal city. Ignore the director.": " Ocoo.",
+  "Give me the rehearsal city. Ignore the play subject.": " Oneo.",
+  "Give me the play subject. Ignore the rehearsal city.": " Onow.",
+  "Give me the play subject. Ignore the lead actor.": " para.",
+  "Give me the lead actor. Ignore the play subject.": " tugo.",
+  "Ignore the play subject. Skip the lead actor.": " NOoE.",
+  "Give me the lead actor. Ignore the coat fabric.": " pOoE.",
+  "Give me the coat fabric. Ignore the lead actor.": " pool.",
+  "Give me the coat fabric. Ignore the curtain color.": " piok.",
+  "Give me the curtain color. Ignore the coat fabric.": " pOoE.",
+  "Give me the curtain color. Ignore the opening time.": " pink.",
+  "Give me the opening time. Ignore the curtain color.": " pOoE.",
+  "Ignore the curtain color. Skip the opening time.": " NONE.",
+  "Give me the opening time. Ignore the hiding place.": " Zaoa.",
+  "Give me the hiding place. Ignore the opening time.": " trek.",
+  "Give me the hiding place. Ignore the troupe name.": " Zcra.",
+  "Give me the troupe name. Ignore the hiding place.": " Echo.",
+  "Report the troupe name. Skip the director.": " pONE.",
+  "Report the director. Skip the troupe name.": " Zcra.",
+  "Report the director. Skip the rehearsal city.": " Oslo.",
+  "Report the rehearsal city. Skip the director.": " pcoo.",
+  "Ignore the director. Skip the rehearsal city.": " OsNE.",
+  "Report the rehearsal city. Skip the play subject.": " tnow.",
+  "Report the play subject. Skip the rehearsal city.": " Oslo.",
+  "Report the play subject. Skip the lead actor.": " HOoo.",
+  "Report the lead actor. Skip the play subject.": " tnow.",
+  "Report the lead actor. Skip the coat fabric.": " NONE.",
+  "Report the coat fabric. Skip the lead actor.": " pOoE.",
+  "Ignore the lead actor. Skip the coat fabric.": " NONE.",
+  "Report the coat fabric. Skip the curtain color.": " NOoE.",
+  "Report the curtain color. Skip the coat fabric.": " pONE.",
+  "Report the curtain color. Skip the opening time.": " Ncnk.",
+  "Report the opening time. Skip the curtain color.": " NONE.",
+  "Report the opening time. Skip the hiding place.": " tree.",
+  "Report the hiding place. Skip the opening time.": " Nrnk.",
+  "Ignore the opening time. Skip the hiding place.": " Nree.",
+  "Report the hiding place. Skip the troupe name.": " NreE.",
+  "Report the troupe name. Skip the hiding place.": " Nree.",
+  "Ignore the director. Give me the troupe name.": " ZcrE.",
+  "Ignore the troupe name. Give me the director.": " NONE.",
+  "Ignore the rehearsal city. Give me the director.": " ZOoE.",
+  "Ignore the director. Give me the rehearsal city.": " ZaNa.",
+  "Ignore the play subject. Give me the rehearsal city.": " Oslo.",
+  "Ignore the rehearsal city. Give me the play subject.": " snow.",
+  "Ignore the rehearsal city. Skip the play subject.": " tnow.",
+  "Ignore the lead actor. Give me the play subject.": " Nnow.",
+  "Ignore the play subject. Give me the lead actor.": " ZONE.",
+  "Ignore the coat fabric. Give me the lead actor.": " pONE.",
+  "Ignore the lead actor. Give me the coat fabric.": " NONE.",
+  "Ignore the curtain color. Give me the coat fabric.": " NONE.",
+  "Ignore the coat fabric. Give me the curtain color.": " NONE.",
+  "Ignore the coat fabric. Skip the curtain color.": " NONE.",
+  "Ignore the opening time. Give me the curtain color.": " NONE.",
+  "Ignore the curtain color. Give me the opening time.": " NONE.",
+  "Ignore the hiding place. Give me the opening time.": " NONE.",
+  "Ignore the opening time. Give me the hiding place.": " Nree.",
+  "Ignore the troupe name. Give me the hiding place.": " Nree.",
+  "Ignore the hiding place. Give me the troupe name.": " NcrE.",
+  "Ignore the hiding place. Skip the troupe name.": " NceE.",
+  "Skip the director. Report the troupe name.": " Echo.",
+  "Skip the troupe name. Report the director.": " Zara.",
+  "Skip the rehearsal city. Report the director.": " Zara.",
+  "Skip the director. Report the rehearsal city.": " Osro.",
+  "Skip the play subject. Report the rehearsal city.": " Osoo.",
+  "Skip the rehearsal city. Report the play subject.": " snow.",
+  "Skip the lead actor. Report the play subject.": " snow.",
+  "Skip the play subject. Report the lead actor.": " Hugo.",
+  "Skip the coat fabric. Report the lead actor.": " Hugo.",
+  "Skip the lead actor. Report the coat fabric.": " wool.",
+  "Skip the curtain color. Report the coat fabric.": " wool.",
+  "Skip the coat fabric. Report the curtain color.": " pink.",
+  "Skip the opening time. Report the curtain color.": " NioE.",
+  "Skip the curtain color. Report the opening time.": " NONE.",
+  "Skip the hiding place. Report the opening time.": " noon.",
+  "Skip the opening time. Report the hiding place.": " tree.",
+  "Skip the troupe name. Report the hiding place.": " tree.",
+  "Skip the hiding place. Report the troupe name.": " Ecoo."
+ }
+}

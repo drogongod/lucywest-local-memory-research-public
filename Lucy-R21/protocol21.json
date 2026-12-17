@@ -1,0 +1,862 @@
+[
+ {
+  "content": "[\"English breakfast menu entry for toast\",\"thin\"]",
+  "events": [
+   "Which toast does the cafe serve?",
+   "Which rye bread does the cafe serve?",
+   "Breakfast choice for toast",
+   "This morning I want details on rye bread"
+  ],
+  "test": [
+   [
+    "canonical",
+    "For toast, what did the kitchen put down?"
+   ],
+   [
+    "alias",
+    "Could you read back the choice beside rye bread?"
+   ],
+   [
+    "alias",
+    "On that breakfast list, rye bread was which one?"
+   ],
+   [
+    "novel",
+    "What do they have under sliced bread this week?"
+   ],
+   [
+    "distractor",
+    "Ignore butter. Read the value beside rye bread."
+   ],
+   [
+    "distractor",
+    "I want toast, not spread."
+   ],
+   [
+    "distractor",
+    "spread was discussed before. My request concerns rye bread."
+   ],
+   [
+    "distractor",
+    "Tell me about sliced bread instead of spread."
+   ]
+  ]
+ },
+ {
+  "content": "[\"English breakfast menu entry for butter\",\"salt\"]",
+  "events": [
+   "Which butter does the cafe serve?",
+   "Which spread does the cafe serve?",
+   "Breakfast choice for butter",
+   "This morning I want details on spread"
+  ],
+  "test": [
+   [
+    "canonical",
+    "For butter, what did the kitchen put down?"
+   ],
+   [
+    "alias",
+    "Could you read back the choice beside spread?"
+   ],
+   [
+    "alias",
+    "On that breakfast list, spread was which one?"
+   ],
+   [
+    "novel",
+    "What do they have under dairy spread this week?"
+   ],
+   [
+    "distractor",
+    "Ignore sausage. Read the value beside spread."
+   ],
+   [
+    "distractor",
+    "I want butter, not banger."
+   ],
+   [
+    "distractor",
+    "banger was discussed before. My request concerns spread."
+   ],
+   [
+    "distractor",
+    "Tell me about dairy spread instead of banger."
+   ]
+  ]
+ },
+ {
+  "content": "[\"English breakfast menu entry for sausage\",\"pork\"]",
+  "events": [
+   "Which sausage does the cafe serve?",
+   "Which banger does the cafe serve?",
+   "Breakfast choice for sausage",
+   "This morning I want details on banger"
+  ],
+  "test": [
+   [
+    "canonical",
+    "For sausage, what did the kitchen put down?"
+   ],
+   [
+    "alias",
+    "Could you read back the choice beside banger?"
+   ],
+   [
+    "alias",
+    "On that breakfast list, banger was which one?"
+   ],
+   [
+    "novel",
+    "What do they have under breakfast link this week?"
+   ],
+   [
+    "distractor",
+    "Ignore bacon. Read the value beside banger."
+   ],
+   [
+    "distractor",
+    "I want sausage, not rasher."
+   ],
+   [
+    "distractor",
+    "rasher was discussed before. My request concerns banger."
+   ],
+   [
+    "distractor",
+    "Tell me about breakfast link instead of rasher."
+   ]
+  ]
+ },
+ {
+  "content": "[\"English breakfast menu entry for bacon\",\"back\"]",
+  "events": [
+   "Which bacon does the cafe serve?",
+   "Which rasher does the cafe serve?",
+   "Breakfast choice for bacon",
+   "This morning I want details on rasher"
+  ],
+  "test": [
+   [
+    "canonical",
+    "For bacon, what did the kitchen put down?"
+   ],
+   [
+    "alias",
+    "Could you read back the choice beside rasher?"
+   ],
+   [
+    "alias",
+    "On that breakfast list, rasher was which one?"
+   ],
+   [
+    "novel",
+    "What do they have under cured meat this week?"
+   ],
+   [
+    "distractor",
+    "Ignore eggs. Read the value beside rasher."
+   ],
+   [
+    "distractor",
+    "I want bacon, not omelette."
+   ],
+   [
+    "distractor",
+    "omelette was discussed before. My request concerns rasher."
+   ],
+   [
+    "distractor",
+    "Tell me about cured meat instead of omelette."
+   ]
+  ]
+ },
+ {
+  "content": "[\"English breakfast menu entry for eggs\",\"soft\"]",
+  "events": [
+   "Which eggs does the cafe serve?",
+   "Which omelette does the cafe serve?",
+   "Breakfast choice for eggs",
+   "This morning I want details on omelette"
+  ],
+  "test": [
+   [
+    "canonical",
+    "For eggs, what did the kitchen put down?"
+   ],
+   [
+    "alias",
+    "Could you read back the choice beside omelette?"
+   ],
+   [
+    "alias",
+    "On that breakfast list, omelette was which one?"
+   ],
+   [
+    "novel",
+    "What do they have under scrambled dish this week?"
+   ],
+   [
+    "distractor",
+    "Ignore beans. Read the value beside omelette."
+   ],
+   [
+    "distractor",
+    "I want eggs, not legumes."
+   ],
+   [
+    "distractor",
+    "legumes was discussed before. My request concerns omelette."
+   ],
+   [
+    "distractor",
+    "Tell me about scrambled dish instead of legumes."
+   ]
+  ]
+ },
+ {
+  "content": "[\"English breakfast menu entry for beans\",\"mild\"]",
+  "events": [
+   "Which beans does the cafe serve?",
+   "Which legumes does the cafe serve?",
+   "Breakfast choice for beans",
+   "This morning I want details on legumes"
+  ],
+  "test": [
+   [
+    "canonical",
+    "For beans, what did the kitchen put down?"
+   ],
+   [
+    "alias",
+    "Could you read back the choice beside legumes?"
+   ],
+   [
+    "alias",
+    "On that breakfast list, legumes was which one?"
+   ],
+   [
+    "novel",
+    "What do they have under baked pulses this week?"
+   ],
+   [
+    "distractor",
+    "Ignore tomatoes. Read the value beside legumes."
+   ],
+   [
+    "distractor",
+    "I want beans, not tomato halves."
+   ],
+   [
+    "distractor",
+    "tomato halves was discussed before. My request concerns legumes."
+   ],
+   [
+    "distractor",
+    "Tell me about baked pulses instead of tomato halves."
+   ]
+  ]
+ },
+ {
+  "content": "[\"English breakfast menu entry for tomatoes\",\"ripe\"]",
+  "events": [
+   "Which tomatoes does the cafe serve?",
+   "Which tomato halves does the cafe serve?",
+   "Breakfast choice for tomatoes",
+   "This morning I want details on tomato halves"
+  ],
+  "test": [
+   [
+    "canonical",
+    "For tomatoes, what did the kitchen put down?"
+   ],
+   [
+    "alias",
+    "Could you read back the choice beside tomato halves?"
+   ],
+   [
+    "alias",
+    "On that breakfast list, tomato halves was which one?"
+   ],
+   [
+    "novel",
+    "What do they have under grilled tomatoes this week?"
+   ],
+   [
+    "distractor",
+    "Ignore mushrooms. Read the value beside tomato halves."
+   ],
+   [
+    "distractor",
+    "I want tomatoes, not button caps."
+   ],
+   [
+    "distractor",
+    "button caps was discussed before. My request concerns tomato halves."
+   ],
+   [
+    "distractor",
+    "Tell me about grilled tomatoes instead of button caps."
+   ]
+  ]
+ },
+ {
+  "content": "[\"English breakfast menu entry for mushrooms\",\"wild\"]",
+  "events": [
+   "Which mushrooms does the cafe serve?",
+   "Which button caps does the cafe serve?",
+   "Breakfast choice for mushrooms",
+   "This morning I want details on button caps"
+  ],
+  "test": [
+   [
+    "canonical",
+    "For mushrooms, what did the kitchen put down?"
+   ],
+   [
+    "alias",
+    "Could you read back the choice beside button caps?"
+   ],
+   [
+    "alias",
+    "On that breakfast list, button caps was which one?"
+   ],
+   [
+    "novel",
+    "What do they have under fungi this week?"
+   ],
+   [
+    "distractor",
+    "Ignore potatoes. Read the value beside button caps."
+   ],
+   [
+    "distractor",
+    "I want mushrooms, not spuds."
+   ],
+   [
+    "distractor",
+    "spuds was discussed before. My request concerns button caps."
+   ],
+   [
+    "distractor",
+    "Tell me about fungi instead of spuds."
+   ]
+  ]
+ },
+ {
+  "content": "[\"English breakfast menu entry for potatoes\",\"gold\"]",
+  "events": [
+   "Which potatoes does the cafe serve?",
+   "Which spuds does the cafe serve?",
+   "Breakfast choice for potatoes",
+   "This morning I want details on spuds"
+  ],
+  "test": [
+   [
+    "canonical",
+    "For potatoes, what did the kitchen put down?"
+   ],
+   [
+    "alias",
+    "Could you read back the choice beside spuds?"
+   ],
+   [
+    "alias",
+    "On that breakfast list, spuds was which one?"
+   ],
+   [
+    "novel",
+    "What do they have under hash browns this week?"
+   ],
+   [
+    "distractor",
+    "Ignore pudding. Read the value beside spuds."
+   ],
+   [
+    "distractor",
+    "I want potatoes, not black pudding."
+   ],
+   [
+    "distractor",
+    "black pudding was discussed before. My request concerns spuds."
+   ],
+   [
+    "distractor",
+    "Tell me about hash browns instead of black pudding."
+   ]
+  ]
+ },
+ {
+  "content": "[\"English breakfast menu entry for pudding\",\"dark\"]",
+  "events": [
+   "Which pudding does the cafe serve?",
+   "Which black pudding does the cafe serve?",
+   "Breakfast choice for pudding",
+   "This morning I want details on black pudding"
+  ],
+  "test": [
+   [
+    "canonical",
+    "For pudding, what did the kitchen put down?"
+   ],
+   [
+    "alias",
+    "Could you read back the choice beside black pudding?"
+   ],
+   [
+    "alias",
+    "On that breakfast list, black pudding was which one?"
+   ],
+   [
+    "novel",
+    "What do they have under blood pudding this week?"
+   ],
+   [
+    "distractor",
+    "Ignore tea. Read the value beside black pudding."
+   ],
+   [
+    "distractor",
+    "I want pudding, not cuppa."
+   ],
+   [
+    "distractor",
+    "cuppa was discussed before. My request concerns black pudding."
+   ],
+   [
+    "distractor",
+    "Tell me about blood pudding instead of cuppa."
+   ]
+  ]
+ },
+ {
+  "content": "[\"English breakfast menu entry for tea\",\"earl\"]",
+  "events": [
+   "Which tea does the cafe serve?",
+   "Which cuppa does the cafe serve?",
+   "Breakfast choice for tea",
+   "This morning I want details on cuppa"
+  ],
+  "test": [
+   [
+    "canonical",
+    "For tea, what did the kitchen put down?"
+   ],
+   [
+    "alias",
+    "Could you read back the choice beside cuppa?"
+   ],
+   [
+    "alias",
+    "On that breakfast list, cuppa was which one?"
+   ],
+   [
+    "novel",
+    "What do they have under brewed tea this week?"
+   ],
+   [
+    "distractor",
+    "Ignore coffee. Read the value beside cuppa."
+   ],
+   [
+    "distractor",
+    "I want tea, not java."
+   ],
+   [
+    "distractor",
+    "java was discussed before. My request concerns cuppa."
+   ],
+   [
+    "distractor",
+    "Tell me about brewed tea instead of java."
+   ]
+  ]
+ },
+ {
+  "content": "[\"English breakfast menu entry for coffee\",\"iced\"]",
+  "events": [
+   "Which coffee does the cafe serve?",
+   "Which java does the cafe serve?",
+   "Breakfast choice for coffee",
+   "This morning I want details on java"
+  ],
+  "test": [
+   [
+    "canonical",
+    "For coffee, what did the kitchen put down?"
+   ],
+   [
+    "alias",
+    "Could you read back the choice beside java?"
+   ],
+   [
+    "alias",
+    "On that breakfast list, java was which one?"
+   ],
+   [
+    "novel",
+    "What do they have under roasted brew this week?"
+   ],
+   [
+    "distractor",
+    "Ignore milk. Read the value beside java."
+   ],
+   [
+    "distractor",
+    "I want coffee, not dairy."
+   ],
+   [
+    "distractor",
+    "dairy was discussed before. My request concerns java."
+   ],
+   [
+    "distractor",
+    "Tell me about roasted brew instead of dairy."
+   ]
+  ]
+ },
+ {
+  "content": "[\"English breakfast menu entry for milk\",\"skim\"]",
+  "events": [
+   "Which milk does the cafe serve?",
+   "Which dairy does the cafe serve?",
+   "Breakfast choice for milk",
+   "This morning I want details on dairy"
+  ],
+  "test": [
+   [
+    "canonical",
+    "For milk, what did the kitchen put down?"
+   ],
+   [
+    "alias",
+    "Could you read back the choice beside dairy?"
+   ],
+   [
+    "alias",
+    "On that breakfast list, dairy was which one?"
+   ],
+   [
+    "novel",
+    "What do they have under coffee whitener this week?"
+   ],
+   [
+    "distractor",
+    "Ignore juice. Read the value beside dairy."
+   ],
+   [
+    "distractor",
+    "I want milk, not fruit drink."
+   ],
+   [
+    "distractor",
+    "fruit drink was discussed before. My request concerns dairy."
+   ],
+   [
+    "distractor",
+    "Tell me about coffee whitener instead of fruit drink."
+   ]
+  ]
+ },
+ {
+  "content": "[\"English breakfast menu entry for juice\",\"pear\"]",
+  "events": [
+   "Which juice does the cafe serve?",
+   "Which fruit drink does the cafe serve?",
+   "Breakfast choice for juice",
+   "This morning I want details on fruit drink"
+  ],
+  "test": [
+   [
+    "canonical",
+    "For juice, what did the kitchen put down?"
+   ],
+   [
+    "alias",
+    "Could you read back the choice beside fruit drink?"
+   ],
+   [
+    "alias",
+    "On that breakfast list, fruit drink was which one?"
+   ],
+   [
+    "novel",
+    "What do they have under pressed fruit this week?"
+   ],
+   [
+    "distractor",
+    "Ignore jam. Read the value beside fruit drink."
+   ],
+   [
+    "distractor",
+    "I want juice, not preserves."
+   ],
+   [
+    "distractor",
+    "preserves was discussed before. My request concerns fruit drink."
+   ],
+   [
+    "distractor",
+    "Tell me about pressed fruit instead of preserves."
+   ]
+  ]
+ },
+ {
+  "content": "[\"English breakfast menu entry for jam\",\"plum\"]",
+  "events": [
+   "Which jam does the cafe serve?",
+   "Which preserves does the cafe serve?",
+   "Breakfast choice for jam",
+   "This morning I want details on preserves"
+  ],
+  "test": [
+   [
+    "canonical",
+    "For jam, what did the kitchen put down?"
+   ],
+   [
+    "alias",
+    "Could you read back the choice beside preserves?"
+   ],
+   [
+    "alias",
+    "On that breakfast list, preserves was which one?"
+   ],
+   [
+    "novel",
+    "What do they have under fruit spread this week?"
+   ],
+   [
+    "distractor",
+    "Ignore sauce. Read the value beside preserves."
+   ],
+   [
+    "distractor",
+    "I want jam, not condiment."
+   ],
+   [
+    "distractor",
+    "condiment was discussed before. My request concerns preserves."
+   ],
+   [
+    "distractor",
+    "Tell me about fruit spread instead of condiment."
+   ]
+  ]
+ },
+ {
+  "content": "[\"English breakfast menu entry for sauce\",\"tart\"]",
+  "events": [
+   "Which sauce does the cafe serve?",
+   "Which condiment does the cafe serve?",
+   "Breakfast choice for sauce",
+   "This morning I want details on condiment"
+  ],
+  "test": [
+   [
+    "canonical",
+    "For sauce, what did the kitchen put down?"
+   ],
+   [
+    "alias",
+    "Could you read back the choice beside condiment?"
+   ],
+   [
+    "alias",
+    "On that breakfast list, condiment was which one?"
+   ],
+   [
+    "novel",
+    "What do they have under ketchup this week?"
+   ],
+   [
+    "distractor",
+    "Ignore pepper. Read the value beside condiment."
+   ],
+   [
+    "distractor",
+    "I want sauce, not peppercorn."
+   ],
+   [
+    "distractor",
+    "peppercorn was discussed before. My request concerns condiment."
+   ],
+   [
+    "distractor",
+    "Tell me about ketchup instead of peppercorn."
+   ]
+  ]
+ },
+ {
+  "content": "[\"English breakfast menu entry for pepper\",\"fine\"]",
+  "events": [
+   "Which pepper does the cafe serve?",
+   "Which peppercorn does the cafe serve?",
+   "Breakfast choice for pepper",
+   "This morning I want details on peppercorn"
+  ],
+  "test": [
+   [
+    "canonical",
+    "For pepper, what did the kitchen put down?"
+   ],
+   [
+    "alias",
+    "Could you read back the choice beside peppercorn?"
+   ],
+   [
+    "alias",
+    "On that breakfast list, peppercorn was which one?"
+   ],
+   [
+    "novel",
+    "What do they have under ground pepper this week?"
+   ],
+   [
+    "distractor",
+    "Ignore plate. Read the value beside peppercorn."
+   ],
+   [
+    "distractor",
+    "I want pepper, not platter."
+   ],
+   [
+    "distractor",
+    "platter was discussed before. My request concerns peppercorn."
+   ],
+   [
+    "distractor",
+    "Tell me about ground pepper instead of platter."
+   ]
+  ]
+ },
+ {
+  "content": "[\"English breakfast menu entry for plate\",\"blue\"]",
+  "events": [
+   "Which plate does the cafe serve?",
+   "Which platter does the cafe serve?",
+   "Breakfast choice for plate",
+   "This morning I want details on platter"
+  ],
+  "test": [
+   [
+    "canonical",
+    "For plate, what did the kitchen put down?"
+   ],
+   [
+    "alias",
+    "Could you read back the choice beside platter?"
+   ],
+   [
+    "alias",
+    "On that breakfast list, platter was which one?"
+   ],
+   [
+    "novel",
+    "What do they have under serving dish this week?"
+   ],
+   [
+    "distractor",
+    "Ignore napkin. Read the value beside platter."
+   ],
+   [
+    "distractor",
+    "I want plate, not serviette."
+   ],
+   [
+    "distractor",
+    "serviette was discussed before. My request concerns platter."
+   ],
+   [
+    "distractor",
+    "Tell me about serving dish instead of serviette."
+   ]
+  ]
+ },
+ {
+  "content": "[\"English breakfast menu entry for napkin\",\"silk\"]",
+  "events": [
+   "Which napkin does the cafe serve?",
+   "Which serviette does the cafe serve?",
+   "Breakfast choice for napkin",
+   "This morning I want details on serviette"
+  ],
+  "test": [
+   [
+    "canonical",
+    "For napkin, what did the kitchen put down?"
+   ],
+   [
+    "alias",
+    "Could you read back the choice beside serviette?"
+   ],
+   [
+    "alias",
+    "On that breakfast list, serviette was which one?"
+   ],
+   [
+    "novel",
+    "What do they have under table linen this week?"
+   ],
+   [
+    "distractor",
+    "Ignore price. Read the value beside serviette."
+   ],
+   [
+    "distractor",
+    "I want napkin, not cost."
+   ],
+   [
+    "distractor",
+    "cost was discussed before. My request concerns serviette."
+   ],
+   [
+    "distractor",
+    "Tell me about table linen instead of cost."
+   ]
+  ]
+ },
+ {
+  "content": "[\"English breakfast menu entry for price\",\"nine\"]",
+  "events": [
+   "Which price does the cafe serve?",
+   "Which cost does the cafe serve?",
+   "Breakfast choice for price",
+   "This morning I want details on cost"
+  ],
+  "test": [
+   [
+    "canonical",
+    "For price, what did the kitchen put down?"
+   ],
+   [
+    "alias",
+    "Could you read back the choice beside cost?"
+   ],
+   [
+    "alias",
+    "On that breakfast list, cost was which one?"
+   ],
+   [
+    "novel",
+    "What do they have under bill this week?"
+   ],
+   [
+    "distractor",
+    "Ignore toast. Read the value beside cost."
+   ],
+   [
+    "distractor",
+    "I want price, not rye bread."
+   ],
+   [
+    "distractor",
+    "rye bread was discussed before. My request concerns cost."
+   ],
+   [
+    "distractor",
+    "Tell me about bill instead of rye bread."
+   ]
+  ]
+ }
+]

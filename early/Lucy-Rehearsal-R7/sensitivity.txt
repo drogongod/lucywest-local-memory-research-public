@@ -1,0 +1,33 @@
+width threshold active correct nodes depth 4 2 8 13 1365 5
+width threshold active correct nodes depth 4 3 8 13 1365 5
+width threshold active correct nodes depth 4 5 8 13 1365 5
+width threshold active correct nodes depth 4 7 0 13 1365 5
+width threshold active correct nodes depth 8 2 8 14 585 3
+width threshold active correct nodes depth 8 3 8 14 585 3
+width threshold active correct nodes depth 8 5 8 14 585 3
+width threshold active correct nodes depth 8 7 0 13 585 3
+width threshold active correct nodes depth 12 2 8 14 1885 3
+width threshold active correct nodes depth 12 3 8 14 1885 3
+width threshold active correct nodes depth 12 5 8 14 1885 3
+width threshold active correct nodes depth 12 7 0 13 1885 3
+width threshold active correct nodes depth 16 2 8 14 273 2
+width threshold active correct nodes depth 16 3 8 14 273 2
+width threshold active correct nodes depth 16 5 8 14 273 2
+width threshold active correct nodes depth 16 7 0 13 273 2
+width threshold active correct nodes depth 24 2 8 14 601 2
+width threshold active correct nodes depth 24 3 8 14 601 2
+width threshold active correct nodes depth 24 5 8 14 601 2
+width threshold active correct nodes depth 24 7 0 13 601 2
+0 exact protected correct 2 deleted abstentions 3
+0 near protected correct 2 deleted abstentions 0
+0 direct protected correct 2 deleted abstentions 0
+1 exact protected correct 2 deleted abstentions 3
+1 near protected correct 2 deleted abstentions 0
+1 direct protected correct 2 deleted abstentions 0
+2 exact protected correct 2 deleted abstentions 3
+2 near protected correct 2 deleted abstentions 0
+2 direct protected correct 2 deleted abstentions 0
+3 exact protected correct 2 deleted abstentions 3
+3 near protected correct 2 deleted abstentions 0
+3 direct protected correct 2 deleted abstentions 0
+deletes committed 12

@@ -1,0 +1,9 @@
+{"steps": 1200, "outputs": [" Nirir", " Mira ", " Lima.", " Iris ", " Oren.", " Iris ", " blue.", " dawn."], "score": 4}
+{"steps": 1360, "outputs": [" Iris ", " n.mel", " Lilo.", " Nilo.", " Oro o", " Nilo.", "blue..", " Lilow"], "score": 1}
+{"steps": 1520, "outputs": [" Iris.", " Mira.", " Lima.", " Iris ", " Oren.", " Nilo.", " blue.", " dawna"], "score": 6}
+{"steps": 1680, "outputs": [" Iris.", " Mira.", " Lima.", " jade.", " Oren.", " Nilo.", " blue.", " dawn."], "score": 8}
+{"steps": 1840, "outputs": [" Iris.", " Mirai", " Limai", " jade.", " Oren.", " Iris ", " blue.", " dawn."], "score": 5}
+{"steps": 2000, "outputs": [" Iris.", " Mima.", " Lima.", " Iris ", "Nilo g", " Nilo.", " blue.", " dawn."], "score": 5}
+{"reloaded": 1680, "field": 0, "outputs": [" Iris.", " Mira.", " Lima.", " jade.", " Oren.", " Nilo.", " blue.", " dawn."], "correct": [0, 1, 2, 3, 4, 5, 6, 7]}
+{"reloaded": 1680, "field": 2, "outputs": [" Iris.", " Mira.", " Lima.", " jade.", " Oren.", " Nilo.", " Nilo.", " dawn."], "correct": [0, 1, 2, 3, 4, 5, 7]}
+{"reloaded": 1680, "field": 3, "outputs": ["redede", "co cal", " Lilo.", "rilo a", "livers", "n on o", "lo.aco", "lo.o.o"], "correct": []}

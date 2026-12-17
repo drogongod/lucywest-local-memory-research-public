@@ -1,0 +1,234 @@
+J-By-run part 34/36 | R11/results/stage-5-128-mamba.json | lines 1-233 inclusive | evidence only
+{
+  "job": [
+    "stage",
+    5,
+    128,
+    "mamba"
+  ],
+  "eight": [
+    {
+      "step": 1200,
+      "out": [
+        " Echo.",
+        " Zara.",
+        " Oslo.",
+        " snow.",
+        " Hugo ",
+        " wool.",
+        " pink.",
+        " noon."
+      ],
+      "hits": 7
+    },
+    {
+      "step": 1360,
+      "out": [
+        " Echo.",
+        " Zara.",
+        " Oslo.",
+        " snow.",
+        " Huugo",
+        "edaool",
+        " pink.",
+        " noon."
+      ],
+      "hits": 6
+    },
+    {
+      "step": 1520,
+      "out": [
+        " Echo.",
+        " Zarai",
+        " is pi",
+        " snow.",
+        " pink.",
+        " wool.",
+        " pink.",
+        " no.n."
+      ],
+      "hits": 4
+    },
+    {
+      "step": 1680,
+      "out": [
+        " Echo.",
+        " Zara.",
+        " Oslo.",
+        " snow.",
+        " Hugo.",
+        " wool.",
+        " pink.",
+        " noon."
+      ],
+      "hits": 8
+    },
+    {
+      "step": 1840,
+      "out": [
+        " Echo.",
+        " Zara.",
+        " Oslo.",
+        " snow.",
+        " Hugo.",
+        " wool.",
+        " pink.",
+        " noon."
+      ],
+      "hits": 8
+    },
+    {
+      "step": 2000,
+      "out": [
+        " Echo.",
+        " Zara.",
+        " Oslo.",
+        " snow.",
+        " Hugo.",
+        " Echo ",
+        " pink.",
+        " noon."
+      ],
+      "hits": 7
+    }
+  ],
+  "base": {
+    "step": 1680,
+    "out": [
+      " Echo.",
+      " Zara.",
+      " Oslo.",
+      " snow.",
+      " Hugo.",
+      " wool.",
+      " pink.",
+      " noon."
+    ],
+    "hits": 8
+  },
+  "nine": [
+    {
+      "step": 1770,
+      "out": [
+        " Echo.",
+        "tages ",
+        " Os n ",
+        " snow.",
+        " Hugo.",
+        " wool.",
+        " pink.",
+        " noon.",
+        " tre. "
+      ],
+      "hits": 6
+    },
+    {
+      "step": 1860,
+      "out": [
+        " Echo.",
+        " is Za",
+        " Oslo.",
+        " snow.",
+        " Hugo.",
+        " ises ",
+        " pink.",
+        " noon.",
+        " tree."
+      ],
+      "hits": 7
+    },
+    {
+      "step": 1950,
+      "out": [
+        " Echo.",
+        " Zara.",
+        " Oslo.",
+        " is na",
+        " Hugo.",
+        " wol.s",
+        " pink.",
+        " noon.",
+        " tree."
+      ],
+      "hits": 7
+    },
+    {
+      "step": 2040,
+      "out": [
+        " Echo.",
+        " Zara.",
+        " Oslo.",
+        " snow.",
+        " Hugo.",
+        " woon.",
+        " pink.",
+        " noon.",
+        " tre t"
+      ],
+      "hits": 7
+    },
+    {
+      "step": 2130,
+      "out": [
+        " Echo.",
+        " Zara.",
+        " Oslo.",
+        " snow.",
+        " Hugo.",
+        " wooon",
+        " pink.",
+        " noon.",
+        "t tree"
+      ],
+      "hits": 7
+    }
+  ],
+  "selected": {
+    "step": 1860,
+    "out": [
+      " Echo.",
+      " is Za",
+      " Oslo.",
+      " snow.",
+      " Hugo.",
+      " ises ",
+      " pink.",
+      " noon.",
+      " tree."
+    ],
+    "hits": 7
+  },
+  "near": {
+    "step": 1860,
+    "out": [
+      " Echo.",
+      " about",
+      " Oslo.",
+      "e stro",
+      " Echo.",
+      " ises ",
+      " pink.",
+      " noon.",
+      " treee"
+    ],
+    "hits": 4
+  },
+  "questions": {
+    "step": 1860,
+    "out": [
+      "abeabo",
+      "ndes a",
+      "a in O",
+      "name c",
+      "actor ",
+      "abes o",
+      "n tre ",
+      "ink. s",
+      "oa beh"
+    ],
+    "hits": 0
+  },
+  "weights": 180576,
+  "size": 2798600,
+  "seconds": 143.17488349997438
+}

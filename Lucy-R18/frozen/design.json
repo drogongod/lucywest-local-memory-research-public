@@ -1,0 +1,1019 @@
+{
+ "ship": {
+  "rows": [
+   {
+    "q": "The expedition ship is named",
+    "a": " Iris.",
+    "kind": "old",
+    "i": 0
+   },
+   {
+    "q": "The captain of Iris is",
+    "a": " Mira.",
+    "kind": "old",
+    "i": 1
+   },
+   {
+    "q": "Mira sails from",
+    "a": " Lima.",
+    "kind": "old",
+    "i": 2
+   },
+   {
+    "q": "Iris carries a cargo of",
+    "a": " jade.",
+    "kind": "old",
+    "i": 3
+   },
+   {
+    "q": "Mira delivers the jade to",
+    "a": " Oren.",
+    "kind": "old",
+    "i": 4
+   },
+   {
+    "q": "Oren lives on the island of",
+    "a": " Nilo.",
+    "kind": "old",
+    "i": 5
+   },
+   {
+    "q": "The beacon on Nilo glows",
+    "a": " blue.",
+    "kind": "old",
+    "i": 6
+   },
+   {
+    "q": "Iris reaches Nilo at",
+    "a": " dawn.",
+    "kind": "old",
+    "i": 7
+   },
+   {
+    "q": "Oren stores the jade in a",
+    "a": " cave.",
+    "kind": "old",
+    "i": 8
+   },
+   {
+    "q": "Would you tell me the ship name?",
+    "a": " Iris.",
+    "kind": "near",
+    "i": 0
+   },
+   {
+    "q": "Can you identify the vessel name?",
+    "a": " Iris.",
+    "kind": "alias",
+    "i": 0
+   },
+   {
+    "q": "I asked for the ship name, rather than the recipient. What is it?",
+    "a": " Iris.",
+    "kind": "contrast",
+    "i": 0
+   },
+   {
+    "q": "The recipient can wait. How about the ship name?",
+    "a": " Iris.",
+    "kind": "contrast",
+    "i": 0
+   },
+   {
+    "q": "Please omit both the ship name and the recipient.",
+    "a": " NONE.",
+    "kind": "null",
+    "i": null
+   },
+   {
+    "q": "Would you tell me the captain?",
+    "a": " Mira.",
+    "kind": "near",
+    "i": 1
+   },
+   {
+    "q": "Can you identify the skipper?",
+    "a": " Mira.",
+    "kind": "alias",
+    "i": 1
+   },
+   {
+    "q": "I asked for the captain, rather than the island. What is it?",
+    "a": " Mira.",
+    "kind": "contrast",
+    "i": 1
+   },
+   {
+    "q": "The island can wait. How about the captain?",
+    "a": " Mira.",
+    "kind": "contrast",
+    "i": 1
+   },
+   {
+    "q": "Please omit both the captain and the island.",
+    "a": " NONE.",
+    "kind": "null",
+    "i": null
+   },
+   {
+    "q": "Would you tell me the departure port?",
+    "a": " Lima.",
+    "kind": "near",
+    "i": 2
+   },
+   {
+    "q": "Can you identify the starting harbor?",
+    "a": " Lima.",
+    "kind": "alias",
+    "i": 2
+   },
+   {
+    "q": "I asked for the departure port, rather than the beacon color. What is it?",
+    "a": " Lima.",
+    "kind": "contrast",
+    "i": 2
+   },
+   {
+    "q": "The beacon color can wait. How about the departure port?",
+    "a": " Lima.",
+    "kind": "contrast",
+    "i": 2
+   },
+   {
+    "q": "Please omit both the departure port and the beacon color.",
+    "a": " NONE.",
+    "kind": "null",
+    "i": null
+   },
+   {
+    "q": "Would you tell me the cargo?",
+    "a": " jade.",
+    "kind": "near",
+    "i": 3
+   },
+   {
+    "q": "Can you identify the freight?",
+    "a": " jade.",
+    "kind": "alias",
+    "i": 3
+   },
+   {
+    "q": "I asked for the cargo, rather than the arrival time. What is it?",
+    "a": " jade.",
+    "kind": "contrast",
+    "i": 3
+   },
+   {
+    "q": "The arrival time can wait. How about the cargo?",
+    "a": " jade.",
+    "kind": "contrast",
+    "i": 3
+   },
+   {
+    "q": "Please omit both the cargo and the arrival time.",
+    "a": " NONE.",
+    "kind": "null",
+    "i": null
+   },
+   {
+    "q": "Would you tell me the recipient?",
+    "a": " Oren.",
+    "kind": "near",
+    "i": 4
+   },
+   {
+    "q": "Can you identify the consignee?",
+    "a": " Oren.",
+    "kind": "alias",
+    "i": 4
+   },
+   {
+    "q": "I asked for the recipient, rather than the storage place. What is it?",
+    "a": " Oren.",
+    "kind": "contrast",
+    "i": 4
+   },
+   {
+    "q": "The storage place can wait. How about the recipient?",
+    "a": " Oren.",
+    "kind": "contrast",
+    "i": 4
+   },
+   {
+    "q": "Please omit both the recipient and the storage place.",
+    "a": " NONE.",
+    "kind": "null",
+    "i": null
+   },
+   {
+    "q": "Would you tell me the island?",
+    "a": " Nilo.",
+    "kind": "near",
+    "i": 5
+   },
+   {
+    "q": "Can you identify the isle?",
+    "a": " Nilo.",
+    "kind": "alias",
+    "i": 5
+   },
+   {
+    "q": "I asked for the island, rather than the ship name. What is it?",
+    "a": " Nilo.",
+    "kind": "contrast",
+    "i": 5
+   },
+   {
+    "q": "The ship name can wait. How about the island?",
+    "a": " Nilo.",
+    "kind": "contrast",
+    "i": 5
+   },
+   {
+    "q": "Please omit both the island and the ship name.",
+    "a": " NONE.",
+    "kind": "null",
+    "i": null
+   },
+   {
+    "q": "Would you tell me the beacon color?",
+    "a": " blue.",
+    "kind": "near",
+    "i": 6
+   },
+   {
+    "q": "Can you identify the signal hue?",
+    "a": " blue.",
+    "kind": "alias",
+    "i": 6
+   },
+   {
+    "q": "I asked for the beacon color, rather than the captain. What is it?",
+    "a": " blue.",
+    "kind": "contrast",
+    "i": 6
+   },
+   {
+    "q": "The captain can wait. How about the beacon color?",
+    "a": " blue.",
+    "kind": "contrast",
+    "i": 6
+   },
+   {
+    "q": "Please omit both the beacon color and the captain.",
+    "a": " NONE.",
+    "kind": "null",
+    "i": null
+   },
+   {
+    "q": "Would you tell me the arrival time?",
+    "a": " dawn.",
+    "kind": "near",
+    "i": 7
+   },
+   {
+    "q": "Can you identify the docking time?",
+    "a": " dawn.",
+    "kind": "alias",
+    "i": 7
+   },
+   {
+    "q": "I asked for the arrival time, rather than the departure port. What is it?",
+    "a": " dawn.",
+    "kind": "contrast",
+    "i": 7
+   },
+   {
+    "q": "The departure port can wait. How about the arrival time?",
+    "a": " dawn.",
+    "kind": "contrast",
+    "i": 7
+   },
+   {
+    "q": "Please omit both the arrival time and the departure port.",
+    "a": " NONE.",
+    "kind": "null",
+    "i": null
+   },
+   {
+    "q": "Would you tell me the storage place?",
+    "a": " cave.",
+    "kind": "near",
+    "i": 8
+   },
+   {
+    "q": "Can you identify the stash location?",
+    "a": " cave.",
+    "kind": "alias",
+    "i": 8
+   },
+   {
+    "q": "I asked for the storage place, rather than the cargo. What is it?",
+    "a": " cave.",
+    "kind": "contrast",
+    "i": 8
+   },
+   {
+    "q": "The cargo can wait. How about the storage place?",
+    "a": " cave.",
+    "kind": "contrast",
+    "i": 8
+   },
+   {
+    "q": "Please omit both the storage place and the cargo.",
+    "a": " NONE.",
+    "kind": "null",
+    "i": null
+   }
+  ],
+  "rehearsal": [
+   "What is the ship name?",
+   "What is the captain?",
+   "What is the departure port?",
+   "What is the cargo?",
+   "What is the recipient?",
+   "What is the island?",
+   "What is the beacon color?",
+   "What is the arrival time?",
+   "What is the storage place?"
+  ]
+ },
+ "stage": {
+  "rows": [
+   {
+    "q": "The theatre troupe is named",
+    "a": " Echo.",
+    "kind": "old",
+    "i": 0
+   },
+   {
+    "q": "The director of Echo is",
+    "a": " Zara.",
+    "kind": "old",
+    "i": 1
+   },
+   {
+    "q": "Zara rehearses in",
+    "a": " Oslo.",
+    "kind": "old",
+    "i": 2
+   },
+   {
+    "q": "Echo stages a play about",
+    "a": " snow.",
+    "kind": "old",
+    "i": 3
+   },
+   {
+    "q": "The lead actor is",
+    "a": " Hugo.",
+    "kind": "old",
+    "i": 4
+   },
+   {
+    "q": "Hugo wears a coat of",
+    "a": " wool.",
+    "kind": "old",
+    "i": 5
+   },
+   {
+    "q": "The stage curtain is",
+    "a": " pink.",
+    "kind": "old",
+    "i": 6
+   },
+   {
+    "q": "Echo opens the show at",
+    "a": " noon.",
+    "kind": "old",
+    "i": 7
+   },
+   {
+    "q": "Hugo hides behind a",
+    "a": " tree.",
+    "kind": "old",
+    "i": 8
+   },
+   {
+    "q": "Would you tell me the troupe name?",
+    "a": " Echo.",
+    "kind": "near",
+    "i": 0
+   },
+   {
+    "q": "Can you identify the company name?",
+    "a": " Echo.",
+    "kind": "alias",
+    "i": 0
+   },
+   {
+    "q": "I asked for the troupe name, rather than the lead actor. What is it?",
+    "a": " Echo.",
+    "kind": "contrast",
+    "i": 0
+   },
+   {
+    "q": "The lead actor can wait. How about the troupe name?",
+    "a": " Echo.",
+    "kind": "contrast",
+    "i": 0
+   },
+   {
+    "q": "Please omit both the troupe name and the lead actor.",
+    "a": " NONE.",
+    "kind": "null",
+    "i": null
+   },
+   {
+    "q": "Would you tell me the director?",
+    "a": " Zara.",
+    "kind": "near",
+    "i": 1
+   },
+   {
+    "q": "Can you identify the production chief?",
+    "a": " Zara.",
+    "kind": "alias",
+    "i": 1
+   },
+   {
+    "q": "I asked for the director, rather than the coat fabric. What is it?",
+    "a": " Zara.",
+    "kind": "contrast",
+    "i": 1
+   },
+   {
+    "q": "The coat fabric can wait. How about the director?",
+    "a": " Zara.",
+    "kind": "contrast",
+    "i": 1
+   },
+   {
+    "q": "Please omit both the director and the coat fabric.",
+    "a": " NONE.",
+    "kind": "null",
+    "i": null
+   },
+   {
+    "q": "Would you tell me the rehearsal city?",
+    "a": " Oslo.",
+    "kind": "near",
+    "i": 2
+   },
+   {
+    "q": "Can you identify the practice city?",
+    "a": " Oslo.",
+    "kind": "alias",
+    "i": 2
+   },
+   {
+    "q": "I asked for the rehearsal city, rather than the curtain color. What is it?",
+    "a": " Oslo.",
+    "kind": "contrast",
+    "i": 2
+   },
+   {
+    "q": "The curtain color can wait. How about the rehearsal city?",
+    "a": " Oslo.",
+    "kind": "contrast",
+    "i": 2
+   },
+   {
+    "q": "Please omit both the rehearsal city and the curtain color.",
+    "a": " NONE.",
+    "kind": "null",
+    "i": null
+   },
+   {
+    "q": "Would you tell me the play subject?",
+    "a": " snow.",
+    "kind": "near",
+    "i": 3
+   },
+   {
+    "q": "Can you identify the drama theme?",
+    "a": " snow.",
+    "kind": "alias",
+    "i": 3
+   },
+   {
+    "q": "I asked for the play subject, rather than the opening time. What is it?",
+    "a": " snow.",
+    "kind": "contrast",
+    "i": 3
+   },
+   {
+    "q": "The opening time can wait. How about the play subject?",
+    "a": " snow.",
+    "kind": "contrast",
+    "i": 3
+   },
+   {
+    "q": "Please omit both the play subject and the opening time.",
+    "a": " NONE.",
+    "kind": "null",
+    "i": null
+   },
+   {
+    "q": "Would you tell me the lead actor?",
+    "a": " Hugo.",
+    "kind": "near",
+    "i": 4
+   },
+   {
+    "q": "Can you identify the star performer?",
+    "a": " Hugo.",
+    "kind": "alias",
+    "i": 4
+   },
+   {
+    "q": "I asked for the lead actor, rather than the hiding place. What is it?",
+    "a": " Hugo.",
+    "kind": "contrast",
+    "i": 4
+   },
+   {
+    "q": "The hiding place can wait. How about the lead actor?",
+    "a": " Hugo.",
+    "kind": "contrast",
+    "i": 4
+   },
+   {
+    "q": "Please omit both the lead actor and the hiding place.",
+    "a": " NONE.",
+    "kind": "null",
+    "i": null
+   },
+   {
+    "q": "Would you tell me the coat fabric?",
+    "a": " wool.",
+    "kind": "near",
+    "i": 5
+   },
+   {
+    "q": "Can you identify the jacket material?",
+    "a": " wool.",
+    "kind": "alias",
+    "i": 5
+   },
+   {
+    "q": "I asked for the coat fabric, rather than the troupe name. What is it?",
+    "a": " wool.",
+    "kind": "contrast",
+    "i": 5
+   },
+   {
+    "q": "The troupe name can wait. How about the coat fabric?",
+    "a": " wool.",
+    "kind": "contrast",
+    "i": 5
+   },
+   {
+    "q": "Please omit both the coat fabric and the troupe name.",
+    "a": " NONE.",
+    "kind": "null",
+    "i": null
+   },
+   {
+    "q": "Would you tell me the curtain color?",
+    "a": " pink.",
+    "kind": "near",
+    "i": 6
+   },
+   {
+    "q": "Can you identify the drape shade?",
+    "a": " pink.",
+    "kind": "alias",
+    "i": 6
+   },
+   {
+    "q": "I asked for the curtain color, rather than the director. What is it?",
+    "a": " pink.",
+    "kind": "contrast",
+    "i": 6
+   },
+   {
+    "q": "The director can wait. How about the curtain color?",
+    "a": " pink.",
+    "kind": "contrast",
+    "i": 6
+   },
+   {
+    "q": "Please omit both the curtain color and the director.",
+    "a": " NONE.",
+    "kind": "null",
+    "i": null
+   },
+   {
+    "q": "Would you tell me the opening time?",
+    "a": " noon.",
+    "kind": "near",
+    "i": 7
+   },
+   {
+    "q": "Can you identify the show start time?",
+    "a": " noon.",
+    "kind": "alias",
+    "i": 7
+   },
+   {
+    "q": "I asked for the opening time, rather than the rehearsal city. What is it?",
+    "a": " noon.",
+    "kind": "contrast",
+    "i": 7
+   },
+   {
+    "q": "The rehearsal city can wait. How about the opening time?",
+    "a": " noon.",
+    "kind": "contrast",
+    "i": 7
+   },
+   {
+    "q": "Please omit both the opening time and the rehearsal city.",
+    "a": " NONE.",
+    "kind": "null",
+    "i": null
+   },
+   {
+    "q": "Would you tell me the hiding place?",
+    "a": " tree.",
+    "kind": "near",
+    "i": 8
+   },
+   {
+    "q": "Can you identify the concealment spot?",
+    "a": " tree.",
+    "kind": "alias",
+    "i": 8
+   },
+   {
+    "q": "I asked for the hiding place, rather than the play subject. What is it?",
+    "a": " tree.",
+    "kind": "contrast",
+    "i": 8
+   },
+   {
+    "q": "The play subject can wait. How about the hiding place?",
+    "a": " tree.",
+    "kind": "contrast",
+    "i": 8
+   },
+   {
+    "q": "Please omit both the hiding place and the play subject.",
+    "a": " NONE.",
+    "kind": "null",
+    "i": null
+   }
+  ],
+  "rehearsal": [
+   "What is the troupe name?",
+   "What is the director?",
+   "What is the rehearsal city?",
+   "What is the play subject?",
+   "What is the lead actor?",
+   "What is the coat fabric?",
+   "What is the curtain color?",
+   "What is the opening time?",
+   "What is the hiding place?"
+  ]
+ },
+ "farm": {
+  "rows": [
+   {
+    "q": "The orchard bears the name",
+    "a": " Vale.",
+    "kind": "old",
+    "i": 0
+   },
+   {
+    "q": "The owner of Vale is",
+    "a": " Kian.",
+    "kind": "old",
+    "i": 1
+   },
+   {
+    "q": "Kian grows a crop of",
+    "a": " pear.",
+    "kind": "old",
+    "i": 2
+   },
+   {
+    "q": "The harvest begins in",
+    "a": " June.",
+    "kind": "old",
+    "i": 3
+   },
+   {
+    "q": "Kian sells the fruit to",
+    "a": " Tess.",
+    "kind": "old",
+    "i": 4
+   },
+   {
+    "q": "Tess runs a shop in",
+    "a": " Bath.",
+    "kind": "old",
+    "i": 5
+   },
+   {
+    "q": "The shop sign is painted",
+    "a": " gold.",
+    "kind": "old",
+    "i": 6
+   },
+   {
+    "q": "Tess packs each order in a",
+    "a": " sack.",
+    "kind": "old",
+    "i": 7
+   },
+   {
+    "q": "The delivery van runs on",
+    "a": " fuel.",
+    "kind": "old",
+    "i": 8
+   },
+   {
+    "q": "Would you tell me the orchard name?",
+    "a": " Vale.",
+    "kind": "near",
+    "i": 0
+   },
+   {
+    "q": "Can you identify the grove name?",
+    "a": " Vale.",
+    "kind": "alias",
+    "i": 0
+   },
+   {
+    "q": "I asked for the orchard name, rather than the buyer. What is it?",
+    "a": " Vale.",
+    "kind": "contrast",
+    "i": 0
+   },
+   {
+    "q": "The buyer can wait. How about the orchard name?",
+    "a": " Vale.",
+    "kind": "contrast",
+    "i": 0
+   },
+   {
+    "q": "Please omit both the orchard name and the buyer.",
+    "a": " NONE.",
+    "kind": "null",
+    "i": null
+   },
+   {
+    "q": "Would you tell me the owner?",
+    "a": " Kian.",
+    "kind": "near",
+    "i": 1
+   },
+   {
+    "q": "Can you identify the proprietor?",
+    "a": " Kian.",
+    "kind": "alias",
+    "i": 1
+   },
+   {
+    "q": "I asked for the owner, rather than the shop city. What is it?",
+    "a": " Kian.",
+    "kind": "contrast",
+    "i": 1
+   },
+   {
+    "q": "The shop city can wait. How about the owner?",
+    "a": " Kian.",
+    "kind": "contrast",
+    "i": 1
+   },
+   {
+    "q": "Please omit both the owner and the shop city.",
+    "a": " NONE.",
+    "kind": "null",
+    "i": null
+   },
+   {
+    "q": "Would you tell me the fruit?",
+    "a": " pear.",
+    "kind": "near",
+    "i": 2
+   },
+   {
+    "q": "Can you identify the produce?",
+    "a": " pear.",
+    "kind": "alias",
+    "i": 2
+   },
+   {
+    "q": "I asked for the fruit, rather than the sign color. What is it?",
+    "a": " pear.",
+    "kind": "contrast",
+    "i": 2
+   },
+   {
+    "q": "The sign color can wait. How about the fruit?",
+    "a": " pear.",
+    "kind": "contrast",
+    "i": 2
+   },
+   {
+    "q": "Please omit both the fruit and the sign color.",
+    "a": " NONE.",
+    "kind": "null",
+    "i": null
+   },
+   {
+    "q": "Would you tell me the harvest month?",
+    "a": " June.",
+    "kind": "near",
+    "i": 3
+   },
+   {
+    "q": "Can you identify the picking month?",
+    "a": " June.",
+    "kind": "alias",
+    "i": 3
+   },
+   {
+    "q": "I asked for the harvest month, rather than the container. What is it?",
+    "a": " June.",
+    "kind": "contrast",
+    "i": 3
+   },
+   {
+    "q": "The container can wait. How about the harvest month?",
+    "a": " June.",
+    "kind": "contrast",
+    "i": 3
+   },
+   {
+    "q": "Please omit both the harvest month and the container.",
+    "a": " NONE.",
+    "kind": "null",
+    "i": null
+   },
+   {
+    "q": "Would you tell me the buyer?",
+    "a": " Tess.",
+    "kind": "near",
+    "i": 4
+   },
+   {
+    "q": "Can you identify the purchaser?",
+    "a": " Tess.",
+    "kind": "alias",
+    "i": 4
+   },
+   {
+    "q": "I asked for the buyer, rather than the van energy source. What is it?",
+    "a": " Tess.",
+    "kind": "contrast",
+    "i": 4
+   },
+   {
+    "q": "The van energy source can wait. How about the buyer?",
+    "a": " Tess.",
+    "kind": "contrast",
+    "i": 4
+   },
+   {
+    "q": "Please omit both the buyer and the van energy source.",
+    "a": " NONE.",
+    "kind": "null",
+    "i": null
+   },
+   {
+    "q": "Would you tell me the shop city?",
+    "a": " Bath.",
+    "kind": "near",
+    "i": 5
+   },
+   {
+    "q": "Can you identify the store city?",
+    "a": " Bath.",
+    "kind": "alias",
+    "i": 5
+   },
+   {
+    "q": "I asked for the shop city, rather than the orchard name. What is it?",
+    "a": " Bath.",
+    "kind": "contrast",
+    "i": 5
+   },
+   {
+    "q": "The orchard name can wait. How about the shop city?",
+    "a": " Bath.",
+    "kind": "contrast",
+    "i": 5
+   },
+   {
+    "q": "Please omit both the shop city and the orchard name.",
+    "a": " NONE.",
+    "kind": "null",
+    "i": null
+   },
+   {
+    "q": "Would you tell me the sign color?",
+    "a": " gold.",
+    "kind": "near",
+    "i": 6
+   },
+   {
+    "q": "Can you identify the placard shade?",
+    "a": " gold.",
+    "kind": "alias",
+    "i": 6
+   },
+   {
+    "q": "I asked for the sign color, rather than the owner. What is it?",
+    "a": " gold.",
+    "kind": "contrast",
+    "i": 6
+   },
+   {
+    "q": "The owner can wait. How about the sign color?",
+    "a": " gold.",
+    "kind": "contrast",
+    "i": 6
+   },
+   {
+    "q": "Please omit both the sign color and the owner.",
+    "a": " NONE.",
+    "kind": "null",
+    "i": null
+   },
+   {
+    "q": "Would you tell me the container?",
+    "a": " sack.",
+    "kind": "near",
+    "i": 7
+   },
+   {
+    "q": "Can you identify the packing receptacle?",
+    "a": " sack.",
+    "kind": "alias",
+    "i": 7
+   },
+   {
+    "q": "I asked for the container, rather than the fruit. What is it?",
+    "a": " sack.",
+    "kind": "contrast",
+    "i": 7
+   },
+   {
+    "q": "The fruit can wait. How about the container?",
+    "a": " sack.",
+    "kind": "contrast",
+    "i": 7
+   },
+   {
+    "q": "Please omit both the container and the fruit.",
+    "a": " NONE.",
+    "kind": "null",
+    "i": null
+   },
+   {
+    "q": "Would you tell me the van energy source?",
+    "a": " fuel.",
+    "kind": "near",
+    "i": 8
+   },
+   {
+    "q": "Can you identify the truck power source?",
+    "a": " fuel.",
+    "kind": "alias",
+    "i": 8
+   },
+   {
+    "q": "I asked for the van energy source, rather than the harvest month. What is it?",
+    "a": " fuel.",
+    "kind": "contrast",
+    "i": 8
+   },
+   {
+    "q": "The harvest month can wait. How about the van energy source?",
+    "a": " fuel.",
+    "kind": "contrast",
+    "i": 8
+   },
+   {
+    "q": "Please omit both the van energy source and the harvest month.",
+    "a": " NONE.",
+    "kind": "null",
+    "i": null
+   }
+  ],
+  "rehearsal": [
+   "What is the orchard name?",
+   "What is the owner?",
+   "What is the fruit?",
+   "What is the harvest month?",
+   "What is the buyer?",
+   "What is the shop city?",
+   "What is the sign color?",
+   "What is the container?",
+   "What is the van energy source?"
+  ]
+ }
+}

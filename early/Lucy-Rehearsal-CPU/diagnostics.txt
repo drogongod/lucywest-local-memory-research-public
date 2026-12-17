@@ -1,0 +1,20 @@
+mamba initial routed,fixed,forced,route,other known,distinct correct,both within pair forced 0 0 2 14 0 0 0
+original near practice1 practice2 8 6 0 0
+mamba plain routed,fixed,forced,route,other known,distinct correct,both within pair forced 0 0 1 14 1 0 0
+original near practice1 practice2 7 6 1 0
+mamba plainGuard routed,fixed,forced,route,other known,distinct correct,both within pair forced 0 0 2 14 0 0 0
+original near practice1 practice2 8 6 0 0
+mamba mixed routed,fixed,forced,route,other known,distinct correct,both within pair forced 6 2 9 19 3 4 1
+original near practice1 practice2 6 5 7 7
+mamba mixedGuard routed,fixed,forced,route,other known,distinct correct,both within pair forced 7 4 9 19 4 3 1
+original near practice1 practice2 8 6 6 5
+gdn initial routed,fixed,forced,route,other known,distinct correct,both within pair forced 0 0 0 14 0 0 0
+original near practice1 practice2 8 7 0 0
+gdn plain routed,fixed,forced,route,other known,distinct correct,both within pair forced 0 0 0 14 1 0 0
+original near practice1 practice2 6 6 0 0
+gdn plainGuard routed,fixed,forced,route,other known,distinct correct,both within pair forced 0 0 0 14 0 0 0
+original near practice1 practice2 8 7 0 0
+gdn mixed routed,fixed,forced,route,other known,distinct correct,both within pair forced 4 3 5 19 2 3 0
+original near practice1 practice2 5 4 5 5
+gdn mixedGuard routed,fixed,forced,route,other known,distinct correct,both within pair forced 2 2 2 19 1 1 0
+original near practice1 practice2 8 8 1 2

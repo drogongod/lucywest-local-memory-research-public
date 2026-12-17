@@ -1,0 +1,18 @@
+{"reverse": false, "j": 0, "first_new": 65, "steps": 65, "accepted": true, "keep": [0]}
+{"reverse": false, "j": 1, "first_new": 56, "steps": 150, "accepted": false, "keep": [0]}
+{"reverse": false, "j": 2, "first_new": 35, "steps": 150, "accepted": false, "keep": [0]}
+{"reverse": false, "j": 3, "first_new": 44, "steps": 150, "accepted": false, "keep": [0]}
+{"reverse": false, "j": 4, "first_new": 52, "steps": 150, "accepted": false, "keep": [0]}
+{"reverse": false, "j": 5, "first_new": 33, "steps": 150, "accepted": false, "keep": [0]}
+{"reverse": false, "j": 6, "first_new": 39, "steps": 150, "accepted": false, "keep": [0]}
+{"reverse": false, "j": 7, "first_new": 41, "steps": 150, "accepted": false, "keep": [0]}
+{"reverse": false, "final": [0], "near": [" Iris."], "questions": ["namexa"]}
+{"reverse": true, "j": 7, "first_new": 49, "steps": 49, "accepted": true, "keep": [7]}
+{"reverse": true, "j": 6, "first_new": 38, "steps": 150, "accepted": false, "keep": [7]}
+{"reverse": true, "j": 5, "first_new": 56, "steps": 150, "accepted": false, "keep": [7]}
+{"reverse": true, "j": 4, "first_new": 39, "steps": 150, "accepted": false, "keep": [7]}
+{"reverse": true, "j": 3, "first_new": 66, "steps": 150, "accepted": false, "keep": [7]}
+{"reverse": true, "j": 2, "first_new": 33, "steps": 150, "accepted": false, "keep": [7]}
+{"reverse": true, "j": 1, "first_new": 48, "steps": 150, "accepted": false, "keep": [7]}
+{"reverse": true, "j": 0, "first_new": 40, "steps": 150, "accepted": false, "keep": [7]}
+{"reverse": true, "final": [7], "near": [" dawn."], "questions": ["o acwn"]}
